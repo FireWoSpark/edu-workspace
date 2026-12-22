@@ -1,0 +1,29 @@
+学术	openalex	"socratic" AND ("tutor" OR "tutoring" OR "teacher" OR "teaching") AND ("large language model" OR "LLM" OR "ChatGPT" OR "GPT-4")
+学术	openalex	"socratic questioning" AND ("large language model" OR "LLM" OR "ChatGPT")
+学术	openalex	"socratic" AND ("writing" OR "essay")
+学术	openalex	"socratic" AND ("debugging" OR "programming" OR "code" OR "computer science")
+学术	openalex	"socratic" AND ("medical" OR "clinical" OR "nursing")
+学术	openalex	"engagement gate" AND ("LLM" OR "AI")
+学术	openalex	"cognitive forcing function" AND ("LLM" OR "AI" OR "chatbot")
+学术	openalex	"cognitive offloading" AND ("LLM" OR "ChatGPT" OR "generative AI") AND ("learning" OR "students")
+学术	openalex	"intelligent tutoring system" AND ("large language model" OR "LLM") AND ("open source" OR "open-source")
+学术	openalex	("tutor" OR "tutoring") AND ("large language model" OR "LLM") AND ("guardrail" OR "guardrails" OR "scaffolding")
+学术	openalex	"khanmigo"
+学术	openalex	("study mode" OR "learning mode") AND ("ChatGPT" OR "Claude" OR "Gemini" OR "LLM")
+学术	openalex	"Feynman technique" AND ("LLM" OR "AI" OR "agent")
+学术	openalex	("role-play" OR "role play") AND ("LLM" OR "large language model") AND ("case" OR "simulation") AND ("students" OR "learning")
+学术	openalex	"argument mining" AND ("socratic" OR "writing tutor") AND ("LLM" OR "large language model")
+学术	openalex	"productive friction"
+学术	openalex	"desirable difficulty" AND ("LLM" OR "ChatGPT" OR "generative AI")
+学术	openalex	"SocraEval" OR "SocraticLM" OR "SocraTeach"
+学术	openalex	("answer" OR "answers") AND ("withholding" OR "withhold" OR "not directly") AND ("tutor" OR "tutoring") AND ("LLM" OR "large language model")
+学术	openalex	"inquiry-based" AND ("LLM" OR "large language model" OR "ChatGPT") AND ("tutor" OR "agent" OR "chatbot")
+最近	arxiv	socratic tutor
+最近	arxiv	socratic questioning large language model
+最近	arxiv	socratic teaching LLM
+最近	arxiv	socratic debugging
+最近	arxiv	socratic writing
+最近	arxiv	cognitive offloading AI tutor learning
+最近	arxiv	productive friction
+最近	arxiv	scaffolded LLM tutor
+最近	arxiv	generative tutor guardrails "direct answers"

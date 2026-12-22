@@ -1,0 +1,20 @@
+bytes 85266 | 正文取自 article | 段落 61 | 字数约 3789 | 主题词 40
+标题: The Rise of the Forward Deployed Engineer — and How To Do the Job Right — Latent Space
+描述: Before co-founding Kepler, Vinoo Ganesh led Spark at Palantir and built Project Frontline — a pioneering program for Forward Deployed Engineers. He takes us through the best practices of FDEs.
+站点: Latent Space | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-09-12 ~ 2026-10-18
+标题层级(8): h2:FDE misunderstandings | h2:The history of Project Frontline | h2:FDEs today | h2:So what are today’s FDEs supposed to b | h2:The output needs to be a product | h2:The fork | h2:What we do at Kepler and what you can  | h2:Where the moat is
+   The difference between FDE and consulting; diagram by Vinoo Ganesh
+   FDEs have the hottest job in AI. Labs, startups and PE firms are all hiring engineers to sit inside their customers’ operations and solve their problems . Almost none of them agree on what those engineers are supposed to accomplis
+   I’m Vinoo , CEO of Kepler , the deterministic infrastructure for AI. I’ve built pieces of the forward deployed function three times, at three different institutions, over the course of over a decade. Here’s what I’ve seen work, wh
+   The first was Palantir. I started there on product development, building storage and retrieval systems, and was later deployed as an FDE across commercial, DoD and NatSec, healthcare, and oil and gas. I also led Project Frontline,
+   The second was Citadel, where I ran business engineering. Our customers were portfolio managers, and the only question that mattered was whether the data and software products we built helped them generate alpha.
+   The third is Kepler, where the forward deployed function sits inside product rather than sales , in a domain where a plausible wrong answer is worse than no answer at all.
+   A few months ago, a16z launched the Forward Deployed Engineer Fellowship and I was nominated as one of the fellows, alongside a handful of people I used to work with. It’s a great program and I’ve enjoyed so many of the conversati
+   Around the table were FDEs from Snowflake, Anthropic, and a number of startups I’d been reading about, and over the course of the evening it became clear that we were all using the same two words (forward deployed) to describe job
+   A few days later, someone earnestly asked our WhatsApp group how their FDE team should split scope with the consulting firm already sitting in the account. That’s a reasonable question to ask, but a strange one to have to answer, 
+   To be clear, I’m not interested in gatekeeping a term; and meanings shift, this one faster than most. But what’s interesting is that folks in this group, the current experts at FDE, are describing fundamentally different jobs, wit
+   So in the rest of this article, I will tell you the story of Project Frontline , through the narrow lens of a mistake I helped make, how that mistake turned me into an FDE, and how it eventually informed the rotation that turned o
+   First, some context. From nearly the beginning, Palantir was split into two separate functions. The first, Product Development (PD) , built the platform. The second was Business Development (BD) , which despite the name contained 
+   PD, in the vast majority of situations, wasn’t directly engaging with customers; and BD, in the vast majority of situations, wasn’t directly contributing to building the core, generalized platform. PD tended to do customer discove
+   Me forward deployed in Bagram Airfield, Afghanistan.

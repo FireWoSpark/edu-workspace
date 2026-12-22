@@ -1,0 +1,4 @@
+学术	openalex	"Tutor CoPilot"
+学术	openalex	"CodeHelp" AND ("large language model" OR "LLM")
+学术	openalex	"Khanmigo"
+学术	openalex	"study mode" AND ("ChatGPT" OR "OpenAI")

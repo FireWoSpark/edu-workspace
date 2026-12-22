@@ -1,0 +1,9 @@
+200 | https://fde.dropleap.cn/ | 中国 FDE 名录 · China FDE Directory | 中国最权威的 Forward Deployed Engineer（前置部署工程师）名录：收录在中国一线交付的 FDE 与 AI 落地从业者。人物、案例、公司、政策，条条附证据链接，每日更新。
+200 | https://fde4.ai/ | FDE 前线部署工程师 | 开源手册 · 付费课程 | FDE4.AI | FDE · 前线部署工程师开源手册与付费课程 | The FDE Field Guide
+200 | https://liyuk.github.io/Interview-Book/ | Interview Book | 面向全栈、AI 应用与驻场交付工程师（FDE）的开源技术知识库、实战机试与系统设计手册
+403 | https://medium.com/@nabeelqu/reflections-on-palantir-52433cf95439 | Attention Required! | Cloudflare | 
+200 | https://priyankavergadia.substack.com/ | Cloud Girl | Substack | Cloud & AI Tech Executive @Microsoft x-Google • TED Speaker • Best Selling Author • Keynote Speaker • Board Member • Technical Storyteller. Click to read Cloud Girl, a Substack publication with tens o
+200 | https://vangong1999.github.io/FDE/ | FDE OPS · 知识库操作台 | FDE 知识库操作台：力导向知识图谱与高密度文档索引。
+200 | https://www.zoescaman.com/ |  | 
+200 | https://zoescaman.com/p/the-roots-of-palantirs-success |  | 
+200 | https://zoescaman.substack.com/p/the-palantir-model | The Palantir Model - by Zoe Scaman | Where Strategy Goes Next

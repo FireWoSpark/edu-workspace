@@ -1,0 +1,20 @@
+bytes 523986 | 正文取自 body | 段落 71 | 字数约 2775 | 主题词 53
+标题: Become a Forward Deployed Engineer | FDE Program
+描述: Become the engineer who ships AI inside real customer environments. Scope, build, deploy, and operate production agents end to end.
+站点: Interview Kickstart | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-12-14 ~ 2026-12-14
+标题层级(24): h1:Build production AI, run customer enga | h2:Proof it works | h2:Your next big career move starts here | h3:Who it is for | h3:Outcomes | h3:Duration | h3:Skills | h3:Projects | h3:Instructors | h3:Interview prep | h3:Mock interviews | h3:Career coaching | h3:Guided projects | h3:FDE capstone | h3:Agentic AI capstone | h3:15 mock interviews | h3:Unlimited AI mock interviews | h3:Weekly domain coaching | h3:1:1 coaching | h3:Career skills classes | h3:A career manager | h3:6 months of support | h3:Recordings for life | h3:Our alumni now work at
+   Home / Courses / Live / Forward Deployed Engineering Program Forward Deployed Engineering Build production AI, run customer engagements, then prep for FDE interviews Live with a cohort: 8 guided projects, two capstones, then prep 
+   US FDE job postings, Q1 2025 to Q2 2026 44x From 88 a month to 3,862 a month. LinkedIn job data for the US, October 2024 to July 2026
+   Companies that have posted FDE roles 850+ No single employer dominates. Our pulls of 4,000+ US FDE job postings on LinkedIn since May 2026
+   ▲ US dollars committed to getting AI deployed at customers, April to July 2026 9.75B Committed by five of the largest AI companies. Google Cloud, Anthropic, OpenAI, AWS and Microsoft, April to July 2026
+   Tech providers expected to have launched FDE programs by the end of 2026 85%+ A Gartner analyst's forecast. Alex Coqueiro, Gartner, quoted in CIO Dive, 3 August 2026
+   The program Who it is for Software, ML, data, cloud, DevOps and customer-facing engineers moving into forward deployed engineering. No AI or ML background needed.
+   Outcomes Build production AI systems, run a customer engagement from scoping to handover, and prepare for the FDE interview rounds.
+   Duration 24 weeks. One live class a week with your cohort, every class recorded. 10 to 14 hours a week in total.
+   Skills RAG, multi-agent systems, MCP, A2A, evaluation, safety, fine-tuning, cost control and deployment. Then discovery, scoping, SoW, pricing and handover.
+   Projects 8 guided projects built with the instructor, then two capstones: an enterprise multi-agent system and a full FDE engagement.
+   Instructors FDE and AI practitioners who build, deploy and run agentic systems for real customers.
+   Interview prep The five rounds FDE loops have: decomposition and case, AI system design, AI-assisted pair coding, behavioural, and procurement and security.
+   Mock interviews 15 mock interviews with experts, with actionable feedback at the end of each. Plus unlimited AI mock interviews.
+   Career coaching 1:1 career coaching, plus classes by technical recruiters on securing interviews, behavioural rounds and offer negotiation. 6 months of support.

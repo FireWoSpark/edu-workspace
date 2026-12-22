@@ -1,0 +1,1420 @@
+
+#### OpenCut-app/OpenCut
+  - [](LICENSE)
+  - - MCP server (for AI agents)
+  - ## License
+
+#### opencut-app/opencut-classic
+  - - `docs/`: Architecture and subsystem documentation
+  - ## License
+  - MIT LICENSE
+
+#### Ekaanth/OpenCut-AI
+  - | **AI Dubbing (local)** | NLLB-200 translation + voice cloning, fully offline — no API key, no cloud |
+  - | **Auto B-roll** | Matches transcript segments to your own footage via on-device CLIP search |
+  - | **Multilingual Captions** | NLLB-first translation with per-track SRT/VTT export |
+  - | **Auto Multicam Sync** | Audio cross-correlation aligns angles with no timecode, one undoable apply |
+  - Also in this release: hardened upload endpoints, stabilized VPS deployment, a repaired build/CI pipeline, and community fixes. See the full changelog.
+  - - **Smart Cut** — One-click filler word removal ("um", "uh", "like") and silence detection. Runs locally via FFmpeg.
+  - - **AI transcription** — Whisper-powered speech-to-text with word-level timestamps. GPU or CPU.
+  - - **AI Dubbing** — Translate and re-voice your video into 17 languages. The **Local engine** runs entirely on-device: NLLB-200 for translation, XTTS v2 for voice-cloned speech — no API key, no cloud, nothing leaves your machine. Cloud engines (Sarvam, Smallest
+  - - **Video Background Removal** — Remove the background from any clip with no green screen. Per-frame rembg matting produces a transparent WebM, inserted non-destructively above your source. Runs fully locally.
+  - - **Auto B-roll from your footage** — Matches each transcript segment to your own media library by CLIP visual similarity and auto-inserts the best clip as an overlay. Reuses the on-device CLIP embedding index — your footage never leaves your machine.
+  - - **AI Co-Pilot Agent** — Describe your goal in plain English ("make this a 60-second reel with captions and music"). AI creates a multi-step plan, you review, then it executes. 19 action types, cancel anytime. Runs through your local LLM.
+  - - **AI Scene Detection** — Client-side visual scene change detection using color histogram analysis. Finds camera cuts and angle changes with before/after thumbnails. No data leaves your machine.
+
+#### jub0t/Concat
+  - Concat is a free, open-source video editor for macOS, Windows, Linux and Android. It covers what most edits need: auto-captions, voice isolation, text-to-speech, background removal, animations and keyframes, effects and titles, multi-track cutting, 4K export. 
+  - Everything runs on your machine. Install it, drop in footage, cut. The AI models for captions, voices and cutout download once from Settings and work offline after that. Your footage never leaves your disk.
+  - **Good for:** TikTok, Reels and Shorts, YouTube videos, tutorials and screen recordings, podcast clips, memes.
+  - **Also for machines:** a built-in MCP server for AI agents (`concat --mcp`, set up) and a JSON-RPC API for scripts, so they can cut video with it too.
+  - ## Highlights
+  - - 🔒 **100% local.** Nothing uploads, the AI included. Works offline.
+  - - 🧍 **Background removal, chroma key and masks.** People and objects cut out for you, a green screen that keys itself, and a stack of masks on every clip, each with its own mode and keyframes.
+  - - 🌀 **In, Out and Loop animations.** For clips, pictures, titles and shapes. Every one plays on its card before you pick it.
+  - - ✨ **100+ effects, filters and transitions, 25 sound effects.** Cinematic looks, shakes and impacts, retro, wipes, all live in the preview. A transition is a clip you move and trim like any other.
+  - - 🪄 **Enhance and Stabilize.** Restore soft or old footage, up to 2K. Steady a shaky shot.
+  - - 🎚️ **Multi-track, multi-timeline.** Stack video, stills, titles and shapes on as many tracks as you like. Several cuts in one project. Blend modes, crop, flips.
+  - - 🎙️ **Voiceover and one-switch voice cleanup.** Record over your cut. Denoise, enhance voice, level the loudness. Plus chipmunk, robot, telephone and friends.
+
+#### WeftCut/WeftCut
+  - The video editor your AI agent can drive like you do. Free and open-source.
+  - Connect Claude, Codex, Cursor or any MCP client, and every edit lands on your timeline during playback. Code renders as video, so your agent can write editable motion graphics.
+  - Every edit is auditable. Over MCP, the title is restyled, the B roll trimmed, a music bed removed,
+  - Most editors bolt AI on as a generate button or a sidebar. WeftCut hands your agent the editor itself: a local MCP server exposes every editing tool, from trimming and keyframes to captions, mixing and export. No AI model is bundled — use the agent you already
+  - 2. **Connect.** Open **Settings → Agent**, click **Copy setup prompt** and paste it into your agent's chat. It sets up the connection itself.
+  - Release builds run on Windows 10 or 11 (x64), macOS 13 or newer on Apple silicon, and x86_64 Linux with glibc 2.28 or newer. If your system isn't listed, build from source.
+  - ## Ask your agent
+  - ## Agent editing
+  - Your agent works directly on the open project: no file round-trips, no separate background copy. Every edit lands in your undo history, and an agent work session starts with a checkpoint you can restore in one click.
+  - **Agent view** focuses on what changed and how the result looks. **Changes** lists every added, removed or modified clip with before-and-after details. **Timeline** marks every affected time range as a **diff**. Choose and play the changed spots to review each
+  - **Tacks** pin a note, question or issue to a stretch of time. The agent leaves them where it wants your call; you check and reply with what it should do. Spot something yourself? Press **N** and drag across the timeline to leave your own Tack. Tacks follow the
+  - A **Motif** is an animated overlay written in code: a lower third, a countdown, or even a 3D model, anything HTML, CSS, SVG or WebGL can draw. Coding agents can already write code; with WeftCut, they can now write motion graphics instead of picking from a cata
+
+#### yuchen-ya/reelterminal
+  - | 与外部 AI 助手协作 | 将应用提供的启动提示交给有本地命令执行能力的助手。CLI 按需发现工具，通过明确目标、版本检查和可撤销编辑协作。 |
+  - | 字幕与音频整理 | 使用本地 Qwen 或 SenseVoice 生成字幕；按需进行响度、语音活动、静音、节拍等分析，再明确应用到时间线。 |
+  - - 导出可附带封面、SRT 字幕和章节文本；桌面 CLI 支持流式导入最高 8 GiB 的本地媒体。
+  - 这些新增结构化操作通过 CLI 提供；具体参数、依赖和限制见 1.5.0 说明。视频仍以 SDR 8-bit 为边界，缺少完整色彩标记的素材应先规范化并检查成片，见色彩说明。
+  - - Agent 协作指南、Command API：连接、权限和按需工具发现。
+  - - Agent 工作目录：媒体制作的文件布局；源码开发遵循 AGENTS.md，测试使用隔离 profile。
+
+#### krillinai/OpenCreator
+  - Bring visual settings, reusable Skills, and Agents together for scripts, video, images, voice, translation, and editing—all in one workspace.
+  - [](https://www.apache.org/licenses/LICENSE-2.0)
+  - Highlights · Creator Tools · Skills · Examples · Quick Start · Desktop · Docs · Community · Sponsors
+  - OpenCreator is built for individuals and teams who want to keep creative and development work running locally. Instead of reimplementing an Agent loop, it uses Codex CLI as the execution engine and adds a stable local Runtime, a visual workspace, and a Desktop
+  - - **Agent conversation**: start and guide creative or development tasks in natural language, organize conversations by project, keep Runs working in the background, and manage approvals, attachments, files, Skills, MCP, schedules, notifications, memory, and di
+  - Web is the single frontend implementation. Desktop loads the same Web build and adds only capabilities that require the operating system, such as directory selection, window lifecycle, tray behavior, and native notifications. With the same data and content vie
+  - ## Project Highlights
+  - - 🤖 **Codex Native**: Reuse the Codex Agent loop, models, reasoning, tool calls, conversations, Skills, and MCP without maintaining a second execution engine.
+  - - 🚀 **Ready-to-Use Desktop App**: Launch OpenCreator directly from the desktop app with Codex CLI included; the local Runtime starts on demand and prepares a default project automatically.
+  - - ⚙️ **Desktop Setup That Reuses Codex**: On first launch, scan your local Codex configuration and offer to reuse a working ChatGPT sign-in or API key setup. A guided form is available for other model providers.
+  - - 🔗 **Dual-Mode Workflow**: Work through either the visual workspace or Agent conversation while one shared state machine keeps steps, progress, and results synchronized.
+  - - 🧩 **Reusable Skills**: Use video workflow Skills, extend the Agent with your own Skills, and manage MCP through Codex-native configuration.
+
+#### oil-oil/video-editor
+  - 粗剪现成视频：压缩停顿、识别口误与重讲，生成可复核的计划、审计报告和新视频。适合以口播为主的教程和讲解，正式使用前仍需复核语义和接缝听感。
+  - **方式 A：让 Agent 安装（推荐）**
+  - 向你的 Agent 发送：
+  - **方式 B：通过 skills CLI 安装**
+  - ### 3. API Key 配置
+  - ASR 固定使用阿里云百炼 DashScope API：优先通过 bl CLI 调用 fun-asr，未安装 bl 时使用 SDK 的 paraformer-realtime-v2。语义判断由调用 Skill 的 Agent 根据本地带时间戳转录完成，不调用外部模型。这个 Skill 不安装或调用本地 Whisper；离线 review/render 不需要 Key。
+  - ### 1. Agent 参与的智能粗剪（推荐）
+  - 先让程序准备转录上下文，再由调用 Skill 的 Agent 判断语义删减，最后导出剪辑后的新视频：
+  - 第一次运行会在 `. . _work/semantic_context.json` 写入带时间戳的原子片段和判断规则。Agent 读完后，在同目录写 `semantic_plan.json`，再执行：
+  - - 自动提取音频校准底噪、FunAudio ASR 字级转录、自适应停顿切除、Agent 语义判断、波形极值吸附与 15ms 微淡化组装。
+  - - 收尾检查区分两类证据：语义删减必须避开保留词和替代话术；已经由音频确认的停顿允许覆盖不精确的 ASR 时间戳，避免检测阶段放行、最后又被旧式全局字保护拦回。
+  - 若先不出片，只查看上下文并让 Agent 先判断：
+
+#### oil-oil/screen-studio-editor
+  - 剪辑录屏工程中的停顿、误讲、重复与空片段，支持合并补录和按讲述替换屏幕内容。确认无声的长空白由程序直接清理；Agent 只判断有声音的内容取舍和少数需要保留的画面例外。
+  - - **质量剪辑：** 脚本测量声音、ASR、停顿和屏幕活动；当前 Agent 结合完整上下文写出语义剪辑计划。
+  - - **只清停顿：** 不需要语义剪辑时，只处理静音和过长停顿。
+  - 质量剪辑不需要语义模型 Key。ASR 默认使用百炼 FunAudio；只有显式选择 `local` 时才使用本机 Whisper/MLX Whisper。
+  - 把工程路径告诉 Agent：
+  - 脚本生成 `smart-edit-context.json` 和对齐代理。当前 Agent 读取它们，判断哪些是被放弃的重录、真正的口误、孤立的语气词或空等待，并写 `smart-edit-plan.json`。Agent 计划必须绑定 context 的 `project_sha256` 与 `context_sha256`，使用 source 时间轴。
+  - `setup.sh` 也只会在后端明确为 `local`，或设置 `SCREEN_STUDIO_EDITOR_INSTALL_LOCAL_ASR=1` 时安装本地 Whisper。
+  - - 本地 Agent 读取工程、转录、声音和对齐后的屏幕代理，输出语义计划；
+  - - 语义剪辑不把全片视频或候选证据发送给远程语义模型；
+  - | `scripts/smart_edit_workflow.py` | 准备本地证据、校验 Agent 计划、编排 dry-run/apply |
+  - | `scripts/local_transcribe.py` | 本地 Whisper/MLX Whisper 转录 |
+
+#### heygen-com/hyperframes
+  - Write HTML. Render video. Built for agents.
+  - HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes j
+  - Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with ski
+  - | **HyperFrames Studio in your browser** | Anyone, no code, nothing to install. Describe a video or drop in your footage, and the built-in HyperFrames agent makes and edits it. Sign in with a free HeyGen account. | Try it free in your browser |
+  - | **HyperFrames Studio app** | The same editor as an app on your computer. Edit by typing or pointing, with the built-in agent or your own Claude Code or Codex. | Download for Mac, Windows or Linux (free plan) |
+  - | **Your coding agent or the CLI** | Claude Code, Codex, Cursor, Gemini CLI and other agents, or the `hyperframes` CLI by hand. | `npx skills add heygen-com/hyperframes` |
+  - HyperFrames Studio has a free plan, in the browser and in the app, with the HyperFrames agent included; a new web account gets up to 20,000 credits once. Pro ($25 a month) adds top video, image, voice and music models (HeyGen Video 1, Seedance 2.5, Lyria 3 Pro
+  - Launch video from your website Faceless explainer Flat cartoon explainer Real-UI motion graphics
+  - 3D one-take trailer 3D type Remotion project, ported Generative motion
+  - Click any clip to watch it with sound.
+  - | Branded UGC videos for TikTok and Instagram from your own phone clips: captions, music, text hooks, fast client revisions | The Studio app: drop in your footage, then edit by typing or pointing |
+  - | Product demos, tutorials, launch videos and feature announcements, from your website or a screen recording | Paste your URL into the Studio app, or ask your agent |
+
+#### browser-use/video-use
+  - - **Generates animation overlays** via HyperFrames, Remotion, Manim, or PIL — spawned in parallel sub-agents, one per animation
+  - Paste into Claude Code, Codex, Hermes, Openclaw, or any agent with shell access:
+  - Read install.md first to install this repo, wire up ffmpeg, register the skill with whichever agent you're running under, and set up the ElevenLabs API key — ask me to paste it when you need it. Then read SKILL.md for daily usage, and always read helpers/ beca
+  - The agent handles the clone, dependencies, skill registration, and prompts you once for your ElevenLabs API key (grab one at elevenlabs.io/app/settings/api-keys).
+  - Then point your agent at a folder of raw takes:
+  - For always-on editing from your own VPS or Telegram, run the agent through Browser Use Box. Watch the 15-second demo.
+  - # 1. Clone and symlink into your agent's skills directory
+  - uv sync # or: pip install -e .
+  - # 3. Add your ElevenLabs API key
+  - **Layer 1 — Audio transcript (always loaded).** One ElevenLabs Scribe call per source gives word-level timestamps, speaker diarization, and audio events (`(laughter)`, `(applause)`, `(sigh)`). All takes pack into a single ~12KB `takes_packed.md` — the LLM's pr
+  - [002.52-005.36] S0 Ninety percent of what a web agent does is completely wasted.
+  - 1. **Text + on-demand visuals.** No frame-dumping. The transcript is the surface.
+
+#### kajisho5/ffmpeg-skill
+  - Give your coding agent a video editor.
+  - Claude Code, Cursor, Codex or any MCP client edits your footage with local FFmpeg, then checks its own output.
+  - No cloud · No API keys · Python standard library
+  - MCP ·
+  - Use cases, end to end: a vertical short with captions · a podcast as an audiogram · cleaning a phone clip · a cut-down of a long recording · one master, several platforms · a talk from two cameras
+  - Twelve clips edited by asking: colour, slow motion and reframing, a talk laid out with its slides and cut into a captioned short, a pause removed, a green-screen composite, a levelled horizon, and three phone clips (stabilised, a night shot lifted and denoised
+  - After an edit, ask your agent for the review page ("show me the review page"), or run `npx ffmpeg-skill review project.json --result run.json` yourself (`python3 scripts/_review.py` from a checkout). It writes one local HTML file. It shows the sources, every s
+  - One round can carry many marks: each number you press becomes its own row of the same instruction, so you can mark every spot before you copy anything. The page is a snapshot of one run and does not update itself. After your agent renders again, build it again
+  - Left half is the input, right half is what the command produced. **Every before/after demo, with the exact command under each one →** — all of it built by `python3 demos/build.py`, so you can rebuild every frame of it yourself. The pictures come from demos/foo
+  - `ffmpeg-skill` is an Agent Skill for Claude Code, Cursor, Codex and any agent that reads `SKILL.md`. It teaches the agent a fixed workflow (probe → edit losslessly where possible → check → verify) and ships **41 tools** that do the actual work with `ffmpeg` / 
+  - If `ffmpeg` and `python3` are on your PATH, it works: offline, on footage you would rather not upload.
+  - - **Call typed tools.** The agent supplies named options such as `--aspect 9:16` and `--fit pad`. The tool builds the FFmpeg command and filter graph.
+
+#### openfilm/openfilm
+  - The open source AI video agent.
+  - OpenFilm turns any coding agent into a video agent, with editors to change anything it makes.
+  - You and the agent work on the same film, together and live. Whatever the agent changes, you see as it happens; whatever
+  - you change, the agent sees too. The agent does most of the work; you point at anything and ask for a change, or make it
+  - - **The agent makes the film.** Use Claude Code, Codex, any other coding agent, or the one built into the desktop
+  - - **Point at anything.** A clip, a moment, a stretch of the timeline, a spot in the frame, a line of subtitles, a card
+  - on the canvas. Point at it, say what you want, and the agent knows exactly what you mean.
+  - and size, and animate it, even word by word. On the timeline, trim, split and reorder clips, change their speed,
+  - same files, and the agent builds on them.
+  - you need comes with it, down to a built-in agent, and it works with Claude Code or Codex if you already use them.
+  - **Your own coding agent.** Add the skill (needs Node 22.2+ and ffmpeg), then ask for a film:
+  - > Make a 20-second launch video for my CLI, with music.
+
+#### Augani/openreel-video
+  - OpenReel Video is a fully-featured browser-based video editor that runs entirely client-side. Built with React, TypeScript, WebCodecs, and WebGPU for professional-grade video editing without the need for expensive software or cloud processing.
+  - Choose the editor language in **Project settings → Editor → Language**. Czech, English, French, Simplified Chinese, Turkish and Vietnamese cover the full interface message catalog across Video, Image, Studio and the desktop editor. To help translate or review 
+  - Review the editing workflows or connect an agent. Ask the assistant to check cuts, compare frames, add picture-in-picture and build animated effects. Use compact MCP for a client with a small context window.
+  - - **Professional Features** - Multi-track timeline, keyframe animations, color grading, audio effects, and more.
+  - - **Free Forever** - MIT licensed, no subscriptions, no watermarks.
+  - - **Multi-track timeline** - Unlimited video, audio, image, text, and graphics tracks
+  - - **Karaoke-style subtitles** - Word-by-word highlighting synced to audio
+  - - **Multi-track mixing** - Unlimited audio tracks with real-time mixing
+  - - **Volume & panning** - Per-clip controls with fade in/out
+  - - **Beat detection** - Auto-generate markers synced to music
+  - - **Built-in presets** - One-click color grading
+  - - **Progress tracking** - Real-time progress with cancel support
+
+#### storytold/filmcraft
+  - Agents ·
+  - FilmCraft is a professional non-linear editor: familiar panels, workspaces, tools and shortcuts, so your hands already know where everything is. Underneath, it is new from the bitstream up. The H.264, HEVC, ProRes and AAC codecs are our own, written in Rust fr
+  - **A timeline you already know.** Source and Program monitors, bins with thumbnails, a multi-track timeline with patch and target buttons, sync locks and linked selection. The Editing, Assembly, Color, Effects and Audio workspaces are all there, and every panel
+  - - **Three-point editing.** Mark In and Out in the Source monitor, then insert (`,`) or overwrite (`.`) onto the patched tracks. Lift (`;`) and extract (`'`) take ranges back out.
+  - - **Every trim.** Ripple, roll, slip, slide, rate stretch and razor tools. Trim mode selects edit points as ripple, roll or trim, nudges them a frame at a time (`⌥←` `⌥→`, ×5 with `⇧`), toggles the trim type with `⌃T` and extends them to the playhead with `E`.
+  - - **The details pros rely on.** Markers with colours, names and durations; export sequence review notes with **Markers ▸ Export Markers as CSV…**; add edit (`⌘K`) on one or all tracks; nesting; copy, paste and paste insert; ripple delete and close gap; snappin
+  - - **Basic Correction:** temperature and tint, exposure, contrast, highlights, shadows, whites, blacks, saturation.
+  - - **Curves:** an RGB curve editor with monotone-cubic interpolation (no overshoot), and hue vs saturation, hue vs hue, hue vs luma, luma vs saturation and saturation vs saturation.
+  - - **Color Wheels:** shadow, midtone and highlight wheels, each with its own lightness control.
+  - - **A comprehensive Video Effects bin (over 90 effects across 16 categories), legacy effects, plus around 30 transitions.** Blurs (Bokeh, Focus, Compound), keys (Ultra Key, Track Matte), distortions (Corner Pin, Turbulent Displace, Warp Stabilizer), Lights & G
+  - - **Motion and opacity on every clip:** position, scale, rotation, anchor point and anti-flicker, plus 26 blend modes.
+  - - **Clip effects on our own DSP library:** parametric EQ, high-pass, low-pass and band-pass filters, dynamics, a true-peak limiter, delay, reverb, DeNoise, DeHummer, invert and pitch shift. Parameters can be keyframed. Effects stay continuous across scrubbing,
+
+#### palmier-io/palmier-pro
+  - Palmier Pro is a macOS video editor with built-in AI generation and MCP support, allowing agents to create and edit directly on the timeline.
+  - ### Integrates with your agents
+  - Connects your Claude/Codex/Cursor via MCP, or use the in-app agent to work on the same project together.
+  - ## MCP server
+  - When the app is open, it exposes an MCP server at `http://127.0.0.1:19789/mcp` via HTTP. To connect:
+  - claude mcp add --transport http palmier-pro http://127.0.0.1:19789/mcp
+  - codex mcp add palmier-pro --url http://127.0.0.1:19789/mcp
+  - The easiest way is go inside the app `Help` -> `MCP Instructions` -> `Install in Cursor`, or install manually by adding this to `~/.cursor/mcp.json`:
+  - "mcpServers": {
+  - "url": "http://127.0.0.1:19789/mcp"
+  - We bundle a mcpb with the app that allows a one click install Desktop Extension on Claude Desktop. Go to `Help` -> `MCP Instructions` -> `Install in Claude Desktop`
+  - ## License
+
+#### nexu-io/openmotion
+  - Desktop app · Install · Agents · Use cases &amp; remakes · Why OpenMotion · Setup & architecture · Community
+  - OpenMotion is a **full-stack agentic video** studio and an **open-source alternative to Claude Motion and CapCut**. Upload a reference video or paste a social video link to **recreate it with your own brand kit and copy**.
+  - - 🎬 **Full-stack video recreation.** Code video with HTML. Your agent breaks down the reference, rebuilds its shots and transitions, and generates missing assets. Edit the timing in Studio and render an MP4 from the same project.
+  - - 🔑 **BYOA — Bring Your Own Agent. BYOK — Bring Your Own Keys.** OpenMotion is free and open source. Recreate videos in your local agent with your own API keys. Supported agents include Claude Code, Codex, and WorkBuddy.
+  - No local Node.js, FFmpeg, or API key setup required — open **OpenDesign Cloud** to run the hosted **Super Agent** (Motion, Game, Design, Image, Video & Audio) straight in your browser.
+  - Use OpenMotion Studio in a native cloud-first desktop client (`OpenDesign`) with signed and notarized macOS installers, Windows installers, built-in local Agent MCP auto-connection, and automatic updates.
+  - **One-click installation. No manual configuration required.** Once installed, create motion videos from scratch, recreate reference videos, or start from a template—all in your conversation.
+  - ### Install in your agent
+  - Install the main Skill with the Skills CLI:
+  - Then ask your agent: **Use OpenMotion to connect Cloud MCP, then help me make a video.** The Skill connects directly to the hosted Streamable HTTP `/mcp` endpoint via OAuth 2.1 without installing a local runtime, and reuses an existing working connection. Inst
+  - Copy this instruction into your agent to connect OpenMotion Cloud MCP:
+  - Read https://github.com/nexu-io/openmotion/blob/main/docs/install.md and follow the instructions to connect OpenMotion in the current agent.
+
+#### cartesiancs/cartcut
+  - It also supports layer-based editing, which differs from traditional track-based editing. This approach makes it easier to apply multiple effects to individual assets, providing greater flexibility and creative control.
+  - - AI Auto Caption (whisper)
+  - Cartcut exposes its live timeline over MCP, so Claude Code
+  - subtitles, trimming, restaging clips, motion, transitions and effects. Its edits
+  - It asks for your Cartcut MCP token once. Open Cartcut, click the ⚡ icon at the
+  - The skill is also on the skills CLI, for Claude Code and for other agents:
+  - That route installs the skill alone, so run the ⚡ panel's `claude mcp add` line
+  - Any other MCP client (Claude Desktop, Cursor, Codex) connects through
+  - `@cartesiancs/cartcut-mcp`, which is also listed in the official MCP
+  - npx -y @cartesiancs/cartcut-mcp
+  - ## License
+  - We are adopting the MIT license. license file
+
+#### GVCLab/CutClaw
+  - ## 🦞CutClaw: Agentic Hours-Long Video Editing via Music Synchronization
+  - CutClaw is an end-to-end editing system for long-form footage + music.
+  - It first deconstructs raw video/audio into structured captions, then uses a multi-agent pipeline to plan shots (`shot_plan`), select clip timestamps (`shot_point`), and validate final quality before rendering.
+  - Introduce hybrid editing logic that coordinates narration-driven clips with supporting visual footage.
+  - > Broader product and ecosystem directions for the next stage of CutClaw.
+  - - [ ] 🔌 **Claude Code MCP Support**
+  - Adapt CutClaw to work smoothly within Claude Code MCP workflows.
+  - - [ ] 🌐 **Online Service Interface**
+  - Build a web-based service interface for easier access and deployment.
+  - ### 🎬 **One-Click Deconstruction**
+  - Effortlessly transforms hours-long raw video and audio into structured, searchable assets with a single click.
+  - Requires only one text instruction to steer the editing style—easily generating fast-paced character montages or slow-paced emotional narratives.
+
+#### mltframework/shotcut
+  - ## License
+  - ### From command line
+  - In a new directory in which to make the build (separate from the source):
+  - We recommend using the Ninja generator by adding `-GNinja` to the above command line.
+
+#### KDE/kdenlive
+  - - Help other users on forums and bug trackers
+  - - Check the KDE Bug Tracker for reported issues
+
+#### olive-editor/olive
+
+#### OpenShot/openshot-qt
+  - * Unlimited tracks / layers
+  - * Clip resizing, scaling, trimming, snapping, rotation, and cutting
+  - * Time-mapping and speed changes on clips (slow/fast, forward/backward, etc...)
+  - our pre-built installers. On our download page, click the **Daily Builds**
+  - version is selected separately with `-DUSE_QT6=AUTO|ON|OFF`.
+  - To run OpenShot from the command line with an installed `libopenshot`,
+  - - https://github.com/OpenShot/openshot-qt (source code and issue tracker)
+  - ### Copyright & License
+  - it under the terms of the GNU General Public License as published by
+  - the Free Software Foundation, either version 3 of the License, or
+  - GNU General Public License for more details.
+  - You should have received a copy of the GNU General Public License
+
+#### remotion-dev/remotion
+  - - **Make videos agentically**: Turn your idea into a video using your agent.
+  - - **Design systems**: Create a library of animated assets for your organization.
+  - ## Discover Remotion
+  - Remotion is extensively documented over 1,200 pages.
+  - - Agent Skills
+  - - Client-side rendering
+  - - License
+  - - About Remotion
+  - Documentation: **remotion.dev/docs**
+  - API Reference: **remotion.dev/api**
+  - ## License
+  - Be aware of that Remotion has a special license and requires obtaining a company license in some cases. Read the LICENSE page for more information.
+
+#### OpenMontageInc/OpenMontage
+  - The first open-source, agentic video production system.
+  - Turn your AI coding assistant into a full video production studio. Describe what you want in plain language — your agent handles research, scripting, asset generation, editing, and final composition.
+  - Screen tracking
+  - Beat cuts
+  - Multicam podcasts
+  - OpenMontage can start from a **YouTube video, Short, Reel, TikTok, or local clip** and turn it into a grounded production plan:
+  - 2. **The agent analyzes transcript, pacing, scenes, keyframes, and style**
+  - Chat tells you what the agent *said*. **Backlot shows you what the production is actually doing** — a local board that fills itself in as the pipeline runs. Stages light up, the script lands as a screenplay page, scene cards shimmer while assets generate, and 
+  - When a production starts, the agent opens it for you automatically. No setup, no reporting — the board derives everything from the project files the pipeline already writes.
+  - And when a run is done, hit **▶ REPLAY RUN** — the whole production replays from its timestamps, scrubbable end to end. See `backlot/README.md` for how it works.
+  - That's it. The agent researches your topic with live web search, generates AI images, writes and narrates the script with voice direction, finds royalty-free background music automatically, burns in word-level subtitles, and renders the final video. Before you
+  - > **No `make`?** macOS/Linux: `python3 -m venv .venv && source .venv/bin/activate && python -m pip install 'pip>=26.2.2' && python -m pip install -r requirements.txt && cd remotion-composer && npm install && cd .. && python -m pip install piper-tts && cp .env.
+
+#### GuanYixuan/pyJianYingDraft
+  - | 导入 `.srt` 字幕 | ✅ | 10.8 ✅ |
+  - audio_track = script.get_imported_track(
+  - draft.TrackType.audio, # 选取导入的音频轨道
+  - audio_track, 0, new_material, # 选取audio_track中下标为0的片段，也即第一个片段
+  - 以下假定我们已经选取了合适的文本轨道`text_track`，则只需：
+  - text_track, 0, # 选取text_track中下标为0的片段，也即第一个片段
+  - text_track = source_script.get_imported_track(
+  - draft.TrackType.text, # 选取导入的文本轨道
+  - target_script.import_track(
+  - source_script, text_track,
+  - script.append_tracks([
+  - draft.TrackSpec(draft.TrackType.video, "3"),
+
+#### isYangs/jianying-editor-skill
+  - | macOS | ✅ | 支持 (导出需通过 Windows Agent) |
+  - 复制以下命令发给 AI Agent：
+
+#### Agentchengfeng/chengfeng-videocut-skills
+  - Plugin 提供给 Agent 的方法和确认工具；Runtime 执行工程操作并提供工作台。安装 Plugin、准备 Runtime、完成视频是三件不同的事。本仓不是已经停用的链接页，也不是新的独立 Skills 全套下载器。
+  - 前提：Node.js 18+、Git，以及已登录且支持 `codex plugin` 命令的 Codex CLI。先审阅取得的固定源码，再在该目录运行：
+  - 安装器只调用宿主支持的 Plugin 命令，并回读来源、克隆提交与安装状态。已存在同名或来源不明的安装会拒绝覆盖；不要先删除安装目录来绕过检查。它不准备或启动 Runtime。新任务能否发现 Skill 与 MCP，仍须分别验收，已有会话可能需要重新打开。
+  - 既有六个入口加载后，需要工作台时按包内 `references/runtime-and-product-contract.md` 和 `scripts/ensure-runtime.cjs` 准备固定配套 Runtime；以实际输出确认版本、能力和缺少的依赖。缺失 Runtime 的下载仍固定到 v0.4.11；该 CLI 安装器仍需 Node 或已有 Bun 启动，随后可在 macOS arm64 从固定官方资产及 SHA-256 准备产品私有 Bun，并供持久启动入口复用，不修改全局 Bun 或 shell 配
+  - 保留 LICENSE、NOTICE.md 与 CITATION.cff。维护者：**成峰 / AI产品自由**。GitHub · X。关注不是安装条件。
+
+#### remotion-dev/skills
+  - # Remotion Agent Skills
+  - The official Remotion Agent Skills.
+  - - **Make videos agentically** — Turn your idea into a video using your agent.
+  - - **Design systems** — Create a library of animated assets for your organization.
+  - Remotion maintains a list of Agent Skills that define best practices for working in Remotion projects.
+  - These skills are useful for AI agents like Claude Code, Codex, Grok Build, Kimi Code and OpenCode. See the list of supported agents.
+  - In a Remotion project, install them by running:
+  - npx remotion skills add
+  - If Remotion is not installed in your project, use the `skills` CLI instead:
+  - npx skills add remotion-dev/skills
+  - Or install them with the GitHub CLI:
+  - gh skill install remotion-dev/skills
+
+#### zhouxiaoka/autoclip
+  - # AutoClip
+  - ### Turn any video, link, or live stream into ready-to-post clips.
+  - **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall.
+  - macOS (Homebrew): brew install --cask autoclip
+  - Watch finished clips · 100+ Free Styles · Quick start · Docs · Releases
+  - Drop in a link, local video, or **live stream replay** — AutoClip finds the best moments, tracks the speaker, burns in captions, generates covers, and exports ready-to-post clips for TikTok, Shorts, Reels, YouTube, Douyin, Xiaohongshu, and Bilibili.
+  - **Local-first by design:** cutting and rendering run directly on your computer with no upload queues and no monthly fee. Bring your own API key or run 100% offline with **Ollama / LM Studio + Whisper / SenseVoice**.
+  - Paste a link or drop in a file → Choose a platform and start a task → Track progress on the home screen → Open the finished clips → Edit captions in Studio → Schedule posts. Processing is sped up. Progress and dates are illustrative.
+  - **Watch the film · 0:52** · See how a replay becomes a short. Compare three reference styles with the vertical clips AutoClip made from an interview, then see a sample publishing week.
+  - Choose **Watch a sample** to explore the bundled project without a key. AutoClip is MIT-licensed. Cloud providers may charge for usage.
+  - 🤝 Sponsor / Partner with AutoClip
+  - Put your AI API or creator tool in front of AutoClip users worldwide (cloud dynamic provider listing supported, zero client release needed) · christine_zhouye@163.com
+
+#### zhouxiaoka/autoclip_mvp
+  - > 本仓库（`autoclip_mvp`）是早期 MVP 版本，已停止维护，仅保留历史记录。
+  - > 👉 新仓库请移步：**autoclip**
+  - > # 项目已迁移至 autoclip 🚀
+  - 本仓库 `autoclip_mvp` 是 Autoclip 的最初 MVP 版本，目前已停止维护。
+  - 👉 新仓库地址：https://github.com/zhouxiaoka/autoclip
+  - # AutoClip - 智能视频切片工具
+  - git clone git@github.com:zhouxiaoka/autoclip_mvp.git
+  - cd autoclip_mvp
+  - git clone git@github.com:zhouxiaoka/autoclip_mvp.git
+  - cd autoclip_mvp
+  - "siliconflow_model": "Qwen/Qwen3-8B", # 硅基流动模型名称
+  - "model_name": "qwen-plus",
+
+#### Anil-matcha/AI-Youtube-Shorts-Generator
+  - **The open-source alternative to Opus Clip, Vidyo.ai, Klap, SubMagic, 2short.ai, and other AI clipping tools.** Drop in any long-form YouTube video and get back ranked, viral-ready 9:16 shorts — for free, with no per-clip credits, no watermarks, and full contr
+  - Built for creators, agencies, and developers who don't want to pay $20–$300/month or be capped on minutes processed. Uses GPT-class LLM highlight detection and Whisper transcription to extract the most viral-worthy moments and auto-crop them vertically for Tik
+  - > **Building your own Opus Clip–style SaaS?** Skip the infra and ship on the same APIs that power this repo:
+  - > - AI Clipping API — end-to-end clip selection + render
+  - ## Why Use This Instead of Opus Clip / Vidyo.ai / Klap?
+  - | | This repo | Opus Clip / Vidyo.ai / Klap / SubMagic |
+  - | **Per-clip credits** | None — process unlimited videos | Monthly minute caps, overage fees |
+  - | **Highlight algorithm** | Fully editable virality framework | Black box |
+  - | **White-label / embeddable** | Yes — MIT licensed, import as Python lib | No |
+  - - **🔀 Two Modes — API (fast) or Local (offline)**: Default `--mode api` uses MuAPI for download/transcription/cropping; `--mode local` runs entirely on your machine with `yt-dlp`, `faster-whisper`, and `ffmpeg`/`opencv`, and lets you pick OpenAI or Gemini for 
+  - - **🤖 Virality-Aware Highlight Selection**: Clips ranked on hooks, emotional peaks, opinion bombs, revelation moments, conflict, quotable lines, story peaks, and practical value — not just generic "interesting"
+  - - **📈 Score + Hook + Reason for Every Clip**: Each highlight comes with a viral score, an opening hook line, and a one-sentence explanation of why it works
+
+#### ssrajadh/sentrysearch
+  - Semantic search over video footage. Type what you're looking for, get a trimmed clip back.
+  - - Highlights
+  - - Qwen Cloud (Alibaba DashScope)
+  - - Local Backend (no API key needed)
+  - SentrySearch splits your videos into overlapping chunks, embeds each chunk as video using Google's Gemini Embedding API, Alibaba DashScope (**qwen-cloud**), or a local Qwen3-VL model, and stores the vectors in a local ChromaDB database. When you search, your t
+  - 3. Set up your API key (or use a local model instead) — **only needed for the default Gemini backend**; skip if you use `--backend local`, `--backend mlx`, or `--backend qwen-cloud` with `DASHSCOPE_API_KEY` in `.env`.
+  - This prompts for your Gemini API key, writes it to `.env`, and validates it with a test embedding.
+  - ffmpeg is required for video chunking and trimming. If you don't have it system-wide, the bundled `imageio-ffmpeg` is used automatically.
+  - Enter your Gemini API key (get one at https://aistudio.google.com/apikey): ****
+  - Validating API key...
+  - - `--backend local` — use a local model instead of Gemini (details below)
+  - - `--dry-run` — preview per-file chunk counts and estimated Gemini cost without any API calls, model loading, or file writes
+
+#### iamajmeena/neonclipping
+  - # NeonClipping
+  - **Paste a link. Get captioned 9:16 clips in about two minutes. Free, local, open-source.**
+  - NeonClipping turns long YouTube / Twitch / Kick videos (or your own MP4) into vertical, captioned clips with a title and hook for each. Everything runs on your machine: no account, no subscription, no upload.
+  - [](https://github.com/iamajmeena/neonclipping) [](https://www.instagram.com/iamajmeena/)
+  - 🌐 **Website with one-click Windows setup:**
+  - **Made by Ajay K Meena** (Director, DOP, colorist, DaVinci Resolve educator, Jaipur). If NeonClipping saves you time, please ⭐ star the repo and follow @iamajmeena on Instagram.
+  - **Clip an 85-minute stream in 97 seconds, 100% locally, with zero API cost.** (measured, see How it finds good moments)
+  - ### NeonClipping compared with other clippers
+  - | | **NeonClipping** | OpusClip (cloud) | Docker-based self-hosted clippers (SupoClip, OpenShorts, Reelsaw) |
+  - | Cost | Free, no account, no credits | Subscription / credits | Free (some need an LLM API key or Docker setup) |
+  - | Gaming layouts (facecam + gameplay) | 11 layouts, automatic facecam finder | Limited | Varies |
+  - | Live stream clipping | Yes, chat-spike based, phone remote | No | Rarely |
+
+#### haziqahmedqasmi/PeakCut
+  - Turn long videos and live streams into captioned vertical clips, ready to post. Free and open source: run it on
+  - Paste a YouTube, Twitch or Kick link (or upload a file) and PeakCut finds the moments worth clipping, cuts them to
+  - creator's live stream and clip the highlights while the stream is still running.
+  - | Posting to YouTube and TikTok | Make your own developer apps first | Connect your account in one click |
+  - Found PeakCut through GitHub and just want clips? peakcut.live is the quickest way.
+  - - **Clips from any video.** Transcribes the audio, asks an AI which moments would hold a stranger's attention, and
+  - - **Live clipping.** Records a stream into a rolling buffer and clips as it happens, using loudness, chat activity
+  - - **Workspaces per creator.** Channels, clip settings, posting rules and an activity log for each creator you clip.
+  - - **Posting.** Connect YouTube, Instagram, TikTok, X, LinkedIn and Threads with your own developer apps, then queue or auto-post finished clips, with spacing and daily caps (see
+  - Posting your clips).
+  - - **Your own AI.** Gemini, OpenAI, Grok, Groq, OpenRouter, Claude, a local model through Ollama, or anything that
+  - speaks the OpenAI chat format. A working AI key is needed: without one, no clips are made.
+
+#### chn-lee-yumi/MaterialSearch
+  - This repository now contains only the front-end code of the project. The core logic has been separated into a standalone pip package, which is hosted in another repository: materialsearch-core. This structure makes version control and distribution easier, and 
+  - Some parts of the source code in this repository have been intentionally obfuscated. In the past, there were incidents where individuals maliciously removed or altered copyright and attribution information, which caused negative impact to the project. The obfu
+  - - Text-based video search (provides matching video clips based on descriptions)
+  - Note: The minimum supported system is Windows 10.
+  - If you are still using Windows 7, please upgrade your system or switch to a newer computer.
+  - Click here
+  - * `MaterialSearchWindows_include_base_model.7z`: includes the base model (`OFA-Sys/chinese-clip-vit-base-patch16`) and works out of the box. **Recommended for most users.**
+  - Supports `amd64` architectures. It includes the base models (`OFA-Sys/chinese-clip-vit-base-patch16`) and supports GPU acceleration.
+  - - Docker image has the default environment variables `TRANSFORMERS_OFFLINE=1`, which means it won't connect to huggingface to check the model version. If you want to change the default model in the container, you have to modify `.env` and set `TRANSFORMERS_OFF
+  - If you encounter any issues, please read this documentation carefully first. If you cannot find an answer, search the issues to see if there are similar problems. If not, you can open a new issue and provide detailed information about the problem, including yo
+  - 2. When you click on an image to enlarge it, some images cannot be displayed because the browser does not support this type of file (e.g. images in tiff format). Small images can be displayed normally because they are converted into thumbnails in a format supp
+
+#### IliasHad/orcah-studio
+  - *Click to watch a walkthrough of Orcah Studio's core features.*
+  - - Search videos by spoken words, objects, faces, etc...
+  - - Uses AI for rich metadata extraction and semantic search.
+  - * **AI-Powered Video Analysis:** Extracts metadata like face recognition, transcription, object & text detection, scene analysis, and more.
+  - * **Vector-Based Semantic Search:** Powerful natural language search capabilities on video content using ChromaDB.
+  - | **ML Sevice** | Python, PyAV, PyTorch, OpenAI Whisper, Google Gemini or Ollama (Used for NLP) |
+  - The installer asks where your videos are stored and whether to use local Ollama, Gemini, or skip AI setup for now. It creates the required configuration, then starts Orcah Studio. Your library remains on your computer; the installer only gives Docker access to
+  - 4. Click **Apply & Restart**
+  - - **`.env.system`** - System defaults (required)
+  - curl -L https://raw.githubusercontent.com/IliasHad/orcah-studio/refs/heads/main/.env.system.example -o .env.system
+  - OLLAMA_MODEL="qwen2.5:7b-instruct"
+  - # ollama pull qwen2.5:7b-instruct
+
+#### Geniusay/ChopperBot
+  - >A multifunctional, intelligent, personalized, scalable, easy to build, fully automated multi platform intelligent live video editing and publishing AI. Discover the hottest live streaming on various platforms, automatically slice the most interesting clips, d
+  - - **Quick Build**：No need to install any software, just run with one click to build your own live video editing platform。
+  - - **Visualization**: Provide a visual management interface to make your user experience more convenient。
+  - | ChopperBot| `ChopperBot System`, yes, the entire system itself is also a module, and many modules are launched as plugins for the ChopperBot. Of course, the ChopperBot also includes some system thread pools, tools, and other plugins. We will learn more about
+
+#### mli/autocut
+  - **最新更新**：新增 MLX Whisper 后端，支持在 Apple Silicon Mac 上通过 `--whisper-mode mlx` 本地转录。
+  - autocut -t video.mp4 --whisper-mode mlx --whisper-model large-v2
+  - MLX 可以直接读取媒体文件，跳过 PyTorch/Silero VAD，照常生成 SRT 和 Markdown 供后续剪切。推荐使用 `large-v2`，模型会在首次使用时从 MLX Community 下载。
+  - `[all]` 仅包含 OpenAI API 和 faster-whisper 的额外依赖。Apple Silicon 用户可以用 `pip install '.[all,mlx]'` 安装所有后端。使用 MLX 模式时请省略 `--device`，让 MLX 自动选择设备。需要强制使用 CPU 时，可以用 `--whisper-mode whisper --device cpu`。
+  - autocut -t xxx --whisper-model large-v3-turbo
+  - **2023.10.14更新**：支持 faster-whisper 和指定依赖（但由于 Action 限制暂时移除了 faster-whisper 的测试运行）
+  - # for whisper only
+  - # for whisper and faster-whisper
+  - # for whisper and openai-whisper
+  - # for Whisper, OpenAI API, and faster-whisper
+  - # using faster-whisper
+  - autocut -t xxx --whisper-mode=faster
+
+#### WyattBlue/auto-editor
+  - **Auto-Editor** is a command line application for automatically **editing video and audio** by analyzing a variety of methods, most notably audio loudness.
+  - # Different tracks can be set with different attribute.
+  - auto-editor multi-track.mov --edit "(or audio:stream=0 audio:threshold=10%,stream=1)"
+  - - Individual media clips with `--export clip-sequence`
+  - You can run auto-editor online or download the application. They use assets from this repository (Unlicense); their own unique assets are under a separate proprietary license.
+  - Everything in this repository is under the Public Domain. Binary artifacts in the "Releases" section may be under various open source licenses.
+
+#### modelscope/FunClip
+  - ** ⚡ Open-source, accurate and easy-to-use video clipping tool **
+  - ** 🧠 Explore LLM based video clipping with FunClip **
+  - Select **Load the 9-second sample** → **Transcribe Speech**. Open **2. Clip**, check the first and last lines, then select **Generate Clip**. The result should jump from card **01** to **03**. Download the sample to try the same recording locally.
+  - **FunClip** is a fully open-source, locally deployed automated video clipping tool. It leverages Alibaba TONGYI speech lab's open-source FunASR Paraformer series models to perform speech recognition on videos. Then, users can freely choose text segments or spe
+  - ## Highlights🎨
+  - - 🔥Try AI clipping using LLM in FunClip now.
+  - - FunClip integrates Alibaba's open-source industrial-grade model Paraformer-Large, which is one of the best-performing open-source Chinese ASR models available, with over 13 million downloads on Modelscope. It can also accurately predict timestamps in an inte
+  - - FunClip incorporates the hotword customization feature of SeACo-Paraformer, allowing users to specify certain entity words, names, etc., as hotwords during the ASR process to enhance recognition results.
+  - - FunClip integrates the CAM++ speaker recognition model, enabling users to use the auto-recognized speaker ID as the target for trimming, to clip segments from a specific speaker.
+  - - FunClip supports multi-segment free clipping and automatically returns full video SRT subtitles and target segment SRT subtitles, offering a simple and convenient user experience.
+  - - 2026/09/01 FunClip v2.2.1 preserves selected subtitle colors with a Pillow renderer and publishes the latest MOSS speaker-label boundaries in checksum-protected source archives.
+  - - 2026/08/30 FunClip v2.2.0 adds the third-party MOSS-Transcribe-Diarize path for long-form ASR, timestamps, and anonymous speaker labels without external VAD or speaker models.
+
+#### serengil/deepface
+  - # deepface
+  - [](https://pepy.tech/project/deepface)
+  - [](https://github.com/serengil/deepface/stargazers)
+  - [](https://hub.docker.com/r/serengil/deepface)
+  - [](https://github.com/serengil/deepface/blob/master/LICENSE)
+  - [](https://deepface.dev?source=deepface_repo)
+  - [](https://github.com/serengil/deepface/actions/workflows/tests.yml)
+  - [](https://www.patreon.com/serengil?repo=deepface)
+  - DeepFace is a lightweight face recognition and facial attribute analysis (age, gender, emotion and race) framework for python. It is a hybrid face recognition framework wrapping **state-of-the-art** models: `VGG-Face`, `FaceNet`, `OpenFace`, `DeepFace`, `DeepI
+  - A modern face recognition pipeline consists of 5 common stages: detect, align, normalize, represent and verify. While DeepFace handles all these common stages in the background, you don’t need to acquire in-depth knowledge about all the processes behind it. Yo
+  - ## Installation [](https://pypi.org/project/deepface/)
+  - The easiest way to install deepface is to download it from `PyPI`. It's going to install the library itself and its prerequisites as well.
+
+#### vladmandic/human
+  - **AI-powered 3D Face Detection & Rotation Tracking, Face Description & Recognition,**
+  - **Body Pose Tracking, 3D Hand & Finger Tracking, Iris Analysis,**
+  - **Age & Gender & Emotion Prediction, Gaze Tracking, Gesture Recognition, Body Segmentation**
+  - ## Highlights
+  - - Compatible with most server-side and client-side environments and frameworks
+  - - Intelligent temporal interpolation to provide smooth results regardless of processing performance
+  - - **Face Detect** [[*Live*]](https://vladmandic.github.io/human/demo/facedetect/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo/facedetect): Extract faces from images and processes details
+  - - **Face Match** [[*Live*]](https://vladmandic.github.io/human/demo/facematch/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo/facematch): Extract faces from images, calculates face descriptors and similarities and matches them to k
+  - - **Face ID** [[*Live*]](https://vladmandic.github.io/human/demo/faceid/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo/faceid): Runs multiple checks to validate webcam input before performing face match to faces in IndexDB
+  - - **Multi-thread** [[*Live*]](https://vladmandic.github.io/human/demo/multithread/index.html) [[*Details*]](https://github.com/vladmandic/human/tree/main/demo/multithread): Runs each Human module in a separate web worker for highest possible performance
+  - - **3D Analysis with BabylonJS** [[*Live*]](https://vladmandic.github.io/human-motion/src/index.html) [[*Details*]](https://github.com/vladmandic/human-motion): 3D tracking and visualization of head, face, eye, body and hand
+  - - **VRM Virtual Model Tracking with Three.JS** [[*Live*]](https://vladmandic.github.io/human-three-vrm/src/human-vrm.html) [[*Details*]](https://github.com/vladmandic/human-three-vrm): VR model with head, face, eye, body and hand tracking
+
+#### gaomingqi/Track-Anything
+  - ***Track-Anything*** is a flexible and interactive tool for video object tracking and segmentation. It is developed upon Segment Anything, can specify anything to track and segment via user clicks only. During tracking, users can flexibly change the objects th
+  - - Video object tracking and segmentation with shot changes.
+  - - Visualized development and data annotation for video object tracking and segmentation.
+  - - 2023/04/29: We improved inpainting by decoupling GPU memory usage and video length. Now Track-Anything can inpaint videos with any length! :smiley_cat: Check HERE for our GPU memory requirements.
+  - - 2023/04/20: We deployed DEMO on Hugging Face :hugs:!
+  - - 2023/04/14: We made Track-Anything public!
+  - ## :world_map: Video Tutorials (Track-Anything Tutorials in Steps)
+  - ### :joystick: Example - Multiple Object Tracking and Segmentation (with XMem)
+  - ### :joystick: Example - Video Object Tracking and Segmentation with Shot Changes (with XMem)
+  - git clone https://github.com/gaomingqi/Track-Anything.git
+  - cd Track-Anything
+  - # Run the Track-Anything gradio demo.
+
+#### facebookresearch/sam2
+  - **12/11/2024 -- full model compilation for a major VOS speedup and a new `SAM2VideoPredictor` to better handle multi-object tracking**
+  - - We update the implementation of `SAM2VideoPredictor` to support independent per-object inference, allowing us to relax the assumption of prompting for multi-object tracking and adding new objects after tracking starts.
+  - git clone https://github.com/facebookresearch/sam2.git && cd sam2
+  - If you are installing on Windows, it's strongly recommended to use Windows Subsystem for Linux (WSL) with Ubuntu.
+  - SAM 2 has all the capabilities of SAM on static images, and we provide image prediction APIs that closely resemble SAM for image use cases. The `SAM2ImagePredictor` class has an easy interface for image prompting.
+  - For promptable segmentation and tracking in videos, we provide a video predictor with APIs for example to add prompts and propagate masklets throughout a video. SAM 2 supports video inference on multiple objects and uses an inference state to keep track of the
+  - Please refer to the examples in video_predictor_example.ipynb (also in Colab here) for details on how to add click or box prompts, make refinements, and track multiple objects in videos.
+  - ## Load from 🤗 Hugging Face
+  - Alternatively, models can also be loaded from Hugging Face (requires `pip install huggingface_hub`).
+  - predictor = SAM2ImagePredictor.from_pretrained("facebook/sam2-hiera-large")
+  - predictor = SAM2VideoPredictor.from_pretrained("facebook/sam2-hiera-large")
+  - ## License
+
+#### ultralytics/ultralytics
+  - Ultralytics creates cutting-edge, state-of-the-art (SOTA) YOLO models built on years of foundational research in computer vision and AI. Constantly updated for performance and flexibility, our models are **fast**, **accurate**, and **easy to use**. They excel 
+  - Request an Enterprise License for commercial use at Ultralytics Licensing.
+  - [](https://pypi.org/project/ultralytics/) [](https://clickpy.clickhouse.com/dashboard/ultralytics) [](https://pypi.org/project/ultralytics/)
+  - ### CLI
+  - You can use Ultralytics YOLO directly from the Command Line Interface (CLI) with the `yolo` command:
+  - The `yolo` command supports various tasks and modes, accepting additional arguments like `imgsz=640`. Explore the YOLO CLI Docs for more examples.
+  - Ultralytics YOLO can also be integrated directly into your Python projects. It accepts the same configuration arguments as the CLI:
+  - Ultralytics supports a wide range of YOLO models, from early versions like YOLOv3 to the latest YOLO26. The tables below showcase YOLO26 models for every supported task: Detection and Segmentation models are pretrained on COCO, Semantic Segmentation models on 
+  - Track training metrics and compare runs with Ultralytics Platform or Weights & Biases. See all integrations for dataset labeling with Roboflow and deployment with Intel OpenVINO.
+  - We look forward to your contributions to help make the Ultralytics ecosystem even better!
+  - ## 📜 License
+  - - **AGPL-3.0 License**: This OSI-approved open-source license is perfect for students, researchers, and enthusiasts. It encourages open collaboration and knowledge sharing. See the LICENSE file for full details.
+
+#### openai/CLIP
+  - # CLIP
+  - [[Blog]](https://openai.com/blog/clip/) [[Paper]](https://arxiv.org/abs/2103.00020) [[Model Card]](model-card.md) [[Colab]](https://colab.research.google.com/github/openai/clip/blob/master/notebooks/Interacting_with_CLIP.ipynb)
+  - CLIP (Contrastive Language-Image Pre-Training) is a neural network trained on a variety of (image, text) pairs. It can be instructed in natural language to predict the most relevant text snippet, given an image, without directly optimizing for the task, simila
+  - $ pip install git+https://github.com/openai/CLIP.git
+  - import clip
+  - model, preprocess = clip.load("ViT-B/32", device=device)
+  - image = preprocess(Image.open("CLIP.png")).unsqueeze(0).to(device)
+  - text = clip.tokenize(["a diagram", "a dog", "a cat"]).to(device)
+  - The CLIP module `clip` provides the following methods:
+  - #### `clip.available_models()`
+  - Returns the names of the available CLIP models.
+  - #### `clip.load(name, device=..., jit=False)`
+
+#### mlfoundations/open_clip
+  - # OpenCLIP
+  - [[Paper]](https://arxiv.org/abs/2212.07143) [[Citations]](#citing) [[Clip Colab]](https://colab.research.google.com/github/mlfoundations/open_clip/blob/main/docs/Interacting_with_open_clip.ipynb) [[Coca Colab]](https://colab.research.google.com/github/mlfounda
+  - [](https://pypi.python.org/pypi/open_clip_torch)
+  - > - **3.x** remains available on the `v3` branch. To stay on it, run `pip install 'open_clip_torch<4'`. Further 3.3.x releases will only be made if needed.
+  - Welcome to an open source implementation of OpenAI's CLIP (Contrastive Language-Image Pre-training). OpenCLIP also includes language-audio (CLAP) models and related generative models.
+  - Some of the best models we've trained and their zero-shot ImageNet-1k accuracy are shown below, along with the ViT-L model trained by OpenAI and other state-of-the-art open source alternatives (all can be loaded via OpenCLIP).
+  - | ViT-L-14-quickgelu (Original CLIP) | WIT | 224px | 13B | 75.5% |
+  - | PE-Core-L-14-336 (PE) | MetaCLIP-5.4B | 336px | 58B | 83.5% |
+  - | PE-Core-bigG-14-448 (PE) | MetaCLIP-5.4B | 448px | 86B | 85.4% |
+  - Model cards with additional model specific details can be found on the Hugging Face Hub under the OpenCLIP library tag: https://huggingface.co/models?library=open_clip.
+  - Note that portions of `src/open_clip/` modelling and tokenizer code are adaptations of OpenAI's official repository.
+  - - **NaFlex CLIP**: variable-resolution/aspect image towers (timm `naflexvit`) with token-budget batching (`--use-naflex`, `naflex_*` configs)
+
+#### QwenLM/Qwen2.5-VL
+  - # Qwen3-VL
+  - 💜 Qwen Chat &nbsp&nbsp | &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp | &nbsp&nbsp🤖 ModelScope &nbsp&nbsp | &nbsp&nbsp📑 Blog &nbsp&nbsp | &nbsp&nbsp📚 Cookbooks &nbsp&nbsp | &nbsp&nbsp📑 Paper &nbsp&nbsp
+  - Meet Qwen3-VL — the most powerful vision-language model in the Qwen series to date.
+  - This generation delivers comprehensive upgrades across the board: superior text understanding & generation, deeper visual perception & reasoning, extended context length, enhanced spatial and video dynamics comprehension, and stronger agent interaction capabil
+  - * **Visual Agent**: Operates PC/mobile GUIs—recognizes elements, understands functions, invokes tools, completes tasks.
+  - * **Enhanced Multimodal Reasoning**: Excels in STEM/Math—causal analysis and logical, evidence-based answers.
+  - 3. **Text–Timestamp Alignment:** Moves beyond T‑RoPE to precise, timestamp‑grounded event localization for stronger video temporal modeling.
+  - * 2025.11.27: We have released the **Qwen3-VL paper**, which introduces many technical details about Qwen3-VL, and we hope it will be helpful to everyone.
+  - * 2025.10.21: We have released the **Qwen3-VL-2B** (Instruct/Thinking) and **Qwen3-VL-32B** (Instruct/Thinking). Enjoy it!
+  - * 2025.10.15: We have released the **Qwen3-VL-4B** (Instruct/Thinking) and **Qwen3-VL-8B** (Instruct/Thinking). Enjoy it!
+  - * 2025.10.4: We have released the Qwen3-VL-30B-A3B-Instruct and Qwen3-VL-30B-A3B-Thinking. We have also released the FP8 version of the Qwen3-VL models — available in our HuggingFace collection and ModelScope collection.
+  - * 2025.09.23: We have released the Qwen3-VL-235B-A22B-Instruct and Qwen3-VL-235B-A22B-Thinking. For more details, please check our blog!
+
+#### QwenLM/Qwen3-VL
+  - # Qwen3-VL
+  - 💜 Qwen Chat &nbsp&nbsp | &nbsp&nbsp🤗 Hugging Face &nbsp&nbsp | &nbsp&nbsp🤖 ModelScope &nbsp&nbsp | &nbsp&nbsp📑 Blog &nbsp&nbsp | &nbsp&nbsp📚 Cookbooks &nbsp&nbsp | &nbsp&nbsp📑 Paper &nbsp&nbsp
+  - Meet Qwen3-VL — the most powerful vision-language model in the Qwen series to date.
+  - This generation delivers comprehensive upgrades across the board: superior text understanding & generation, deeper visual perception & reasoning, extended context length, enhanced spatial and video dynamics comprehension, and stronger agent interaction capabil
+  - * **Visual Agent**: Operates PC/mobile GUIs—recognizes elements, understands functions, invokes tools, completes tasks.
+  - * **Enhanced Multimodal Reasoning**: Excels in STEM/Math—causal analysis and logical, evidence-based answers.
+  - 3. **Text–Timestamp Alignment:** Moves beyond T‑RoPE to precise, timestamp‑grounded event localization for stronger video temporal modeling.
+  - * 2025.11.27: We have released the **Qwen3-VL paper**, which introduces many technical details about Qwen3-VL, and we hope it will be helpful to everyone.
+  - * 2025.10.21: We have released the **Qwen3-VL-2B** (Instruct/Thinking) and **Qwen3-VL-32B** (Instruct/Thinking). Enjoy it!
+  - * 2025.10.15: We have released the **Qwen3-VL-4B** (Instruct/Thinking) and **Qwen3-VL-8B** (Instruct/Thinking). Enjoy it!
+  - * 2025.10.4: We have released the Qwen3-VL-30B-A3B-Instruct and Qwen3-VL-30B-A3B-Thinking. We have also released the FP8 version of the Qwen3-VL models — available in our HuggingFace collection and ModelScope collection.
+  - * 2025.09.23: We have released the Qwen3-VL-235B-A22B-Instruct and Qwen3-VL-235B-A22B-Thinking. For more details, please check our blog!
+
+#### openai/whisper
+  - # Whisper
+  - [[Blog]](https://openai.com/blog/whisper)
+  - [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md)
+  - [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb)
+  - Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
+  - We used Python 3.9.9 and PyTorch 1.10.1 to train and test our models, but the codebase is expected to be compatible with Python 3.8-3.11 and recent PyTorch versions. The codebase also depends on a few Python packages, most notably OpenAI's tiktoken for their f
+  - pip install -U openai-whisper
+  - pip install git+https://github.com/openai/whisper.git
+  - pip install --upgrade --no-deps --force-reinstall git+https://github.com/openai/whisper.git
+  - It also requires the command-line tool `ffmpeg` to be installed on your system, which is available from most package managers:
+  - Whisper's performance varies widely depending on the language. The figure below shows a performance breakdown of `large-v3` and `large-v2` models by language, using WERs (word error rates) or CER (character error rates, shown in *Italic*) evaluated on the Comm
+  - whisper audio.flac audio.mp3 audio.wav --model turbo
+
+#### ggml-org/whisper.cpp
+  - # whisper.cpp
+  - [](https://opensource.org/licenses/MIT)
+  - [](https://github.com/ggml-org/whisper.cpp/releases)
+  - [](https://github.com/ggml-org/whisper.cpp/actions)
+  - [](https://conan.io/center/whisper-cpp)
+  - [](https://www.npmjs.com/package/whisper.cpp/)
+  - High-performance inference of OpenAI's Whisper automatic speech recognition (ASR) model:
+  - The entire high-level implementation of the model is contained in whisper.h and whisper.cpp.
+  - As an example, here is a video of running the model on an iPhone 13 device - fully offline, on-device: whisper.objc
+  - You can also easily make your own offline voice assistant application: command
+  - https://github.com/ggml-org/whisper.cpp/assets/1991296/c82e8f86-60dc-49f2-b048-d2fdbd6b5225
+  - git clone https://github.com/ggml-org/whisper.cpp.git
+
+#### SYSTRAN/faster-whisper
+  - [](https://github.com/SYSTRAN/faster-whisper/actions?query=workflow%3ACI) [](https://badge.fury.io/py/faster-whisper)
+  - # Faster Whisper transcription with CTranslate2
+  - **faster-whisper** is a reimplementation of OpenAI's Whisper model using CTranslate2, which is a fast inference engine for Transformer models.
+  - This implementation is up to 4 times faster than openai/whisper for the same accuracy while using less memory. The efficiency can be further improved with 8-bit quantization on both CPU and GPU.
+  - ### Whisper
+  - * openai/whisper@v20240930
+  - * whisper.cpp@v1.7.2
+  - * faster-whisper@v1.1.0
+  - | openai/whisper | fp16 | 5 | 2m23s | 4708MB |
+  - | whisper.cpp (Flash Attention) | fp16 | 5 | 1m05s | 4127MB |
+  - | faster-whisper | fp16 | 5 | 1m03s | 4525MB |
+  - | faster-whisper (`batch_size=8`) | fp16 | 5 | 17s | 6090MB |
+
+#### m-bain/whisperX
+  - WhisperX
+  - If you’re looking for a transcription API for meetings, consider checking out Recall.ai's Meeting Transcription API, an API that works with Zoom, Google Meet, Microsoft Teams, and more. Recall.ai diarizes by pulling the speaker data and separate audio streams 
+  - <img src="https://img.shields.io/github/stars/m-bain/whisperX.svg?colorA=orange&colorB=orange&logo=github"
+  - <img src="https://img.shields.io/github/issues/m-bain/whisperx.svg"
+  - <img src="https://img.shields.io/github/license/m-bain/whisperX.svg"
+  - alt="GitHub license">
+  - Whisper-Based Automatic Speech Recognition (ASR) with improved timestamp accuracy + quality via forced phoneme alignment and voice-activity based batching for fast inference. -->
+  - This repository provides fast automatic speech recognition (70x realtime with large-v2) with word-level timestamps and speaker diarization.
+  - - ⚡️ Batched inference for 70x realtime transcription using whisper large-v2
+  - - 🪶 faster-whisper backend, requires <8GB gpu memory for large-v2 with beam_size=5
+  - - 🎯 Accurate word-level timestamps using wav2vec2 alignment
+  - - 👯‍♂️ Multispeaker ASR using speaker diarization from pyannote-audio (speaker ID labels)
+
+#### chidiwilliams/buzz
+  - Transcribe and translate audio offline on your personal computer. Powered by
+  - OpenAI's Whisper.
+  - - Speech separation before transcription for better accuracy on noisy audio
+  - - Multiple whisper backend support
+  - - Vulkan acceleration support for Whisper.cpp on most GPUs, including integrated GPUs
+  - - Multiple Transformer model family support via Huggingface whisper type
+  - - Export transcripts to TXT, SRT, and VTT
+  - - Command-Line Interface for scripting and automation
+  - - Plugin system with plugins like AI summary generation and automated transcript resizing
+
+#### thewh1teagle/vibe
+  - - 🔒 Ultimate privacy: fully offline transcription, no data ever leaves your device
+  - - 🎶 Option to transcribe audio from popular websites (YouTube, Vimeo, Facebook, Twitter and more!)
+  - - 📝 Support `SRT`, `VTT`, `TXT`, `HTML`, `PDF`, `JSON`, `DOCX` formats
+  - - 🤖 Supports Whisper, Nemotron 3.5, and Parakeet TDT v3 models
+  - - ⏳ Transcribe system audio
+  - - 🖥️ CLI support: Use Vibe directly from the command line interface! (see `--help`)
+  - - 👥 Speaker diarization
+  - - 🎬 Stable timestamps mode for subtitle/movie-grade timing (VAD-backed, slower)
+  - - ⚡ HTTP API with Swagger docs and agent skills
+  - Thanks for github.com/whisper.cpp for outstanding interface for the AI model.
+  - Thanks for openai.com for their amazing Whisper model
+
+#### jianchang512/pyvideotrans
+  - [](LICENSE) [](https://www.python.org/) []()
+  - **pyVideoTrans** is dedicated to seamlessly converting videos from one language to another, offering a complete workflow that includes speech recognition, subtitle translation, multi-role dubbing, and audio-video synchronization. It supports both local offline
+  - - **Fully Automatic Video Translation**: One-click workflow: Speech Recognition (ASR) → Subtitle Translation → Speech Synthesis (TTS) → Video Synthesis.
+  - - **Audio Transcription / Subtitle Generation**: Batch convert audio/video to SRT subtitles, supporting **Speaker Diarization** to distinguish between different roles.
+  - - **ASR**: Faster-Whisper (Local), OpenAI Whisper, Alibaba Qwen, ByteDance Volcano, Azure, Google, etc.
+  - - **LLM Translation**: DeepSeek, ChatGPT, Claude, Gemini, MiniMax, Ollama (Local), Alibaba Bailian, etc.
+  - - **️Utility Toolkit**: Includes auxiliary tools such as vocal separation, video/subtitle merging, audio-video alignment, and transcript matching.
+  - - **Command Line Interface (CLI)**: Supports headless operation, convenient for server deployment or batch processing.
+  - - **Web Interface (WebUI)**: Browser-based interface for remote access or internal network deployment.
+  - 1. **Download**: Click to download the latest pre-packaged version
+  - 3. **Run**: Double-click `sp.exe` inside the folder to launch.
+  - uv sync
+
+#### Huanshere/VideoLingo
+  - VideoLingo combines speech recognition, subtitle translation, segmentation and dubbing in a Streamlit interface. It produces subtitle files and optionally subtitled or dubbed videos. Translation quality depends on the source audio, language and chosen models.
+  - - Word-level speech recognition and alignment with Qwen3-ASR + Qwen3-ForcedAligner
+  - - 🚀 One-click startup and processing in Streamlit
+  - ### Ask your local AI agent 🤖
+  - If you use an AI agent that can operate your computer, send it this prompt:
+  - ### Windows: one-click install 🎉
+  - 2. Double-click `OneKeyStart.bat` and keep the window open. On the first run, it automatically installs uv, Python 3.12, the app dependencies, and FFmpeg. An internet connection is required.
+  - For agents and scripts, use the local HTTP API instead of the former Excel batch mode.
+  - VideoLingo supports OpenAI-Like API format and various TTS interfaces:
+  - - Speech recognition: run Qwen3-ASR + ForcedAligner locally (default), or choose ElevenLabs or MAI-Transcribe-2 in the sidebar. MAI supports an Azure Speech key or an OpenRouter key entered in the sidebar; audio is sent to the selected provider and may incur c
+  - 1. Background noise and language-specific alignment models affect recognition and word timestamps. Vocal separation may help. Numbers and symbols may lack reliable word timings; inspect the resulting subtitles.
+  - 3. Dubbing quality and timing depend on translation, the TTS service and speech rate. Speed adjustment does not guarantee natural delivery or perfect synchronization.
+
+#### WEIFENG2333/VideoCaptioner
+  - 在线文档 · CLI 使用 · GUI 桌面版 · Claude Code Skill
+  - pip install videocaptioner # 安装 CLI + GUI 桌面版
+  - ## CLI 命令行
+  - # 语音转录（免费，无需 API Key）
+  - videocaptioner subtitle input.srt --translator bing --target-language en
+  - videocaptioner synthesize video.mp4 -s subtitle.srt
+  - 需要 LLM 功能（字幕优化、大模型翻译）时，配置 API Key：
+  - 所有 CLI 命令一览
+  - | `transcribe` | 语音转字幕。引擎：`faster-whisper`、`whisper-api`、`bijian`（免费）、`jianying`（免费）、`whisper-cpp` |
+  - 运行 `videocaptioner --help` 查看完整参数。完整 CLI 文档见 docs/cli.md。
+  - | **VideoCaptioner 中转站** | api.videocaptioner.cn — 高并发，性价比高，支持 GPT/Claude/Gemini 等 |
+  - 在软件设置或 CLI 中填入 API Base URL 和 API Key 即可。详细配置教程
+
+#### QwenAudio/SenseVoice
+  - SenseVoice is a speech foundation model with multiple speech understanding capabilities, including automatic speech recognition (ASR), spoken language identification (LID), speech emotion recognition (SER), and audio event detection (AED).
+  - **Try six seconds of speech on your CPU.** On Linux or Apple silicon, download the CLI and transcribe the sample. The Q8 model, voice activity detector and WAV total about 256 MB. Add `--srt` for subtitles. For a microphone, build the live caption server.
+  - modelscope, huggingface, paper
+  - modelscope demo, huggingface space
+  - > **Released checkpoint scope:** SenseVoiceSmall supports ASR and language ID for Mandarin, Cantonese, English, Japanese, and Korean, together with emotion and audio-event tags. Speaker diarization is a composed FunASR pipeline using separate FSMN-VAD and CAM+
+  - # Highlights 🎯
+  - **SenseVoice** focuses on high-accuracy multilingual speech recognition, speech emotion recognition, and audio event detection.
+  - - Possess excellent emotion recognition capabilities, achieving and surpassing the effectiveness of the current best emotion recognition models on test data.
+  - - **Service Deployment:** Offer service deployment pipeline, supporting multi-concurrent requests, with client-side languages including Python, C++, HTML, Java, and C#, among others.
+  - - **Integrated diarization alternative:** the wider FunASR ecosystem supports OpenMOSS/MOSS-Transcribe-Diarize for offline transcription, timestamps, and anonymous speaker labels without composing external VAD and speaker models. Deployment guide ->
+  - We compared the performance of multilingual speech recognition between SenseVoice and Whisper on open-source benchmark datasets, including AISHELL-1, AISHELL-2, Wenetspeech, LibriSpeech, and Common Voice. In terms of Chinese and Cantonese recognition, the Sens
+  - ## Speech Emotion Recognition
+
+#### k2-fsa/sherpa-onnx
+  - |Speech recognition| [Speech synthesis][tts-url] | [Source separation][ss-url] |
+  - |Speaker identification| [Speaker diarization][sd-url] | Speaker verification |
+  - - Speaker diarization
+  - - Source separation (e.g., [spleeter][spleeter], [UVR][UVR])
+  - - Forced alignment (i.e., computing word-level timestamps given an audio
+  - - [Offline machine translation][mt-url]
+  - on the following platforms and operating systems:
+  - ### Links for Huggingface Spaces
+  - You can visit the following Huggingface spaces to try sherpa-onnx without
+  - | Speaker diarization | [Click me][hf-space-speaker-diarization]| [镜像][hf-space-speaker-diarization-cn]|
+  - | Speech recognition | [Click me][hf-space-asr] | [镜像][hf-space-asr-cn] |
+  - | Speech recognition with [Whisper][Whisper] | [Click me][hf-space-asr-whisper] | [镜像][hf-space-asr-whisper-cn] |
+
+#### smacke/ffsubsync
+  - FFsubsync
+  - [](https://github.com/smacke/ffsubsync/actions/workflows/ci.yml)
+  - [](https://opensource.org/licenses/MIT)
+  - [](https://pypi.org/project/ffsubsync)
+  - [](https://ffsubsync.readthedocs.io/en/latest/?badge=latest)
+  - [](https://pypi.org/project/ffsubsync)
+  - Language-agnostic automatic synchronization of subtitles with video, so that
+  - You can now sync subtitles entirely in your browser — no Python, no `ffmpeg`, and
+  - ### 👉 https://smacke.github.io/ffsubsync
+  - The browser version syncs against either a **correctly-synced reference subtitle** or a
+  - [](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=XJC5ANLMYECJE)
+  - from the command line!)
+
+#### readbeyond/aeneas
+  - **aeneas** is a Python/C library and a set of tools to automagically synchronize audio and text (aka forced alignment).
+  - * License: the GNU Affero General Public License Version 3 (AGPL v3)
+  - **aeneas** automatically generates a **synchronization map**
+  - This synchronization map can be output to file
+  - * closed captioning: SubRip (SRT), SubViewer (SBV/SUB), TTML, WebVTT (VTT);
+  - ## System Requirements, Supported Platforms and Installation
+  - ### System Requirements
+  - for detailed, step-by-step installation procedures for different operating systems.
+  - 2. To **compute a synchronization map** `map.json` for a pair
+  - To **compute a synchronization map** `map.smil` for a pair
+  - and format the output sync map files.
+  - which explains how to use the built-in command line tools.
+
+#### baxtree/subaligner
+  - [](https://github.com/baxtree/subaligner/blob/master/LICENSE)
+  - For Windows users, you can use Windows Subsystem for Linux (WSL) to install Subaligner.
+  - subaligner -m single -v video.mp4 -s subtitle.srt
+  - subaligner -m single -v https://example.com/video.mp4 -s https://example.com/subtitle.srt -o subtitle_aligned.srt
+  - subaligner -m dual -v video.mp4 -s subtitle.srt
+  - subaligner -m dual -v https://example.com/video.mp4 -s https://example.com/subtitle.srt -o subtitle_aligned.srt
+  - subaligner -m transcribe -v video.mp4 -ml eng -mr whisper -mf small -o subtitle_aligned.srt
+  - subaligner -m transcribe -v video.mp4 -ml zho -mr whisper -mf medium -o subtitle_aligned.srt
+  - subaligner -m transcribe -v video.mp4 -ml eng -mr whisper -mf turbo -ip "your initial prompt" -o subtitle_aligned.srt
+  - subaligner -m transcribe -v video.mp4 -s subtitle.srt -ml eng -mr whisper -mf turbo -o subtitle_aligned.srt
+  - subaligner -m transcribe -v video.mp4 -s subtitle.srt --use_prior_prompting -ml eng -mr whisper -mf turbo -o subtitle_aligned.srt
+  - (For details on the prompt crafting for transcription, please refer to Whisper prompting guide.)
+
+#### ThioJoe/Auto-Synced-Translated-Dubs
+  - # Auto Synced & Translated Dubs
+  - Automatically translates the text of a video into chosen languages based on a subtitle file, and also uses AI voice to dub the video, while keeping it properly synced to the original video using the subtitle's timings.
+  - If you already have a human-made SRT subtitles file for a video, this will:
+  - 1. Use Google Cloud/DeepL to automatically translate the text, and create new translated SRT files
+  - 2. Use the timings of the subtitle lines to calculate the correct duration of each spoken audio clip
+  - 3. Create text-to-speech audio clips of the translated text (using more realistic neural voices)
+  - 4. Stretch or shrink the translated audio clip to be exactly the same length as the original speech.
+  - - Optional (On by Default): Instead of stretching the audio clips, you can instead do a second pass at synthesizing each clip through the API using the proper speaking speed calculated during the first pass. This slightly improves audio quality.
+  - 5. Builds the audio track by inserting the new audio clips at their correct time points. Therefore the translated speech will remain perfectly in sync with the original video.
+  - - Creates translated versions of the SRT subtitle file
+  - - `TrackAdder.py`: Adds all language audio tracks to a video file
+  - - With ability to merge a sound effects track into each language track
+
+#### YaoFANGUK/video-subtitle-remover
+  - Video Subtitle Remover Command Line Tool
+  - - 运行命令行版本(CLI)
+
+#### ptnghia-j/ChordMiniApp
+  - Open-source music analysis tool for chord recognition, beat tracking, piano visualizer, guitar diagrams, lyrics synchronization, and experimental melody transcription.
+  - ### 🏠 Homepage Interface
+  - Clean, intuitive interface for YouTube search, URL input, and recent video access.
+  - ### 🎵 Beat & Chord Analysis
+  - Chord progression visualization with synchronized beat detection and grid layout with add-on features: Roman Numeral Analysis, Key Modulation Signals, Simplified Chord Notation, Enhanced Chord Correction, and **song segmentation overlays** for structural secti
+  - Interactive guitar chord diagrams with **accurate fingering patterns** from the official @tombatossals/chords-db database, featuring multiple chord positions, synchronized beat grid integration, and exact slash-chord matching when the database includes a dedic
+  - Real-time piano roll visualization with falling MIDI notes synchronized to chord playback. Features a scrolling chord strip, interactive keyboard highlighting, smoother playback-synced rendering, segmentation-aware dynamics shaping, and **MIDI file export** fo
+  - Sheet Sage can optionally add an estimated melodic line on top of the Piano Visualizer, with separate playback, caching, and MIDI export support. This feature is still experimental: inference is slower than the main beat/chord pipeline, and note timing or accu
+  - Synchronized lyrics transcription with AI chatbot for contextual music analysis and translation support.
+  - - **Gemini API** (free tier)
+  - ls -la python_backend/models/Beat-Transformer/
+  - GEMINI_API_KEY=your_gemini_api_key
+
+#### Anjok07/ultimatevocalremovergui
+  - # Ultimate Vocal Remover 6
+  - [](https://github.com/anjok07/ultimatevocalremovergui/releases/latest)
+  - [](https://github.com/anjok07/ultimatevocalremovergui/releases)
+  - Ultimate Vocal Remover (UVR) separates a song into its parts, such as vocals, instrumental, drums and bass. It uses state-of-the-art AI models and runs entirely on your own computer. It's free and open source.
+  - UVR6 is a complete rewrite of UVR5. It has a new interface, a Download Center with models from across the community, new networks, new Audio Tools, and a Finished Results window where you can listen to your stems and mix them before you save them.
+  - - **A New Interface.** Rebuilt from the ground up, with themes and accessibility options built in.
+  - - **Finished Results.** Listen to your stems, mute and solo them, and mix them before you save anything. Practice mode lets you loop a part and change its key.
+  - - **New Architectures.** BS-Roformer, Mel-Band Roformer, SpatialFormer, DeFormer, SCNet, Bandit, Apollo and more, next to MDX-Net, VR and Demucs.
+  - - **A Command Line Tool.** `UVR_CLI.exe` separates songs from a script, without opening the window.
+  - - One model comes with every installer, so you can separate a song right away. You download the others you want from the Download Center inside UVR6, so plan for extra disk space.
+  - - Please only download UVR from this page or from one of our official websites: uvr6.ai, ultimatevocalremover.com and ultimatevocalremover.ai. Those are the only official downloads.
+  - The Help Guide inside UVR6 has been greatly extended. It explains every option: what it does, when to use it, and what to pick when you're unsure. That's why this page doesn't repeat it. To open it, click the question mark button in UVR6 or press F1. You can a
+
+#### adefossez/demucs
+  - # Demucs Music Source Separation
+  - **This is the officially maintained Demucs** now that I (Alexandre Défossez) have left Meta to join Kyutai.
+  - Note that I'm not actively working on Demucs anymore, so expect slow replies and no new feature for now.
+  - This is the 4th release of Demucs (v4), featuring Hybrid Transformer based source separation.
+  - **For the classic Hybrid Demucs (v3):** [Go this commit][demucs_v3].
+  - If you are experiencing issues and want the old Demucs back, please file an issue, and then you can get back to Demucs v3 with
+  - `git checkout v3`. You can also go [Demucs v2][demucs_v2].
+  - Demucs is a state-of-the-art music source separation model, currently capable of separating
+  - drums, bass, and vocals from the rest of the accompaniment.
+  - Demucs is based on a U-Net convolutional architecture inspired by [Wave-U-Net][waveunet].
+  - The v4 version features [Hybrid Transformer Demucs][htdemucs], a hybrid spectrogram/waveform separation model using Transformers.
+  - It is based on [Hybrid Demucs][hybrid_paper] (also provided in this repo), with the innermost layers
+
+#### ZFTurbo/Music-Source-Separation-Training
+  - # Music Source Separation Universal Training Code
+  - Repository for training models for music source separation. Repository is based on kuielab code for SDX23 challenge. The main idea of this repository is to create training code, which is easy to modify for experiments. Brought to you by MVSep.com.
+  - * Demucs4HT [Paper]. Key: `htdemucs`.
+  - * DeFormer, 12 stems [Paper, Repository, Weights, Docs] Key: `deformer`. **Non-commercial:** its code in `models/deformer` and the weights are CC-BY-NC 4.0.
+  - * Stem Fission (unofficial re-implementation) [Paper, PupuM2D encoder weights, Docs] Key: `stem_fission`.
+  - * SC-Former Fission (SC-Former with Stem Fission-style PupuM2D conditioning, not from the paper) [Docs] Key: `sc_former_fission`.
+  - 1) Choose model type with option `--model_type`, including: `mdx23c`, `htdemucs`, `segm_models`, `mel_band_roformer`, `bs_roformer`.
+  - --config_path configs/config_mel_band_roformer_vocals.yaml \
+  - --store_dir separation_results/
+  - * `gui-wx.py` - GUI interface for code
+  - * `inference.py` - process folder with music files and separate them
+  - ## Graphical user interface
+
+#### nomadkaraoke/python-audio-separator
+  - # 🎶 Audio Separator 🎶
+  - [](https://badge.fury.io/py/audio-separator)
+  - [](https://anaconda.org/conda-forge/audio-separator)
+  - [](https://hub.docker.com/r/beveradb/audio-separator/tags)
+  - [](https://codecov.io/gh/karaokenerds/python-audio-separator)
+  - [](https://huggingface.co/spaces/nomadkaraoke/audio-separator)
+  - **Summary:** Easy to use audio stem separation from the command line or as a dependency in your own Python project, using the amazing MDX-Net, VR Arch, Demucs and MDXC models available in UVR by @Anjok07 & @aufr33.
+  - Audio Separator is a Python package that allows you to separate an audio file into various stems, using models trained by @Anjok07 for use with Ultimate Vocal Remover.
+  - The simplest (and probably most used) use case for this package is to separate an audio file into two stems, Instrumental and Vocals, which can be very useful for producing karaoke videos! However, the models available in UVR can separate audio into many more 
+  - - 🎶 Audio Separator 🎶
+  - - Command Line Interface (CLI)
+  - - Full command-line interface options
+
+#### SUC-DriverOld/MSST-WebUI
+  - A WebUI app for Music-Source-Separation-Training and we packed UVR together!
+  - [](https://github.com/SUC-DriverOld/MSST-WebUI/releases/latest) [](https://github.com/SUC-DriverOld/MSST-WebUI/stargazers) [](https://github.com/SUC-DriverOld/MSST-WebUI/blob/main/LICENSE) [](https://huggingface.co/Sucial/MSST-WebUI)
+  - > - Cross-platform desktop GUI for pymss music source separation: pymss-project/pymss-desktop
+  - > - Python package for music source separation: pymss-project/pymss
+  - > - ComfyUI custom nodes for pymss music source separation: pymss-project/comfy-mss
+  - This is a webUI for Music-Source-Separation-Training (MSST), which is a repository for training models for music source separation. You can use this webUI to infer the MSST model and VR Models, and the preset process page allows you to customize the processing
+  - - **Google Colab**: Click here to run the webUI on Google Colab.
+  - - **UCloud (For Chinese Users Only)**: Click here to deploy the webUI on UCloud.
+  - | Huggingface | https://huggingface.co/Sucial/MSST-WebUI/tree/main | Installer and all available models |
+  - We provided some detailed chinese documents for chinese users, click here to jump. For other users, go to `docs` folder to find some documents. You can also see deton24's Instrumental and vocal & stems separation & mastering guide, which is a great guide too.
+  - ## CLI & Python API
+  - - [deton24's Documents] Instrumental and vocal & stems separation & mastering guide
+
+#### sigsep/open-unmix-pytorch
+  - [](https://paperswithcode.com/sota/music-source-separation-on-musdb18?p=open-unmix-a-reference-implementation-for)
+  - This repository contains the PyTorch (1.8+) implementation of __Open-Unmix__, a deep neural network reference implementation for music source separation, applicable for researchers, audio engineers and artists. __Open-Unmix__ provides ready-to-use models that 
+  - To perform separation into multiple sources, _Open-unmix_ comprises multiple models that are trained for each particular target. While this makes the training less comfortable, it allows great flexibility to customize the training data for each target source.
+  - Each _Open-Unmix_ source model is based on a three-layer bidirectional deep LSTM. The model learns to predict the magnitude spectrogram of a target source, like _vocals_, from the magnitude spectrogram of a mixture input. Internally, the prediction is obtained
+  - * __`models.Separator`:__ A time domain signal tensor of shape `(nb_samples, nb_channels, nb_timesteps)`, where `nb_samples` are the samples in a batch, `nb_channels` is 1 or 2 for mono or stereo audio, respectively, and `nb_timesteps` is the number of audio s
+  - ## 🤹‍♀️ Putting source models together: the `Separator`
+  - `models.Separator` puts together _Open-unmix_ spectrogram model for each desired target, and combines their output through a multichannel generalized Wiener filter, before application of inverse STFTs using `torchaudio`.
+  - The filtering is differentiable (but parameter-free) version of norbert. The separator is currently currently only used during inference.
+  - Note, that the pypi version of openunmix uses [torchaudio] to load and save audio files. To increase the number of supported input and output file formats (such as STEMS export), please additionally install stempeg.
+  - We also provide a docker container. Performing separation of a local track in `~/Music/track1.wav` can be performed in a single line:
+  - docker run -v ~/Music/:/data -it faroit/open-unmix-pytorch "/data/track1.wav" --outdir /data/track1
+  - We provide three core pre-trained music separation models. All three models are end-to-end models that take waveform inputs and output the separated waveforms.
+
+#### jianchang512/vocal-separate
+  - 这是一个极简的人声和背景音乐分离工具，本地化网页操作，无需连接外网，使用 2stems/4stems/5stems 模型。
+  - https://github.com/jianchang512/vocal-separate/assets/3378335/8e6b1b20-70d4-45e3-b106-268888fc0240
+  - 2. 下载后解压到某处，比如 E:/vocal-separate
+  - 1. 创建空目录，比如 E:/vocal-separate, 在这个目录下打开 cmd 窗口，方法是地址栏中输入 `cmd`, 然后回车。
+  - 使用git拉取源码到当前目录 ` git clone git@github.com:jianchang512/vocal-separate.git . `
+  - 6. 下载模型压缩包，在项目根目录下的 `pretrained_models` 文件夹中解压，解压后，`pretrained_models`中将有3个文件夹，分别是`2stems`/`3stems`/`5stems`
+  - model: 模型名称 2stems,4stems,5stems
+  - status_text: dict[str,str], 每个分离后wav文件的包含信息,{'accompaniment': '伴奏', 'bass': '低音', 'drums': '鼓', 'other': '其他', 'piano': '琴', 'vocals': '人声'}
+  - data={"model":"2stems"}
+  - {'code': 0, 'data': ['http://127.0.0.1:9999/static/files/2/accompaniment.wav', 'http://127.0.0.1:9999/static/files/2/vocals.wav'], 'msg': '分离成功
+  - ', 'status_text': {'accompaniment': '伴奏', 'bass': '低音', 'drums': '鼓', 'other': '其他', 'piano': '琴', 'vocals': '人声'}}
+  - 0. 中文音乐或中式乐器，建议选择使用`2stems`模型，其他模型对“钢琴、贝斯、鼓”可单独分离出文件
+
+#### tsurumeso/vocal-remover
+  - # vocal-remover
+  - [](https://github.com/tsurumeso/vocal-remover/releases/latest)
+  - [](https://github.com/tsurumeso/vocal-remover/releases)
+  - This is a deep-learning-based tool for extracting the instrumental track from your songs.
+  - ### Getting vocal-remover
+  - cd vocal-remover
+  - The following command separates the input into instrumental and vocal tracks. They are saved as `*_Instruments.wav` and `*_Vocals.wav`.
+  - The `--tta` option performs Test-Time Augmentation to improve separation quality.
+  - The `--postprocess` option masks the instrumental track based on the vocal volume to improve separation quality.
+  - * [1] Jansson et al., "Singing Voice Separation with Deep U-Net Convolutional Networks", https://ejhumphrey.com/assets/pdf/jansson2017singing.pdf
+  - * [2] Takahashi et al., "Multi-scale Multi-band DenseNets for Audio Source Separation", https://arxiv.org/pdf/1706.09588.pdf
+  - * [3] Takahashi et al., "MMDENSELSTM: AN EFFICIENT COMBINATION OF CONVOLUTIONAL AND RECURRENT NEURAL NETWORKS FOR AUDIO SOURCE SEPARATION", https://arxiv.org/pdf/1805.02410.pdf
+
+#### modelscope/ClearerVoice-Studio
+  - ClearerVoice-Studio is an open-source, AI-powered speech processing toolkit designed for researchers, developers, and end-users. It provides capabilities of speech enhancement, speech separation, speech super-resolution, target speaker extraction, and more. Th
+  - #### 👉🏻HuggingFace Demo👈🏻 | 👉🏻ModelScope Demo ｜ 👉🏻SpeechScore Demo👈🏻 ｜ 👉🏻Paper👈🏻
+  - - [2025.6] Add an interface for ClearVoice that allows passing a Numpy array into the model and receiving its output as a NumPy array. It allows a more flexible call of the models during a training or inference pipeline. Please check out `demo_Numpy2Numpy.py`.
+  - - [2025.1] ClearVoice demo is ready for try on both HuggingFace and ModelScope. However, HuggingFace has limited GPU usage, and ModelScope has more GPU usage quota.
+  - - [2025.1] ClearVoice now offers **speech super-resolution**, also known as bandwidth extension. This feature improves the perceptual quality of speech by converting low-resolution audio (with an effective sampling rate of at least 16,000 Hz) into high-resolut
+  - - [2024.12] Upload pre-trained models on ModelScope. User now can download the models from either ModelScope or Huggingface
+  - - [2024.11] Our FRCRN speech denoiser has been used over **3.0 million** times on ModelScope
+  - - [2024.11] Our MossFormer speech separator has been used over **2.5 million** times on ModelScope
+  - - **Ease of Use:** Designed for seamless integration with your projects, offering a simple yet flexible interface for inference and training.
+  - ClearVoice offers a user-friendly solution for speech processing tasks such as speech denoising, separation, super-resolution, audio-visual target speaker extraction, and more. It is designed as a unified inference platform leveraged pre-trained models (e.g., 
+  - - **Task 2: Speech separation** (8kHz & 16kHz)
+  - - **Sub-Task 2: Audio-visual Speaker Extraction Conditioned on Face (Lip) Recording** (16kHz)
+
+#### resemble-ai/resemble-enhance
+  - [](https://huggingface.co/spaces/ResembleAI/resemble-enhance)
+  - [](https://github.com/resemble-ai/resemble-enhance/blob/main/LICENSE)
+  - Resemble Enhance is an AI-powered tool that aims to improve the overall quality of speech by performing denoising and enhancement. It consists of two modules: a denoiser, which separates speech from a noisy audio, and an enhancer, which further boosts the perc
+  - ### Denoise only
+  - resemble-enhance in_dir out_dir --denoise_only
+  - #### Denoiser Warmup
+  - Though the denoiser is trained jointly with the enhancer, it is recommended for a warmup training first.
+  - python -m resemble_enhance.denoiser.train --yaml config/denoiser.yaml runs/denoiser
+
+#### facebookresearch/denoiser
+  - <img src="./img/demucs.png" alt="Schema representing the structure of Demucs,
+  - The proposed model is based on the Demucs architecture, originally proposed for music source-separation: ([Paper][demucs-ppr], [Code][demucs-code]).
+  - If you want to play with the pretrained model inside colab for instance, start from this Colab Example for Denoiser.
+  - pip install denoiser
+  - git clone https://github.com/facebookresearch/denoiser
+  - cd denoiser
+  - If you want to use `denoiser` live (for a Skype call for instance), you will
+  - need a specific loopback audio interface.
+  - python -m denoiser.live
+  - as input to enjoy your denoised speech.
+  - pacmd load-module module-null-sink sink_name=denoiser
+  - pacmd update-sink-proplist denoiser device.description=denoiser
+
+#### lucidrains/BS-RoFormer
+  - Implementation of Band Split Roformer , SOTA Attention network for music source separation out of ByteDance AI Labs. They beat the previous first place by a large margin. The technique uses axial attention across frequency (hence multi-band) and time. They als
+  - It also includes support for stereo training and outputting multiple stems.
+  - Please join if you are interested in replicating a SOTA music source separator out in the open
+  - Update 3: Kimberley Jensen has open sourced a MelBand Roformer trained on vocals here !
+  - - StabilityAI and 🤗 Huggingface for the generous sponsorship, as well as my other sponsors, for affording me the independence to open source artificial intelligence.
+  - - Christopher for fixing an issue with multiple stems in Mel-Band Roformer
+  - title = {Music Source Separation with Band-Split RoPE Transformer},
+  - title = {Mel-Band RoFormer for Music Source Separation},
+  - booktitle = {Advances in Neural Information Processing Systems},
+  - booktitle = {Neural Information Processing Systems},
+  - title = {Back to Basics: Let Denoising Generative Models Denoise},
+
+#### wladradchenko/wunjo.wladradchenko.ru
+  - [](https://huggingface.co/wladradchenko/wunjo.wladradchenko.ru)
+  - The `main` branch contains **Wunjo Make v3**, a free and open-source video editor. Features such as video generation, face swap and lip sync now come as plugins that you install only when you need them: Video Generation, Depth Map, Face Swap and Live Portrait 
+  - Wunjo v2 CE is not a full video editor. It is a standalone toolkit built on neural networks, with Face Swap, Lip Sync, Live Portrait, removal of objects, text and backgrounds, Restyling, Audio Separator, Voice Cloning, video and image generation and Highlight 
+  - Wunjo harnesses the power of advanced neural networks to transform video, image, and audio content in unprecedented ways. It allows you to seamlessly replace faces, control facial motion, and enhance lip-sync animation, while also generating videos from text, 
+  - The program is a full-fledged video editor based on the Kdenlive by KDE License GPL v3 codebase. It ships an MCP server, so the agent you already use — Claude Code, Cursor, Codex — drives the editor directly: the Chat panel writes a folder with the tool regist
+  - Driving the editor needs no model on your machine. If you want one anyway, a local model is a plugin you add: Qwen 3.5 is published as one, and any other can be packaged the same way. One plugin, one model — install several and pick between them in the Chat pa
+  - The new version incorporates the concept of Python plugins. You can freely create plugins using vibecoding and use them within the program for working with faces, video, and audio or content generation local or remotly by API.
+  - The program runs on Linux, Windows, and MacOS. The MCP server itself is small and needs nothing but Python; a local model plugin is what asks for the hardware — 8GB of video memory and CUDA 12.x. Otherwise, consider using MCP via Claude Code or Cursor and plug
+  - Plugins are installed from a `.wmplugin` archive; none of them is required for the editor or for driving it from an agent. The following are published for it:
+  - | **Face Toolkit** | Face Swap and Live Portrait to swap face from photo and added emotions in photo or video |
+  - | **Lip Sync (LatentSync)** | Make the face on a clip speak a recorded track (soon) |
+  - | **Voice Toolkit** | Clone a voice from a recording and separate voice from music |
+
+#### gyroflow/gyroflow
+  - Video stabilization using gyroscope data
+  - Gyroflow is an application that can stabilize your video by using motion data from a gyroscope and optionally an accelerometer. Modern cameras record that data internally (GoPro, Sony, Insta360 etc), and this application stabilizes the captured footage precise
+  - - Video editor plugins (Adobe Premiere/Ae, DaVinci Resolve, Final Cut Pro and more), allowing you to apply stabilization directly in a video editor without transcoding
+  - - Supports already stabilized GoPro videos (captured with Hypersmooth enabled) (Hero 8 and up)
+  - - Modern responsive user interface with Dark and Light theme
+  - - Supports variable and high frame rate videos - all calculations are done on timestamps
+  - - Core engine is a separate library without external dependencies (no Qt, no ffmpeg, no OpenCV), and can be used to create OpenFX and Adobe plugins (on the TODO list)
+  - ## Minimum system requirements:
+  - You can download some clips with gyro data from here: https://drive.google.com/drive/folders/1sbZiLN5-sv_sGul1E_DUOluB5OMHfySh?usp=sharing
+  - OpenCV usage is kept to a minimum, used only for lens calibration and optical flow (`src/core/calibration/mod.rs` and `src/core/synchronization/opencv.rs`). Core algorithms and undistortion don't use OpenCV.
+  - The Gyroflow binary links against mdk-sdk, which is closed-source and not licensed under the GNU GPL.
+  - Gyroflow is licensed under GPLv3 with an additional permission allowing linking with mdk-sdk. mdk-sdk is distributed under its own license.
+
+#### georgmartius/vid.stab
+  - # VidStab
+  - Vidstab is a video stabilization library which can be plugged-in with Ffmpeg.
+  - A video acquired using a hand-held camera or a camera mounted on a vehicle, typically suffers from undesirable shakes and jitters. Activities such as surfing, skiing, riding and walking while shooting videos are especially prone to erratic camera shakes. Vidst
+  - * L1-optimal camera path (Grundmann et al., CVPR 2011): the stabilized path is
+  - * Clipping options: keep blank (black) or keep from previous frames.
+  - * Resulting images are interpolated (different algorithms).
+  - **NOTE:** This readme covers using vidstab with Ffmpeg. Questions are welcome at
+  - ## System Requirements
+  - * A Linux-based system
+  - needs nothing else. GLPK can be used instead with `cmake -DVIDSTAB_LPSOLVER=glpk`;
+  - For using vidstab library with ffmpeg, ffmpeg must to be configured using `--enable-libvidstab ` option.
+  - ##### Installing vidstab library:
+
+#### k4yt3x/video2x
+  - alt="Video2X: A machine learning-based video super resolution and frame interpolation framework."/>
+  - Video2X 6.0.0 highlights:
+  - Click to see more details
+  - - offers significantly better output quality with Anime4K v4, Real-ESRGAN, Real-CUGAN, and RIFE;
+  - - supports two modes: filtering (upscaling) and frame interpolation;
+  - - supports Real-ESRGAN, Real-CUGAN, and RIFE (all models) via ncnn and Vulkan;
+  - Your system must meet the minimum hardware requirements below to run Video2X.
+  - Join our Telegram discussion group to ask any questions you have about Video2X, chat directly with the developers, or discuss super resolution, frame interpolation technologies, or the future of Video2X in general.
+  - _Upscale demo: Spirited Away's movie trailer_
+  - ### Standard Test Clip
+  - The following clip can be used to test if your setup works properly. This is also the standard clip used for running performance benchmarks.
+  - - Standard Test Clip (240P) 4.54 MiB
+
+#### xinntao/Real-ESRGAN
+  - [](https://github.com/xinntao/Real-ESRGAN/releases)
+  - [](https://github.com/xinntao/Real-ESRGAN/issues)
+  - [](https://github.com/xinntao/Real-ESRGAN/issues)
+  - [](https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE)
+  - [](https://github.com/xinntao/Real-ESRGAN/blob/master/.github/workflows/pylint.yml)
+  - [](https://github.com/xinntao/Real-ESRGAN/blob/master/.github/workflows/publish-pip.yml)
+  - 1. Online Colab demo for Real-ESRGAN: [](https://colab.research.google.com/drive/1k2Zod6kSHEvraybHl50Lys0LerhyTMCo?usp=sharing) **|** Online Colab demo for for Real-ESRGAN (**anime videos**): [](https://colab.research.google.com/drive/1yNl9ORUxxlL4N0keJa2SEPB6
+  - 1. Portable Windows / Linux / MacOS **executable files for Intel/AMD/Nvidia GPU**. You can find more information here. The ncnn implementation is in Real-ESRGAN-ncnn-vulkan
+  - Real-ESRGAN aims at developing **Practical Algorithms for General Image/Video Restoration**.
+  - We extend the powerful ESRGAN to a practical restoration application (namely, Real-ESRGAN), which is trained with pure synthetic data.
+  - If Real-ESRGAN is helpful, please help to ⭐ this repo or recommend it to your friends 😊
+  - ▶️ GFPGAN: A practical algorithm for real-world face restoration
+
+#### bilibili/ailab
+  - click :star2: Real-CUGAN:star2: for details.
+
+#### XPixelGroup/BasicSR
+  - [](https://github.com/xinntao/BasicSR/blob/master/LICENSE.txt)
+  - BasicSR (**Basic** **S**uper **R**estoration) is an open-source **image and video restoration** toolbox based on PyTorch, such as super-resolution, denoise, deblurring, JPEG artifacts removal, *etc*.
+  - ▶️ Real-ESRGAN: A practical algorithm for general image restoration
+  - ▶️ GFPGAN: A practical algorithm for real-world face restoration
+  - ▶️ facexlib: A collection that provides useful face-relation functions.
+  - | **Face Restoration** | | | | | |
+  - | **Denoise** | | | | | |
+  - - **Real-ESRGAN**: A practical algorithm for general image restoration
+  - - **GFPGAN**: A practical algorithm for real-world face restoration
+  - ## 📜 License and Acknowledgement
+  - This project is released under the Apache 2.0 license.
+  - More details about **license** and **acknowledgement** are in LICENSE.
+
+#### hzwer/ECCV2022-RIFE
+  - # Real-Time Intermediate Flow Estimation for Video Frame Interpolation
+  - This project is the implement of Real-Time Intermediate Flow Estimation for Video Frame Interpolation. Currently, our model can run 30+FPS for 2X 720p interpolation on a 2080Ti GPU. It supports arbitrary-timestep interpolation between a pair of images.
+  - From 2020 to 2022, we submitted RIFE for five submissions（rejected by CVPR21 ICCV21 AAAI22 CVPR22). Thanks to all anonymous reviewers, your suggestions have helped to significantly improve the paper!
+  - **Pinned Software: RIFE-App | FlowFrames | SVFI (中文)**
+  - 16X interpolation results from two input images:
+  - RIFE-App(Paid) | Steam-VFI(Paid)
+  - We are not responsible for and participating in the development of above software. According to the open source license, we respect the commercial behavior of other developers.
+  - VapourSynth-RIFE | RIFE-ncnn-vulkan | VapourSynth-RIFE-ncnn-Vulkan | vs-mlrt
+  - If you are a developer, welcome to follow Practical-RIFE, which aims to make RIFE more practical for users by adding various features and design new models with faster speed.
+  - ## CLI Usage
+  - git clone git@github.com:megvii-research/ECCV2022-RIFE.git
+  - cd ECCV2022-RIFE
+
+#### hzwer/Practical-RIFE
+  - # Practical-RIFE
+  - This project is based on RIFE and SAFA. We aim to enhance their practicality for users by incorporating various features and designing new models. Since improving the PSNR index is not consistent with subjective perception. This project is intended for enginee
+  - **SVFI (中文) | RIFE-App | FlowFrames**
+  - VapourSynth-RIFE | RIFE-ncnn-vulkan | VapourSynth-RIFE-ncnn-Vulkan | vs-mlrt | Drop frame fixer and FPS converter
+  - ## Frame Interpolation
+  - The content of these links is under the same MIT license as this project. **lite** means using similar training framework, but lower computational cost model.
+  - git clone git@github.com:hzwer/Practical-RIFE.git
+  - cd Practical-RIFE
+  - (for 4X interpolation)
+  - --multi: Interpolation frame rate multiplier
+  - @inproceedings{huang2022rife,
+  - title={Real-Time Intermediate Flow Estimation for Video Frame Interpolation},
+
+#### google-research/frame-interpolation
+  - # FILM: Frame Interpolation for Large Motion
+  - The official Tensorflow 2 implementation of our high quality frame interpolation neural network. We present a unified single-network approach that doesn't use additional pre-trained networks, like optical flow or depth, and yet achieve state-of-the-art results
+  - FILM: Frame Interpolation for Large Motion
+  - FILM transforms near-duplicate photos into a slow motion footage that look like it is shot with a video camera.
+  - Integrated into Hugging Face Spaces 🤗 using Gradio. Try out the Web Demo: [](https://huggingface.co/spaces/johngoad/frame-interpolation)
+  - Try the interpolation model with the replicate web demo at
+  - [](https://replicate.com/google-research/frame-interpolation)
+  - Try FILM to interpolate between two or more images with the PyTTI-Tools at [](https://colab.sandbox.google.com/github/pytti-tools/frame-interpolation/blob/main/PyTTI_Tools_FiLM-colab.ipynb#scrollTo=-7TD7YZJbsy_)
+  - * **Nov 28, 2022**: Upgrade `eval.interpolator_cli` for **high resolution frame interpolation**. `--block_height` and `--block_width` determine the total number of patches (`block_height*block_width`) to subdivide the input images. By default, both arguments a
+  - * **Mar 09, 2022**: Support for **high resolution frame interpolation**. Set `--block_height` and `--block_width` in `eval.interpolator_test` to extract patches from the inputs, and reconstruct the interpolated frame from the iteratively interpolated patches.
+  - * Get Frame Interpolation source codes
+  - git clone https://github.com/google-research/frame-interpolation
+
+#### Justin62628/Squirrel-RIFE
+  - # Squirrel-RIFE
+  - - 基于RIFE算法的中文补帧软件
+  - - Deduplication removes animation clipping
+  - ## 🖥 系统要求 System Requirements
+  - - Video Frame Interpolation Algorithm: RIFE
+  - - NCNN Support: RIFE-NCNN
+  - - Steamworks Interface: SteamworksPy
+  - - View More at `LICENSE` and `LICENSES_BUNDLE` FILE
+
+#### nihui/rife-ncnn-vulkan
+  - # RIFE ncnn Vulkan
+  - ncnn implementation of RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation.
+  - rife-ncnn-vulkan uses ncnn project as the universal neural network inference framework.
+  - **https://github.com/nihui/rife-ncnn-vulkan/releases**
+  - ## About RIFE
+  - RIFE (Real-Time Intermediate Flow Estimation for Video Frame Interpolation)
+  - https://github.com/hzwer/arXiv2020-RIFE
+  - https://rife-vfi.github.io
+  - Input two frame images, output one interpolated frame image.
+  - ./rife-ncnn-vulkan -0 0.jpg -1 1.jpg -o 01.jpg
+  - ./rife-ncnn-vulkan -i input_frames/ -o output_frames/
+  - ./rife-ncnn-vulkan -i input_frames/ -o output_frames/ -g -1,-1,0,1 -j 2:4,4,2,1:4
+
+#### TencentARC/GFPGAN
+  - [](https://github.com/TencentARC/GFPGAN/blob/master/LICENSE)
+  - 1. :boom: **Updated** online demo: [](https://huggingface.co/spaces/Xintao/GFPGAN)
+  - > :rocket: **Thanks for your interest in our work. You may also want to check our new updates on the *tiny models* for *anime images and videos* in Real-ESRGAN** :blush:
+  - GFPGAN aims at developing a **Practical Algorithm for Real-world Face Restoration**.
+  - It leverages rich and diverse priors encapsulated in a pretrained face GAN (*e.g.*, StyleGAN2) for blind face restoration.
+  - - :white_check_mark: Integrated to Huggingface Spaces with Gradio. See Gradio Web Demo.
+  - - :white_check_mark: Support enhancing non-face regions (background) with Real-ESRGAN.
+  - - :white_check_mark: We provide an updated model without colorizing faces.
+  - :arrow_forward: Real-ESRGAN: A practical algorithm for general image restoration
+  - :arrow_forward: facexlib: A collection that provides useful face-relation functions
+  - ### :book: GFP-GAN: Towards Real-World Blind Face Restoration with Generative Facial Prior
+  - # Install facexlib - https://github.com/xinntao/facexlib
+
+#### sczhou/CodeFormer
+  - ## Towards Robust Blind Face Restoration with Codebook Lookup Transformer (NeurIPS 2022)
+  - [](https://huggingface.co/spaces/sczhou/CodeFormer) [](https://replicate.com/sczhou/codeformer) [](https://openxlab.org.cn/apps/detail/ShangchenZhou/CodeFormer)
+  - - **2023.07.20**: Integrated to :panda_face: OpenXLab. Try out online demo! [](https://openxlab.org.cn/apps/detail/ShangchenZhou/CodeFormer)
+  - - **2023.04.09**: Add features of inpainting and colorization for cropped and aligned face images.
+  - - **2023.02.10**: Include `dlib` as a new face detector option, it produces more accurate face identity.
+  - - **2022.09.14**: Integrated to :hugs: Hugging Face. Try out online demo! [](https://huggingface.co/spaces/sczhou/CodeFormer)
+  - - [x] Add checkpoint and script for face inpainting
+  - - [x] Add checkpoint and script for face colorization
+  - #### :panda_face: Try Enhancing Old Photos / Fixing AI-arts
+  - #### Face Restoration
+  - #### Face Color Enhancement and Restoration
+  - #### Face Inpainting
+
+#### sczhou/ProPainter
+  - - **2026.10.27**: Our Hugging Face demo now supports SAM 2.1 for interactive video segmentation. Try the updated demo! 🤗
+  - - **2023.11.09**: Integrated to :hugs: Hugging Face. Try out online demo! [](https://huggingface.co/spaces/sczhou/ProPainter)
+  - We also provide an interactive demo for object removal, allowing users to select any object they wish to remove from a video. You can try the demo on Hugging Face or run it locally.
+  - *Please note that the demo's interface and usage may differ from the GIF animation above. For detailed instructions, refer to the user guide.*
+  - ## License
+  - The ProPainter is made available for use, reproduction, and distribution strictly for non-commercial purposes. The code and models are licensed under NTU S-Lab License 1.0 . Redistribution and use should follow this license.
+  - If you develop or use ProPainter in your projects, feel free to let me know. Also, please include this ProPainter repo link, authorship information, and our S-Lab license (with link).
+
+#### AaronFeng753/Waifu2x-Extension-GUI
+  - Photo/Video/GIF enlargement and Video frame interpolation using machine learning
+  - ### `Image` & `GIF` & `Video` `Super-Resolution` and Video `Frame Interpolation` using Deep Convolutional Neural Networks.
+  - - #### 💡EASY TO USE: Just Unzip and Start. And built-in `Settings Presets` can help you adjust all the settings with `ONE Click`.
+  - - #### 🎞Video frame interpolation: Automatically use AI to interpolate frames after enlarge the video.
+  - - 😉Easy-to-use graphical user interface.
+  - Waifu2x / SRMD / RealSR / Real-ESRGAN / Real-CUGAN / Anime4K
+  - Built-in Video frame interpolation algorithms:
+  - RIFE / CAIN / DAIN / IFRNet
+  - Built-in Video frame interpolation engines:
+  - rife-ncnn-vulkan / cain-ncnn-vulkan / dain-ncnn-vulkan
+  - #### After 4x Upscale, Denoise and JPG compression 1920x1200:
+  - #### After 2x Upscale, Denoise and GIF optimization 1000 x 744:
+
+#### riponcm/nextgenUp
+  - New: NextGenUp for Android. Make videos 4K, split vocals, clean audio and bring color back to old photos, all on your phone. Free, nothing is uploaded.
+  - **NextGenUp** is a free, open-source **AI photo, audio, and video studio**: upscale images to 8K and videos to 4K, **remove backgrounds**, **erase unwanted objects**, **denoise and deblur photos**, **colorize old black-and-white pictures**, **split songs into 
+  - A matily.org product. Free and open source under the MIT license.
+  - | Denoise and deblur | Yes (SCUNet / NAFNet) | Yes | No | No | No |
+  - | Face restoration | Yes (GFPGAN) | Yes | No | No | No |
+  - | Vocal remover / stem splitter | Yes (MDX-Net) | No | No | No | No |
+  - | One-click mastering | Yes, with tuning | No | No | No | No |
+  - | Runs fully offline | Yes | Yes | No (cloud) | Yes | Yes |
+  - And on the audio side, the same tools replace **lalal.ai / Moises** (~$10/month for stem separation), **Adobe Podcast Enhance** (cloud noise removal), and **LANDR / eMastered** (~$12/month mastering) — offline, unlimited, and free.
+  - Excellent tools all around — NextGenUp's niche is covering **images, audio, video, faces, backgrounds, and restoration** in one simple app that is free forever.
+  - | **Android** | NextGenUp on Google Play | Make it 4K, Vocal splitter, Clean audio, Photo upscale and Old photo, all on the phone. Updates come through Google Play |
+  - Every installer is fully self-contained — the AI engine, FFmpeg, and the upscaling models are bundled. Install, open, upscale. The app checks for updates on launch and installs them with one click (signed releases).
+
+#### AdamSpannbauer/python_video_stab
+  - # Python Video Stabilization
+  - [](https://codeclimate.com/github/AdamSpannbauer/python_video_stab/maintainability)
+  - [](https://pypi.org/project/vidstab/)
+  - [](https://pepy.tech/project/vidstab)
+  - Python video stabilization using OpenCV. Full searchable documentation here.
+  - This module contains a single class (`VidStab`) used for video stabilization. This class is based on the work presented by Nghia Ho in SIMPLE VIDEO STABILIZATION USING OPENCV. The foundation code was found in a comment on Nghia Ho's post by the commenter with 
+  - * Install `vidstab` without installing OpenCV
+  - * Install vidstab & OpenCV
+  - * Using from command line
+  - * Using VidStab class
+  - * Stabilizing a frame at a time
+  - ### Install `vidstab` without installing OpenCV
+
+#### zkawfanx/StableLLVE
+
+#### CPJKU/beat_this
+  - # Beat This!
+  - Official implementation of the beat tracker from the ISMIR 2024 paper "Beat This! Accurate Beat Tracking Without DBN Postprocessing" by Francesco Foscarin, Jan Schlüter and Gerhard Widmer.
+  - * License
+  - To predict beats for audio files, you can either use our command line tool or call the beat tracker from Python. Both have the same requirements unless you go for the online demo.
+  - The beat tracker requires Python with a set of packages installed:
+  - 3. To read other audio formats than `.wav`, install `ffmpeg` or another supported backend for `torchaudio`. (`ffmpeg` can be installed via conda or via your operating system.)
+  - Finally, install our beat tracker with:
+  - pip install beat-this
+  - pip install https://github.com/CPJKU/beat_this/archive/main.zip
+  - ### Command line
+  - Along with the python package, a command line application called `beat_this` is installed. For a full documentation of the command line options, run:
+  - beat_this --help
+
+#### mjhydri/BeatNet
+  - # BeatNet: Real-time and Offline Joint Music Beat, Downbeat, Tempo, and Meter Tracking System
+  - BeatNet is the state-of-the-art AI-based Python library for joint music beat, downbeat, tempo, and meter tracking. This repo includes the BeatNet neural structure along with the efficient two-stage cascade particle filtering algorithm that is proposed in the p
+  - + **Online mode:** Similar to Real-time mode, Online mode employs the same causal algorithm for track processing. However, rather than reading the files in real-time, it reads them faster, while still producing identical outcomes to the real-time mode.
+  - + **Offline mode:** Inferes beats and downbeats in an offline fashion.
+  - **New in v1.2.0**: The official training pipeline is now included. You can train the BeatNet CRNN from scratch on your own data or reproduce the paper's results using the provided training scripts, dataset handlers, and test suite.
+  - [](https://pypi.org/project/BeatNet/)
+  - [](https://pepy.tech/project/beatnet)
+  - [cc-by]: http://creativecommons.org/licenses/by/4.0/
+  - [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
+  - [](https://paperswithcode.com/sota/online-beat-tracking-on-ballroom?p=beatnet-crnn-and-particle-filtering-for)
+  - [](https://paperswithcode.com/sota/online-downbeat-tracking-on-ballroom?p=beatnet-crnn-and-particle-filtering-for)
+  - [](https://paperswithcode.com/sota/online-beat-tracking-on-rock-corpus?p=beatnet-crnn-and-particle-filtering-for)
+
+#### librosa/librosa
+  - `librosa` is a Python library for audio and music signal processing. It provides the foundational algorithms and tools required for building music information retrieval (MIR) systems.
+  - [](https://github.com/librosa/librosa/blob/main/LICENSE.md)
+
+#### CPJKU/madmom
+  - License
+  - The package has two licenses, one for source code and one for model/data files.
+  - license. For details, please see the `LICENSE `_ file.
+  - `_ license.
+  - higher level features (e.g. onsets, beats)
+  - pre-trained model/data files (see the License section)
+  - DBNBeatTracker single [-o OUTFILE] INFILE
+  - DBNBeatTracker batch [-o OUTPUT_DIR] [-s OUTPUT_SUFFIX] FILES
+  - DBNBeatTracker online [-o OUTFILE] [INFILE]
+  - DBNBeatTracker -h
+  - DBNBeatTracker single -h
+  - DBNBeatTracker batch -h
+
+#### adamstark/BTrack
+  - BTrack - A Real-Time Beat Tracker
+  - About BTrack
+  - BTrack is a causal beat tracking algorithm intended for real-time use. It is implemented in C++ with wrappers for Python and the Vamp plug-in framework.
+  - * Real-Time Beat-Synchronous Analysis of Musical Audio, A. M. Stark, M. E. P. Davies and M. D. Plumbley. In Proceedings of the 12th International Conference on Digital Audio Effects (DAFx-09), Como, Italy, September 1-4, 2009.
+  - BTrack is made available under the GNU General Public License, version 3. Please see the included LICENSE.txt for more details.
+  - * This is the original version of the BTrack algorithm
+  - pip install btrack-beat-tracker
+  - Include the BTrack header file as follows:
+  - #include "BTrack.h"
+  - BTrack b;
+  - BTrack b(512);
+  - BTrack b(512,1024);
+
+#### Nezreka/SoulSync
+  - Your own media ecosystem: music, movies, TV, YouTube, audiobooks and podcasts, with a player of its own.
+  - SoulSync manages your **music, movies, TV, YouTube, audiobooks and podcasts** and plays them in **its own player**, in a browser or in the **SoulSync Player app** on Android phones, tablets and Android TV. It finds what you want on Soulseek, torrent, usenet, Y
+  - ## Why SoulSync
+  - Most self-hosted media setups are a relay race: one app wants things, another searches, a third downloads, a fourth tags, a fifth serves it, and when a handoff fails nobody notices. SoulSync runs the whole race itself and keeps the receipts.
+  - curl -O https://raw.githubusercontent.com/Nezreka/SoulSync/main/docker-compose.yml
+  - First-run setup finds your media server and download clients on its own. You don't need any of them to start: SoulSync Standalone runs without a media server, and HiFi, YouTube and Deezer need no extra software. Then press **Open the player** at the top of the
+  - ## The ecosystem
+  - SoulSync is one server with a few faces. Everything below talks to your own server and nothing else.
+  - | **The manager** | The SoulSync web app at `http:// :8008`: search, downloads, playlist sync, library, tools, automations, settings and people. Where you run the place. |
+  - | **SoulSync Player app** | The player as a native Android app for phones, tablets and Android TV (Shield included), with downloads for offline, games streamed from your server and the Soul City screensaver. Paired from Settings > Devices, then streams directl
+  - | **SoulSync for Roku** | The player on Roku TVs and sticks, installed in developer mode and paired the same way: your rows, movies, TV, music, the live guide and Soul City. |
+  - | **SoulSync Companion** | A Chrome and Firefox extension that shows what you own while you browse Spotify, YouTube, Bandcamp and others, and wishlists in one click. |
+
+#### Merserk/BeatSync-Engine
+  - # BeatSync Engine - AI Audio-Visual Music Video Generator
+  - [](https://github.com/Merserk/BeatSync-Engine/releases)
+  - [](https://huggingface.co/unsloth/Qwen3.5-2B-GGUF)
+  - A portable Windows app that creates beat-synchronized **AMV/GMV/music videos** from one audio track and one or more source videos.
+  - BeatSync Engine analyzes music rhythm, energy, sections, and source-video moments, then builds a frame-locked edit timeline with optional **Qwen3.5-2B semantic scene matching**.
+  - > **Goal:** upload audio + video clips, click one button, and get a finished rhythmic music video with clean beat cuts, strong source-moment selection, and GPU-accelerated rendering when available.
+  - > Watch the special showcase video for BeatSync Engine on YouTube.
+  - * **🎵 Automatic Beat Editing:** Detects a stable beat grid and cuts source footage to the music rhythm.
+  - * **🧠 Qwen3.5-2B Semantic Tags:** Optional local llama.cpp Vulkan vision-language tagging (`thinking` disabled) for action, combat, chase, beauty, emotion, drops, builds, soft moments, and visible text detection.
+  - * **🎯 Audio-Visual Planner:** Chooses unique, shot-clean source moments with optional auto speed control and text avoidance instead of random clip sampling.
+  - * **⚡ GPU Acceleration:** Automatically uses the detected discrete GPU with Taichi Vulkan for audio separation and video scoring, llama.cpp Vulkan for Qwen3.5-2B, and FFmpeg hardware decoding, scaling, and encoding.
+  - * **📦 Portable Runtime:** Bundled portable Python 3.13.17, FFmpeg 9.0.2 full build, llama.cpp Vulkan (`b12360`), Taichi Vulkan, and local Qwen3.5-2B GGUF model files.
+
+#### mfahsold/montage-ai
+  - AI-assisted rough-cutting for video creators, with CLI and web UI workflows.
+  - CLI run (uses data/input + data/music):
+  - **Duration:** ~2-5 min for 3x 30s clips (system-dependent)
+  - **Progress:** Logs show beat detection -> scene analysis -> clip assembly -> rendering
+  - ## System Requirements
+  - RAM: (Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB
+  - CPU: (Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors
+  - **Resource limits:** Docker defaults to 12 GB memory / 4 CPUs (optimized for 16 GB systems). Override for your system:
+  - # 32 GB system (recommended for best performance):
+  - # 8 GB system (minimum, use preview mode):
+  - If Docker fails to start with "OCI runtime error", reduce the memory limit below your system RAM.
+  - | RAM | Reports available system memory |
+
+#### codonaft/sync-audio-tracks
+  - # Sync Audio Tracks
+  - ./sync-audio-tracks.sh good_audio_from_recorder.wav bad_audio_from_camera.wav out.wav 900
+  - ## License
+
+#### YILS-LIN/short-video-factory
+  - [![许可证][license-shield]][license-url]
+  - 胜算云 · 软件内置 感谢胜算云对本项目的赞助！胜算云是面向 AI 原生团队的模型 API 聚合平台，汇集 Claude、ChatGPT、Gemini 等海内外大语言模型及多媒体模型，支持统一接入与按量调用。平台坚持合规 API 服务，杜绝逆向工程和资源稀释。此外，平台提供企业级定制网关，包括团队成本与权限管理、智能路由、安全防护及 BYOK 密钥托管，并提供发票服务。 新用户注册领取 5 元体验额度 ↗
+  - [![许可证][license-shield]][license-url]
+  - [license-shield]: https://img.shields.io/github/license/YILS-LIN/short-video-factory.svg?labelColor=black&style=flat-square
+  - [license-url]: https://github.com/YILS-LIN/short-video-factory/blob/main/LICENSE
+
+#### jianjieyiban/JJYB_AI_VideoAutoCut
+  - > **授权提示：本项目源代码公开供个人学习、研究和自行使用。未经作者事先书面授权，禁止任何商业使用、收费服务、付费分发、商业部署或将本项目用于商业产品。详情见 LICENSE。**
+  - - **风格预设仪表板**：12种视频类型一键套用（影视解说/动漫解说/短剧漫剪/综艺娱乐/体育高光/综合通用/纪录片/科技数码/美食种草/旅行教育/自定义），自动同步文稿风格、情感基调、解说类型、钩子类型和写作人格。
+  - - **拟人化同步**：`PuppetSyncEngine` 逐段匹配镜头与配音，支持直连、截取高光、受限慢放、短语音合并；新时间线不生成 freeze。源镜头短到安全慢放仍不能覆盖配音时会明确拒绝，不以末帧定格伪造时长。
+  - - **普通模式**：先批量分镜，再按画面评分选择高光镜头；可根据配音时长做逐段音画匹配。
+  - - **混剪节奏包**：第 5 项高级功能提供标准混剪、音乐卡点快切、高燃预告、剧情递进、游戏高光、Vlog 流动、产品展示、知识拆条、旅行蒙太奇、美食特写、萌宠反应、舒缓蒙太奇等预设；会联动镜头选择、节拍密度、关键帧、转场和时间轴规则。
+  - - **自定义网关**：支持任意 OpenAI 兼容的图像生成 API（如 OneAPI、NewAPI、本地 SD WebUI 等），API Key 独立于文本/视觉模型配置。
+  - | **视觉与 AI** | 可配置云端模型适配器、PyTorch、YOLO、faster-whisper |
+  - | **ASR 识别** | faster-whisper、Whisper（可选）、FunASR（可选） |
+  - | **云端文本模型** | OpenAI、Claude、Gemini、Kimi、讯飞星火、通义千问、文心一言、ChatGLM、DeepSeek、OpenRouter、SiliconFlow、豆包 |
+  - - **可选**：NVIDIA CUDA 环境，用于部分深度学习任务加速（分镜、YOLO、Whisper）
+  - py -3 scripts/check_system.py
+  - 2. 填写至少一个文本模型的 API Key、Base URL 与模型名（推荐使用"自定义 OpenAI 兼容"）。
+
+#### FutureUniant/Tailor
+  - - whisper
+  - - facenet-pytorch
+  - - cv_raft_video-frame-interpolation
+  - Apache-2.0 license
+
+#### linyqh/NarratoAI
+  - 感谢字节火山引擎赞助本项目！ 火山方舟 Agent/Coding Plan 国模套餐首购 9.9，支持 GLM‑5.3、Kimi‑K3、DeepSeek、MiniMax、Doubao等，注册免费领2500w Token，统一 API，适配编码与智能体开发。--> 立即前往
+  - > 硅基流动API Key一键接入，智能剪辑效率翻倍！
+  - - 2026.07.13 发布新版本 0.8.5，完善 `uv` + Python 3.12 本地运行流程，新增一键清理系统缓存和自定义 OpenAI 兼容 Base URL 的格式校验与 API Key 风险提示，并优化短脚本解析、字幕预览和音频设置的跨平台兼容性
+  - - 2026.07.02 发布新版本 0.8.4，升级豆包语音 TTS 新版 API Key 配置并保留旧版凭据兼容
+  - - 2024.12.16 发布新版本 0.3.9，支持阿里 Qwen2-VL 模型理解视频；支持短剧混剪
+  - - [x] 支持阿里 Qwen2-VL 大模型理解视频
+  - - [x] 支持 TwelveLabs Pegasus 作为可选的视频理解后端（原生理解整段画面以挑选高光、生成解说；可选启用，设置 `vision_llm_provider = "twelvelabs"`）
+  - > 下载地址：https://cutagent.online/
+  - uv sync
+  - 点击查看 `LICENSE` 文件
+
+#### PeterL1n/RobustVideoMatting
+  - * [Sep 16 2021] Code is re-released under GPL-3.0 license.
+
+#### nadermx/backgroundremover
+  - BackgroundRemover is a command line tool to remove background from image and video using AI, made by nadermx to power https://BackgroundRemoverAI.com. If you wonder why it was made read this short blog post.
+  - python -m backgroundremover.cmd.cli -i "video.mp4" -mk -o "output.mov"
+  - python.exe -m backgroundremover.cmd.cli -i "video.mp4" -mk -o "output.mov"
+  - 4. **CUDA version mismatch**: Match your PyTorch CUDA version with your system's CUDA installation
+  - ### Usage as a cli
+  - **Note:** Using high worker counts (>4) may cause `ConnectionResetError` or crashes on some systems due to multiprocessing limitations. If you experience errors, reduce the number of workers or use `-wn 1`. The optimal number depends on your CPU cores and avai
+  - - CLI argument validation
+  - ### License
+  - Code Licensed under MIT License
+  - Models Licensed under Apache License 2.0
+
+#### facebookresearch/audiocraft
+  - python -m pip install -U git+https://git@github.com/facebookresearch/audiocraft#egg=audiocraft # bleeding edge
+  - We also recommend having `ffmpeg` installed, either through your system or Anaconda:
+  - * JASCO: "High quality text-to-music model conditioned on chords, melodies and drum tracks"
+  - Hugging Face stored the model in a specific location, which can be overridden by setting the `AUDIOCRAFT_CACHE_DIR` environment variable for the AudioCraft models.
+  - In order to change the cache location of the other Hugging Face models, please check out the Hugging Face Transformers documentation for the cache setup.
+  - Finally, if you use a model that relies on Demucs (e.g. `musicgen-melody`) and want to change the download location for Demucs, refer to the Torch Hub documentation.
+  - ## License
+  - * The code in this repository is released under the MIT license as found in the LICENSE file.
+  - * The models weights in this repository are released under the CC-BY-NC 4.0 license as found in the LICENSE_weights file.
+  - booktitle={Thirty-seventh Conference on Neural Information Processing Systems},
+
+#### FFmpeg/FFmpeg
+  - * ffmpeg is a command line toolbox to
+  - The offline documentation is available in the **doc/** directory.
+  - ## License
+  - FFmpeg codebase is mainly LGPL-licensed with optional components licensed under
+  - GPL. Please refer to the LICENSE file for detailed information.
+
+#### mifi/lossless-cut
+  - - Add, remove, replace or extract tracks: audio, subtitles and more
+  - - Snapshots and frame export, keyboard shortcuts, a CLI and an HTTP API
+  - If you prefer to download the executables manually, this will of course always be free (see also supported operating systems):
+  - - App icon made by Dimi Kazak from www.flaticon.com is licensed by CC 3.0 BY.

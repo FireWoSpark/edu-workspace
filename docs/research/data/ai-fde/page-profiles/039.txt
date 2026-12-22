@@ -1,0 +1,20 @@
+bytes 489680 | 正文取自 main | 段落 102 | 字数约 2659 | 主题词 28
+标题: Forward Deployed Engineering Certification (FDE Course) | Product School
+描述: Become a Forward Deployed Engineer (FDE). Live FDE certification: deploy AI into real customer workflows, drive adoption, and close the feedback loop.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): - ~ -
+标题层级(37): h1:Forward Deployed Engineering Certifica | h2:Forward Deployed Engineers (FDEs) make | h2:What you’ll learn | h2:Who this course is for | h2:What's included | h2:Forward Deployed Engineering Certifica | h2:Upcoming start dates | h2:Explore our flexible plans | h2:Flexible payment options | h2:Hear it from our alumni | h2:Train the whole product org | h2:Frequently asked questions | h3:Diagnose the customer's problem and de | h3:Embed in the customer's workflow | h3:Earn trust and access | h3:Build and adapt the AI system in their | h3:Drive adoption with a staged rollout | h3:Handover and the feedback loop | h3:Software, AI/ML and Data Engineers | h3:Solutions, Implementation and Integrat | h3:Technical PMs and Founders | h3:Prerequisites | h3:Live sessions | h3:Course materials | h3:AI tools access | h3:Instructor feedback | h3:Workflows & templates | h3:Certification
+   Forward Deployed Engineering Certification Become a Forward Deployed Engineer (FDE), one of the most critical roles at companies like OpenAI and Anthropic. Embed with a business, deploy an AI system into its real workflow, make su
+   Next Cohort Dates & Schedule Instructor Next Cohort Starts in 34 days 5 spots left
+   Dates & Schedule Jan 23 – Feb 6 Sat, 7:30 AM–12:00 PM PT
+   Instructor Dejan Krstic VP of Product at Product School
+   Forward Deployed Engineers (FDEs) make AI work in the real world AI models demo perfectly in controlled environments, then break on messy corporate data, undocumented workflows and strict compliance. That last mile is where AI win
+   What you’ll learn 01 Diagnose the customer's problem and define the AI solution Map sponsor, user and owner, find what the business will actually pay for, and define where your AI product lands and why.
+   02 Embed in the customer's workflow Shadow the people doing the work across their systems, map the real path, and cut steps before you automate a single one.
+   03 Earn trust and access An access boundary a security team will sign: identity, least privilege, human approvals, logging, kill switch and data egress.
+   04 Build and adapt the AI system in their environment Connect one step to the customer's systems through a tool adapter, set ground truth before it acts, and keep a trace and an eval check an operator can re-run next week.
+   05 Drive adoption with a staged rollout Move a team from shadow to supervised, measure cycle time, errors and rework, and write the incident path before go-live.
+   06 Handover and the feedback loop A runbook, a named owner and an end date for the customer, plus the field learnings that make your core product better for everyone.
+   Who this course is for Software, AI/ML and Data Engineers who want to go from shipping features for a product team to owning an AI deployment inside a customer's business, end to end. Solutions, Implementation and Integration Engi
+   You should have shipped code to production and work comfortably with Git and GitHub. This is not an introduction to LLMs, RAG or Python.
+   You should already point a coding agent like Claude Code, Cursor or Codex at a real repo, and know how LLM applications work: prompts, tools and evals. Module 4 runs on your own machine, so you'll need Python 3 and a coding agent 

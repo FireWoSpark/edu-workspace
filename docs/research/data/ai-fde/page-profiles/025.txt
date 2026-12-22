@@ -1,0 +1,7 @@
+bytes 35475 | 正文取自 article | 段落 1 | 字数约 5152 | 主题词 36
+标题: Forward Deployed Engineers from the trenches — javisantana.com
+描述: A practical guide to building, hiring, training, and running a Forward Deployed Engineering team in a B2B company.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-02-25 ~ 2026-09-18
+标题层级(28): h1:Prologue | h1:What the hell does an FDE team do? | h1:What should the team look like? | h1:Hiring and onboarding | h1:The non-technical work with the custom | h1:Closing time | h2:Excuse me? | h2:Who this is for | h2:But why? | h2:A short introduction for people who do | h2:What is an FDE, and how is it differen | h2:What is the team’s objective? | h2:Who? | h2:But do they need to know how to “navig | h2:Does it have to be a team? | h2:What they do and how they do it | h2:Rotation | h2:One last thing, no less important (and | h2:Yes, but do they need “people skills”? | h2:Hiring | h2:Onboarding | h2:Firing | h2:Starting the project | h2:It is not enough to do the work; it ha | h2:When the project ends | h2:Miscellany | h2:Some bad things | h2:Need help?
+   Prologue A prologue is really just a list of excuses and explanations you make in advance to protect yourself from criticism, especially your own. So feel free to skip it. Excuse me? Lately I keep hearing people talk about FDEs, o

@@ -1,0 +1,11 @@
+bytes 81199 | 正文取自 body | 段落 5 | 字数约 176 | 主题词 0
+标题: Marina Wyss — AI Educator, Speaker & AI/ML Career Coach
+描述: Marina Wyss is an AI educator, speaker, and AI/ML career coach. Practical, no-hype guides, videos, and coaching for building AI skills and a career in AI/ML.
+站点: Marina Wyss | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-10-15 ~ 2025-10-15
+标题层级(5): h1:Marina Wyss | h2:Speaking | h2:Content Creation | h3:I help you level up in AI/ML and navig | h3:Coaching
+   I’m Marina Wyss, an AI educator, speaker, and AI/ML career coach. I spent seven years building production AI/ML systems, most recently as a Senior Applied Scientist at Twitch (Amazon).
+   I’ve helped more than 400 people navigate their way into fulfilling careers in AI/ML — many from non-traditional backgrounds just like mine. Whether you want a personalized strategy session, ongoing group coaching, or a self-paced
+   Speaking I give talks, hands-on workshops, and podcast interviews on becoming an AI engineer, building AI systems you can trust, and keeping up with AI without burning out. See all talks Invite me to speak
+   February 9, 2027 · Talk AI Evaluation for Engineers: From First Evals to Production DeveloperWeek 2027 · Santa Clara
+   Content Creation My YouTube channel has 160k+ subscribers who watch my weekly videos on technical topics in AI/ML, navigating tech careers, and what it takes to succeed in demanding fields. I also reach an audience of thousands mo

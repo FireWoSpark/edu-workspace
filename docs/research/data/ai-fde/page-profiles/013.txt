@@ -1,0 +1,20 @@
+bytes 283899 | 正文取自 article | 段落 127 | 字数约 1945 | 主题词 15
+标题: Forward Deployed Engineer Masterclass
+描述: A Forward Deployed Engineer masterclass built from FDE roles at OpenAI, Anthropic, Palantir and more, covering program positioning and core skill pillars.
+站点: DevOpsSchool | 作者线索: https://www.facebook.com/rajeshkumarIn | 发布时间字段: 2026-06-18T02:58:26+00:00
+日期(最早~最新): 2026-04-14 ~ 2026-12-21
+标题层级(9): h1:42-Day Detailed Training Agenda | h1:Capstone Project Options | h1:Mandatory Tools / Platforms to Cover | h1:Final Assessment Rubric | h1:What Makes This Agenda “FDE-Level” | h2:Discuss with us | h2:Program Positioning | h2:Core Skill Pillars | h2:Find Trusted Cardiac Hospitals
+   Home Generative AI & LLMs Forward Deployed Engineer Masterclass
+   I studied current FDE-style roles from Palantir, OpenAI, Anthropic, Google Cloud, Databricks, Together AI, Okta, Vercel, PayPay, Glean, Scale AI and similar companies. The strongest pattern is clear: companies are not hiring “prom
+   Audience: 12–18 years experienced engineers, architects, DevOps/SRE leads, platform engineers, data engineers, AI engineers, solution architects, technical consultants.
+   Goal: Build engineers who can handle real enterprise AI/software deployments from zero ambiguity to production adoption.
+   Daily Format: First 2 hours: Discussion, architecture walkthrough, demo, case study. Next 2 hours: Assignment, lab, project implementation, field simulation.
+   Customer discovery, ambiguity handling, business-value mapping, fast prototyping, ownership
+   Python, TypeScript, APIs, backend systems, frontend basics, testing, code quality
+   Cloud, Kubernetes, CI/CD, security, integration, scalability, observability
+   SQL, ETL/ELT, lakehouse, warehouses, pipelines, data quality, governance
+   LLM APIs, RAG, agents, tool use, MCP, prompt engineering, evals, guardrails
+   Inference, cost, latency, caching, fine-tuning, LoRA, model selection, deployment
+   OAuth/OIDC, RBAC/ABAC/ReBAC, secrets, PII, audit logs, AI security, policy engines
+   Workshops, stakeholder management, demos, requirements, documentation, adoption
+   Reusable patterns, internal accelerators, reference architectures, product insights

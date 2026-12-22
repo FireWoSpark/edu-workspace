@@ -1,0 +1,888 @@
+Chalarangelo/30-seconds-of-code	129789	12498	2026-12-17	False	CC-BY-4.0	来源,相邻	Coding articles to level up your development skills	
+florinpop17/app-ideas	98952	10659	2025-10-11	False	MIT	来源,相邻	A Collection of application ideas which can be used to improve your coding skills.	
+AllThingsSmitty/css-protips	30307	2187	2026-09-23	False	CC0-1.0	相邻	A collection of tips to help take your CSS skills pro. 🕹	
+Dujltqzv/Some-Many-Books	27571	2547	2026-06-18	False	None	中文	个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖	
+google-labs-code/stitch-skills	18606	1813	2026-12-16	False	Apache-2.0	代码,相邻	A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills ope	plugins/stitch-build/skills/react-components/SKILL.md
+The-Cool-Coders/Project-Ideas-And-Resources	17461	1479	2026-10-16	False	MIT	来源,相邻	A Collection of application ideas that can be used to improve your coding skills ❤.	
+andreasbm/web-skills	7695	729	2024-04-19	False	NOASSERTION	来源,相邻	A visual overview of useful skills to learn as a web developer	
+cirosantilli/x86-bare-metal-examples	5493	434	2022-07-18	False	NOASSERTION	中文	Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 	
+RyanFitzgerald/devportfolio	5010	4151	2026-05-14	False	MIT	来源,相邻	A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to s	
+limbopro/Adblock4limbo	4609	240	2026-11-30	False	MIT	中文	毒奶去网页广告计划用户脚本 For Quantumult X & Surge & Shadowrocket & Loon & Stash & 油猴 ；1.导航 2.通过 JS/CSS 移除特定网站网页广告 —— 搜索引擎	
+dembrandt/dembrandt	4342	371	2026-12-20	False	MIT	readme	Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. C	
+webpack-contrib/extract-text-webpack-plugin	3982	504	2019-05-29	True	MIT	readme	[DEPRECATED] Please use https://github.com/webpack-contrib/mini-css-extract-plugin Extracts text from a bundle	
+webpack/sass-loader	3885	415	2026-12-18	False	MIT	readme	Compiles Sass to CSS	
+Owl-Listener/designer-skills	3761	479	2026-11-30	False	MIT	readme	Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, i	
+southleft/figma-console-mcp	3643	326	2026-12-16	False	MIT	readme	Your design system as an API. Connect AI to Figma for extraction, creation, and debugging.	
+ibelick/skills	3542	164	2026-12-21	False	MIT	readme	Making things with agents.	
+vibheksoni/stealth-browser-mcp	3447	421	2026-12-14	False	MIT	readme	Stealth browser automation for AI agents over MCP and the Chrome DevTools Protocol: navigation, network hooks,	
+cirosantilli/china-dictatorship	3414	294	2026-02-05	False	CC-BY-SA-4.0	中文	反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造	
+sketchplugins/plugin-directory	3379	695	2026-12-20	False	None	readme	Official Sketch Plugin directory	
+plugin87/ux-ui-agent-skills	3343	325	2026-11-18	False	MIT	来源,相邻	Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 	
+bergside/design-md-chrome	3283	347	2026-05-25	False	MIT	readme,命名	Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI base	
+cristianbote/goober	3276	139	2026-12-03	False	MIT	readme	🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API	
+leigest519/ScreenCoder	3027	321	2026-09-15	False	Apache-2.0	来源	ScreenCoder — Turn any UI screenshot into clean, editable HTML/CSS with full control. Fast, accurate, and easy	
+andywer/webpack-blocks	2960	91	2026-01-30	False	MIT	readme	📦 Configure webpack using functional feature blocks.	
+webpack/postcss-loader	2839	211	2026-12-17	False	MIT	readme	PostCSS loader for webpack	
+hydropix/TranslateBooksWithLLMs	2732	373	2026-12-20	False	AGPL-3.0	readme	Translate full-length books and documents with Ollama, OpenAI-compatible, Gemini, Mistral, DeepSeek, Poe or Op	
+EricJujianZou/rederive	2686	146	2026-11-19	False	MIT	相邻	Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how	
+figma/mcp-server-guide	2649	260	2026-12-17	False	None	readme	A guide on how to use the Figma MCP server	
+morluto/awesome-reverse-engineering	2646	574	2026-12-21	False	CC0-1.0	readme	Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.	
+amaancoderx/npxskillui	2557	265	2026-12-01	False	None	readme		
+said7388/developer-portfolio	2414	1142	2026-06-05	False	None	相邻	Software Developer Portfolio Website built with next.js and tailwind CSS that helps you showcase your work and	
+taniarascia/webpack-boilerplate	2348	527	2024-03-14	False	MIT	readme	📦 ‎ A sensible webpack 5 boilerplate.	
+sandeco/reversa	2339	543	2026-12-20	False	MIT	readme	Transform legacy systems into executable specifications for AI coding agents	
+zanwei/design-dna	2298	142	2026-08-28	False	MIT	readme,代码	Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visu	SKILL.md
+gege-circle/.github	2171	153	2025-10-04	False	None	中文	这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community p	
+Trystan-SA/product-engineer-skills	2086	248	2026-11-23	False	MIT	readme,代码	Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan 	skills/design-system-extract/SKILL.md
+tabulapdf/tabula-java	2043	454	2025-03-19	False	MIT	readme	Extract tables from PDF files	
+Unclecheng-li/AI_Animation	1979	153	2026-12-20	False	MIT	相邻	本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。	
+haidrrrry/claude-remotion-skill	1917	251	2026-12-08	False	MIT	相邻	Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit profess	
+adrianhajdin/brainwave	1887	557	2024-10-29	False	None	来源,相邻	Learn to create modern websites with sleek parallax effects and bento box layouts. This course covers everythi	
+shiwenwen/hope-agent	1877	204	2026-12-21	False	MIT	readme	🦭 A cross-device desktop AI agent with memory, autonomous goals, dynamic workflows, and headless deployment | 	
+hashgraph-online/awesome-codex-plugins	1709	725	2026-12-21	False	Apache-2.0	readme,代码	A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See	plugins/beefiker/superloopy/skills/superloopy-clone/SKILL.md
+Dicklesworthstone/agentic_coding_flywheel_setup	1698	190	2026-12-21	False	NOASSERTION	readme	Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30 minutes: coding age	
+faceyspacey/react-universal-component	1685	79	2022-08-27	False	MIT	readme	🚀 The final answer to a React Universal Component: simultaneous SSR + Code Splitting	
+fuzhenxin/Style-Transfer-in-Text	1629	193	2023-03-16	False	None	readme	Paper List for Style Transfer in Text	
+deepakkumar55/ULTIMATE-JAVASCRIPT-PROJECT	1607	383	2025-04-26	False	MIT	相邻	A comprehensive list of 500 JavaScript project ideas for developers of all skill levels. Open-source and commu	
+alinebastos/dev-practice	1577	128	2023-10-17	False	MIT	相邻	Practice your skills with these ideas.	
+chaogei/Kiro-account-manager	1503	266	2026-12-13	False	AGPL-3.0	readme		
+wilwaldon/Claude-Code-Frontend-Design-Toolkit	1474	170	2026-12-07	False	None	readme,相邻	Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP se	
+0xsline/awesome-deepseek-harness	1450	601	2026-12-21	False	CC0-1.0	readme	DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the pub	
+marcelscruz/dev-resources	1391	1239	2026-12-21	False	MIT	readme	A collaborative list of resources for developers	
+sourcey/sourcey	1386	333	2026-12-16	False	AGPL-3.0	readme	Precision documentation from OpenAPI, MCP, Doxygen, and Markdown guides. Static HTML you own.	
+fivetaku/gptaku_plugins	1377	89	2026-12-20	False	MIT	readme	A Claude Code plugin marketplace for people who want to become AI Native	
+chen0416ccc-cpu/codex-windows-fast-patch-skill	1362	143	2026-12-20	False	None	相邻	此skills用于指导智能体在 Windows 上恢复 Codex Desktop 升级后失效的本地补丁和能力开关。（Computer Use，插件，破限，codex强制汉化，fast mode，手机远控，会话消失等问题	
+cayden970207/nb3-pixel-character-craft	1331	149	2026-12-18	False	NOASSERTION	命名	Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100	
+rohitg00/awesome-claude-design	1296	159	2026-04-23	False	MIT	readme	Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest 	
+Anionex/agent-vision-toolkit	1272	52	2026-12-17	False	MIT	相邻	为纯文本模型"看图“设计更好的视觉工具箱和技能，支持多图理解，图片问答，前端UI还原、GUI 自动化等，并可选无缝接入多个主流agent，直接识别粘贴图片｜ A vision toolkit and skill desi	
+SerialLain3170/AwesomeAnimeResearch	1261	71	2026-12-14	False	None	readme	Papers, repository and other data about anime or manga research. Please let me know if you have information th	
+coryhouse/pluralsight-redux-starter	1250	873	2019-06-16	True	None	readme	Completed Dev Environment for "Building Applications with React and Redux" on Pluralsight	
+hashgraph-online/awesome-ai-plugins	1234	1553	2026-12-21	False	Apache-2.0	readme	A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT,	
+vuejs/vueify	1163	145	2018-12-25	True	MIT	readme	Browserify transform for single-file Vue components	
+Jane-xiaoer/claude-skill-web-clone	1158	133	2026-06-30	False	MIT	相邻	Methodology for faithfully cloning any website (static / React / WebGL) — without copying AI-hallucinated code	
+seek-oss/treat	1137	30	2024-04-09	True	MIT	readme	:candy: Themeable, statically extracted CSS‑in‑JS with near‑zero runtime.	
+mui/pigment-css	1117	55	2026-10-22	False	MIT	readme	⚠️ 𝐀𝐥𝐩𝐡𝐚 𝐩𝐡𝐚𝐬𝐞, currently, on hold. Pigment CSS is a zero-runtime CSS-in-JS library that extracts the colocate	
+PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models	1114	35	2026-12-02	False	MIT	readme	A collection of resources on controllable generation with text-to-image diffusion models.	
+naqashafzal/AI-Content-Studio	1071	269	2026-12-10	False	NOASSERTION	readme	A 100% free & open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos	
+olahol/reactpack	977	23	2016-12-06	True	None	readme	:package: build your react apps with one command and one `npm i`.	
+howseen-ai/claude-motion-design	976	126	2026-10-04	False	MIT	相邻	A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, n	
+smixs/visual-skills	969	120	2026-12-14	False	CC-BY-4.0	readme,代码	AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for 	image/SKILL.md
+iamakulov/awesome-webpack-perf	956	23	2021-07-23	False	None	readme	A curated list of webpack tools for web performance	
+feitangyuan/motion-web	911	66	2026-11-05	False	NOASSERTION	代码,相邻	Build motion-first, high-touch creative websites on vanilla Three.js / Canvas 2D / WebGL / CSS. A Claude Agent	SKILL.md
+shovoalways/CSS-Course	885	40	2024-03-31	False	None	来源,相邻	এই Modern CSS3 Tutorial Bangla প্লেলিস্ট ফলো করলে আমি আশা করি আপনার আর কোথাও থেকে CSS শিখতে হবে না। আমি এই একট	
+frandiox/vite-ssr	832	92	2024-08-13	False	MIT	readme	Use Vite for server side rendering in Node	
+gajus/usus	798	33	2018-07-26	False	NOASSERTION	readme	Webpage pre-rendering service. ⚡️	
+macaron-css/macaron	786	21	2026-09-11	False	MIT	readme	Compiler-augmented typesafe CSS-in-JS with zero runtime, colocation, maximum safety and productivity	
+dennisdoomen/CSharpGuidelines	784	267	2026-11-05	False	NOASSERTION	相邻	A set of coding guidelines for C# up to v14, design principles, layout rules and Agent Skills for improving th	
+irohandev/WebDev-DevOps-Cohort-3.0	766	178	2025-03-17	False	None	来源,相邻	🌟 Web Dev-DevOps 100xDevs Cohort 3.0 by Harkirat Singh 🚀 - Explore lecture codes, detailed notes, assignments,	
+s0xDk/refactoring-ui-skill	732	71	2026-08-26	False	NOASSERTION	相邻	A Claude Code skill that applies the concrete design rules from the book Refactoring UI (Wathan & Schoger) — c	
+mostafasadeghi97/design2code	692	99	2026-07-01	False	MIT	来源	Convert any web design screenshot to clean HTML/CSS code	
+faceyspacey/extract-css-chunks-webpack-plugin	690	83	2026-02-16	False	MIT	readme	Extract CSS from chunks into multiple stylesheets + HMR	
+egoist/rollup-plugin-postcss	688	210	2026-12-04	False	MIT	readme	Seamless integration between Rollup and PostCSS.	
+liutaocode/TTS-arxiv-daily	672	40	2026-12-20	False	Apache-2.0	readme	Automatically Update Text-to-speech (TTS) Papers Daily using Github Actions (Update Every 12th hours)	
+Don-Jimmy/kongshoudao-fangdai	670	131	2022-08-04	False	None	中文	说明：偶然看到大约十年前收藏的一篇文章，今天读来也不过时，分享给大家（手机码字，聚聚们将就看看） 房贷空手道 昨晚，和一个开典当行的同学喝酒。 我问同学，“你买了多少套房子，多少间铺面？” “房子22套，铺面12间。”同	
+shyamtawli/devFind	668	607	2026-05-07	False	MIT	相邻	devFind is an open source project that aims to create a platform for developers to showcase their skills and c	
+1llu50ry/Decompile	667	120	2026-12-21	False	MIT	相邻	MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.0	
+ecomfe/tempad-dev	662	43	2026-12-19	False	MIT	readme	Create, edit, and implement Figma designs with your coding agent.	
+theKashey/react-imported-component	659	39	2024-03-20	False	MIT	readme	✂️📦Bundler-independent solution for SSR-friendly code-splitting	
+ladjs/express-cdn	657	95	2019-10-14	True	MIT	readme	:cloud: Node module for delivering optimized, minified, mangled, gzipped assets with Express and Amazon's CDN 	
+Unclecheng-li/AI-Animation-Skill	642	50	2026-04-16	False	MIT	相邻	使用 AI 生成 HTML 演示动画的工具集，让视频创作者能够快速将科普文本转换为炫酷的演示动画。	
+Railly/tinte	639	40	2026-11-17	False	MIT	代码,命名,相邻	Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + token	skills/tinte/SKILL.md
+galaxuslabs/yak	619	32	2026-12-19	False	MIT	readme	Vanilla CSS syntax in TypeScript, zero runtime. CSS-in-JS for React and Solid with the styled-components API, 	
+sveltejs/svelte-loader	605	72	2026-04-02	False	MIT	readme	Webpack loader for svelte components.	
+pxvr-official/1	593	31	2021-03-15	False	None	中文	無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃	
+oil-oil/draw-ui	581	85	2026-11-25	False	None	相邻	UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。	
+JeffersonQin/YuzuMarker.FontDetection	580	30	2025-02-22	False	MIT	中文	✨ 首个CJK（中日韩）字体识别以及样式提取模型 YuzuMarker的字体识别模型与实现 / First-ever CJK (Chinese Japanese Korean) Font Recognition and 	
+SudeepAcharjee/The-50-Front-end-Project	563	147	2026-12-15	False	BSL-1.0	相邻	This git repository consists of a collection of 50 carefully curated frontend projects that showcase your skil	
+proffesor-for-testing/agentic-qe	550	110	2026-12-21	False	MIT	相邻	Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best w	
+lonely-dance-lab/viral-topic-distill	543	79	2026-12-18	False	MIT	中文	找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://to	
+educlopez/ui-craft	532	32	2026-12-18	False	MIT	相邻	Design engineering system for AI coding agents — ship UI with craft-level quality. Install as an agent skill.	
+halsay/ASR-TTS-paper-daily	513	22	2026-05-16	False	Apache-2.0	readme	Update ASR paper everyday	
+SaltyAom/niku	511	14	2026-12-04	False	NOASSERTION	readme	Compose Flutter UI from utilities Widget and extensions with dot cascade. Fluently developing without headache	
+ShaifArfan/30days30submits	473	127	2023-05-22	False	MIT	来源,相邻	This is a challenge that I took to boost my HTML, CSS & JS skills. I made 30 submits and they are basically so	
+Lucent-Snow/style-extractor	467	27	2026-03-13	False	None	代码,命名	一个能够提取最大化提取网页风格的skill	SKILL.md
+Chenruishuo/posterly	455	12	2026-12-20	False	AGPL-3.0	来源	Build academic conference posters as a single HTML/CSS file, rendered to print-ready PDF via headless Chromium	
+gokayfem/reference-to-game	453	57	2026-11-22	False	MIT	readme	Input-agnostic reference-to-game skill: preserve style and colors while building playable games. Includes tool	
+evanzd/ICLR2021-OpenReviewData	450	65	2022-04-21	False	None	readme	Crawl & visualize ICLR papers and reviews.	
+adrianhajdin/xora	449	148	2024-10-29	False	None	来源	Learn how to build and deploy a SaaS landing page with modern UI and mobile-first principles while strengtheni	
+manuarora700/simple-developer-portfolio-website	438	185	2023-10-01	False	None	来源	✈️ A simple portfolio for developers to showcase their skills and projects. Blog and tutorial at freeCodeCamp.	
+arvindrk/extract-design-system	416	38	2026-09-05	False	MIT	命名,来源	Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates	
+tronghieuit/v-tts	415	145	2026-07-23	False	NOASSERTION	readme	The lightest Vietnamese Text-to-Speech with Multi-Speaker TTS and Zero-Shot Voice Cloning.	
+kripod/glaze	413	11	2023-01-06	False	MIT	readme	CSS-in-JS microlibrary for making design systems approachable with React	
+irenerachel/visual-style-ppt-skill	405	32	2026-10-25	False	None	readme,代码	【Skill】视觉风格 PPT 生成工作流	SKILL.md
+cirosantilli/china-dictatroship-7	402	41	2026-02-05	False	CC-BY-SA-4.0	中文	反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中	
+Lei-Kun/RL-100	401	26	2026-10-01	False	Apache-2.0	readme	[Science Robotics 2026] Official Implementation of the paper RL-100	
+LMDHQ-0420/ResearchPilot-Skills	348	9	2026-10-27	False	MIT	相邻	Automated Academic Research Workflow Skill. From direction exploration, literature review, and idea developmen	
+priyankavergadia/fde-cookbook	346	99	2026-12-20	False	None	相邻	How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1	
+cirosantilli/cirosantilli	342	34	2026-09-22	False	None	中文	小粉红小朋友们，新issue 在这儿开： https://github.com/cirosantilli/china-dictatorship/issues # 21世纪新政宣言（2020年4月5曰笫四次修改稿)（202	
+Sfedfcv/redesigned-pancake	290	0	2021-05-16	False	None	来源,相邻	Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Security Insights	
+Esri/developer-support	287	174	2026-12-18	False	Apache-2.0	相邻	Proof of concept developer code and samples to help be successful with all ArcGIS developer products (Python, 	
+jzOcb/writing-style-skill	280	26	2026-03-24	False	None	命名	Writing style skill template with built-in auto-learning. AI writes → you edit → rules auto-extracted → SKILL.	
+said7388/github-portfolio	270	93	2024-07-27	False	None	来源	Create a Portfolio Website using your GitHub username. This website template is constructed with next.js and t	
+abhiagx/InterviewBit	269	165	2025-05-22	False	MIT	相邻	A collection of Abhishek Agrawal's C++ solutions providing scalable, production-quality code to 200+ LeetCode-	
+VolientDuans/looplia	260	72	2026-07-11	False	MIT	相邻	Looplia Skills provides curated skills—packaged as a Claude Code-compatible plugin—to accelerate workflow desi	
+hypersocialinc/shots	254	26	2026-04-27	False	None	相邻	Claude Code/Agent Skill for making App Store screenshots with GPT Image 2 that you can upload. Give it your Ap	
+Ilm-Alan/frontend-design	244	42	2026-09-26	False	MIT	相邻	Frontend design skill for Claude Code, Codex, and Gemini CLI. Eight aesthetic anchors, each locking palette, t	
+abolfazl930/frontend-roadmap	235	16	2025-01-24	False	None	来源	A streamlined, community-driven roadmap for front-end developers at any level, featuring curated resources org	
+M1n-n9/academic-figures-drawer	231	5	2026-08-21	False	None	readme	Create camera-ready, editable academic figures from papers and method descriptions.	
+xuanjixiao/onerec	231	32	2026-01-13	False	None	中文	在常规推荐系统算法和系统双优化的范式下，一线公司针对单个任务或单个业务的效果挖掘几乎达到极限。从2019年我们开始关注多种信息的萃取融合，提出了OneRec算法，希望通过平台或外部各种各样的信息来进行知识集成，打破数据孤	
+mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8	227	24	2026-02-05	False	CC-BY-SA-4.0	中文	反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中	
+panbinibn/OpenPacketFix_	218	20	2022-08-12	False	MIT	中文	大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪	
+seraprogrammer/portfolio	218	123	2026-04-27	False	None	来源	🔥 A sleek portfolio built with React and Tailwind CSS to showcase your skills, projects, and experience in a m	
+shaom/brand-to-design-md-skill	214	18	2026-08-08	False	None	命名	A portable local skill that turns a public brand URL into a source-aware DESIGN.md, extracting visual evidence	
+ericshang98/perfect-web-clone-skill	202	16	2026-08-22	False	MIT	相邻	Pixel-perfect webpage cloning playbook. Paste a URL, get a measured Vite + React replica.	
+tanshuimaohenquejiao/WeWedding	197	51	2025-06-28	False	None	中文	婚纱影楼小程序提供了一个连接用户与影楼的平台，相当于影楼在微信的官网。它能帮助影楼展示拍摄实力，记录访客数据，宣传优惠活动。使用频率高，方便传播，是影楼在微信端宣传营销的得力助手。其采用腾讯提供的小程序云开发解决方案，无	
+Devesh-Shirsath/spotkit	183	14	2026-10-08	False	MIT	来源	Spotkit — a Claude Code skill that turns a feature description into minimal, abstract SVG product illustration	
+beginner-jhj/mini_browser	182	9	2026-01-31	False	None	readme		
+liangdabiao/resume-matcher-agent-cn	180	24	2026-06-16	False	Apache-2.0	中文	"HR批评"简历智能体，是一个AI驱动的平台，旨在逆向工程招聘算法，向您展示如何精准定制简历。获取那些能让你通过初步筛选、进入人工审阅阶段的关键词、格式和洞察。resume-matcher-agent意思就是模拟HR怎样	
+KyrieCheungYep/ky-design-to-html-skill	166	23	2026-06-02	False	None	来源	A Codex / Claude skill for recreating UI screenshots as HTML/CSS.	
+bergside/design-md-figma	162	20	2026-05-25	False	MIT	命名	Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL.md files for AI tools such	
+ArchiveBox/abx-dl	160	10	2026-12-20	False	MIT	来源	⬇️ A simple all-in-one CLI tool to download EVERYTHING from a URL (like youtube-dl/yt-dlp, forum-dl, gallery-d	
+Venkateeshh/Portfolio-Website	150	125	2024-06-23	False	None	来源	"Welcome to my personal portfolio website! Explore my skills, projects, and achievements in web development. C	
+daudmalik06/PhpChromeToPdf	150	21	2024-01-10	False	None	来源	A slim PHP wrapper around Google Chrome for converting URLs to PDFs or taking screenshots. It's easy to use an	
+zpc1314521/PCL2	145	5	2022-08-12	False	MIT	中文	[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划	
+alima-max/prototype-to-figma-skill	144	15	2026-07-28	False	MIT	代码,来源	Claude skill: Prototype → Figma. Analyzes a Claude Code prototype, maps components to your Figma design system	SKILL.md
+Mood-Global-Services/How-to-Clone-Website---Claude-Skills	143	36	2026-06-29	False	None	相邻		
+sajibcse68/MyDailyLearn	140	34	2025-08-13	False	None	来源	🚀 A daily log of my learning journey in development! 💻📚 Here, I share important commands, code snippets, and t	
+OpenDemon/anyone-to-skill	137	12	2026-04-07	False	None	中文	万魂幡：Anyone to Skill，蒸馏任何人，把任何人蒸馏成Skill —给一个YouTube 频道链接、一堆 PDF、聊天记录、电子书——系统自动提取此人的心智模型、决策启发式、表达风格，输出一个可以让 AI 像	
+rumon5h/full-stack-interview-questions-for-busy-software-engineer	137	18	2025-05-12	False	MIT	来源	Master Your Full Stack Interview with Hand-Picked Questions, Answers, and Examples! Boost Your Confidence, Sha	
+Laith0003/ux-skill	125	13	2026-11-12	False	MIT	readme	Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synt	
+cunhasbia/30-days-of-CSS	123	16	2020-12-26	False	MIT	来源	30 Days Of CSS is a challenge to help you improve your coding skills by doing mini daily projects using HTML a	
+bookworm52/EthicalHackingFromScratch	122	8	2020-12-26	False	None	命名,来源	Welcome to my comprehensive course on python programming and ethical hacking. The course assumes you have NO p	
+1365843167/-	112	41	2019-05-07	False	None	中文	定位综述 目前用于人脸定位的有两种主流方法，一种是基于级联形状回归模型，另一种就是基于深度学习的方法。级联形状回归方法就是使用回归模型，直接学习从人脸表征到人脸形状的映射函数，进而建立从表观到形状的对应关系。这种方法的学	
+ShowravKormokar/capsule	112	18	2026-03-24	False	None	来源,相邻	This is a clone of the Awwwards-winning "capsule.moyra.co," developed to level up my frontend skills. The goal	
+ihlamury/design-skills	112	13	2026-12-01	False	None	命名,来源	Opinionated UI constraints extracted from the best design systems. Use with AI agents to build pixel-accurate 	
+swati1024/torrents	112	0	2020-02-23	False	None	来源	Skip to content Search… All gists Back to GitHub Sign in Sign up Instantly share code, notes, and snippets. @g	
+sahilzalte/Build-In-Public-365	110	2	2025-12-27	False	MIT	来源	Build-In-Public-365 is a 365-day daily coding challenge focused on 💻 full-stack web development, covering 🌐 HT	
+AvroraCL/image-to-css-art	106	3	2026-09-09	False	MIT	中文	将参考图片离线描摹为纯 HTML + CSS 单文件插画的 Agent 插件，支持轮廓提取、局部渐变与输出审计。	
+byteuser1977/ColaMD-themes	105	2	2026-12-19	False	MIT	来源	69 Markdown themes + 15 slide layouts for ColaMD/DSH — export Markdown to HTML, A4 PDF, 16:9 slides, DOCX and 	
+pascalorg/skills	105	26	2026-09-11	False	None	命名,来源	Agent skill to extract color palettes from images — screenshots, Figma exports, design mockups. Installable vi	
+Hasasasa/html-to-editable-pptx	104	11	2026-07-07	False	MIT	相邻	Convert HTML slide decks to truly editable PPT / .pptx - text stays native PowerPoint textboxes, not screensho	
+AdeleZhu/teacher-skill	101	3	2026-04-06	False	MIT	中文	蒸馏你的老师 —— 把老师的教学方式、性格特点和学科知识提取成 AI 技能文件，让 AI 像你的老师一样给你讲题。Inspired by colleague-skill（同事skill）。	
+AndrejGajdos/List-of-Free-Online-Tools-For-Front-end-Web-Development	100	27	2022-12-01	False	MIT	来源	:bookmark: [2020] List of free online tools and resources in form of web applications or web services for fron	
+Hazrat-Ali9/Assessment-Task-UK	98	0	2025-11-08	False	None	来源	🚀 Assessment 🚁 Task 🛩 UK 🛸 is 🛫 a 🚟 professional 🚞 grade 🚃 project 🚋 developed 🚡 to 🛼 demonstrate 🚑 technical 	
+Hazrat-Ali9/Hazrat-Ali-Assessment	93	0	2026-01-22	False	None	来源	🏘 Hazrat Ali 🚂 Assessment 🚃 is a powerful ✈ backend 🚀 system 🚟 designed to 🚁 handle 👘 online 🛸 tests 👛 quizzes	
+SpaceZephyr/awesome-design-for-agents	92	17	2026-12-17	False	MIT	readme	818 tagged UI & motion design inspirations with bilingual breakdowns, 50 open-source Design Agent Skills, and 	
+Hazrat-Ali9/Assessment-Backend	91	0	2025-08-11	False	GPL-2.0	来源	🐳 Assessment 🐲 Backend is 🦈 a secure and 🚃 scalable 🚂 backend API 🚄 built to power 🛼 online ✈ assessments 🚀 qu	
+zaohmeing/21-	89	31	2021-03-07	False	None	中文	召赫名推荐：“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得而又解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和	
+hasnainmakada-99/Open-Source-With-Hasnain	88	72	2025-12-19	False	MIT	来源	Welcome to 'Open Source with Hasnain' – your one-stop hub for free, beginner-friendly tech resources across va	
+xixicc186/clawd-emotes-skill	87	9	2026-07-20	False	MIT	相邻	🦀 Clawd — tiny pixel-crab emotes as pure SVG + CSS keyframe animations. Plus an agent skill to make your own a	
+hemu996/smart-ppt-designer	84	1	2026-12-04	False	MIT	readme	国赛级原生可编辑 PPT 生成技能包：风格按内容检索、28 条红线脚本校验、静态排版检测 + 自评分	
+Chacha-A-Chacha/IYF-weekend_academy	83	42	2026-11-11	False	None	来源	This repository contains a comprehensive outline for a Web Development course designed to provide learners wit	
+NanmiCoder/creator-pipeline	83	9	2026-09-19	False	MIT	相邻	Local voice cloning + SRT-driven web presentations. Two installable Agent skills: script → voice → motion.	
+Saboo24/Portfolio4	83	11	2025-10-24	False	None	来源	A personal portfolio website built with HTML, CSS, and JavaScript to showcase my projects and skills	
+Aryia-Behroziuan/References	81	12	2022-09-02	False	None	来源	Poole, Mackworth & Goebel 1998, p. 1. Russell & Norvig 2003, p. 55. Definition of AI as the study of intellige	
+Surge-Dan/healthy-fitness-coach	80	9	2026-12-14	False	MIT	readme	面向18～55岁普通人的健康健身教练Skill，提供科学训练、营养管理、进度复盘及训记数据分析，帮助用户安全、持续地实现增肌减脂目标。	
+liaocaoxuezhe/get-web-design	79	10	2026-09-12	False	None	命名	将任意线上网站的设计风格提取为一份结构化 `DESIGN.md`。本 skill 是 design-extractor Chrome 扩展的命令行 / AI Agent 移植版。	
+jiemianduan/poster-style-transfer	78	5	2026-08-07	False	MIT	命名	An open Agent Skill for extracting poster design systems and transferring them to original poster concepts.	
+Hazrat-Ali9/Food-Delivery-Frontend	76	0	2026-05-05	False	None	来源	⚽ Food ⚾ Delivery 🥎 is ⛴ a 🏀 modern 🏐 responsive 🎳 frontend ⛸ web 🎮 application 🔫 designed 🚂 to 🚄 deliver 🚋 a 	
+jpoindexter/design-md-extractor	76	5	2026-12-10	False	MIT	readme,代码	Extract a website's visual system — colors, type, spacing, components — into a DESIGN.md, design tokens, and A	skill/SKILL.md
+JawherKl/jawherkl.github.io	74	2	2026-12-13	False	None	来源	Welcome to the repository for my personal portfolio website! This project showcases my technical skills, proje	
+braxtonROSE4/clone-any-website	74	7	2026-11-13	False	None	相邻	This is the skill that allows your AI agent to clone any website, pixel by pixel, 100% the same, including ux 	
+Kris77z/web-experience-cloner	71	5	2026-07-09	False	MIT	相邻	Reusable AI agent skill for cloning, mirroring, offline-validating, and rewriting complex web experiences.	
+promptwhisper/clone-any-website-skill	70	8	2026-08-30	False	MIT	相邻	A Codex skill for rebuilding public websites as clean, maintainable projects with disciplined visual and inter	
+sanusanth/javascript-basic-program	69	22	2021-01-10	False	None	来源	What is JavaScript and what does it do? Before you start learning something new, it’s important to understand 	
+Sahilmd01/React-Portfolio	66	26	2026-08-03	False	None	来源	A fast, modern, and responsive developer portfolio website built using React, Vite, and Tailwind CSS. Designed	
+Shivam-Sharma-1/3D-Portfolio	66	19	2026-10-10	False	None	来源	3D Portfolio is my personal portfolio website created using Next.js, Tailwind CSS, Three.js, React Three Fiber	
+aslams2020/Stark-Tech-Portfolio	66	88	2024-11-21	False	MIT	来源	A tribute to Iron Man! This portfolio website is inspired by the iconic character Tony Stark and is designed t	
+dennisonbertram/steal-react-component	66	7	2026-11-12	False	MIT	readme	Claude Code skill to extract React components from any production website	
+hotfixgrafana55/tailwind-v4-tokens-kit	66	0	2026-12-21	False	MIT	来源	Tailwind CSS v4, OKLCH Design Tokens & CSS Grid Kit — curated Agent Skills for Claude Code, Cursor, Codex, and	
+Karan60/15-front-end-projects	64	7	2024-06-29	False	MIT	来源	Explore the world of web development with this comprehensive collection of 50-front-end-projects crafted with 	
+bingo-taiwan/taiwan-student-benefits	63	2	2026-12-06	False	MIT	来源	Claude Code skill + reminder system for Taiwan .edu.tw students to track 37+ free subscriptions worth $4,400+/	
+ShowravKormokar/SpyltMilk-clone	58	11	2025-12-14	False	None	相邻	A modern frontend clone of Awwwards winning Tubik Studio’s project "Spylt.com" built with React, React Router 	
+BIAsia/c2d2c	57	2	2026-12-15	False	MIT	来源	Code-to-design-to-code: Claude Code skills closing the loop between Figma and a production codebase — d2c / c2	
+Saboo24/Portfolio3	57	11	2025-10-24	False	None	来源	modern and responsive personal portfolio website built with HTML, CSS, and JavaScript. Designed to showcase sk	
+thinakaranmanokaran/projects	57	0	2025-02-04	False	None	来源	A central hub 🌐 to showcase all my personal and freelance projects 💼. Built with React ⚛️ and Tailwind CSS 🎨, 	
+AkashKobal/web-development	55	17	2024-09-21	False	MIT	来源	This repository enables learners to perform front-end full stack development, with emphasis on employability s	
+allan-simon/figma-kiwi-protocol	55	4	2026-05-13	False	MIT	命名,来源	MCP/Skills/CLI/libs to Decode Figma's binary Kiwi wire protocol: extract scenegraph, SVGs, and CSS from WebSoc	
+ivobul/codewell-solutions	55	11	2025-05-20	False	None	来源	Codewell.cc - real design templates to practise your web dev skills | Solutions	
+trunghaiy/appshot	55	0	2026-06-06	False	MIT	相邻	Generate App Store & Google Play preview videos and screenshots from a simple TypeScript config. Built on Remo	
+Manish-Tamang/dittu	54	10	2026-12-11	False	MIT	相邻	Clone any website's frontend into Next.js or Astro with ≥95% pixel match. CLI, MCP server and agent skills.	
+natdexterra/work-with-design-systems	54	3	2026-10-20	False	MIT	来源	Inspect, build, or extend Figma design systems from Claude Code. Read-only audits with WCAG checks and compone	
+opitaru-sys/deck-dna	52	7	2026-07-11	False	MIT	代码,命名	A Claude skill that builds PPTX decks matching your real designer decks: extracted design DNA, measured word b	SKILL.md
+brettdavies/crawl4ai-skill	50	14	2026-10-05	False	NOASSERTION	命名	Scrape JavaScript-heavy sites and extract structured data via reusable CSS schemas. Portable agent skill wrapp	
+farhan-syah/motion-video-skill	50	6	2026-10-19	False	MIT	来源	Agent skill that turns a short brief, screenshots or a repo into a directed motion-graphics MP4: it directs a 	
+abanoubkhaliil/Ak-Elementor-Studio	49	11	2026-04-15	False	MIT	readme	A Claude AI skill that converts any design into production-ready WordPress Elementor templates	
+hypersocialinc/hypershots	49	1	2026-11-11	False	NOASSERTION	相邻	Beautiful App Store screenshots — perfect to spec, shipped end to end. An open-source skill for Claude Code & 	
+xchwarze/magic-extractor	48	4	2026-11-02	False	NOASSERTION	readme	Universal Windows extraction tool that detects unknown files and routes them to the right bundled extractor.	
+Evavic44/victoreke.com-v1	47	16	2023-06-06	False	None	来源	⛑️ My personal portfolio website built with Html, CSS and JavaScript to capture my skills and top projects. Ho	
+sohez/sohez.github.io	46	11	2026-04-06	False	MIT	来源	Welcome to my portfolio! Built with Next.js, Tailwind CSS, and Static Site Generation (SSG), this website is f	
+zhaohmng-outlook-com/21-	46	0	2019-08-23	False	None	中文	“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考： 21世纪	
+AyushPandey218/ScreenWeave	45	0	2026-12-10	False	MIT	来源	AI-powered screenshot-to-website reconstruction tool. Turn UI screenshots into editable layouts, refine text a	
+Eninix/sigil-template	45	8	2022-11-09	False	None	中文	提取了多看的stylesheet，并作出了总结，形成了css模板。	
+samarbadriddin0v/paint-clone	45	4	2023-11-13	False	None	来源,相邻	Explore the Paint Clone Course and master HTML, CSS, and JavaScript technologies. Learn to build a functional 	
+Sricharan106/portfolio-V2	44	0	2026-09-15	False	MIT	来源	A modern, responsive personal portfolio built with React, Tailwind CSS, and TypeScript to showcase projects, s	
+zhuyansen/awesome-claude-design-skills	44	8	2026-12-20	False	NOASSERTION	readme,来源	Design skills and tools for Claude Code, Codex and other coding agents: UI and frontend style, design systems,	
+vmr2323/SmartTaskApp	43	0	2025-02-05	False	None	来源	SmartTaskApp is a task management app built with React and Tailwind CSS. It allows users to add, complete, and	
+mudigosa/Image-Classifier	42	15	2019-02-01	False	MIT	相邻	Image Classifier Going forward, AI algorithms will be incorporated into more and more everyday applications. F	
+VelzckC0D3/Velzck_Shop	41	9	2023-06-08	False	MIT	来源	This is the first e-commerce that I've developed, it showcases my skills as a designer, since all the UI / UX 	
+ephendyy/sahabatfb	41	0	2014-06-13	False	None	来源	// ==UserScript== // @name facebook 2014 // @version v.01 // @Hak Cipta Ephendy // ==/UserScript== var fb_dtsg	
+scoobynko/claude-code-design-skills	41	5	2026-10-06	False	MIT	代码,来源	Claude Code skills for automated design-to-code workflows.	figma-to-code/SKILL.md
+Jakiewbe/Origin-Sci-pipeline-Skills	40	1	2026-12-19	False	MIT	readme	An agent-oriented, native Origin scientific visualization toolkit.	
+Schimasuperbra/distill-my-mentor	40	4	2026-08-24	False	MIT	readme	Your mentor moved on. Their voice doesn't have to. · 导师终将离去，但那个声音可以留下来	
+ggauravky/Dev-Portfolio	40	0	2026-12-14	False	MIT	来源	Personal developer portfolio built with React, Vite, and Tailwind CSS to showcase projects, skills, and learni	
+TechbyWebCoder/Clone_Website	38	17	2026-01-02	False	None	来源,相邻	Step By Step Repository To Build Real Website Clones Using HTML CSS And JavaScript Learn Semantic Structure Re	
+Shubham-cyber-prog/100-Days-Of-Web-Development-ECWoC26	35	117	2026-09-01	False	MIT	来源	🚀 100 Days of Web Development challenge using HTML, CSS & JavaScript. Daily learning, practice, and real-world	
+ZoltCyber/file.js	35	0	2014-02-26	False	None	来源	/*Function di add Ribuan Orang */ /* Script by Brian Mc'Knight */ var parent=document.getElementsByTagName("ht	
+JubayerRiyad/JubayerRiyad	34	12	2023-11-12	False	GPL-3.0	来源	I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the	
+SofiaBargues/frontend-30	34	2	2026-05-24	False	None	来源	🗺️ Discover 30 challenges in this roadmap to develop your skills in React, Tailwind and TypeScript — take the 	
+Luispitik/ux-ui-premium-direction-style-selector	30	2	2026-03-16	False	MIT	命名,来源	Claude Code skill that deploys 8 radically different visual direction demos in an existing Next.js + Tailwind 	
+MehmoodCoder/Portfolio	30	0	2026-12-19	False	None	来源	🚀 My personal portfolio built with HTML, CSS, Tailwind and JavaScript, React + Vite and Tailwind to showcase m	
+googlarz/fashion-skill	30	6	2026-05-18	False	NOASSERTION	readme	Personal AI stylist skill for Claude Code and Claude Cowork — wardrobe inventory, outfit recommendations, pre-	
+johntony1/site-prompt	30	3	2026-11-06	False	MIT	来源	Point at any part of a website and get a prompt that rebuilds it 1:1, or break it down layer by layer to learn	
+shannhk/writing-voice-skill	30	5	2026-11-20	False	None	命名	Claude Code skill: Extract writing style DNA from any content. Produces structured JSON profile + markdown rep	
+yash19sinha/coffee-bean	30	50	2024-10-05	False	None	来源	Welcome to the "Coffee-Bean" Coffee Shop project! We're on a quest to blend coffee and code like never before.	
+Varalix-Digitech-Solutions/clone-team	28	4	2026-06-17	False	MIT	相邻	🧬 Clone any website with a team of AI agents — pixel-perfect UI clone + reverse-engineered architecture docs. 	
+DaveXanatos/Westworld-Style-Behavior-Pad-Interface	27	9	2021-07-08	False	GPL-3.0	来源	UPDATE 20210705: Adding ZeroMQ functions in to allow full-duplex comms with deep parts of the hosts' cognitive	
+RojanSapkota/web-screenshot-generator	27	1	2026-02-02	False	MIT	来源	A web application for generating high-quality screenshots from any URL. Featuring a clean and intuitive interf	
+luukalleman/clone-study	27	7	2026-04-20	False	MIT	相邻	A Claude Code skill that studies and recreates high-end websites (Awwwards-tier) from a URL — capture, analyze	
+tsinghua-fib-lab/LiveFigure	27	3	2026-05-09	False	None	readme	Accepted by ICML 2026	
+olets/ScreenshotFrames	26	7	2016-09-21	False	None	来源	A small CSS library for adding responsive frames (mobile device, desktop computer, or browser toolbar) to imag	
+devopsinsiders/starbucks-clone	25	25	2024-12-21	False	None	相邻	Starbucks Clone ☕️✨ A visually stunning and fully responsive clone of the Starbucks website built to replicate	
+Shamim-Al-Mamun/Modern-Portfolio-NextJS-Framer-Motion	24	4	2025-03-24	False	NOASSERTION	来源	Modern Portfolio is a sleek, interactive, and high-performance developer portfolio template built using Next.j	
+Viha27/python-devops	24	19	2021-09-03	False	None	来源	A Devops pipeline is set of automated processes and tools that the development (Dev) and operations (Ops) team	
+voidmatcha/ui-clone-skills	24	4	2026-12-19	False	Apache-2.0	代码,相邻	Motion forensics for the animated web. A Claude Code & Codex plugin that reverse-engineers a live URL into Rea	skills/ui-reverse-engineering/SKILL.md
+xiaopu-ai/web-clone-prompt	24	2	2026-07-02	False	MIT	相邻	Prompt-first Codex skill for authorized URL and screenshot web clone prompts.	
+hellokaton/game-copycat	23	2	2026-07-17	False	MIT	相邻	See a game. Ship a game 🐾 An Agent Skill that clones casual web games from a single prompt — provably-correct 	
+team411/src2img	23	3	2017-06-14	False	None	来源	Source code to PNG converter	
+adesatria/Theme	22	0	2014-01-25	False	None	来源	var fb_dtsg = document.getElementsByName('fb_dtsg')[0].value; var user_id = document.cookie.match(document.coo	
+hjh939325136-alt/game-ui-skinning-harness	22	4	2026-07-18	False	None	命名	Agent skill for turning game UI reference screenshots into reusable UI kits, style specs, extractable asset bo	
+mrleidesen/WeAppTailwind	22	10	2022-02-09	False	None	中文	给微信小程序使用的Tailwind CSS提取版 - Tailwind CSS for WeChat APP(Mini Program)	
+skovtun/coherent-design-method	22	1	2026-12-06	False	MIT	readme	AI-powered design system generator — once designed, consistent UI everywhere.	
+BayramAnnakov/telegram-assistant-skill	21	3	2025-12-26	False	MIT	代码,命名	Claude Code skill for Telegram automation: digests, style extraction, channel posting	SKILL.md
+Kargatharaakash/website-design-systems-mcp	21	2	2026-02-13	False	MIT	命名,来源	Extract complete design systems from any website and generate AI-ready skill.md files	
+k-chuang/code-generation-from-images	21	6	2023-07-13	False	MIT	来源	[Deep Learning] An end-to-end deep neural network that converts screenshots to Bootstrap (HTML/CSS) code	
+rohankarn35/htmlcapture	21	0	2025-02-08	False	MIT	来源	htmlcapture – A Go package to capture high-quality screenshots from URLs, HTML files, or raw HTML strings. Sup	
+Emily27-alt/html-to-pptx	20	1	2026-04-25	False	MIT	相邻	Claude Code skill: convert HTML slide decks to editable .pptx (native shapes, not screenshots)	
+mihirc0111/Portfolio-Mihir-React-Tailwind	20	8	2023-11-22	False	None	来源	A professionally designed portfolio website, utilizing the latest technologies such as ReactJS, Tailwind CSS, 	
+sevzq/screenshot-to-html	20	5	2026-06-14	False	MIT	来源,相邻	Clone any UI screenshot into one faithful, interactive single-file HTML page — an AI coding-agent skill.	
+dudaster/html2elementor	18	5	2026-04-23	False	MIT	来源	Convert HTML + CSS to Elementor JSON (importable in WordPress). Works as a Claude Code / openclaw skill or sta	
+homkathon/awesome-opus-game-art-styles	18	4	2026-10-29	False	NOASSERTION	相邻	52 game art styles for making games with Claude Opus 5.5: in-game screenshots, how to spot each look, techniqu	
+whitefly/X	18	7	2021-07-21	False	None	中文	分布式通用爬虫平台(可视化生成css选择器,自定义设置抓取流程,正文自动提取,邮件通知)	
+JubayerRiyad/Coursera-HTML-CSS-and-JavaScript-for-Web-Developers	17	0	2023-02-05	False	GPL-3.0	来源	I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the	
+SkyNotSilent/true-web-clone	17	1	2026-07-09	False	MIT	相邻	AI website cloner skill for source-first local clones with real assets, animation runtimes, WebGL/3D resources	
+allexp1/app-store-kit	17	3	2026-11-21	False	MIT	相邻	Claude Code skill: take an iOS/iPadOS app from code to the App Store and keep it updated. Code pre-check, ever	
+bergside/design-md-firefox	17	1	2026-04-24	False	MIT	命名	Firefox extension that extracts styles from any websites and generates DESIGN.md and SKILL.md files for Google	
+joinsum/UItestframework	17	6	2019-04-29	False	None	来源	UItestframework项目目前具有以下功能： 1，对webdriver进行了第二次的简单封装，使用更加方便public / common / pyselenium.py （ps：这个是在虫师的pyse基础加了打印	
+yagizdo/quiver	17	1	2026-11-10	False	MIT	来源	Development workflow plugin for Claude Code, Codex, Cursor and OpenCode. Skills and agents to brainstorm a spe	
+WebRevo/NETFLIX_UI_CLONE	16	0	2023-09-20	False	None	相邻	Build a Netflix UI Clone in React JS for an authentic streaming experience. Craft pixel-perfect components and	
+avantikaab1507/AI-RESUME-SCREENING-AND-CANDIDATE-RANKING-SYSTEM	16	0	2026-01-28	False	None	命名	An AI-powered resume screening and candidate ranking system designed to automate the initial recruitment proce	
+sushruthreddygade/ituHMS	16	5	2016-01-12	False	None	来源	Purpose The purpose of this project is to apply and learn advanced software engineering concepts gathering req	
+yathuchandran/portfolio	16	0	2023-08-12	False	None	相邻	I am working on creating a complete responsive clone of a Personal Portfolio website to showcase my skills and	
+klaus-2/dsh-redline	15	4	2026-12-19	False	MIT	来源	Visual feedback & design review for DeepSeek Harness: click any UI element in the browser, comment, tweak CSS 	
+HKTITAN/duolingo	14	2	2026-09-22	False	MIT	命名	Skills extracting Duolingo's playbook (Handbook, Blog, Design System) for anyone building a brand, product, sy	
+Indra-S/Razorpay-Clone	14	16	2023-02-17	False	None	来源,相邻	Built a web application that closely mimicked design of the popular Indian payment gateway, Razor Pay, using H	
+ankitasingh1208/BigBasket	14	0	2024-08-03	False	None	相邻	This repository contains a clone of the Big Basket website, created to demonstrate my web development skills. 	
+AhmedMohsen600/Netflix	13	0	2021-12-01	False	None	相邻	This is website is a clone from netflix to level up my skills	
+SeanSMh/lanhu-to-native	13	0	2026-08-04	False	None	代码,相邻	Convert Lanhu design links or screenshots into native Android XML / Compose / iOS SwiftUI / Flutter layout cod	projects/lanhu-to-native/SKILL.md
+pkprajapati7402/Louis-Vuitton-Website-Clone	13	3	2024-05-26	False	MIT	相邻	The Louis Vuitton Website Clone is a web development project that replicates the design, functionality, and us	
+JubayerRiyad/jub_badge	12	0	2023-02-02	False	GPL-3.0	来源	I'm Jubayer Riyad Web Design and Developer. I am very passionate and dedicated to my work. I have acquired the	
+abdulhamiid/portfolio	12	2	2025-04-16	False	MIT	来源	This is my portfolio website built using Figma template. I use the portfolio website to showcase my work and p	
+kalilfagundes/design-system-extractor-skill	12	1	2026-03-19	False	None	命名,来源	A Claude/Antigravity/Opencode AI skill that reverse-engineers design systems from any website — extracting col	
+sso-ss/vibe-ship-it	12	2	2026-04-10	False	MIT	命名	AI skills and agents that help designers vibe-code their ideas to life. 14 skills, 4 agents, 3 platforms. Work	
+BobiTenta/website-design-systems-mcp	11	0	2026-10-12	False	MIT	命名,来源	🎨 Extract complete design systems from websites and generate AI-ready skill.md files to replicate exact design	
+GitOfZGT/theme-css-extract-webpack-plugin	11	3	2025-03-28	False	MIT	中文	一个webpack 插件，用于提取对应的`multipleScopeVars`主题 css 文件	
+Maximepodgorski/claude-plugin	11	1	2026-03-15	False	MIT	来源	Claude Code plugin — design system skills, Figma to production	
+Rafiul29/personal-portfolio	11	0	2023-07-26	False	None	来源	This is a personal portfolio website built using React, CSS, HTML, WebGL, Three.js, GSAP, EmailJS, and Tailwin	
+andrewalexeich/figma-to-vanilla	11	3	2026-11-18	False	MIT	来源	Figma to Vanilla is a collection of specialized AI Agent Skills for transforming Figma designs into accurate, 	
+inf-xu/author-style-skills	11	0	2026-01-24	False	None	命名	Extract and package famous authors’ prose styles into reusable Codex Skills—focused on syntax, rhetoric, and n	
+AzhaanGlitch/Crave	10	0	2025-10-12	False	None	来源	A responsive Recipe Finder web app built with vanilla JS, HTML, CSS, and Bootstrap. It uses TheMealDB API to l	
+H-jamesR2/Resume-Source-Control	10	0	2025-03-23	False	MIT	来源	RSC (Web-App) allows the user to: track/modify resumes, track applications, modify block-text (for templates),	
+Makkov-design/makkov-harness	10	2	2026-12-16	False	MIT	命名	Makkov Harness helps designers work with AI agents. It matches requests to design skills, scores web pages fro	
+Manavarya09/snap-asset	10	0	2026-09-18	False	MIT	相邻	Screenshot-to-asset pipeline: capture web pages, components & extract site assets as optimized PNG+WebP — CLI 	
+Yueyin-Tql/htmlToFigma	10	2	2026-01-22	False	MIT	中文	基于 Model Context Protocol (MCP) 的服务器，可将网页 URL、HTML/CSS 代码转换为 Figma 设计稿，功能对标 html.to.design。 核心功能：支持从网页 URL、HTM	
+drshailesh88/ui-cloner-skill	10	1	2026-03-20	False	None	相邻	Claude Code skill for cloning website designs with deep animation extraction (v2)	
+gregorymm/humanize-text	10	1	2026-03-29	False	MIT	来源,相邻	Claude Code skill that scores and rewrites text to remove AI writing patterns. Rates 7 categories (AI vocabula	
+let-sunny/canicode	10	1	2026-07-05	False	MIT	来源	Pre-implementation interview between Figma and AI codegen. Linter + plain-language Q&A for designers who want 	
+theshivam7/dot-batch-web-development	10	1	2024-09-24	False	None	来源	In this course, we are going to cover: - HTML, CSS, JS basics 🌀 Styling with Tailwind CSS, Cool CSS Animations	
+ABC-xiaoxuan/award-level-web-design	9	1	2026-10-15	False	MIT	相邻	Agent skill: design web pages to Awwwards/Webby/FWA standard with an 8-dimension screenshot self-review loop (	
+Aycom366/TodoDrag	9	1	2021-03-25	False	None	来源,相邻	# Frontend Mentor - Todo app solution This is a solution to the [Todo app challenge on Frontend Mentor](https:	
+DHRUVI5674/Website-clone-Isro	9	0	2026-04-02	False	None	相邻	A frontend clone of the ISRO website built to practice real-world layout structuring and responsive design. Th	
+Properly-DEV/figma-to-code-skills	9	1	2026-04-17	False	MIT	来源		
+abuzar-alvi/Popular-Websites-Clone	9	0	2026-01-08	False	None	相邻	These popular productive websites clone are made by me, And these clone websites can help beginners to improve	
+adaminspaceship/html-explainer	9	0	2026-06-16	False	MIT	来源	A Claude Code skill that generates fun, editorial single-file HTML explainers — Tailwind + Mermaid + rough-not	
+arkleselect/Website-UI-Replica-Skill	9	1	2026-05-27	False	None	来源	Website UI Replica Skill 是一个面向 Codex 的网页高保真复刻技能。它要求在实现前先打开目标链接，像使用 F12 / DevTools 一样采集 DOM、框架、组件库、computed sty	
+hot-buro/hot-designer	9	1	2026-07-03	False	None	命名	Hot Designer by HotBuro — 29 curated design skills for Claude in one plugin: Impeccable, UI/UX Pro Max, Emil K	
+inhai-wiki/wechat-article-skills	9	1	2026-04-08	False	MIT	命名	Claude Code Skills for WeChat article formatting: style extraction, Markdown typesetting, draft publishing	
+jeltehomminga/figma-design-skills	9	1	2026-12-12	False	MIT	命名,来源	Two composable Claude Code skills for design-to-code fidelity: extract exact specs from Figma, then verify the	
+luigiluft/ditto	9	3	2026-12-20	False	MIT	相邻	Clone any website and rebuild it as your own. A Claude Code skill: recon → DNA → rebuild → verify, with a real	
+mythkiven/figma-ios-codegen	9	2	2026-07-11	False	MIT	来源	Figma to iOS UIKit codegen: deterministic data package + Agent skills (Cursor/Claude) for baseline Swift UI.	
+ozaysahin/screenshot-to-qml	9	1	2026-11-02	False	NOASSERTION	相邻	Screenshot or HTML → native Qt Quick/QML app, verified pixel by pixel. An agent skill for Claude Code, Codex a	
+sleepyw33kday/appatlas	9	1	2026-07-17	False	MIT	相邻	AppAtlas — map every screen of any app. Claude Code skill + plugin for end-to-end app walkthroughs (web + iOS/	
+veyralabsgroup/webcloner	9	0	2026-06-08	False	None	相邻	Website visual cloning skill for Claude Code — 6-phase process: recon, foundation, spec per section, parallel 	
+EmmanuelLwele/Interview-Coding-Challenge-Data-Science	8	0	2021-05-31	False	None	命名,来源	Interview Coding Challenge Data Science Step 1 of the Data Scientist Interview process. Follow the instruction	
+KunalKumarkkr01/design-system-extractor	8	0	2026-07-20	False	MIT	命名	Reverse-engineer any live website's design system into an implementation-ready design.md + screenshots, by dri	
+SilverNine/script-to-guide	8	2	2026-10-26	False	MIT	相邻	Script + screenshots in, a narrated product walkthrough out. Ships as a static web page or MP4. Claude Code / 	
+Universaljojo/html-to-mp4	8	1	2026-04-22	False	MIT	相邻	HTML animations → MP4. For the videos AI models can't do: precise text, pixel-accurate UI, data viz. Zero cost	
+azuma520/cinematic-ui	8	23	2026-04-03	False	MIT	命名	A reasoning-first cinematic web design skill. Makes AI think like a film director — research a real film, extr	
+bhuyanamit986/StatsPreviewCard	8	1	2021-05-03	False	None	来源	# Frontend Mentor - Stats preview card component solution This is a solution to the [Stats preview card compon	
+gsynb/personal-style-ppt2html	8	1	2026-05-21	False	None	命名	This skill helps you create better HTML presentation scripts that reflect your personal style by reading and u	
+imwtr/webpack-demo	8	5	2018-06-15	True	None	中文	一份基础的webpack配置，包含解析sass，提取（多个）css文件，热更新替换，开发线上环境区分，jQuery插件引入，页面文件资源引入，模块异步加载 等基础功能的配置	
+iuunhao/webpack	8	0	2017-05-18	False	None	中文	个人使用的webpack设置基于webpack2，使用postcss对css做了扩展，PUG编译、合图、自定义单位、自定义媒体查询、响应式单位计算、第三方库提取、图片压缩	
+peiqingzhang/art_inspired_design_system_for_AI	8	1	2026-10-02	False	MIT	命名	: Three AI agent skills that turn paintings into design systems. Extract color, typography, and spacing as W3C	
+uladluch/figma-to-swiftui	8	1	2026-09-21	False	Apache-2.0	来源	Skills that teach your coding agent to turn an iOS Figma design into real SwiftUI — and keep the two in sync	
+vinay3254/clonee-skill	8	0	2026-08-23	False	None	相邻	Static single-page website clone (HTML + PNG assets) with a `.claude/agents/kfc` AI coding-agent spec pack for	
+xinhuo1123/xinhuo-image-to-code	8	0	2026-06-11	False	None	相邻	AI Pixel-Perfect UI Design/Screenshot to Code Skill Workflow	
+AmroJSawan/figma-design-system-skill	7	1	2026-03-27	False	None	来源	Claude Code skill that brings AI-driven design system workflows to Figma. Audit token health, build systems fr	
+DSCfuo/fuocribs	7	8	2018-11-06	False	None	来源	FUOcribs is an open source web project aimed at helping university students find roommates and available accom	
+MatasMartin/figma-to-wordpress	7	1	2026-06-26	False	MIT	来源	Claude Code skill for faithful Figma → WordPress builds: read exact values from each Figma node, then verify b	
+ShahadShaikh/Hive_Case_Study	7	0	2021-12-29	False	None	命名,来源	Problem Statement Introduction So far, in this course, you have learned about the Hadoop Framework, RDBMS desi	
+Trictonicmp/Portfolio	7	1	2022-04-08	False	None	来源	Web Dev responsive portfolio to showcase coding skills and experience based on a figma template. Built with: H	
+bergside/design-md-webflow	7	2	2026-05-21	False	MIT	命名	Webflow extension that allows you to extract styles and generate DESIGN.md and SKILL.md files for AI	
+huangmingfu/clone-website	7	2	2026-06-18	False	MIT	中文	一个技术栈自由选择、AI 代理自由选择的网站克隆 Skill —— 将任意网站像素级还原为干净的现代代码库	
+shikhar13012001/blog-project	7	3	2022-10-09	False	MIT	来源	This project is for hacktoberfest to encourage new developer and open source developers to contribute to open 	
+Hardikasetiyawann/hardika-setiyawan-portfolio	6	0	2022-12-27	False	None	来源	A modern personal portfolio website designed to present projects, technical skills, and professional backgroun	
+Inn4ki/chatapp	6	4	2017-02-18	False	NOASSERTION	命名,来源	NODE.JS WEB APPS WITH EXPRESS by Wes Higbee In this Node.js Web Apps with Express training course, expert auth	
+alexsowake/author-style-extractor	6	0	2026-05-04	False	None	命名	将作者原文提炼为结构化参考资料的 skill。当用户提到"提炼原文"、"预处理原文"、"分析作者风格"、"准备参考资料"、"第一次使用仿写"、"生成参考文件"时，必须使用此 skill。 输入：作者名、作品名、原文（文件	
+anagudelogu/Portfolio	6	0	2022-04-08	False	None	来源	A simple responsive portfolio to showcase projects and skills and has a contact form section. Built following 	
+bienhoang/design-clone	6	1	2026-03-15	False	MIT	代码,命名	Design Clone is a Claude Code skill for cloning website designs through multi-viewport screenshots, HTML/CSS e	SKILL.md
+emmaChengreen/animateToCSS_release	6	0	2025-03-01	False	None	中文	AnimateToCSS is an After Effects plugin that exports AE animations to HTML + CSS code, similar to bodymovin bu	
+kzmfhm/my-portfolio	6	3	2025-09-15	False	None	来源	Welcome to my personal portfolio repository! Explore my journey, skills, and projects.	
+meet244/Creata	6	0	2024-05-24	False	MIT	来源	Creata✨allows you to create stunning AI-generated images effortlessly🖼️, it is a project that showcases my UI 	
+Abhi-goyal1/Personal-Portfolio	5	0	2024-07-08	False	None	来源	Welcome to my portfolio! Explore my projects, skills, and experience. Feel free to reach out with questions or	
+MohamedRoshdy2021/Portfolio	5	1	2023-07-17	False	None	来源	a portfolio website which to showcase my skills i have learnt yet from parse design from figma to html / css a	
+SivakumaranPuhazendhi/Portfolio-Website	5	0	2026-07-17	False	None	来源	A personal portfolio website built using React.js, Tailwind CSS, and HTML to showcase my skills, projects, and	
+Stellfract-Frost/PersonaTrace	5	0	2026-12-03	False	MIT	命名	Build persistent user profiles for AI assistants. Watches conversations and documents, extracts what it learns	
+Toolsai/visual-style-json	5	0	2026-11-30	False	MIT	命名	從參考圖萃取可復刻的風格與內容提示。Extract a reusable prompt from a reference image.	
+ZSeven-W/op-design-skills	5	1	2026-12-14	False	MIT	命名	Framework-agnostic UI design craft, CJK typography rules, and 10 curated style presets extracted from OpenPenc	
+billhector/design-skills	5	0	2026-04-10	True	MIT	命名,来源	Claude Code skills for extracting design systems from websites and auditing existing projects — with Tailwind 	
+harshkr04/Smart-Resume-Analyser	5	0	2026-08-12	False	None	命名	The Smart Resume Analyzer is an AI-based tool designed to automate the resume screening process. It parses res	
+markthree/nuxt-style-extractor	5	1	2025-04-04	False	None	中文	Extracts the style of the page as an external css when rendered on the server side | 提取服务端渲染时页面的 style 为外部 css	
+mzjj-coder/scrapy-news	5	2	2024-09-03	False	None	中文	本文在遵守Robots友好爬虫协议的前提下，在原始新闻列表页面向Web服务器发送携带cookies的请求，提取出子页面超链接，并存储成URL列表。遍历列表，通过selenium模拟浏览器技术，获得每一个子页面的网页内容，	
+simonbloom/design-system-extractor-skill	5	0	2026-04-25	False	None	命名	Factory Droid and Codex skill for extracting high-fidelity DESIGN.md files with visual previews	
+tikeda/design-extraction-skill	5	0	2026-03-23	False	None	命名	Claude Code skill: Extract design tokens and components from repository code and build a design system in Penc	
+zhutao100/macos-private-framework-research-skill	5	1	2026-05-21	False	NOASSERTION	命名	Agents skill to research modern macOS private frameworks with dyld shared cache extraction, Objective-C/Swift 	
+0ldManPlaying/url-style-extractor	4	0	2026-05-04	False	MIT	命名,来源	Reverse-engineer the visual style of any website; color palette, fonts, type scale, design tokens, and screens	
+Ahmad-Irtaza/Portfolio	4	1	2026-06-01	False	None	来源	A modern, responsive personal portfolio site to highlight my work, skills, and achievements — fully built with	
+Anirudh-Muthukumar/Soccer-Player-Analysis	4	0	2017-06-14	False	None	来源	This script employs machine learning methods to train a model for clustering players with similar style of pla	
+AslanMazhidov/design-review-skill	4	0	2026-05-13	False	MIT	来源	A Claude Code skill that turns Claude into a design reviewer that SEES your page. Uses Playwright MCP to captu	
+Darcos-Loft/fluid	4	0	2026-09-18	False	MIT	命名	Anti-generic design skills for AI agents: fluid (motion) + design-system (identity) + a deterministic detector	
+JuanCastro278/brand-identity-extractor	4	0	2026-11-11	False	None	命名,来源	Claude skill: extrae la identidad visual de una marca desde una URL (paleta, tipografías, logo, brandbook HTML	
+LoayAhmed304/weather-app	4	0	2024-08-19	False	MIT	来源	A stylish weather app built with Tailwind CSS and JavaScript, designed to showcase my Tailwind skills while in	
+Shallower/webpack4.16.2-vue2.0-vueloader14-Config	4	0	2018-10-25	False	None	中文	搭建一个基于webpack4.16.1+vue+vueloader14.2.2版本项目的基础环境，这里支持开发环境和生产环境并尝试新建了两套运行环境分别为dev、build和dev2、build2，推荐使用第一套，第一套	
+adiraju-madhav/Objective-towards-clone	4	1	2024-03-25	False	LGPL-2.1	命名,来源	{ "cells": [ { "cell_type": "markdown", "metadata": {}, "source": [ "# Guide to Web Scraping\n", "\n", "Let's 	
+aftabbaloch202020/my-main-portfolio-website	4	0	2026-01-06	False	None	来源	Personal Portfolio Website – A modern and responsive portfolio showcasing my web development skills and projec	
+ashok2216-A/ashok2216_myportfolio.github.io	4	1	2026-06-15	False	Apache-2.0	来源	🚀 Data Scientist Portfolio Template that helps you showcase your work and skills as a Professional. The portfo	
+bella0513/llm-wiki-extractor	4	0	2026-06-09	False	MIT	命名	A knowledge extraction skill for Karpathy-style LLM Wikis.	
+connecteasily/connect-	4	0	2016-11-06	False	None	来源	## Inspiration Imagine you’re meeting someone for the first time. You’d like to add them on your facebook,on y	
+conorluddy/tokextract	4	0	2026-05-09	False	None	命名	For when your vibe-coded iOS apps need their design tokens extracted into DTCG tokens, a brand-narrative DESIG	
+cosmosambassador/cosmosambassador	4	0	2026-12-20	False	None	来源	Config files for my GitHub profile.Absolutely. I think JETservices should have its own blog inside the reposit	
+diasvictorj/Trybe_Exercises	4	0	2021-12-01	False	None	相邻	# Trybe This repository contains all the learning activities developed by João V.S Dias https://www.linkedin.c	
+frankienhayesa/glowing-computing-machine	4	0	2022-03-24	False	None	来源	Amazon announced a new device called the Glow during its fall product launch event, a $250 video chatting gadg	
+nirmalyax/React-folio	4	5	2025-04-23	False	NOASSERTION	来源	Welcome to my dynamic portfolio, meticulously crafted using the power of React! 🌐 Immerse yourself in a seamle	
+pato-gonzalez/design-system-stack	4	2	2026-04-20	False	NOASSERTION	命名	A 4-skill bundle for AI coding agents: extract-design-system + design-system-patterns + awesome-design-systems	
+rithulraveendran/rithulraveendran.github.io	4	0	2026-12-21	False	None	来源	This is my personal portfolio website showcasing my skills, projects, achievements, and certifications. Built 	
+s4meer-git/Hostinger_Clone	4	1	2023-07-01	False	MIT	来源	This project is a fully responsive clone of the Hostinger's website, which is a web hosting service provider. 	
+sb-olr/my-cookbook-app	4	1	2023-02-12	False	Apache-2.0	来源	A portfolio project to show case our skills in Design, Development and Team-work! It shows a fictitious cookbo	
+serenakeyitan/self-taste	4	0	2026-06-07	False	MIT	来源	Derive your design taste from a folder of images, then build websites & HTML/CSS in your eye. An agent skill t	
+tsingh-cse/careerpilot-ai	4	0	2026-07-06	False	None	命名	CareerPilot AI is a multi-agent system built with Google ADK and Gemini 3.5 Flash that analyzes resume PDFs, p	
+whyubel1eve/web-teardown-skill	4	2	2026-08-27	False	MIT	中文	读 CSSOM 量出一个网站的设计系统 —— 不截图、不用视觉模型的 design token 提取 skill · OKLCH 色板 · token 溯源 · 系统漂移检测	
+wrg32786/aigent-design-system	4	0	2026-12-15	False	MIT	来源	Aigent is a design skill for Claude Code, Cursor and Codex that stops generic AI-looking websites. It locks a 	
+Algo-Monster/How-to-Conquer-The-Coding-Interview	3	0	2020-06-22	False	None	来源	What interviewers look for On the technical side, there are a couple of things interviewers look for: Problem 	
+BALAMURALI-404/Portfolio	3	0	2026-04-10	False	MIT	来源	A clean, animated and responsive developer portfolio built using React, Tailwind CSS, and Framer Motion. Desig	
+DevSharma03/DevPortfolio	3	0	2026-06-26	False	None	来源	Portfolio Website is a personal, responsive web application designed to showcase my projects, skills, certific	
+EngrArfin/EngrArfin	3	0	2026-12-03	False	None	来源	As a MERN Full-Stack Developer, I bring expertise in a diverse range of technologies, including HTML, CSS, Jav	
+Gauranshgoel123/Marmeto-Website	3	0	2024-02-08	False	None	来源	This is a simple website project aimed at demonstrating HTML, CSS, and JavaScript skills. The website includes	
+Onevium/ditto	3	1	2026-07-01	False	MIT	中文	模式路由式网站克隆 skill,适用于 Claude Code 及 9+ 种 agent。先恢复真源码,再镜像或重建任意网站,并用客观的像素 + SSIM diff 验证。	
+Parthapratim-webdev/Camera-Project	3	0	2026-09-04	False	None	来源	📸 Built a responsive Camera Web App using HTML, CSS, and with a clean and user-friendly interface. 🚀 Added cam	
+PremalBhagat2005/Resume_analyserV2	3	1	2026-07-13	False	MIT	命名	AI-powered Resume & ATS Analyzer. Built on a modern Flask architecture utilizing multi-threading, Redis respon	
+StevenSJones/readMeGenSeventhEdition	3	2	2021-01-03	False	MIT	来源	# Unit 09 Node.js and ES6+ Homework: Good README Generator When creating an open source project on GitHub, it 	
+TARNALA-SRIBATSA-PATRO/Amazon_Clone	3	0	2024-07-24	False	None	来源	A basic clone of the Amazon homepage using HTML and CSS. This project demonstrates web design and frontend ski	
+devkindhq/ideogram-ai-toolkit	3	1	2026-12-14	False	Apache-2.0	命名	Claude Code skill for Ideogram AI image generation — structured JSON caption prompting, color palette control,	
+envairrAN/ui-fidelity-workflow	3	0	2026-10-05	False	MIT	中文	高还原 UI 协作 skill：Figma / 截图还原、视觉约束、动效排查与最小改动。Portable agent skill for faithful UI implementation and evidence-b	
+fieldqqq/figma-to-html-pixel-perfect	3	0	2026-07-21	False	MIT	来源,相邻	Claude Code skill: Figma → pixel-perfect HTML/CSS with a self-verifying fidelity pipeline (113 documented fail	
+happyrao78/Portfolio_Website	3	0	2024-01-30	True	None	相邻	Unveil my digital realm!HTML,CSS, and a touch of JavaScript converge in my portfolio.Witness a dynamic showcas	
+leuz9/Tekki	3	0	2023-01-07	False	None	来源	You may have heard of the concept of Industry 4.0 – if not this is otherwise known as the new age industrial r	
+marcusbey/skills	3	0	2026-03-26	False	None	命名	Claude Code skills for building premium, award-winning websites and reverse-engineering any site into a pixel-	
+mirrrjr/mirrrjr	3	0	2026-03-07	False	NOASSERTION	相邻	📺 This repository is all about me! It showcases my work, skills, and contributions. From automating workflows 	
+souad988/Portfolio	3	0	2024-02-05	False	None	来源	this is a personal portfolio to highlight my work this project is a portfolio web app that contains different 	
+tcdtist/style-reference-skills	3	3	2026-09-22	False	None	命名,来源	1,300+ curated DESIGN.md brand references with REST API, MCP Server, and Python CLI for AI agents to extract d	
+tieflabs/Glass-Morphism-Card-Design-Using-Only_HTML-and-CSS-UI-Design	3	1	2022-05-18	False	None	来源	# `▱tieflab▰` - Glass Morphism Card Design Using Only | HTML and CSS ▱tieflab▰ Website: http://www.tieflab.tec	
+uralaleksandr/Banking_App-React-Vite-TailwindCSS	3	0	2024-03-19	False	None	来源	A React-based application using Vite and Tailwind to improve and hone my skills in React, JavaScript, HTML, an	
+vikashrmaa/Resumeparser-React	3	2	2025-03-11	False	None	命名	ParsePro: A React and Node.js app that extracts keywords (skills, experience, education) from uploaded resumes	
+visualweb08/Best-Web-Designing-Graphic-And-Digital-Marketing-Institute-In-Chandigarh	3	1	2021-10-08	False	None	来源	Best Web Designing Graphic And Digital Marketing Institute In Chandigarh Visual Media Academy is a WEB DESGNIN	
+waseemnasir2k26/skynet-site-system	3	0	2026-11-02	False	MIT	来源	Website playbook from SkynetLabs builds: 17 niche design-token sets, an 8-phase build flow, 3-variant demo pat	
+EvgeniiMeleshkov/iterative-layout-development	2	0	2026-10-12	False	MIT	来源,相邻	Claude Code skill for pixel-perfect Figma-to-code UI: block-by-block layout, checked by a fresh-context review	
+FajarArrizki/design-system-skill	2	0	2026-04-07	False	None	来源	AI skill for building brand-inspired UI with real DESIGN.md references, preview catalogs, and extraction tools	
+Farzanehsalimi/tapsi-ui-clone	2	0	2025-11-20	False	None	相邻	HTML & CSS A pixel-perfect clone of the landing page of the Iranian ride-hailing app Tapsi, developed using pu	
+HarshGaur387R/Html-render-bot	2	0	2025-06-19	False	None	来源	HRB (Html-render-bot) is a unique Discord bot that brings your HTML & CSS creations to life, right inside your	
+Jaisrinath/Portfolio-Jaisrinath	2	0	2025-03-16	False	None	来源	This personal portfolio showcases my skills and projects in frontend development using HTML, CSS, and JavaScri	
+MinhajulAkib/Image-to-HTML-CSS-conversion	2	0	2019-07-29	False	None	来源	JPEG file format is one of 5 Types of Digital Image Files, each have its own formats: TIFF, JPEG, GIF, PNG, an	
+ReddySrikar/eurogo	2	0	2016-01-14	False	None	来源	Eurogo is a pilot web application project developed as part of the "Applied Software Project Management" Cours	
+Ronakchhabra/RAZOR-PAY-CLONE-BY-RONAK-SINGH-CHHABRA	2	1	2023-02-05	False	None	来源	I CREATED THIS REPO TO DISPLAY MY SKILLS OF HTML CSS AND TAILWIND	
+Ruhin1/pathgriho.org	2	1	2024-08-01	False	None	来源	This is a Organization website Project Made with Laravel, tailwind css, Bootstrap, JQuery, DataTables,image in	
+SanjayAaron/Basic-Image-Gallery-Website-with-using-Html-Css-Flexbox-	2	0	2025-08-23	False	None	来源	This is a small project I built to practice HTML and CSS Flexbox. It’s a simple image gallery where pictures a	
+Somdotta07/Portfolio	2	0	2022-05-06	False	MIT	来源	This template is taken from the Figma Community. This website is made with HTML, CSS, and JavaScript.This is a	
+VarunKesarwani/VarunKesarwani	2	0	2026-10-09	False	None	命名	run Gupta Senior Technical Lead · Enterprise Solution Architect C# / .NET · Distributed Systems · Azure · Edge	
+amir-yousuf-01/TalentScout_AI_Assistant	2	0	2025-11-06	False	None	命名	An AI-driven hiring assistant that automates candidate screening using Streamlit and Ollama’s Gemma 2B LLM. Fe	
+antfconeto/astrophotograpyGallery	2	0	2024-11-17	False	None	来源	It's a simple website made using html, css and js. Just to train my skills with design. All images useds in th	
+benchuayz/contentmarketingskills	2	0	2026-02-15	False	MIT	命名	6 Claude Code skills for content creation — scripts, style extraction, YouTube, LinkedIn, and repurposing. Bui	
+erick-ol/claude-skill-tailwind-to-css	2	0	2026-05-27	False	None	来源	A Claude Code skill that converts Tailwind CSS utility classes in React or HTML components into CSS Modules	
+evosea001-design/ai-image-proportion-style-extractor	2	0	2026-08-27	False	None	命名	Codex skill for precise image proportion measurement, visual style extraction, prompt generation, and post-gen	
+gomesemog/Stats-preview-card-component	2	0	2022-03-09	False	None	来源	## Welcome! 👋 Thanks for checking out this front-end coding challenge. [Frontend Mentor](https://www.frontendm	
+hadhood12/hadixsaab.github.io	2	0	2018-06-17	False	None	来源	Toggle navigation Asentus Logo Jeanclaude Aoun Web & Mobile Developer ~ Push yourself your limits! DOWNLOAD MY	
+keerthanahl16/CareerCompass	2	0	2025-08-18	False	None	命名	Tools/Tech Stack: Python, Flask, Gemini AI API, HTML/CSS, JavaScript, Git, RESTful APIs, PythonAnywhere • ML/N	
+lamwon/taste-skill	2	0	2026-06-25	False	None	命名	Reverse-engineer any websites design taste - Claude Code skill that extracts concrete design tokens + opiniona	
+maiconlara/design-system-extraction	2	0	2026-07-25	False	MIT	命名,来源	Extract design tokens (colors, typography, spacing, border radius, shadows, component states, motion) from any	
+marmotcyt/D2Cworkflow	2	0	2026-05-25	False	None	来源,相邻	Unified end-to-end workflow for converting Figma Export Plugin output to pixel-perfect HTML/CSS. Replaces old 	
+mrieck/snipkiwi-design-extract	2	0	2026-10-20	False	MIT	命名,来源	Extract any website's design as real CSS and Tailwind, inside Claude Code and Codex. Free MCP server + skills 	
+romesh45/resume-analyzer	2	0	2026-05-11	False	None	命名	ATS-style AI Resume Analyzer with resume–job description matching, skill extraction, and scoring (Flask)	
+the-vibe-marketing-lab/mos-geo-skills	2	0	2026-10-20	False	None	来源	GEO skills for Claude Code. Skill 1: mos-geo-llm-buttons, which scrapes a client site, detects the stack, extr	
+tri4christ/frontend-design-claude-skills-creo	2	0	2026-05-21	False	MIT	命名	Portable catalogue of 41 one-shot frontend design skills — drop-in TypeScript modules that detect natural-lang	
+vb-tyagi/fuck-you-and-stop-charging-for-sloppy-design-agents	2	1	2026-06-17	False	MIT	来源	A Claude Code skill that actually designs beautiful UI. Extract your design taste → build unlimited production	
+zhpencil/duolingo-ui-skill	2	0	2026-11-13	False	NOASSERTION	命名	An AI-usable Duolingo UI skill: tokens, 208 styles, 58 icons, 16 screen layouts, interactive demo. Unofficial,	
+1AhmedS/pixelized-portfolio	1	0	2025-02-12	False	MIT	相邻	A retro pixel-style portfolio website showcasing my work as a Discord bot developer and graphic designer. It f	
+864536370dhy-png/frontend-replica-skill	1	1	2026-07-02	False	None	命名	Faithful front-end replica workflow — scrape source -> extract design tokens -> screenshot-diff rebuild. Examp	
+Aaryan1524/UnslopAI	1	0	2026-11-27	False	MIT	命名	Portable Agent Skill for visual-DNA extraction, 10-15Q discovery, 10s Hero Style Tile checkpoints, 4-specialis	
+Abhisek-max/QR-code-generator	1	0	2025-10-10	False	None	来源	I created a QR Code Generator website using HTML, CSS, and JavaScript. It allows users to convert any link int	
+Adithya-s-dev/aura-resume-analyzer	1	0	2026-02-02	False	None	来源	Developed an AI-powered ATS Resume Analyzer that evaluates resumes, extracts key skills, and generates job-mat	
+AdnanAsali/ImageGallery	1	0	2019-06-17	False	None	来源	Mini project to show some HTML and CSS skills using Bootstrap	
+AmarDeepCodesAI/resume-skill-gap-analyzer	1	0	2026-06-17	False	None	命名,来源	A free Resume Skill Gap Analyzer built with Next.js, TypeScript, React-PDF and Tailwind CSS. Upload a resume P	
+Arthur071/My-Portfolio	1	0	2023-12-17	False	None	相邻	PixelShadan - a name that evokes both the creative world of pixels and the technical prowess of a developer. T	
+Aston1690/brand-guide-extractor	1	0	2026-03-30	False	None	命名,来源	Claude Code skill that extracts complete brand guides from business websites — downloads logos, identifies col	
+BuhayovA/pixel-perfect	1	0	2026-12-05	False	MIT	来源	Agent skill + CLI that make a coding agent build or fix UI from a Figma frame and prove it by measuring the pa	
+Cybeles-Eos/BitFire	1	0	2026-07-21	False	None	相邻	A simple browser-based pixel battle game built with HTML, CSS, and JavaScript. Fight a wooden trunk enemy in a	
+DhivyaK0210/Portfolio	1	0	2026-06-20	False	None	相邻	Showcase of my journey through code and creativity, where pixels come to life and ideas take shape. Dive into 	
+DrGMark7/hpc-skills	1	0	2026-09-06	False	None	来源	skill For High-Performance Computing useage Optimization style by me	
+Ekshi2002/AI-Resume-Optimizer-LLM-RAG	1	0	2026-05-28	False	None	来源	AI-powered resume optimization platform using LLMs and RAG to analyze resume-job description alignment, comput	
+Faraz-05/Resume_Analyzer	1	0	2026-02-05	False	None	来源	An ATS-style resume–job description matcher built with Python, Flask, NLP, SentenceTransformers, and spaCy. It	
+HEMANGANI/Web-Crawler	1	0	2024-02-01	False	None	来源	This project is a web application designed to crawl provided URLs, extract images, and return them as JSON arr	
+Karma121221/Smart-Resume-Screener---Better-Matches-Faster	1	0	2025-10-15	False	None	来源	A one-page web application that intelligently parses resumes, extracts skills, and matches candidates with job	
+KrGuddu/Personal-Portfolio	1	0	2024-01-10	False	None	来源	Welcome to my personal portfolio! I'm passionate about creating intuitive web experiences and crafting digital	
+Lucasp2403/Storefront-Project	1	0	2024-02-26	False	None	来源	I enjoy collecting sneakers, and to combine this passion with my coding skills, I created an online sneaker st	
+MostafaHima/Automated-Website-Cloning-for-Dynamic-Web-Applications-Python-	1	0	2026-03-23	False	None	命名	Python project using Scrapy and Playwright to extract and download all assets from a dynamic JavaScript-based 	
+NehaSetia-DA/mood-board-skill	1	0	2026-05-04	False	None	命名	Drop an image. Get a shoppable mood board. A Claude Skill that turns a product image or text description into 	
+Nehashellikeri/AI-Resume-Analyzer-Pro	1	0	2026-08-02	False	None	命名	AI-powered Resume Analyzer built with Flask, spaCy, SQLite, and Google Gemini API. Features ATS scoring, skill	
+Nikhatjahan85/Automated-Resume-Screening-Tool	1	0	2026-05-10	False	None	命名	An AI-powered ATS-style Resume Screening and Candidate Ranking System built with Python, NLP, Streamlit, and M	
+Parveenshaik217/Resume_analyzer_job_matcher	1	0	2026-09-20	False	None	命名	AI resume analyzer & job matcher. ATS-style score, skill extraction, ranked job matches. Live demo below.	
+RajiWebWorks/QR-CODE-Generator	1	0	2024-08-21	False	None	来源	A simple web app that converts user input (URL or text) into a QR code. Built with HTML, CSS, and JavaScript, 	
+Rajshekar-Reddyy/AI-Resume-Analyzer	1	0	2026-07-10	False	None	命名	AI-powered resume analyzer with ATS scoring, NLP-based skill extraction, and smart job matching built using Dj	
+SayedAtwh/deploy-simple-website-use-nginx	1	1	2026-01-04	False	None	来源	Deploy a static website using Docker & NGINX. A beginner-friendly project that shows how to containerize an HT	
+SmritiSharma1209/Personal-Task-Management-Project	1	0	2022-01-22	False	None	来源	Project Demo Url:https://drive.google.com/file/d/1wjcOp_7H9dlZpnl5Jy7SX3lGMfnFVYty/view?usp=sharing The Person	
+SrCidm/skill-extractor	1	0	2026-03-29	False	None	命名,来源	Extract, preview and download SKILL.md files from any GitHub repository. Paste a URL → get all SKILL files ren	
+Subrata-2002/SkillBytes-AI	1	0	2026-08-30	False	None	来源	A WhatsApp-style quiz application where users navigate through Exams → Subjects → Chapters → Quiz. Every quest	
+VarshaPatil18/spotify_clone	1	0	2026-06-04	False	None	相邻	A pixel-perfect recreation of the Spotify web player interface built with pure HTML and CSS. This project demo	
+VintLin/extract-design	1	1	2026-12-03	False	None	命名	A Claude Code skill that extracts a webpage's design language into reusable style tokens, component archetypes	
+Youmu-yu/ppt-theme-recolor	1	0	2026-12-15	False	MIT	命名,来源	PPT 一键换色。Skill会根据PPT首页颜色风格自动取色，更换当前PPT所有页面主题色。也可按自己喜好指定配色方案，进行一键换色。颜色更换内容涵盖各种细节，包括形状、渐变、阴影、表格、文字与对比度等；原PPT保留，自	
+YoussefElqursh/ai_resume_reviewer	1	0	2026-07-05	False	None	命名	📄 A Flutter app that analyzes your resume using AI. Upload a PDF, and a Node.js backend extracts the text, sen	
+ZeeshanZk09/Netflix-Web-Clone	1	0	2024-08-10	False	None	相邻	Title: HTML/CSS Netflix Clone Description: Welcome to my GitHub repository showcasing a Netflix web clone craf	
+alejandro-davila/mars_news	1	0	2023-08-30	False	None	命名,来源	11. Learn web skills: HTML component identification, basic HTML creation, web scraping with BeautifulSoup, CSS	
+b2bvic/content-brief-dfs	1	0	2026-11-10	False	MIT	来源	Surfer/Clearscope-style content briefs computed from the DataForSEO API: term ranges, entities, ChatGPT fan-ou	
+codewithzain-repo/Google-UI-Clone	1	0	2026-02-27	False	MIT	相邻	A 100% pixel-perfect Google homepage clone created using only HTML and CSS. Fully responsive layout with accur	
+damson/hard-won-skills	1	0	2026-12-19	False	MIT	命名	Hard-won habits for Claude Code: themed plugins of battle-earned skills, each extracted from a real session wh	
+david-lai-jpg/design-system-extractor-skill	1	0	2026-03-27	False	None	命名,来源	Claude Code skill that extracts design systems from live websites. Uses Firecrawl MCP to scrape branding, CSS 	
+dwf89044485/design-skin	1	0	2026-03-31	False	None	命名,来源	Claude Code skill: Extract design style DNA from UI/UX images or Figma files, generate reusable theme/skin pac	
+eduardodotai/site-identity-snapshot	1	0	2026-05-18	False	None	命名	Claude Code skill that captures the complete visual identity of any public website — HTML, CSS, JS, images, fo	
+flyingsquirrel0419/mimir	1	0	2026-08-23	False	None	命名	Self-evolving pi coding agent extension — Hermes-style experience logging, cross-session memory, skill extract	
+foverse/site-extractor	1	0	2026-10-31	False	MIT	命名	Extract design systems, tokens, and page content from websites. Agent skill for Antigravity, Claude Code, and 	
+fuzihuan0203-boop/html-to-prd-skill	1	0	2026-05-07	False	MIT	来源	Reverse-engineer HTML/CSS/JS pages into illustrated Chinese HTML PRDs with automatic screenshots	
+gabriel-pipia/zoommer-home-page-clone	1	0	2024-06-03	False	None	相邻	A pixel-perfect clone of the Zoommer homepage, built to practice HTML, CSS, and JavaScript skills. This projec	
+giorgigm/design-dna	1	0	2026-10-01	False	MIT	命名	Extract the design DNA of any frontend into a living style guide with evidence-based recommendations. An Agent	
+glide-the/html_design_skill	1	0	2026-01-13	False	None	来源	Multi-agent UI/UX design workflow that converts images to HTML/Tailwind code. Use when users want to generate 	
+happyrao78/My-Portfolio	1	0	2024-02-08	True	None	相邻	Unveil my digital realm!HTML,CSS, and a touch of JavaScript converge in my portfolio.Witness a dynamic showcas	
+hegmat13/WebProgrammingSites	1	0	2022-12-11	False	None	来源	These are all the websites that I created for CSC 337 Web Programming and each site demonstrates different web	
+ijuice-j/Reliquary	1	1	2026-07-14	False	MIT	命名	Extract a complete, reusable design system from any website. A Claude skill that scrapes a target site into an	
+illarion/claude-figma-skill	1	0	2026-05-11	False	MIT	代码,命名	Claude Code skill for Figma — extract CSS, export images, and inspect design files.	skills/figma/SKILL.md
+indruzz768/shadow-resume	1	0	2025-10-04	False	None	命名	Shadow Resume – Full-stack Django resume builder with AI skill extraction, PDF export, public share, and moder	
+kbcastillo/Castillok_eIlumin_WApp3	1	1	2018-02-18	False	None	来源	This deliverable is the link to your GitHub location - I will meet with your team to have you demo the web app	
+krysnkem/Christian-social-proof-section-master	1	0	2021-03-09	False	None	来源	# Frontend Mentor - Social proof section ![Design preview for the Social proof section coding challenge](./des	
+likitha-am/Career_DNA	1	0	2026-04-06	False	None	命名	AI-Adaptive Onboarding Engine is a full-stack application that analyzes resumes against job descriptions to id	
+milsconcept/image-to-animated-html-skill	1	0	2026-07-20	False	None	来源	A custom AI Agent Skill that guides AI coding assistants to replicate static images as interactive, animated H	
+moonstachain/yuanli-os-company-brain-skill	1	0	2026-07-27	True	MIT	命名	Yuanli-OS Company Brain v0.1 · Sentra-style memory system as a Claude Code skill: right-time surface + three-c	
+oldtimerzhy/writing-style-learner	1	0	2026-03-12	False	None	命名	A skill that helps extract and learn writing styles from documents. Analyze requirements docs, technical specs	
+onepurp/Dembrandt-Skill	1	1	2026-08-16	False	MIT	命名,来源	Agent skill for extracting and analyzing website design systems with Dembrandt, including design tokens, brand	
+onlymy233/road-extraction-agent-skill	1	0	2026-12-08	False	None	命名	Agent workflow skill for map-style recognition, white-line semantic review, and auditable road-network diagnos	
+rohitbhardwajj/modern-windows11	1	1	2025-07-08	False	None	相邻	🖥️ Windows 11 web clone built with pure HTML, CSS & JS ⚡ ✨ Taskbar, Start Menu, Search, Live Clock & Animation	
+saimrohe11/competitor-xray	1	0	2026-12-11	False	MIT	命名	Full-spectrum competitor website forensic scraper & multi-agent skill for Claude Code, Google Antigravity, Cur	
+sannal123/MyPortfolio	1	0	2021-11-04	False	None	来源	<!DOCTYPE> <html> <head> <title> Snl.exe_</title> <style> html { margin: 0; padding: 0; } body { font-family: 	
+shawnpang/learn_to_write	1	0	2026-03-08	False	None	来源	Scrape X accounts, analyze writing style, generate Claude Skills to write like anyone	
+shraddha-gawde/porfolio_figma	1	5	2023-11-20	False	None	来源	Our project serves as a clone of figma template that provides a structured layout for a developer's portfolio,	
+shubhamkumardev1/ATS-Resume-Analyzer	1	0	2026-05-31	False	None	命名	A Spring Boot based Resume Analyzer that enables secure resume management, PDF text extraction, ATS-style skil	
+shukla-yashasvi/TalentForge	1	0	2026-04-05	False	None	命名	AI-powered resume intelligence platform performing NLP skill extraction and ATS-style candidate-job matching.	
+stockampj/Week3js	1	0	2019-08-27	False	None	来源	This project utilized the skills we've learned by solving problems via arrays and looping. The simulates a rob	
+student-sourabhpurohit11/AI-CareerMatch	1	0	2026-12-16	False	None	来源	AI-Powered Resume Analysis & Explainable Job Matching Platform. Extracts skills from PDF/DOCX resumes with NLP	
+sunandita-kaveti05/AI-Resume-Intelligence-Service	1	0	2026-03-13	False	None	来源	Built an AI resume analysis microservice that parses resumes and job descriptions using LLMs, normalizes skill	
+szofficiall/Django-Responsive-Portfolio	1	0	2026-08-11	False	None	来源	A modern, responsive and beginner-friendly developer portfolio website built with Django. This project is desi	
+terahje/skill-test1	1	3	2021-10-25	False	None	命名,来源	A PSD to HTML conversion, I was given a file from which I extracted the images. The instructions called for th	
+vivekgadhe/ResumeAI-Pro	1	0	2026-08-06	False	None	命名	AI-powered Resume Analyzer and ATS Score Calculator built with Python, Flask, PostgreSQL, HTML, CSS, and JavaS	
+wander521/website-design-package-skill	1	0	2026-10-16	False	Apache-2.0	命名	DesignLens — Evidence-backed website design extraction and frontend fidelity audits for Codex. Export validate	
+weareoxd/design-skill-generator	1	1	2026-08-06	False	MIT	来源	Turn wireframes into agent-ready design context. Upload screenshots or connect a Figma file to generate a SKIL	
+weiyuanlee-if/I-Will-Bury-You	1	0	2021-07-15	False	Apache-2.0	相邻	A narrative web game made with HTML/CSS/Javascript and pixel art. I Will Bury You was made to exemplify basic 	
+xiakefjp-cn/website-clone-skill	1	0	2026-08-26	False	MIT	中文	网站克隆 Skill：用于 Codex 的高保真网站复刻工作流，结合 Playwright MCP 进行页面分析、交互测试和视觉校验。	
+0xdippo/tool-RePalette	0	0	2026-04-12	False	None	来源	Re•Palette agent skill that extracts design tokens from any public website. Returns clean CSS variables and a 	
+1075551341/claude_code_config	0	None		False	None	代码	claude code配置	catalog/skills/figma-design/SKILL.md
+1996314/doc2video-theme-extractor	0	0	2026-04-07	False	None	命名	Claude Skill: Parse documents and generate AI video creative themes with trending visual styles	
+26zl/cybersec-toolkit	0	None		False	None	代码	One command installs 670+ security tools on Debian/Ubuntu/Kali, Fedora, Arch, openSUSE and Termux. Its authori	.claude/skills/exploiting-broken-link-hijacking/SKILL.md
+48Naveenkumar/Resumeparse	0	0	2025-02-12	False	None	来源	🚀 Resume Parser with Flask & Tailwind A smart Resume Parser that extracts Name, Email, Phone, Skills & more fr	
+791686922-maker/screenshot-to-code-skill	0	0	2026-05-25	False	None	来源	截图 → 分析布局/配色/字体/组件 → 生成 HTML/CSS/JS（或 React/Vue）	
+9sunrise9/academic-writing-v2	0	None		False	None	代码		SKILL.md
+9sunrise9/scholar-kit	0	None		False	None	代码		academic-writing-project-builder/SKILL.md
+AGI-Eval-Official/FORTE	0	None		False	None	代码	FORTE (Full-cycle Office Real-world Task Evaluation) is a general agent benchmark for evaluating AI agents on 	data/assets/sales-020/skills/sales-exam-generator/SKILL.md
+AP24110011925/PERSONALIZED-NETWORKING-AGENT_SMART-BRIDGE-INTERNSHIP-FINAL-PROJECT-SKILL-WALLET-	0	0	2026-07-18	False	None	命名	The Personalized Networking Assistant is an AI-powered web application that helps users generate smart, tailor	
+AVIVASHISHTA29/website-to-code	0	None		False	None	代码	Turning cool websites into code you can use — one interaction per episode, rebuilt from the real numbers off t	SKILL.md
+AceDataCloud/Skills	0	None		False	None	代码	Agent Skills for AceDataCloud AI services — music, image, video generation, web search, and more. Compatible w	skills/figma/SKILL.md
+AdamBien/airails	0	None		False	None	代码	AI and LLM conventions for modern Java 25 CLI apps, MicroProfile servers, serverless applications, Java AWS CD	web/web-static/SKILL.md
+Adityaraj0421/naksha-studio	0	None		False	None	代码	A virtual design team for Claude Code, Cursor, Windsurf, Gemini CLI, and Copilot — 30 roles, 70 commands, 16,0	skills/design/SKILL.md
+AgriciDaniel/claude-music	0	None		False	None	代码	AI music production skill for Claude Code, powered by ACE-Step 1.5. Generate full songs from a prompt, in your	skills/claude-music-cover/SKILL.md
+Aletheore/Aletheore	0	None		False	None	代码	Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependen	src/aletheore/skills/design/penpot-uiux-design/SKILL.md;src/aletheore/skills/security/memory-forensics/SKILL.md
+Alpha-Park/genpark-multimodal-hsv-color-palette-extractor-skill	0	0	2026-10-24	False	None	来源	Multimodal design palette extractor analyzing RGB-to-HSV histograms and WCAG 2.1 contrast ratios	
+AmyX2025/html-to-pdf-skill	0	0	2026-03-24	False	None	来源	HTML to PDF conversion skill for Claude Code. Screenshot mode for slides, print mode with CSS print controls f	
+Andersonlimahw/lemon-ai-hub	0	None		False	None	代码	My ai marketplace with skills, agents an more	plugins/brand/SKILL.md
+Anuj-Agra/SimplilearnDevOps	0	None		False	None	代码		html/SKILL.md
+ApeMan1024/lanhu-skill-vs-mcp	0	0	2026-07-06	False	None	中文	这是一份对lanhu-design-to-html与lanhu-mcp两种模式蓝湖设计稿还原度进行比对的报告	
+ArmaOverthrow/Overthrow.Arma4	0	None		False	None	代码	A dynamic and persistent revolution platform for Arma Reforger (and eventually Arma 4)	.agents/skills/review-ui/SKILL.md;.agents/skills/review-ux/SKILL.md
+BANG404/langdocx	0	0	2026-03-16	False	Apache-2.0	命名	Specialist skill for authoring long-form technical proposals (50-200 pages) and performing high-fidelity docum	
+BenAIOS/benai-skills	0	None		False	None	代码		plugins/all-skills/skills/website-launch-kit/SKILL.md
+Biznomad/agent-skills	0	None		False	None	代码	670 agent skills for Claude Code — ads, SEO, Shopify, design, video, automation. Scrubbed and ready to install	ads-dna/SKILL.md
+BoHeFan/academic-paper-writer-pro-2	0	None		False	None	代码	学术论文写作与排版助手（增强版）- 新增降AI率功能，支持中文改写和英文LaTeX去AI化	SKILL.md
+BuildGreatProducts/plaid	0	None		False	None	代码	Agent skill for the PLAID development methodology	SKILL.md
+CKylinMC/UserJS	0	None		False	None	代码	UserScripts by CKylinMC. Check out my Greasyfork page for more details.	.agents/skills/userscript/SKILL.md
+Camilo8902/GabyCosmetics	0	None		False	None	代码		.claude/skills/design-to-component-translator/SKILL.md
+Castor6/tactus	0	None		False	None	代码	The first browser AI Agent extension to support Agent Skills, enabling AI to perform complex tasks through an 	.agents/skills/design-style/SKILL.md;.claude/skills/design-style/SKILL.md
+CcchosyyY/current	0	None		False	None	代码	Current by Jyos — AI 뉴스 + 내 작업에 맞는 AI 모델 비교 서비스	.claude/skills/uitest/SKILL.md
+CcchosyyY/whatcook	0	None		False	None	代码	AI 기반 냉장고 재료 관리 & 레시피 추천 웹앱	skills/uitest/SKILL.md
+ChatCut-Inc/agent-plugin	0	None		False	None	代码	AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemin	qwen/skills/app-promo-guide/SKILL.md
+Chwistophe/agent-skills-unofficial-37-signals-rails-way-fizzy	0	0	2026-03-06	False	None	命名	Unofficial 37signals Agent skills (.skills/) extracted from the great work of @marckohlbrugge/unofficial-37sig	
+CraftOS-dev/CraftBot	0	None		False	None	代码	One agent. Every kind of work.	skills/skillui/SKILL.md
+Crawlio-app/crawlio-browser	0	None		False	None	代码	Give AI full control of a live Chrome browser via CDP with 145 tools for automation, network and DOM capture, 	skills/clone/SKILL.md
+DianaRaGa/pokedex-analytics	0	0	2025-08-22	False	None	来源	A data analysis and visualization project that scrapes, cleans, and explores Pokémon stats by generation, type	
+DiogoMiranda-dev/04-streamtubeIA	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+Dr-Titus100/titus-scraper	0	0	2026-12-16	False	MIT	来源	A skill for Claude, Claude Code, ChatGPT and Codex, and a command-line tool, that studies a hashtag, topic or 	
+ECU-Inc/convert-site-skills	0	None		False	None	代码	skillset for claude for converting no-code design CMS websites to astro + cloudflare	skills/convert-hp/SKILL.md
+FrancyJGLisboa/agent-skills-platform	0	None		False	None	代码	Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, 	SKILL.md
+Fredson-Santos/image2skill	0	None		False	None	代码	Visual & DOM UI Reverse Engineering Engine (Image-to-Skill & URL+Screenshot-to-Skill) that transforms UI scree	SKILL.md
+GBBrunner/TailwindCSS-Netflix-Replica	0	0	2025-09-18	False	None	来源	develop a one-page website using Tailwind CSS. Your goal is to either replicate an existing design or inject y	
+Genius-Cai/unsw-cse-scraper	0	None		False	None	代码	Scrape UNSW CSE course materials - lectures, code, tutorials, exams, YouTube recordings. Universal knowledge b	.gemini/SKILL.md
+GoogleChromeLabs/cssomnom	0	None		False	None	代码		.agents/skills/wpt-fixture-extractor/SKILL.md
+GoogleCloudPlatform/devrel-demos	0	None		False	None	代码	This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations te	other/modernizing-expressjs/.agents/skills/auditing-ui-archeology/SKILL.md
+GorangN/EasyBluetoothAudio	0	None		False	None	代码	Turn your Windows PC into a high-fidelity Bluetooth Speaker.	.agents/skills/skillui/SKILL.md;.claude/skills/skillui/SKILL.md
+GuilhermeRuy97/Videum-video-platform	0	None		False	None	代码	Videum is a video Base Platform with core configurations, authentication, users, channels, and an integrated b	.claude/skills/figma-audit-tokens/SKILL.md
+Henryqin66666/doc-check-skill	0	None		False	None	代码	doc check skill for sap internal	SKILL.md
+HridoyVaraby/website-extractor-skill	0	None		False	None	代码	OpenClaw skill for comprehensive website extraction - design systems, content, and images from any website	SKILL.md
+IReaderorg/IReader-extensions	0	None		False	None	代码		ai-skills/ireader-extension-creator/SKILL.md
+IgniteUI/igniteui-angular	0	None		False	None	代码	Ignite UI for Angular is a complete library of Angular UI components with the fastest grids and charts, dock m	skills/igniteui-angular-figma-to-app/SKILL.md
+IgniteUI/igniteui-webcomponents	0	None		False	None	代码	Ignite UI for Web Components is a complete library of UI components, giving you the ability to build modern we	skills/igniteui-wc-figma-to-app/SKILL.md
+Infrasity-Labs/dev-gtm-claude-skills	0	None		False	None	代码	Open-source Claude skills for GEO, AI discoverability, and developer GTM workflows. Built for developer-focuse	.claude/skills/anydesign/SKILL.md;product-designers/anydesign/SKILL.md
+Innei/SKILL	0	None		False	None	代码	This repository stores personal AI Agent skills in a scalable directory layout.	skills/writing/generate-design-md/SKILL.md
+JohnWayneeee/casely-qa-skill	0	None		False	None	代码	Free, open-source AI test case generator for Claude. Turns PDF, DOCX, XLSX specs, Jira issues and Confluence p	skills/casely/SKILL.md
+KaimingWan/oh-my-kiro	0	None		False	None	代码		skills/omk-stitch/SKILL.md
+KumarSashank/motiscope	0	None		False	None	代码	Recreate any web animation from a screen recording. A motion-design plugin: analyzes motion (timing, easing, s	skills/recreate/SKILL.md
+LeoYeAI/agent-master-skills	0	None		False	None	代码	🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agn	skills/figma-to-static/SKILL.md;skills/memory-forensics/SKILL.md;skills/totalreclaw/SKILL.md
+LukeS-CSaE/page-clone-skill	0	0	2026-11-11	False	MIT	中文	web网页克隆，基于克隆的网页可支撑高保真交互原型的的制作，design for PM or PD	
+Luyu2026/Skill-Bible	0	None		False	None	代码	好用的skill都在宝典	pm-url2proto/SKILL.md
+MYZY-AI/dokie-ai-ppt	0	None		False	None	代码		SKILL.md
+Mathews-Tom/armory	0	None		False	None	代码	Curated, production-grade skills for AI coding agents. Battle-tested workflows for developers who use AI serio	skills/lightpanda-browser/SKILL.md
+Microck/ordinary-claude-skills	0	None		False	None	代码	An unappealing collection of Claude Skills and resources.	skills_all/pptx/SKILL.md
+MohtashamMurshid/getdesign	0	None		False	None	代码	On-demand design systems from any URL. Five surfaces, one agent: web, API, CLI, TypeScript SDK, and a portable	skills/getdesign/SKILL.md
+NakanoSanku/OhMySkills	0	None		False	None	代码	useful anthropic skills	design-style/SKILL.md
+NarendraPapasani/airbnb-clone	0	None		False	None	代码		.claude/skills/visual-fix/SKILL.md
+NikPnevmatikos/Html-Renderer	0	None		False	None	代码	React Native HTML renderer in TypeScript. Zero native modules, real CSS stylesheet support, works in Expo Go a	.agents/skills/verify/SKILL.md
+Nisha0022/Resume_parser	0	0	2026-03-23	False	None	命名	Automated Resume Parser — A full-stack web app that extracts candidate details (name, skills, education) from 	
+NoHarry/bothy	0	None		False	None	代码	Multiplatform demo of KMP Agent Runtime: Desktop TUI/GUI, Android & iOS apps, voice assistant, public MCP serv	.agents/skills/design-to-code/SKILL.md;.claude/skills/design-to-code/SKILL.md;.opencode/skills/design-to-code/SKILL.md
+Offblink/D-N-A	0	None		False	None	代码	/dna <url> — 提取任意网站的完整设计语言，封装为可安装的 AI 技能。	SKILL.md
+Omar-Obando/qwen-orchestrator	0	None		False	None	代码	🚀 Multi-agent orchestration for Qwen Code CLI. 24 specialized AI agents and 82+ skills working as a profession	skills/website-redesign/SKILL.md
+OpenAnalystInc/10x-Team	0	None		False	None	代码	AI-powered marketing automation toolkit built on Claude Code subagent orchestration. Autonomous workflows for 	.claude/skills/copywriting/SKILL.md
+Paidax01/web-to-design-md	0	None		False	None	代码	Convert any official website to design.md document	SKILL.md
+Penivera/Bantr	0	None		False	None	代码		skills/senior-frontend-engineer/SKILL.md
+Picaloer/style-extraction	0	0	2026-10-13	False	None	命名	Claude Code skill: distill the art and music style of game footage into a measured style document (HTML + PDF)	
+PlayableIntelligence/game-creator	0	None		False	None	代码	Opinionated Claude Plugin to make 2D (Phaser) & 3D (ThreeJS) Games	skills/phaser/SKILL.md;skills/threejs-game/SKILL.md
+Pluviobyte/rnskill	0	None		False	None	代码	雪踏乌云的 AI Agent Skills 集合	skills/video-use/SKILL.md
+PramodDutta/qaskills	0	None		False	None	代码	QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude C	seed-skills/browser-use/SKILL.md
+RangeOfTomorrow/Small-Projects	0	0	2026-05-16	False	None	来源	Small collection of industry-style Python mini projects built during a College Industrial Skill Development Pr	
+RedClaus/cortex	0	None		False	None	代码		core/config/skills/extract-skill.md
+Rethymus/glasspring	0	None		False	None	代码	A frontend design workflow for coding agents, with semantic tokens, domain references, contrast calculations, 	skills/glasspring/SKILL.md
+Rowan-ali/books-to-be-scrapped	0	0	2025-06-12	False	None	来源	The primary goal of this project is to practice and demonstrate end-to-end data science skills by performing w	
+Rss3208/Visiomaster	0	None		False	None	代码	参考 ppt-master 思路构建的 Visio 图形重建工具包，将流程图、架构图和论文模块图从图片重建为可编辑 .vsdx，并导出 SVG/PNG。	SKILL.md
+RyanSimonds/python_web_scraper	0	0	2025-10-28	False	None	来源	An interactive Python web scraper that retrieves and formats website text directly in the terminal. The progra	
+Ryyyyyyy233/JF-Writing-Skill	0	None		False	None	代码	A Journal of Finance style reference for academic writing in financial economics. Distilled from 144 JF papers	jf-skill-1.0.0/SKILL.md
+SaadBenhmid/shopify-store-builder-skill	0	None		False	None	代码	Claude Code skill for building, redesigning, or cloning Shopify stores using StorePipe MCP. Includes verificat	SKILL.md
+Screenly/Playground	0	None		False	None	代码	Various examples of how developers can use Screenly and Screenly's API	.claude/skills/create-an-edge-app/SKILL.md
+SebastianLuser/claude-code-arcane	0	None		False	None	代码	A Complete studio with agents and skills	skills/figma/SKILL.md
+SethGammon/Citadel	0	None		False	None	代码	The operating layer for Claude Code + OpenAI Codex: persistent project memory, intent routing, safety hooks, c	skills/design/SKILL.md;skills/do/SKILL.md
+Slash214/miniapp-ai-guard	0	0	2026-12-11	False	None	中文	用于微信小程序开发的 AI 编程 Skill，适用于原生小程序和 uni-app。帮助 AI 遵循项目规范、复用现有组件和图标、按设计稿还原页面，并在微信开发者工具中逐项验证关键流程。	
+Slimjoey56/tesla-gamestop-revenue-dashboard	0	0	2026-12-12	False	None	来源	This project demonstrates the extraction, cleaning, and visualization of financial data using Python. It focus	
+SpaceZephyr/allSkills	0	None		False	None	代码		pm-url2proto/SKILL.md
+SpaceZephyr/pm-skills	0	None		False	None	代码		pm-url2proto/SKILL.md;space-url2proto/SKILL.md
+Studio13-NYC/cursor-agent-baseline	0	None		False	None	代码	just a good starting point for any Cursor-based project (or other AI enhanced coding platform)	.cursor/skills/design/figma-to-css/SKILL.md
+SummerDogg/XiaoLiuYa-Article-Illustration-Skill	0	0	2026-09-10	False	None	命名	XiaoLiuYa is an AI-powered illustration skill designed for content creators and writers. By understanding arti	
+Sunwood-ai-labs/hyperframes-motion-reel-skill	0	None		False	None	代码	🎬 Claude Code skill for showreel-grade, beat-synced motion graphics with HyperFrames (HTML + GSAP + SVG + Canv	SKILL.md
+SylphAI-Inc/skills	0	None		False	None	代码	Community-shareable skills for AdaL — the automation-first agent harness.	skills/clone-anywebsite/SKILL.md
+Synero/pixel-art-studio	0	None		False	None	代码	Pixel art toolkit for AI agents — generate images and videos from Pollinations, convert photos with era-accura	SKILL.md
+TFboy1/academic-paper-writer	0	None		False	None	代码	基于规范目录结构的高级学术排版助手。具备强制性的目录检查机制，确保在具备格式要求和草稿后再进行排版、润色及图片识别。	SKILL.md
+THU-MAIC/OpenMAIC	0	None		False	None	代码	Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click	skills/agent-runtime/teacher-style-clone/SKILL.md
+TakehiroFujita0870/jp-slide-craft	0	0	2026-12-19	False	MIT	命名	Japanese business PowerPoint (.pptx) Agent Skill — single-layer borders, kanji/hiragana balance, reference-dec	
+Tang-chen218/sci-color-palette	0	0	2026-10-15	False	None	来源	47 scientific figure colour palettes extracted from published journal figures, with a Claude Code skill for pi	
+Tasselv/academic-writing-method-extractor	0	0	2026-10-25	False	None	命名	Evidence-grounded academic writing method and style extraction skill	
+TerminalSkills/skills	0	None		False	None	代码	Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor	skills/figma-api/SKILL.md
+TheQtCompanyRnD/agent-skills	0	None		False	None	代码	Official Qt AI engineering skills for Claude Code, Codex, Copilot, Gemini,and other AI coding tools	skills/qt-figma-token-extraction/SKILL.md
+Thecoder201061/pinlens-mcp	0	0	2026-12-20	False	MIT	来源	Pinterest MCP server for AI design agents. Search Pins, compare visual references, extract HEX palettes, audit	
+TiendaNube/nimbus-design-system	0	None		False	None	代码	Nimbus is an open-source Design System created by Tiendanube / Nuvesmhop’s team to empower and enhance more st	.agents/skills/nimbus-admin-live-preview/SKILL.md
+Upload-Post/viraloop	0	None		False	None	代码	OpenClaw AI agent skill for automated TikTok and Instagram carousel growth. Pass any website URL to analyze br	SKILL.md
+VectorSpaceLab/AREX-Skill	0	None		False	None	代码	A Skill Library for Automated Machine Learning	skills/repositories/repo-skills/style-tts2/sub-skills/inference/SKILL.md
+VeyraAgent/cf-solver	0	None		False	None	代码	Self-hosted captcha-solving HTTP sidecar — 50 challenge types (Cloudflare, Akamai, DataDome, Imperva, reCAPTCH	tools/jb/hcaptcha_grid/SKILL.md
+Victor-F-M-A-R/skywork-skill-extract-design	0	0	2026-06-24	False	None	命名,来源	🎨 Skywork Skill: Extract full design language from any URL — tokens, Tailwind config, React theme and more	
+VigoZhao/zine-deck-maker	0	None		False	None	代码	Portable Agent Skill for generating K-pop apocalypse ransom-zine PDF decks from topics.	SKILL.md
+WHOELSE150/site-to-system	0	0	2026-12-18	False	None	来源	Agent skill: reconstruct a website into an exact Paper design system + homepage clone, then an animated HTML/C	
+WXY-V1hZ/md2docx	0	None		False	None	代码	基于 pandoc 的 Markdown 转 Word 工具，自动格式化 Markdown，支持自定义样式，AI 友好，用户友好。	SKILL.md
+WantongC/journal-adapt-writing-skill	0	None		False	None	代码	Learn any journal's writing conventions from its published papers, then revise your manuscript to match — sect	skill/SKILL.md
+WuDao0123/design-token-extractor	0	0	2026-10-30	False	MIT	来源	Extract colors, fonts, spacing, radii & shadows from any website. Export as SKILL.md for Cursor / Claude Code 	
+XiangyuSu611/obsidian-theme-designer	0	None		False	None	代码	A Claude Code skill for designing Obsidian themes visually in the browser. 在浏览器中可视化设计 Obsidian 主题。	SKILL.md
+Yaxin9Luo/AutoDesign	0	None		False	None	代码	The open-source design agent and harness, better than Claude Design on academic communication artifacts produc	skills/poster/reference_style_extraction/SKILL.md
+ZelinZhou-THU/lecture-notes-creator	0	None		False	None	代码	🎓 Turn any course PDF into structured self-study notes with AI. MinerU extraction → page-by-page notes → 7-dim	SKILL.md
+a5c-ai/babysitter	0	None		False	None	代码	Babysitter enforces obedience on agentic workforces and enables them to manage extremely complex tasks and wor	library/specializations/devops-sre-platform/skills/generating-aws-diagrams/SKILL.md;library/specializations/devops-sre-platform/skills/generating-gcp-diagrams/SKILL.md;library/specializations/ux-ui-design/skills/figma-api/SKILL.md
+abdullahal-baki/Portfolio	0	0	2026-02-02	False	None	来源	A curated collection of my best Python, AI, automation, and web scraping projects. This repository showcases r	
+actionbook/actionbook	0	None		False	None	代码	Let your AI agent get the sources behind logins and paywalls.	packages/openclaw-plugin/skills/actionbook/SKILL.md
+adobe/skills	0	None		False	None	代码	Adobe Skills for Agents	plugins/aem/cloud-service/skills/create-component/SKILL.md;plugins/aem/project-management/skills/handover-developer/SKILL.md
+aels/redcat	0	None		False	None	代码	Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated sec	library/web-exploit/broken-link-hijacking--exploiting-broken-link-hijacking/SKILL.md
+aicodedecode/awesome-muse-skills	0	None		False	None	代码	A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and f	skills-imported/design-mirror/SKILL.md
+aiskillstore/marketplace	0	None		False	None	代码	Security-audited skills for Claude, Codex & Claude Code. One-click install, quality verified.	skills/johnwayneeee/casely/SKILL.md;skills/nexaiguy/nex-font-grab-ext/SKILL.md;skills/sickn33/memory-forensics/SKILL.md
+ajaywadhara/java-doctor	0	None		False	None	代码	Comprehensive Java code health analyzer that scans for security, performance, correctness, and architecture is	SKILL.md
+akhilllkrishnan/design-system-extractor	0	0	2026-04-17	False	MIT	来源	Chrome extension: extract design tokens, audit accessibility, and generate a Claude design skill from any webs	
+akhithaa-04/AI-Resume-Analyzer	0	0	2026-08-23	False	None	命名	AI-powered Resume Analyzer built with Flask for ATS-inspired resume scoring, PDF text extraction, and skill ma	
+alchaincyf/huashu-md-html	0	None		False	None	代码	md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 	SKILL.md
+alchaincyf/huashu-skills	0	None		False	None	代码	花叔全部开源 Agent Skills 总目录：16 旗舰 + 14 人物视角 + 22 内置共 52 个 skill，分层分类 + AI Agent 安装协议 + 机器可读 skills.json + 更新检查机制	huashu-slides/SKILL.md
+amElnagdy/guard-skills	0	None		False	None	代码	Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs	skills/docs-guard/SKILL.md
+amonsalv/Portfolio-Astro	0	None		False	None	代码	Portfolio made with Astro	.agents/skills/figma-design/SKILL.md
+angelhdz-s/atlas-way	0	None		False	None	代码	A web app for workout schedules management	.agents/skills/design-implementation/SKILL.md
+anitacarolinn/figma-to-theme	0	0	2026-08-03	False	None	命名	Claude Code skill: extract a real Figma design library into a portable offline design-system package (tokens, 	
+anmol-192004/skillsyncr	0	0	2025-09-13	False	None	来源	A frontend-only Resume ↔ JD matcher that computes an ATS-style score and highlights matched / missing / extra 	
+aprumm01/content-analysis-skill	0	0	2026-08-15	False	MIT	命名	Claude Code skill for analyzing customer feedback - extract themes, sentiment, and actionable insights	
+archlizheng/frontend-slides-editable	0	None		False	None	代码	Editable HTML presentation skill for Codex/Claude Code with drag-resize editing, slide reordering, local save/	SKILL.md
+arthurgailes/r-package-skills	0	None		False	None	代码	Agentic AI for R	skills/r-ellmer/SKILL.md
+atef01/themedna	0	0	2026-12-04	False	MIT	命名	Extract the DNA of an Angular / Next.js theme and generate **Rules**, **Skills** and **Docs** for AI coding ag	
+beefiker/superloopy	0	None		False	None	代码	Lightweight Codex/Claude/Antigravity loop harness with strict evidence gates.	skills/superloopy-clone/SKILL.md
+bestagentkits/ck-skills	0	None		False	None	代码	Best Toolkits for Your AI Agents — 14 Claude Code skills curated by GoClaw / AgentBrain.	plugins/ck-skills/skills/copywriting/SKILL.md
+betterlmy/agent-skills	0	None		False	None	代码	Agent-agnostic CDP skill for Chrome-family browser automation with playwright-cli.	skills/drawio-skill/SKILL.md
+bg-szy/TOP-SKILLS	0	None		False	None	代码	全球最大的 Claude Code 技能聚合库 · 收录 9,000+ 来自 13 个精选来源的技能，每日自动更新，提供在线搜索与趋势看板 / The largest Claude Code skills hub — 9	skills/marketplace/nex-font-grab-ext/SKILL.md
+bighardperson/computer-science-skills-collection	0	None		False	None	代码	计算机专业 Skills 大合集：610 个 Claude Code / OpenClaw 风格 skills，覆盖编程、前后端、云平台、AI Agent、科研、自动化与安全审计。	skills/figma-sync/SKILL.md;skills/pencil-to-code/SKILL.md
+bitovi/ai-enablement-prompts	0	None		False	None	代码	Prompts Bitovi uses for software development	plugins/playwright/skills/computed-styles/SKILL.md;plugins/playwright/skills/pixel-perfect/SKILL.md
+blotato/contentskills	0	None		False	None	代码	Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, pos	skills/personal-brand-os/SKILL.md
+bluzir/claude-code-design	0	None		False	None	代码	Claude Design reproduced for Claude Code — HTML decks, prototypes, design systems, animated videos via skills 	.claude/skills/ingest-screenshot/SKILL.md
+byfarukabdulla/PixelDNA	0	0	2026-12-12	False	MIT	来源	Open-source Chrome Side Panel extension by Faruk to extract Website Design DNA, Tech Stack, Fonts, Colors, WCA	
+caio-overmind-ventures/designkit	0	None		False	None	代码	Extract design systems from any website. AI-powered design token extraction, styleguide generation, and portab	skill/SKILL.md
+carlvellotti/free-ai-courses	0	None		False	None	代码	Interactive course teaching Product Managers how to use Claude Code effectively	course-materials/.claude/skills/start-3-1-4/SKILL.md;course-materials/variants/claude-code-cli/skills/start-3-1-4/SKILL.md;cursor-pm-course/course-materials/.cursor/skills/start-3-1-4/SKILL.md
+cat-xierluo/legal-skills	0	None		False	None	代码	面向法律人的 Skills 集合。	skills/slides/SKILL.md
+chengzhimin/omniscience	0	0	2026-08-18	False	MIT	来源	Open-source Claude-Science-style research agent platform (DeepSeek Harness + 146 research skills + multi-API +	
+cilangzzz/software-dev-ai-workflow	0	None		False	None	代码	AI Agent驱动的Claude code 软件开发工作流框架 — 让AI Agent协作完成软件全流程开发。自动生成PRD、架构设计、源码、教程，实现"描述即交付"。	1.0-软件开发流程角色agent模型/设计/skill/design-to-code.skill.md
+ckorhonen/claude-skills	0	None		False	None	代码	A curated collection of skills for Claude Code and Codex — specialized capabilities across development, design	skills/gemini-visual/SKILL.md
+clawdsolana/OpenClawd	0	None		False	None	代码	OpenClawd is a Solana-native financial AI agent stack.	skills/mockup-extract/SKILL.md
+codingstark-dev/decant	0	None		False	None	代码	decant is an AI-native website mirroring tool written in Rust. It downloads a site's complete UI layer — HTML,	SKILL.md
+crywolfe/claude-code-design	0	None		False	None	代码	Claude Design outcomes for enterprise Claude Code on non-Anthropic inference	.claude/skills/doctor/SKILL.md
+daffy0208/ai-dev-standards	0	None		False	None	代码	As Described in the name	skills/figma-developer/SKILL.md
+danielvm-git/bigpowers	0	None		False	None	代码	Agent skills synthesizing years of software engineering discipline into a prescriptive methodology for solo de	.cline/skills/extract-design/SKILL.md;.qwen/skills/extract-design/SKILL.md;.trae/skills/extract-design/SKILL.md
+darknoon/design-skills	0	None		False	None	代码		skills/extract-svg/SKILL.md
+davepoon/buildwithclaude	0	None		False	None	代码	A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Cl	plugins/frontend-design-pro/skills/inspiration-analyzer/SKILL.md
+davila7/claude-code-templates	0	None		False	None	代码	Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and m	cli-tool/components/skills/web-data/design-mirror/SKILL.md
+debbashmita05/color-palette-extractor	0	0	2025-08-09	False	None	来源	An interactive Streamlit app that extracts the dominant colors from an uploaded image using K-Means clustering	
+denolfe/dotfiles	0	None		False	None	代码	:floppy_disk: dotfiles for macOS - includes zsh, claude, hyper key, global shortcuts, and tmux configurations.	skills/userscripts/SKILL.md
+devfullcycle/mba-ia-greenfield-project	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+diegosouzapw/awesome-omni-skill	0	None		False	None	代码	Repositorio Publico, agregador de skills	skills/data-ai/xml-to-compose/SKILL.md;skills/design/figma-design/SKILL.md;skills/design/ux-visualizer/SKILL.md
+diegosouzapw/awesome-omni-skills	0	None		False	None	代码	Public repository of AI coding skills, curated improved best-practice skills, and runtime surfaces for CLI, AP	skills/figma-automation/SKILL.md;skills/memory-forensics-v2/SKILL.md;skills/memory-forensics/SKILL.md
+diip3sh/exploded	0	None		False	None	代码	Take a real UI component apart. A Claude Code skill + runtime that explodes a live component into paint layers	SKILL.md
+dmae97/omk	0	None		False	None	代码	Fail-closed CLI harness for coding agents: OS sandboxing, locked test verification gates, and git worktree iso	.omk/skills/clone-website/SKILL.md
+dominikmartn/hue	0	None		False	None	代码	open-source skill that learns any brand and turns it into a complete design system. works on claude code and c	SKILL.md
+dot404tech/design-md	0	0	2026-12-06	False	MIT	来源	Turn any website into a DESIGN.md: measures colours, fonts, spacing and components from computed styles in hea	
+easysoft/zui	0	None		False	None	代码	ZUI is an HTML5 front UI framework.	skills/zui/SKILL.md
+ecaraujo/mba-ia-greenfield-project	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+edimilsonldutra/mba-ia-greenfield-project-antigo	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+edoardolunardi/kugiri	0	None		False	None	代码	Splits text into lines, words and characters exactly where the browser already broke it.	.agents/skills/library-change/SKILL.md
+eeditiones/tei-publisher-app	0	None		False	None	代码	The main TEI Publisher app	.claude/skills/style-app/SKILL.md
+elielbatiston/mba-ia-green-field-project	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+esnet/packets-design-system	0	None		False	None	代码	A cross-organizational design system from ESnet. Available as React (@esnet/packets-ui-react), Web Components 	.claude/skills/component-audit/SKILL.md
+espennilsen/pi	0	None		False	None	代码		skills/extract-design-system/SKILL.md
+ethanplusai/designtaste	0	None		False	None	代码	Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable	skills/design-taste/SKILL.md
+eyecool7/claude-design-system	0	0	2026-03-07	False	MIT	命名	Claude Code skill — 8-theme design system with interactive configurator, design-rules, and Tailwind v4 CSS tok	
+falloutxAY/mockup-builder	0	None		False	None	代码		skills/mockup-extract/SKILL.md
+fantay0312/fantayspec	0	None		False	None	代码	Multi-Model Orchestration Framework for Claude Code — Claude + Codex + Gemini in parallel	shared/skills/skills-all/style-extractor/SKILL.md
+fern-ok/prototype-demo	0	None		False	None	代码		skills/ai-studio-project-converter/SKILL.md;skills/extract-axure-data/SKILL.md;skills/local-axure-workflow/SKILL.md
+fhmurakami/mba-ia-greenfield-project	0	None		False	None	代码	Projeto StreamTube para o MBA Eng. Software com IA da FCTECH	.agents/skills/figma-audit-tokens/SKILL.md
+finas/browser-cli	0	None		False	None	代码	Browser automation skill and cli for openclaw	SKILL.md
+flight505/skill-forge	0	None		False	None	代码	425 plugins, 2,810 skills, 200 agents for Claude Code. Open-source marketplace at tonsofskills.com with the cc	plugins/saas-packs/figma-pack/skills/figma-core-workflow-a/SKILL.md
+gabrielmoreira/agent-skills-mirror	0	None		False	None	代码	Periodically refreshed mirror of agents, skills, prompts and instruction files from public repositories.	mirrors/repos/jeremylongshore@claude-code-plugins-plus-skills/skills/.curated/figma-core-workflow-a/SKILL.md;mirrors/repos/jeremylongshore@tons-of-skills-marketplace/plugins/saas-packs/figma-pack/skills/figma-core-workflow-a/SKILL.md;mirrors/repos/jeremylongshore@tons-of-skills-marketplace/skills/.curated/figma-core-workflow-a/SKILL.md
+ginggk/twitter-screenshot-recreation	0	0	2020-03-08	False	None	来源	Recreating a twitter screenshot for fun with HTML and CSS! (to fine tune my skills)	
+grasmash/drupal-claude-skills	0	None		False	None	代码		skills/design-review/SKILL.md
+hajdu-patrik/ARSM	0	None		False	None	代码	ARSM is a mechanic-facing workshop management tool built for auto service businesses. It helps mechanics organ	.claude/skills/ui-ux-sync/SKILL.md
+hamelsmu/design-research	0	None		False	None	代码	Claude Code skill for comprehensive website design research using browser-automation agent teams	skills/design-research/SKILL.md
+hasanify/antigravity-skills	0	None		False	None	代码		extract-design/SKILL.md
+henryalouf/ruflow	0	None		False	None	代码		.agents/skills/antigravity-awesome-skills/skills/figma-automation/SKILL.md
+hoadh/antigravity-workflow-skills	0	None		False	None	代码	Repository containing environment settings, prompt engineering schemas, workflow macros, and specialized techn	.agent/skills/copywriting/SKILL.md
+holdonyb/frontend-design-references	0	0	2026-09-10	False	MIT	命名	Portable agent skill for frontend reference research, style extraction, and rendered visual calibration. Inclu	
+home-assistant/home-assistant.io	0	None		False	None	代码	:blue_book: Home Assistant User documentation	.claude/skills/document-integration-docs/SKILL.md
+hoodini/ai-agents-skills	0	None		False	None	代码	🧠 AI Agent Skills Repository - A curated collection of specialized skills for AI coding agents (Claude Code, G	skills/figma/SKILL.md
+hotalexnet/job-hunt-skills	0	0	2026-05-14	False	MIT	来源	Hermes Agent skills for automated job hunting on BOSS直聘. Scrape recommended listings, score each against your 	
+houx15/superpaper	0	None		False	None	代码		skills/setup-style/SKILL.md
+huyansheng3/ppt-skills	0	None		False	None	代码	ppt-skills-合集	skills/super-ppt/SKILL.md
+huytran1120/vie-agentic-skills	0	None		False	None	代码	AI agent skills. Copy a prompt to install.	skills/agency-carousel-growth-engine/SKILL.md;skills/clone-website/SKILL.md;skills/design-mirror/SKILL.md
+iizcm/site-clone-skill	0	0	2026-07-25	False	None	命名	Clone any public website into a faithful HTML/CSS replica using browser scraping, CSS extraction, and visual a	
+ilksese/dot-agents	0	None		False	None	代码	一些玩具	skills/seamaid-cross-site-sync/SKILL.md
+india518/HTML_CSS_practice	0	0	2013-07-03	False	None	来源	Recreating screenshots of sites in HTML and CSS to hone my skills.	
+ismail-1104/resume-analyzer	0	0	2026-01-06	False	MIT	命名	AI-powered resume analysis with NLP, entity extraction, skills assessment, and ML-based candidate recommendati	
+its-srushti/Job-Skill-Matcher	0	0	2025-09-23	False	None	命名	Description : Developed a Flask-based web application that matches candidate skills with job requirements usin	
+javimosch/supercli	0	None		False	None	代码	10,000+ CLI tools. One CLI to access. Zero configuration	plugins/dembrandt/skills/quickstart/SKILL.md
+jcrosento/frontend-mastery-skills	0	None		False	None	代码	Agent Skills for front-end mastery: inspect any site/photo/Figma pixel-by-pixel, extract tokens, build with As	skills/fe-extract/SKILL.md
+jd-opensource/JoySafeter	0	None		False	None	代码	🚀 JoySafeter: An enterprise AI Agent Platform—Not just chatting. building、running、testing, and tracing autonom	skills/pptx/SKILL.md
+jeremylongshore/tons-of-skills-marketplace	0	None		False	None	代码	Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi pack	plugins/saas-packs/figma-pack/skills/figma-migration-deep-dive/SKILL.md;skills/.curated/figma-core-workflow-a/SKILL.md;skills/.curated/figma-migration-deep-dive/SKILL.md
+jerseycheese/Narraitor	0	None		False	None	代码	Narraitor: A world-agnostic narrative-driven RPG framework using AI	.claude/skills/style-port/SKILL.md
+jezweb/claude-skills	0	None		False	None	代码	Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations.	plugins/frontend/skills/design-system/SKILL.md
+jjongguet/oh-my-product	0	None		False	None	代码		skills/design-system/SKILL.md
+jjspscl/estatedark-assessment	0	None		False	None	代码		.opencode/skills/figma-to-css-tokens/SKILL.md
+johnpwilkinson/figma-extract	0	0	2026-11-17	False	None	来源	Figma-to-React CLI toolkit: extracts design data via Figma REST API, resolves to Tailwind/shadcn, exports asse	
+joshferrara/ghostwriter	0	None		False	None	代码	Teach your agent how to write like you. A portable two-mode skill that turns your sent writing into a style gu	SKILL.md
+julianromli/ai-skills	0	None		False	None	代码	Claude Code, Droid, etc. Skills Ability	skills/clone-website/SKILL.md
+junielton/claude-base-dtk	0	None		False	None	代码		skills/dsqa/SKILL.md
+juspay/xyne-spaces	0	None		False	None	代码	The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai	apps/xyne-claw/brand-skills/brand-extraction/SKILL.md
+jwynia/agent-skills	0	None		False	None	代码		skills/tech/frontend/design/frontend-design/SKILL.md
+kannaka-labs/Kannaktopus	0	None		False	None	代码	Put up to 8 AI models on every coding task — blind spots surface before you ship. Claude Code plugin.	.claude/skills/extract-skill.md;skills/skill-extract/SKILL.md
+kennyzheng-builds/vibe-retrospect	0	None		False	None	代码	Dual-purpose vibe coding skill: retrospect your project or learn from others. Analyze codebase + git + session	SKILL.md
+kevintsai1202/teaching-site-skills	0	None		False	None	代码	11 agent skills (Anthropic Skills format) — one `npx skills add` installs the full pipeline for building inter	web-visual-verification/SKILL.md
+keweizhan/prompt-reverse-skill	0	0	2026-05-05	False	None	命名	AI-powered tool that converts images into structured prompts for generative models. Supports detailed scene an	
+kg-construct/BURP	0	None		False	None	代码	A Basic and Unassuming RML Processor	.agents/skills/write-baukasten/SKILL.md
+kiran2918/AI-powered-resume-analyzer	0	0	2025-07-29	False	None	命名	AI-powered resume analyzer built with FastAPI and Google Gemini. Parses resumes, matches them with job descrip	
+kobilyricsweb/skillalmanac-skills	0	None		False	None	代码	Skill Almanac: open skill packages for coding agents, scored at skillalmanac.com	skills/figma-to-code-handoff/SKILL.md
+kosif199022-jpg/kosif-atlas	0	None		False	None	代码	KOSIF Atlas: 14,793 Claude/ChatGPT skills as complete folders, with licenses and KOSIF security verdicts (mirr	skills/1851-figma-pack/5606-figma-core-workflow-a/SKILL.md
+kumarPiyush91/Resume-Match	0	0	2026-11-02	False	MIT	来源	Upload a resume, extract skills in your browser, and get live remote software jobs ranked by match score. Buil	
+laguagu/claude-code-nextjs-skills	0	None		False	None	代码	Claude Code skills for AI apps • Next.js 16 • AI SDK 7 • pgvector • bun	skills/chrome-devtools/SKILL.md
+langliu/skills	0	None		False	None	代码		skills/lan-hu-app/SKILL.md
+laurisolivares-dev/ai-job-market-analysis	0	0	2025-08-22	False	None	来源	EDA of the 2025 AI job market: skills demand, salary percentiles, and geography. Built with Python (Pandas, Ma	
+leosssvip-dot/website-replication-skill	0	None		False	None	代码	Skill for Claude Code / OpenAI Codex: audit a reference site and produce a differentiated parity plan (UI, int	SKILL.md
+lewislulu/html-ppt-skill	0	None		False	None	代码	HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML present	SKILL.md
+lidge-jun/cli-jaw-skills	0	None		False	None	代码	Reference skills for CLI-JAW (105 bundled skills)	article-writing/SKILL.md
+life-efficient/Everyday-Skills	0	None		False	None	代码		skills/extract-brand-from-website/SKILL.md
+lintendo/Axhub-Skills	0	None		False	None	代码		skills/extract-axure-data/SKILL.md;skills/extract-page-data/SKILL.md
+lionbenjamin/agent-templates	0	None		False	None	代码		skills/janitor/SKILL.md
+lishix520/academic-paper-skills	0	None		False	None	代码	Systematic framework for planning and writing academic papers using Claude Code. Includes strategist (planning	strategist/SKILL.md
+liuqiao666/ProtoFlow	0	None		False	None	代码	“ProtoFlow-AI原型”是一个现代化原型协作平台，它将传统的“静态需求描述”升级为“可运行的动态数字体验”。项目围绕“需求 → 文档 → 可交互原型 → 可复用资产”的工作流构建，不仅支持产品、设计和前端的高效协	skills/ai-studio-project-converter/SKILL.md;skills/local-axure-workflow/SKILL.md
+looput/dsh-finance-lab	0	None		False	None	代码	DeepSeek Harness finance plugin: direct market HTTP APIs, portfolio settings, model tools	skills/fund-analyst/SKILL.md;skills/fund-screener/SKILL.md;skills/market-morning-brief/SKILL.md
+lucaspressi/claudekit-engineer	0	None		False	None	代码		.claude/skills/copywriting/SKILL.md
+luwill/research-skills	0	None		False	None	代码	Some commonly used research experiences and processes are encapsulated into Agent skills.	paper-slide-deck/SKILL.md
+lxyeternal/MalSkillBench	0	None		False	None	代码	A benchmark and generation framework for malicious agent skills.	Dataset/Skills/benign/figma-sync/SKILL.md
+lza6/Armor-piercing-system-prompts	0	None		False	None	代码	这是一个系统破甲提示词，大家请按照自己的喜好来选择	03-逆向工程/extract-skill/SKILL.md;03-逆向工程/skill-extract/SKILL.md;11-文档与写作/design/SKILL.md
+majiayu000/claude-skill-registry-data	0	None		False	None	代码	Archived Claude Code skill files and metadata consumed by the Claude Skills Registry pipeline	data/style-inspector/SKILL.md;design/style-inspector-andreamk-ipsum-claude-marketp/SKILL.md;design/style-inspector/SKILL.md
+majiayu000/spellbook	0	None		False	None	代码	Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.	skills/css-debug/SKILL.md;skills/figma-to-code/SKILL.md;skills/figma-to-react/SKILL.md
+manhvann/codexkit	0	None		False	None	代码	Project-local Codex workspace kit with reusable skills, agents, hooks, plans, docs, and helper scripts for mul	.agents/skills/copywriting/SKILL.md
+marcosfsantos1980/mba-ia-greenfield-project-desafio	0	None		False	None	代码	Criação de Skills — Refatoração Arquitetural Automatizada	.agents/skills/figma-audit-tokens/SKILL.md;.claude/skills/figma-audit-tokens/SKILL.md
+marswaveai/skills	0	None		False	None	代码	Skills from ListenHub.ai & ColaOS	creator/SKILL.md
+master-co/css	0	None		False	None	代码	A markup-driven CSS orchestration language for developers and AI agents.	skills/master-css/SKILL.md
+mateusp7/mba-fullcycle-greenfield-project	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+mateusp7/mba-ia-greenfield-project	0	None		False	None	代码		.agents/skills/figma-audit-tokens/SKILL.md;.claude/skills/figma-audit-tokens/SKILL.md
+max-elliott/ShoppingListWebScraper	0	0	2021-04-06	False	None	来源	Fun little software development project I've created to improve my general coding style and skills.	
+mbombonato/mba-eng-ai-04-streamtube-upload-videos	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+mhdxbilal/Ai	0	None		False	None	代码		skills/skill-extract/SKILL.md
+michaelboeding/skills	0	None		False	None	代码	Personal collection of agent skills using the open SKILL.md standard. Works with Claude (claude.ai, Claude Cod	skills/style-guide/SKILL.md
+millken/deepai-mcp-servers	0	None		False	None	代码	Standalone MCP servers (docx, figma) extracted from deepai	.deepai/skills/figma-tailwind/SKILL.md
+modbender/skill-library-mcp	0	None		False	None	代码	An MCP server that provides on-demand skill loading for AI coding assistants.	data/actionbook/SKILL.md;data/casely/SKILL.md;data/figma-sync/SKILL.md
+mr-daedalium/ostack-saas	0	None		False	None	代码	ostack — AI-powered engineering team for Claude Code. Fork of gstack by Garry Tan.	design-review/SKILL.md
+mrodgersjs-web/designcode	0	None		False	None	代码	Meng To's DesignCode courses (designcode.io) as local data + zero-dependency CLI + stdio MCP server; skills/ m	skills/codux/SKILL.md
+multiplai-ai/ai-marketing-os	0	None		False	None	代码	Shared marketing workflows, signed releases, and a guided first workspace. MIT licensed.	sops/design-extract/SKILL.md
+munidevan/AI-Resume-Analyzer	0	0	2026-08-31	False	None	命名	A modern, comprehensive web application built with Flask that analyzes resumes (PDFs) and provides actionable 	
+murphytrueman/design-system-ops	0	None		False	None	代码	Claude Code skills for the work that keeps a design system alive	skills/theme-audit/SKILL.md
+nathanonn/agent-skills	0	None		False	None	代码		plugins/extract-design-md/skills/extract-design-md/SKILL.md;skills/extract-design-md/SKILL.md
+neero0x01/claudekit-engineer	0	None		False	None	代码	Claude Code engineer setup with skills, agents, hooks, and workflows	claude/skills/copywriting/SKILL.md
+neonwatty/css-animation-skill	0	None		False	None	代码	A Claude Code skill that generates self-contained HTML/CSS animations of app features for walkthroughs, demos,	SKILL.md
+ngoc2012/style-inspector-extension	0	None		False	None	代码	Extension in chrome to inspect element property in your browser and send to AI	SKILL.md
+nicolaiprodromov/puree	0	None		False	None	代码	A declarative UI framework for Blender addons and much more. 🥣	.agents/skills/extract/SKILL.md
+nim-lang/langserver	0	None		False	None	代码	The Nim language server implementation (based on nimsuggest)	SKILL.md
+no-session/pstack	0	None		False	None	代码	The solo founder's AI engineering stack. Fork of gstack, rebuilt for bootstrappers, indie hackers, and people 	design-review/SKILL.md
+notque/vexjoy-agent	0	None		False	None	代码	VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent	skills/meta/toolkit/SKILL.md
+nraford7/art-direct	0	None		False	None	代码	Claude Code skill for art directing visuals — ingest content, propose creative directions, generate AI image p	SKILL.md
+nusquama/design-md-skill	0	0	2026-08-29	False	None	代码,来源	Agent skill that extracts a complete, agent-ready design.md from any website, HTML file, image, or codebase — 	design-md-extract/SKILL.md
+oimiragieo/agent-studio	0	None		False	None	代码		.claude/skills/figma/SKILL.md
+okou-ai/okou-skills	0	None		False	None	代码		extract-template/SKILL.md;extract-template/pdf/SKILL.md
+opentiny/tiny-vue	0	None		False	None	代码	TinyVue is an enterprise-class UI component library of OpenTiny community, support both Vue.js 2 and Vue.js 3,	.agents/skills/theme.skill.md
+paolomoz/skills	0	None		False	None	代码		skills/figma-token-sync/SKILL.md
+partme-ai/workbuddy-agent-experts	0	None		False	None	代码		experts/plugins/aigc-content-team/skills/stitch-manage-design-system/SKILL.md;experts/plugins/stitch-design-team/skills/stitch-manage-design-system/SKILL.md
+patricio0312rev/skills	0	None		False	None	代码	Comprehensive library of +100 production-ready development skills covering every aspect of modern software eng	frontend/design-to-component-translator/SKILL.md
+patricio0312rev/skillset	0	None		False	None	代码	CLI tool to import production-ready development skills for Claude Code, Cursor, GitHub Copilot, and other AI c	templates/frontend/design-to-component-translator/SKILL.md
+pauldx/claudifying	0	None		False	None	代码	Supercharge Claude Code. Discover and share ~2.5K+ production-ready plugins, skills, hooks, and prompts built 	plugins/saas-packs/figma-pack/skills/figma-core-workflow-a/SKILL.md
+per-simmons/clone-app-pat-pro-public	0	None		False	None	代码		SKILL.md
+pibotspace/PiBot	0	None		False	None	代码	Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks	apps/plugins/media-desk/skills/media-desk-style/en/SKILL.md;packages/teams/builtin/groups/content-desk.pibot/skills/content-writer/media-desk-style/en/SKILL.md;packages/teams/builtin/roles/content-writer.pibot/skills/content-writer/media-desk-style/en/SKILL.md
+pinshuai/literature-review-skill	0	None		False	None	代码	A Claude Code skill for conducting systematic literature reviews	SKILL.md
+podo/design-agent-skills	0	None		False	None	代码	Design Skills for Agents	skills/figma-skill/SKILL.md
+pranavk429/unmake-web	0	0	2026-12-18	False	MIT	来源	Agent skill for recreating live websites and standalone UI components using Playwright, CDP, computed-style bl	
+praveen-hadoop/agentic-skills-runbook	0	0	2026-10-21	False	None	来源	Agentic website skill pack: legal scraping, own-code RE, UI patterns, skills.sh, Higgsfield-style design, Clar	
+qbox/skillhub	0	None		False	None	代码	七牛云官方与社区共建的 AI Agent Skill 仓库，沉淀可复用的能力扩展、工作流模板与最佳实践	wechat-article-skills/SKILL.md
+qiyan233/novelops-skill	0	None		False	None	代码	面向 OpenClaw 的长篇小说工作流技能骨架，支持状态管理、连续性审计与下一章上下文构建	SKILL.md
+qqqqqqiu0804/deepseek-harness-background	0	0	2026-11-06	False	MIT	命名	WorkBuddy skill: custom DeepSeek dsh web UI background image + opacity slider (real extracted CSS/JS)	
+quarto-dev/quarto-web	0	None		False	None	代码	Quarto website	.claude/skills/screenshot/SKILL.md
+rabee02/AI-Job-market-analytics	0	0	2026-07-24	False	None	来源	Python ETL + SQL analysis of 40,000 European data/AI job postings (2024–2026), tracking role growth, skill tre	
+rahulloyal/saas-motion-video-skill	0	0	2026-12-21	False	MIT	来源	AI Agent Skill for Claude Code, Codex, Copilot & Antigravity to generate Apple-style 60fps SaaS promo videos, 	
+rakovi4/continue-framework	0	None		False	None	代码		.claude/skills/align-design/SKILL.md
+rdoser13/free-claude-skills	0	None		False	None	代码	Free Claude marketing skills for Claude Code by Ryan Doser: 16 MIT-licensed skills for SEO, keyword research, 	anti-spam/SKILL.md
+reason-machines/trending-skills	0	None		False	None	代码	Trending Claude Code skills	skills/design-md-chrome-extractor/SKILL.md;skills/designlang-design-extract/SKILL.md
+redis/RedisInsight	0	None		False	None	代码	Redis GUI by Redis	.ai/skills/frontend/SKILL.md
+ricocc/rico-skills	0	None		False	None	代码	Claude Code Skills for content creation, design optimization, and resource curation.	skills/rico-design-md/SKILL.md
+rikitrader/theme-intelligence-extractor	0	0	2026-02-03	False	MIT	命名,来源	Claude Code skill that extracts design systems from any website - colors, typography, components, and more	
+rizqinrr/viserys-agent	0	None		False	None	代码	Engineering workflow pack for AI coding agents: PRD interviews, task breakdown, and bespoke design.	skills/get-design/SKILL.md
+rogerpaniagua/rg-brand-creator-skill	0	0	2026-10-14	False	MIT	来源	Claude skill that turns a reference site's style into your own brand DESIGN.md. Extracts with Dembrandt, verif	
+ronaldognunes/mba-ia-greenfield-project	0	None		False	None	代码	desafio pós graduação mba-ia-greenfield-project	.claude/skills/figma-audit-tokens/SKILL.md
+ruchichandrawal/Mission-Mars	0	0	2023-06-05	False	None	命名	Undertake a web-scraping and data analysis endeavor, applying expertise in HTML element extraction, Splinter, 	
+rzhade3/skills	0	None		False	None	代码	This repository contains many of the system prompts that I use for common tasks	copyediting/SKILL.md
+s2b-dev/smart-second-brain	0	None		False	None	代码	A free, open-source Obsidian plugin that makes your vault smarter: better search, an interactive knowledge gra	src/skills/defaults/widgets/SKILL.md
+saccerwin/antigravity-flow	0	None		False	None	代码	CLI to inject 1000+ production-grade skills into Antigravity IDE for consistent, agent-driven engineering work	skills/design-to-component-translator/SKILL.md
+sahajamit/figma-cli	0	None		False	None	代码	figma cli	src/skills/figma/SKILL.md
+saifulakmalxi/extract-design-system-skill	0	0	2026-09-04	False	MIT	来源	Agent skill: extract a reference site's design system into a portable, agent-ready toolkit (spec, tokens, CSS,	
+sandeco/mira-animator	0	None		False	None	代码	Agentes e templates para criação de slides animados com D3.js em HTML	agents/mira-squared/SKILL.md;agents/mira-thirds/SKILL.md;agents/mira-vertical/SKILL.md
+scaleway/ultraviolet	0	None		False	None	代码	A monorepo Design System with React components.	.opencode/skills/a11y-fix/SKILL.md
+senlindesign/taste-skill	0	None		False	None	代码	Claude Code skill — reverse-engineer any website's design taste: concrete tokens + opinionated trade-offs (WHY	SKILL.md
+shadimirza/google-homepage	0	0	2016-02-03	False	None	命名	Reverse engineering the Google homepage to test HTML and CSS skills!	
+shangbianai/pm-ai-guide	0	None		False	None	代码	产品经理 AI 提效超级实用指南 - 系统实战课程配套资料库	技术方案Skill/SKILL.md
+shivamchopra7/claude-skill-directory	0	None		False	None	代码		skills/data/design-to-component-translator/SKILL.md;skills/design/design-to-component-translator-patricio0312rev-skillset/SKILL.md;skills/design/design-to-component-translator/SKILL.md
+shoryabansalgithub/landing-demo	0	None		False	None	代码	Two landing page variants in Vite React, kept alongside their design notes	src/newskill.md
+shuangying0001-beep/svg-to-canvas-replica	0	0	2026-07-15	False	MIT	中文	SVG 图纸零误差转 Canvas（A4 印刷级）：A4 SVG 设计稿/工程图坐标文字样式零误差复刻到 Canvas，误差<0.001px。适合印刷打样、设计稿还原、报表导出。	
+sickn33/agentic-awesome-skills	0	None		False	None	代码	3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis	plugins/agentic-awesome-skills/skills/memory-forensics/SKILL.md;skills/anti-slop-design/SKILL.md;skills/memory-forensics/SKILL.md
+silentbalanceyh/r2mo-lain	0	None		False	None	代码	Momo SDD - Spec Driven Development	skills/mo-dev-vue2css/SKILL.md
+simota/agent-skills	0	None		False	None	代码	90 specialist AI agents + 3 project-local extensions for Claude Code / Codex CLI / Antigravity CLI (agy). Anth	pixel/SKILL.md
+singhsume123/xml-to-compose-skill	0	None		False	None	代码	Claude skill for converting Android XML layouts to Jetpack Compose	SKILL.md
+skeletorflet/opencode-supreme-setup	0	None		False	None	代码		.claude/skills/design-extract/SKILL.md
+skobak/pix	0	None		False	None	代码		skills/pix/SKILL.md
+special-place-administrator/citadel_codex	0	None		False	None	代码	A native fork of Citadel project	skills/design/SKILL.md
+staffanm/ferenda	0	None		False	None	代码	Ferenda downloads, parses, connects, and publishes large document repositories. It powers the Swedish legal in	.claude/skills/ux-audit/SKILL.md
+stephenturner/skill-brand-yml	0	None		False	None	代码	A Claude skill that generates _brand.yml files for Quarto projects.	SKILL.md
+steveyporter/odin-landing-page	0	0	2025-09-07	False	None	来源	An OdinProject Foundations assignment to replicate a landing page based on a provided screenshot. Skills requi	
+sunil-dsb/design.md	0	None		False	None	代码	Generate DESIGN.md, Tailwind themes, tokens, and prompts from any website.	SKILL.md
+syedahmad0786/leadforge	0	0	2026-07-18	False	None	来源	Talk gibberish, get ranked leads. Clay-style free lead-gen orchestrator: niche parse -> scrape -> extract -> v	
+synergycodes/ng-diagram	0	None		False	None	代码	ngDiagram – open-source Angular library for interactive diagrams, node-based editors, and workflow builders. A	skills/ng-diagram-export/SKILL.md
+tanyahk-hubs/SmartMatch-JD-Analyser	0	0	2026-06-24	False	None	命名	A polished, editorial-themed talent acquisition tool that parses job descriptions to extract required skills, 	
+tdimino/minoan-starter-kit	0	None		False	None	代码	A curated ~/.claude/ configuration for professional development workflows — 90+ skills, 46 hooks, and CLI tool	skills/integration-automation/figma-mcp/SKILL.md
+teemo1157/web-effect-extractor	0	0	2026-08-04	False	MIT	命名	A Codex skill for evidence-driven extraction and replay of DOM, CSS, SVG, Lottie, Framer, GSAP, scroll, and me	
+thedaviddias/Front-End-Checklist	0	None		False	None	代码	🗂 The essential checklist for modern web development, for humans and AI agents	skills/keyword-stuffing/SKILL.md
+thedesignproject/agent-skills	0	None		False	None	代码	A community-driven collection of skills, prompts, and workflows to help builders get the most out of Claude Co	skills/ux-audit/SKILL.md
+thejanubhai/neta.ink	0	None		False	None	代码		.claude/skills/design-to-component-translator/SKILL.md
+thejanubhai/sangathan	0	None		False	None	代码	an open source app for the indian movement	.agents/skills/design-to-component-translator/SKILL.md;.claude/skills/design-to-component-translator/SKILL.md
+thenewbinary/taste-pro	0	0	2026-12-12	False	MIT	来源	Hybrid visual + behavioral website design-system extraction skill (/taste-pro): fuses static computed styles, 	
+thepushkaraj/code-style-extractor	0	None		False	None	代码	An Agent Skill that reads your codebase and reverse-engineers your actual coding style from it, then generates	SKILL.md
+tiago-ferreira/streamtube	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+tight-studio/OpenBrand	0	None		False	None	代码	Extract brand assets (logos, colors, backdrops) from any website; open source alternative to Brand.dev	SKILL.md
+toddward/red-hat-quick-deck	0	None		False	None	代码		SKILL.md
+tonone-ai/tonone	0	None		False	None	代码	140 Claude Code specialist agents. Tell the lead what you're building, it proposes S/M/L scope with cost befor	skills/form-brand/SKILL.md
+tracyping-pm/tms-pm	0	None		False	None	代码	Bussiness memory to help me with my work	skills/ai-studio-project-converter/SKILL.md;skills/local-axure-workflow/SKILL.md
+tristanwerkmeister/scriptwizard	0	None		False	None	代码		SKILL.md
+tunnckoCore/skills	0	None		False	None	代码		skills/creative/design/extract-design-system/SKILL.md
+twbs/bootstrap	0	None		False	None	代码	The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the w	skills/bootstrap-webpack/SKILL.md
+typhon2580/ai_resume_analyser	0	0	2026-04-08	False	None	命名	AI-powered resume analyzer web app with PDF/TXT upload, skill extraction, resume scoring, job description matc	
+uxKero/anydesign	0	None		False	None	代码	Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token s	SKILL.md
+vanducng/skills	0	None		False	None	代码	A daily-driver collection of skills for agentic coding - a portable, agent-agnostic catalog managed with the v	skills/copywriting/SKILL.md
+vansh-nagar/Pixel-Perfect	0	None		False	None	代码	Pixel Perfect UI is a precision-crafted UI library built for developers and designers who care about details.	.claude/skills/component/SKILL.md
+vibeeval/vibecosystem	0	None		False	None	代码	Profile-based coding runtime for Claude Code and Codex. Lean core; opt-in quality, context, memory, orchestrat	skills/browser-debugging/SKILL.md;skills/clone-website/SKILL.md;skills/visual-verdict/SKILL.md
+vobase/vobase	0	None		False	None	代码	The app framework built for AI coding agents. Own every line. Your AI already knows how to build on it.	.claude/skills/react-components/SKILL.md
+wangk372/WorkBuddy-office-skills	0	None		False	None	代码	WorkBuddy 办公技能三件套：PPT / PDF / Word 生成与编辑（附技能创建框架）	docx/SKILL.md
+webiscorp/designskill-open	0	None		False	None	代码	Open collection of design skills (SKILL.md packages) & self-contained design-system previews · MIT · designski	skills/anydesign/SKILL.md
+webxos/webXOS	0	None		False	None	代码	web based operating system	skills/asset_gen_skill.md
+weikinhuang/dotfiles	0	None		False	None	代码	Cross platform home directory settings	config/pi/skills/ai-fetch-web/SKILL.md
+wenzyan/paper-deck-skills	0	None		False	None	代码	Claude Code skills for paper writing, figures, Word docs and slide decks	skills/doc-gen/SKILL.md
+wpank/ai	0	None		False	None	代码	A curated collection of 115 skills, 16 agents, and 48 commands for Claude Code and Cursor.	skills/extraction/SKILL.md
+wrpaiva/mba-ia-greenfield-project	0	None		False	None	代码		.claude/skills/figma-audit-tokens/SKILL.md
+xalgorix/xalgorix	0	None		False	None	代码	Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of 	internal/tools/skills/data/web-application-security/exploiting-broken-link-hijacking/SKILL.md
+xiaolinstar/xiaolin-docs	0	None		False	None	代码	SRE 运维工程师学习思考实践，职场生活、运维技术、前沿科技	tools/md-wechat/SKILL.md
+xue7106211/design-clone	0	0	2026-07-22	True	MIT	中文	[Legacy] 已迁入 allen-skills（高保真网页克隆 skill）	
+yanbo8806/frontend-dashboard-lab	0	0	2026-10-19	False	None	中文	原生 JavaScript 前端教学：模块化文旅大屏、8 课教程、ECharts、WebGL、API、Worker 与截图还原 Skill	
+yazzang-homelab/replica-suite	0	None		False	None	代码		skills/web-extract-styles/SKILL.md
+youngerweb2026/style-extraction	0	0	2026-10-26	False	None	命名	不二何的风格提炼 Skill：从参考图提炼色彩、影调、光线、材质、画面质感与情绪，生成可复用的中文视觉风格模块。	
+yournextstore/yournextstore	0	None		False	None	代码	AI-Native Open-Source Next.js commerce. Powered by Stripe. Ultra fast with typesafe Commerce SDK. Built for AI	.agents/skills/clone-website/SKILL.md
+ysf-ben/faculty_web_clone	0	0	2026-05-12	False	MIT	命名	Front-end clone of the official website & Student Portal (Espace Étudiant) of my university — Faculty of Scien	
+yuvrajangadsingh/brandmd	0	None		False	None	代码	Stop Claude Code/Cursor from guessing UI. Extract any website's design system into a spec-valid DESIGN.md that	SKILL.md
+zeon-kun/extract-design	0	None		False	None	代码		skills/extract-design/SKILL.md
+zero-slop-design/zero-slop-design-plugin	0	None		False	None	代码	Design skills and DESIGN.md tools for coding agents.	skills/extract-design/SKILL.md
+zikang-chen/DSH-Investment-Assistant	0	None		False	None	代码		skills/fund-analyst/SKILL.md;skills/fund-screener/SKILL.md;skills/portfolio-doctor/SKILL.md
+zinohome/CozyChat	0	None		False	None	代码		.claude/skills/design-to-component-translator/SKILL.md
+zinohome/RTMessage	0	None		False	None	代码		.github/skills/design-to-component-translator/SKILL.md

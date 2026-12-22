@@ -1,0 +1,20 @@
+bytes 234481 | 正文取自 main | 段落 172 | 字数约 3339 | 主题词 104
+标题: What I learned analyzing 1K forward deployed engineer jobs
+描述: Last Updated: January 25, 2026It seems every “cool” startup is hiring forward deployed engineers (FDE) these days. But…
+站点: Bloomberry | 作者线索: Henley Chiu | 发布时间字段: 2025-11-18T18:53:51+00:00
+日期(最早~最新): 2025-11-18 ~ 2026-09-29
+标题层级(25): h1:What I learned analyzing 1K forward de | h2:How are most companies defining “forwa | h2:1. What are the top 10 responsibilitie | h2:2. How much has demand for forward dep | h2:3. What is the average salary for forw | h2:3b. What is the average years of exper | h2:4. What coding skills do forward deplo | h2:5. What AI/ML skills do forward deploy | h2:6. What industries do forward deployed | h2:7. What soft skills do forward deploye | h2:8. What kind of companies typically hi | h2:9. What is the most popular career tra | h2:10. Are forward deployed engineers jus | h2:11. Are forward deployed engineers jus | h2:Conclusion | h2:Read Next | h2:Leave a Reply Cancel reply | h3:Type 1: The Builder FDE (60% of jobs – | h3:Type 2: The Sales Engineer+ (30% of jo | h3:Type 3: The Internal Tools Builder (10 | h3:Where do FDEs sit organizationally? | h3:Here are the most common roles people  | h3:I analyzed 44K companies to see who us | h3:I analyzed 1400 MCP servers – here’s w | h3:Who’s buying ChatGPT ads? I analyzed 1
+   Home What I learned analyzing 1K forward deployed engineer jobs
+   Last Updated: January 25, 2026 It seems every “cool” startup is hiring forward deployed engineers (FDE) these days. But what exactly are these mythical creatures? How much has demand grown? And more importantly, how much are they 
+   Here’s the problem: if you search “forward deployed engineer” jobs, you’ll find job postings that seem to describe completely different roles. Some emphasize heavy coding and travel. Others focus on demos and sales support. Some a
+   After analyzing all these FDE job postings, here’s what I learned: companies use “Forward Deployed Engineer” to describe three different jobs .
+   No wonder people are confused, and asking what the heck is a forward deployed engineer!
+   This is what most people think of when they hear “Forward Deployed Engineer.”
+   You’re a software engineer who embeds directly with customers to build, deploy, and maintain complex technical systems in production. Think of it as the hybrid of a senior software engineer and a technical consultant, but with way
+   Some specific examples from job postings:
+   Reducto: “Work within customer systems to build production applications with Claude models” and “deliver technical artifacts for customers like MCP servers , sub-agents, and agent skills that will be used in production workflows.”
+   Intercom: “Work hands-on with customers’ technical teams as a technical expert and trusted advisor, coding side-by-side to drive projects to completion.”
+   ConductorOne: “Design and implement connectors using Baton to legacy HR systems” and “build custom dashboards and reporting solutions for executive stakeholders.”
+   Databricks: “Embed with strategic customers to architect, design, and deploy AI/ML-powered solutions tailored to customer needs” and “design and develop applications spanning backend, frontend, and integrations.”
+   Vanta: “Embed with customer teams to design and implement integrations, data transformations, and reporting workflows” and “work hands-on across the stack — from APIs and SDKs to infrastructure configuration.”
+   Anyscale: “Embedded within customer teams” to “lead proof-of-value engagements, deployments, and enterprise adoption” while “spending extended time embedded with customers.”

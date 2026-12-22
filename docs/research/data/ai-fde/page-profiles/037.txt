@@ -1,0 +1,20 @@
+bytes 446028 | 正文取自 article | 段落 42 | 字数约 1984 | 主题词 16
+标题: What FDE means at OpenAI | OpenAI
+描述: What forward deployed engineering means at OpenAI
+站点: OpenAI | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-04-09 ~ 2026-10-22
+标题层级(7): h1:What FDE means at OpenAI | h2:Start with the outcome | h2:M ake success repeatable | h2:Close the intelligence gaps as they ap | h2:Go find the harder problem | h2:Author | h2:Keep reading
+   What we do, how we work, and how we solve enterprise’s toughest problems to deliver real impact. By: Colin Jarvis, Head of Forward Deployed Engineering at OpenAI
+   Learn more Watch the livestream (opens in a new window)
+   When Codex came out, someone on the team asked me, “What do we do when Codex can just one-shot the use cases we spent the last few months building?”
+   That question gets to the heart of what FDE means at OpenAI. We work alongside customers to understand their hardest problems and build solutions they can depend on. What we learn helps shape our products and gives Research concre
+   That is progress. If we make ourselves obsolete every couple of months, our FDE team is doing its job.
+   I founded the team in early 2025 to close what we call “the deployment gap”: the distance between what models appear capable of and what people can reliably use to do their work.
+   Model capabilities have moved faster than the systems and processes needed to put them to use. Sometimes the missing piece is a product. Sometimes a model performs well on a benchmark but cannot do the job with real-life variables
+   We focus on customers’ hardest problems. Where our models can do the job today, we work with Product and our customer to make the solution repeatable and, where they fall short, we work with customers and Research to define the ga
+   The challenge for John Deere , a 200 year-old agriculture business, was how to scale personalized advice for farmers. One example is See & Spray, its precision weed-control technology, which uses cameras and machine learning to id
+   But the problems are often wide open, there may be no established ground truth, and there is no playbook. Everyone wants to build something that has never existed. Fewer people want to do what it takes to get there.
+   Finding talented FDEs while raising the baseline for “good enough” has meant constant experimentation and application.
+   At the start of every FDE team session, I put up a slide with one core value: “Start with the outcome, do what it takes to succeed, then follow with scale”.
+   An impressive demo can go a long way before anyone asks whether it works in the real world.
+   Our job is to solve the customer’s problem to a standard we can stand behind in production.

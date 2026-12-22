@@ -1,0 +1,16 @@
+bytes 12828 | 正文取自 body | 段落 11 | 字数约 424 | 主题词 5
+标题: Ask HN: What's the Deal with Forward Deployed Engineers? | Hacker News
+描述: 
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-03-27 ~ 2026-04-02
+标题层级(0): 
+   Hacker News new | past | comments | ask | show | jobs | submit
+   Ask HN: What's the Deal with Forward Deployed Engineers?
+   2 points by rubyrenegade 8 months ago | past | favorite | 7 comments
+   We're hiring Forward Deployed Engineers at my company but can't seem to find the combo of strong coding chops + customer-facing experience we need. I know Palantir made this a coveted role not too long ago, but rumor has it the en
+   caprock 8 months ago | next [–] Significant chunks of the software engineer community self select into minimizing time spent with customers or even any non-engineers. It's understandable but unfortunate too. I would suggest lookin
+   rubyrenegade 8 months ago | parent | next [–] Thanks for the feedback! We're refocusing our efforts to find strong engineers who have the right instincts and soft skills to deal with customers. Travel will still be a part of the r
+   KellyCriterion 8 months ago | prev | next [–] I would just call them "enterprise integrators" or "system integrators", according to my understanding this is what the palantir guys are doing: Customizing the integration at the edge
+   rubyrenegade 8 months ago | parent | next [–] We actually don't want them to do exactly what the Palantir FDEs do. They will be customer-facing, but we're looking for people with a high degree of coding skill. We're getting lots o
+   8organicbits 8 months ago | prev [–] Are you sure you're offering a competitive salary?
+   rubyrenegade 8 months ago | parent [–] I think so. We've done the research on it. That doesn't mean we shouldn't revisit the salary, but I think there's a fundamental mismatch between what we're asking for and who is applying.

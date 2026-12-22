@@ -1,0 +1,20 @@
+bytes 109450 | 正文取自 main | 段落 24 | 字数约 1244 | 主题词 22
+标题: Becoming a Forward Deployed Engineer — AI Codex
+描述: The free path to a Forward Deployed Engineer career: what the role is, why every AI company is hiring for it, how to make the jump, Anthropic's own FDE training, the portfolio that signals readiness, 
+站点: AI Codex | 作者线索: - | 发布时间字段: -
+日期(最早~最新): - ~ -
+标题层级(4): h1:Becoming a Forward Deployed Engineer | h2:Getting hired | h2:Coming soon: kits for your next step | h2:Take these on Claude Academy first
+   for aspiring & working FDEs 13 guides · ~123 min
+   Short answer: a Forward Deployed Engineer works inside a client's company to get an AI product running in the real business. To become one, learn what the role involves, take Anthropic's FDE learning path or the free courses that 
+   Looking for Anthropic's training? The FDE learning path : who can take it, what it covers and the free version. Short on time? Read three: what the job is , how to get in , and what to build to prove it . About 27 minutes. Already
+   The role: part engineer, part operator, part account owner What an FDE does day to day: working inside a customer’s company to get an AI product running in the real business. How the role differs from a solutions engineer or consu
+   Why every AI lab copied Palantir in the same week Anthropic ($1.5B) and OpenAI ($10B) launched deployment ventures within days of each other, both built on Palantir’s FDE model. Why the labs are betting on it, and what that means 
+   The actual path from where you are now The honest route from software engineering, school, or consulting into an FDE seat. The four skills the job needs, the free training to take, and what the case-style interview tests. Written 
+   Anthropic’s partner-only FDE training, and the free courses that cover most of it Anthropic now has a Forward Deployed Engineer learning path (partners only), paid certification exams, and a nomination-only residency. What each on
+   The 5 portfolio projects that signal readiness Interviewers want proof you can build against a client’s messy data and a vague problem. Five projects that show it: what to build, what to include, and what to leave out.
+   A week on the job: live prototypes and saying no What the work looks like now that coding agents build the first draft: pilots, building a prototype while the customer is still talking, deciding how much care each request needs, a
+   The core deliverable: one routing layer for all the data Anthropic’s FDE job listing names MCP servers directly. This is often the first thing you build at a client: one interface that connects Claude to their CRM, billing, suppor
+   Connecting agents to real production systems Moving from a notebook demo to an agent that touches a client’s live systems. The patterns for safe writes, auth, and the failure handling that separates a pilot from something that sur
+   Access control: the enterprise non-negotiable Once AI can reach a client’s data, "everyone gets everything" won’t pass a security review. How to enforce permissions per tool in your own code, not by asking the model, and what revi
+   The full deliverable, end to end What the system you hand over looks like: the five-layer stack, the metrics to aim for, and what keeps a deployment running after you leave.
+   Scoping: the first week decides the next three months Most engagements that go wrong were scoped wrong in week one. A five-day discovery plan, the three queries to run on day one, and how to get a measurable definition of "working

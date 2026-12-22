@@ -1,0 +1,38 @@
+# 28 文档第二轮：补查、重试、推断网址的其它写法（2026-12-21）
+https://nabeelqu.co/the-palantir-philosophy  # 推断
+https://zoescaman.substack.com/p/the-roots-of-palantirs-success  # 推断
+https://www.zoescaman.com/p/the-roots-of-palantirs-success  # 推断
+https://thenewstack.io/forward-deployed-engineer-is-ais-hottest-job-as-openai-and-google-race-to-hire-heres-how-to-become-one/  # 推断
+https://fdeops.substack.com/
+https://www.marinawyss.com/blog/how-to-become-a-forward-deployed-engineer-2026-roadmap  # 推断
+https://krishnaik.in/
+https://fdelab.dev/
+https://vibeengines.com/
+https://outcomeschool.com/blog/how-do-you-become-a-forward-deployed-engineer  # 推断
+https://www.anthropic.com/news/claude-frontier-academy  # 推断
+https://www.palantir.com/offerings/forward-deployed-engineering/  # 推断
+https://umbrex.com/resources/the-forward-deployed-engineer-playbook
+https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-forward-deployed-engineer
+https://acalytica.com/forward-deployed-engineer/
+https://www.csdn.net/detail/weixin_42628941/295014
+https://blog.csdn.net/lincats/article/details/162164880
+https://thevccorner.com/p/the-forward-deployed-engineer-playbook-2026  # 推断
+https://getperspective.ai/blog/the-forward-deployed-engineer-playbook-how-to-structure-run-and-scale-an-fde-function-in-2026
+https://dev.to/truongpx396/the-forward-deployed-engineer-playbook-23d9
+https://dev.to/szymonpaluch/how-to-become-a-forward-deployed-engineer-5-steps-4fo4
+https://www.odaiwithanthropic.com/  # 推断
+https://www.palantir.com/careers/  # 推断
+https://zhuanlan.zhihu.com/p/2058299416394589529
+https://www.zhihu.com/question/1920537934953689692
+https://lhbzx1984.github.io/
+https://xiaohu.ai/
+https://www.cnblogs.com/xiaobaiysf/
+https://www.functorz.com/blog_article/blog/what-is-forward-deployed-engineer
+https://www.datacamp.com/blog/what-is-forward-deployed-engineer
+https://www.coursera.org/professional-certificates/ibm-forward-deployed-engineer-for-enterprise-ai
+https://www.udemy.com/course/ai-fde-the-forward-deployed-engineer-agentic-ai-architect/  # 推断
+https://www.iit.edu/blog/forward-deployed-engineer
+https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408
+https://www.interviewquery.com/p/ai-forward-deployed-engineer-jobs-2025
+https://arxiv.org/abs/2610.22350
+https://www.emergentmind.com/  # 对照：无关站，用来确认脚本在跑

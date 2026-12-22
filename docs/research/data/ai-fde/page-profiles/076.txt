@@ -1,0 +1,20 @@
+bytes 152830 | 正文取自 article | 段落 30 | 字数约 944 | 主题词 18
+标题: AI jobs: Forward deployed engineers in demand | The Straits Times
+描述: Discover the booming demand for forward deployed engineers, a hot new AI job in Singapore combining tech skills with client communication. Read more at straitstimes.com.
+站点: The Straits Times | 作者线索: Lee Li Ying | 发布时间字段: 2026-06-13T21:00:00.000Z
+日期(最早~最新): 2026-06-13 ~ 2026-06-25
+标题层级(1): h1:The hottest new AI job: Forward deploy
+   The hottest new AI job: Forward deployed engineers are in demand in Singapore
+   Sign up now: Get ST's newsletters delivered to your inbox
+   Forward deployed engineers typically embed themselves directly in banks, hospitals, ports or factories to build custom AI solutions. ST PHOTO: KELVIN CHNG
+   SINGAPORE - Singapore’s drive to put artificial intelligence to work is creating a surge in vacancies for forward deployed engineers – tech professionals who combine software skills with the ability to explain technology to client
+   American cloud company Databricks, which already employs about 30 forward deployed engineers here, also told ST that it plans to add over 30 positions this year.
+   The surge in demand for forward deployed engineers is a phenomenon in the last two years as companies move out of AI experimentations to deploy the technology in real-world operational settings.
+   “Singapore is the regional headquarters for many banks, insurers, logistics companies, healthcare groups and public-sector-linked enterprises,” said Dr David Leong, chairman of manpower consultancy PeopleWorldwide Consulting.
+   “These organisations do not just want AI tools; they want AI tools embedded safely into workflows, compliance systems and customer operations.” Leong noted that traditional tech deployment models are too slow for the AI era. While
+   The role also commands a premium as finding candidates who possess both technical AI literacy and top-tier communication skills is challenging.
+   David Blasco, country director at Randstad Singapore, said that the recruitment agency saw over 400 active job listings for FDEs on local job portals in 2025, a jump from the 80 listings in 2024.
+   Blasco also said the annual pay for a mid-career forward deployed engineer is at least $120,000.
+   Comparatively, the starting annual salary for a traditional business analyst is $80,000, while a traditional software engineer draws at least $90,000, he said.
+   Databricks is among the most generous pay masters, offering a monthly pay of at least $20,700 for an advertised forward deployed engineer role on MyCareersFuture.
+   “We view our forward deployed engineers as a highly strategic role. They are not just maintaining systems; they are directly driving high priority business outcomes for our enterprise customers,” said Jason Martin, vice-president 

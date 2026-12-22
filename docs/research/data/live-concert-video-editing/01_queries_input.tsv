@@ -1,0 +1,70 @@
+A 剪辑器	repo	capcut alternative
+A 剪辑器	repo	video editor mcp
+A 剪辑器	repo	capcut mcp
+A 剪辑器	repo	剪映 mcp
+A 剪辑器	repo	premiere mcp
+A 剪辑器	repo	davinci resolve mcp
+A 剪辑器	repo	video editing agent
+A 剪辑器	repo	video editing skill
+A 剪辑器	repo	剪辑 skill
+A 剪辑器	repo	AI video editor
+A 剪辑器	repo	open source video editor
+A 剪辑器	repo	text-based video editing
+A 剪辑器	repo	video editor rust
+A 剪辑器	repo	nonlinear video editor
+A 剪辑器	repo	timeline mcp
+B 音频	repo	vocal remover
+B 音频	repo	music source separation
+B 音频	repo	stem separation
+B 音频	repo	speech enhancement
+B 音频	repo	audio denoising
+B 音频	repo	人声分离
+C 听写与字幕	repo	whisper
+C 听写与字幕	repo	whisperx
+C 听写与字幕	repo	faster-whisper
+C 听写与字幕	repo	whisper subtitles
+C 听写与字幕	repo	lyrics transcription
+C 听写与字幕	repo	forced alignment
+C 听写与字幕	repo	video translation dubbing
+C 听写与字幕	repo	subtitle generator
+C 听写与字幕	repo	字幕 生成
+D 找画面	repo	video semantic search
+D 找画面	repo	CLIP video search
+D 找画面	repo	video search engine
+D 找画面	repo	highlight detection video
+D 找画面	repo	auto clip
+D 找画面	repo	video highlight detection
+D 找画面	repo	video moment retrieval
+D 找画面	repo	emotion recognition
+D 找画面	repo	video captioning
+E 画面	repo	video stabilization
+E 画面	repo	gyroflow
+E 画面	repo	video super resolution
+E 画面	repo	video frame interpolation
+E 画面	repo	slow motion video
+E 画面	repo	low light enhancement
+E 画面	repo	video denoising
+E 画面	repo	auto reframe
+E 画面	repo	video object tracking
+E 画面	repo	face restoration
+E 画面	repo	补帧
+E 画面	repo	视频 超分
+F 节拍与同步	repo	beat detection
+F 节拍与同步	repo	beat tracking
+F 节拍与同步	repo	audio sync video
+F 节拍与同步	repo	multicam sync
+F 节拍与同步	repo	music video editor
+F 节拍与同步	repo	卡点
+G 中文与场景	repo	自动剪辑
+G 中文与场景	repo	智能剪辑
+G 中文与场景	repo	剪辑 agent
+G 中文与场景	repo	concert video
+H 只搜README	readme	"concert" in:readme "setlist"
+H 只搜README	readme	"multi-cam" in:readme sync audio
+H 只搜README	readme	"MCP" in:readme "video editor" timeline
+H 只搜README	readme	"演唱会" in:readme 剪辑
+H 只搜README	readme	"slow motion" in:readme "frame interpolation"
+H 只搜README	readme	"beat" in:readme "auto edit"
+I 代码	code	filename:SKILL.md 剪辑
+I 代码	code	filename:SKILL.md video editing
+I 代码	code	filename:SKILL.md ffmpeg edit

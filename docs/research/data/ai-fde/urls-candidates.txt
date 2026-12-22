@@ -1,0 +1,115 @@
+# 28 文档：候选网址（2026-12-21）。行尾写"推断"的是从 Brave 的可读路径还原的，网址可能不准
+# 来源：WebSearch、Hacker News Algolia 接口、Brave、Bing RSS、GitHub 搜索
+########## A 个人网站 / 博客 / 个人通讯
+https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers
+https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/
+https://kairollmann.de/2025/11/06/forward-deployed-engineer-the-new-full-stack-frontier/
+https://fdehub.substack.com/p/what-fdes-actually-do-all-week
+https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde
+https://javisantana.com/fde/en/
+https://www.barry.ooo/posts/fde-culture
+https://wanjiko.substack.com/p/am-i-a-forward-deployed-engineer
+https://mwvdveld.substack.com/p/who-owns-the-roadmap-six-ways-to
+https://www.fdeverything.com/p/how-you-can-determine-what-the-fde
+https://newsletter.gtmengineering.ai/p/forward-deployed-engineering-101
+https://theagenticfounder.com/fde-guide
+https://keithbrown.com/forward-deployed-engineers
+https://rnc.dev/
+https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/
+https://www.aienablementinsider.com/p/do-you-really-need-forward-deployed-engineers
+https://fdeops.substack.com/the-forward-deployed-engineering-playbook  # 推断
+https://nextplayso.substack.com/
+https://devshreebharatia.substack.com/
+https://szymonpaluch.com/blog/posts/forward-deployed-ai-engineer
+https://www.marinawyss.com/
+https://krishnaik.in/tutorials/ai-forward-deployed-engineer-roadmap  # 推断
+https://forward-deployment-engineer.com/blog
+https://fdelab.dev/fde-lab/how-to-become-a-forward-deployed-engineer  # 推断
+https://acalytica.com/forward-deployed-engineer/index.html
+https://vibeengines.com/forward-deployed-engineer-learning-path  # 推断
+https://outcomeschool.com/
+https://thinkwithclaude.com/blog/fde-beginner-skills-roadmap
+https://aicodex.to/learn/forward-deployed-engineer
+https://devopsschool.com/blog/forward-deployed-engineer-masterclass
+https://jaygoel.com/posts/building-an-fde-motion/
+https://www.latent.space/p/forward-deployed-engineer-best-practices
+https://www.flybridge.com/ideas/the-bow/why-95-of-startups-get-the-forward-deployed-engineer-role-completely-wrong
+https://www.emcap.com/thoughts/ai-models-are-the-gold-forward-deployed-engineers-are-the-gold-miners
+https://madsalt.tech/blog/what-is-a-forward-deployed-engineer/
+https://leanpub.com/fde-handbook
+https://www.svpg.com/forward-deployed-engineers/
+https://builders.ramp.com/post/forward-deployed-engineering
+https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm
+https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/
+########## B 官方 / 公司 / 机构
+https://openai.com/index/forward-deployed-engineering-means/
+https://anthropic-partners.skilljar.com/path/claude-fde
+https://a16z.com/services-led-growth/
+https://www.a16z.news/p/introducing-the-a16z-fde-fellowship
+https://www.atlassian.com/blog/announcements/atlassians-forward-deployed-engineering-playbook  # 推断
+https://aws.amazon.com/partners/programs/specializations/forward-deployed-engineering/
+https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-forward-deployed-engineer
+https://www.idc.com/resource-center/definitions/what-is-forward-deployed-engineering/
+https://www.cognizant.com/us/en/glossary/forward-deployed-engineer
+https://www.netguru.com/blog/forward-deployed-engineer-role-guide
+https://umbrex.com/resources/the-forward-deployed-engineer-playbook
+https://www.thevccorner.com/
+https://www.palantir.com/
+https://www.anthropic.com/news
+########## C 媒体报道 / 百科 / 事实
+https://en.wikipedia.org/wiki/Forward_Deployed_Engineer
+https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408
+https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e
+https://www.wsj.com/cio-journal/demand-for-forward-deployed-engineers-is-leading-to-1-5-million-paychecks-c1cd713a
+https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html
+https://techcrunch.com/2026/06/30/amazon-launches-new-1-billion-fde-org-following-openai-and-anthropic/
+https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/
+https://www.theregister.com/channel/2026/10/03/palantirs-fondness-for-french-food-cooked-up-techs-latest-fad-forward-deployed-engineers/5300360
+https://www.interviewquery.com/p/ai-forward-deployed-engineer-jobs-2025
+https://www.cio.com/article/4259054/whats-a-forward-deployed-engineer-a-hybrid-tech-consulting-role-on-the-rise.html  # 推断
+https://www.straitstimes.com/tech/the-hottest-new-ai-job-forward-deployed-engineers-are-in-demand-in-singapore  # 推断
+https://www.iit.edu/blog/forward-deployed-engineer
+https://www.geeksforgeeks.org/blogs/forward-deployed-engineer-role-skills-salary-roadmap/
+https://www.datacamp.com/blog/what-is-forward-deployed-engineer
+https://www.futurense.com/blog/fde-forward-deployed-engineers
+https://careerservices.fas.harvard.edu/blog/2026/08/01/forward-deployed-engineer-interview-the-definitive  # 推断
+########## D 学习 / 课程 / 路线图
+https://roadmap.sh/forward-deployed-engineer
+https://fde.academy/
+https://fde.academy/blog/how-to-become-a-forward-deployed-engineer
+https://interviewkickstart.com/courses/forward-deployed-engineering
+https://www.mygreatlearning.com/academy/learn-for-free/courses/forward-deployed-engineering
+https://www.scaler.com/ai-forward-deployed-engineer-course
+https://productschool.com/courses/forward-deployed-engineering-certification  # 推断
+https://joinplank.com/ai-accelerator  # 推断
+https://superml.org/tutorials/fde-interview-questions
+https://www.amazon.com/dp/B0FXSZW5HB
+https://arxiv.org/abs/2610.22350
+https://www.coursera.org/professional-certificates/ibm-forward-deployed-engineer-for-enterprise-ai  # 推断
+https://www.udemy.com/course/ai-fde-the-forward-deployed-engineer-agentic-ai-architect/  # 推断
+########## E 招聘 / 社区
+https://www.forwarddeployed.fun/
+https://topfdejobs.com/
+https://news.ycombinator.com/item?id=48507410
+https://news.ycombinator.com/item?id=47542553
+########## F 中文
+https://zhuanlan.zhihu.com/p/2058299416394589529
+https://lhbzx1984.github.io/fde
+https://fdesky.com/library.html
+https://www.cnblogs.com/xiaobaiysf/p/23037239
+https://wmyskxz.cn/weekly/192
+https://xiaohu.ai/jiedu/deep
+https://developer.aliyun.com/article/1754583
+https://developer.aliyun.com/article/1761742
+https://developer.cloud.tencent.com/article/2742847
+https://doc.gpt88.cc/docs/blog/fde-zero-to-one-entry-guide
+https://blog.csdn.net/weixin_46961967/article/details/161236127
+https://blog.csdn.net/lincats/article/details/162164880
+https://www.datacamp.com/zh/blog/what-is-forward-deployed-engineer
+https://www.functorz.com/blog_article/blog/what-is-forward-deployed-engineer
+https://learnku.com/articles/98051
+https://learnku.com/articles/95591
+https://www.odooapp.cn/blog
+https://fdechina.ai/
+https://open-fde.com/
+https://zhuanlan.zhihu.com/p/2106353746166932802

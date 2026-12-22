@@ -1,0 +1,418 @@
+<!-- rq223-banner -->
+<p align="center"><img alt="EveryInfra MCP Server & Agent Plugin — Structured public web data (139 platforms, 1,151 APIs), platform-native video transcripts and 17 web search tools for AI agents" src="assets/banner-en.jpg" width="100%"></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="A line spider walks across a Xiaohongshu note, a TikTok video and an Amazon product; each field it lands on is typed out as JSON. 1,151 data APIs across 139 platforms." src="assets/hero-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://cursor.com/en/install-mcp?name=everyinfra&config=eyJ1cmwiOiJodHRwczovL2FwaS5ldmVyeWluZnJhLmNvbS9tY3AiLCJoZWFkZXJzIjp7IkF1dGhvcml6YXRpb24iOiJCZWFyZXIgPEFQSSBLZXk%2BIn19"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cursor.com/deeplink/mcp-install-light.svg"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Add EveryInfra MCP server to Cursor" height="28"></picture></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=everyinfra&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.everyinfra.com%2Fmcp%22%2C%22headers%22%3A%7B%22Authorization%22%3A%22Bearer%20%3CAPI%20Key%3E%22%7D%7D"><img src="https://img.shields.io/badge/Install_in_VS_Code-0065A9?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Install in VS Code"></a>
+  <a href="#claude-code"><img src="https://img.shields.io/badge/Claude_Code-one_command-B4532A?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code: one command"></a>
+  <a href="#codex"><img src="https://img.shields.io/badge/Codex-one_command-2F363D?style=for-the-badge" alt="Codex: one command"></a>
+  <a href="https://glama.ai/mcp/servers/everyinfra/everyinfra-agent-plugins/schema"><img src="https://img.shields.io/badge/Glama_TDQS-A_(4.4%2F5.0)-16A34A?style=for-the-badge" alt="Glama TDQS A 4.4/5.0"></a>
+  <a href="https://sealkeeper.run/agents/everyinfra.com/api-everyinfra-com"><img src="https://img.shields.io/badge/SealKeeper-SEAL_Silver-475569?style=for-the-badge" alt="SealKeeper SEAL Silver Active"></a>
+  <a href="https://chromewebstore.google.com/detail/gnmkblkcbedikacekhcbjklafgdifknk"><img src="https://img.shields.io/badge/Official_Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Chrome Extension: EveryInfra Page Data to JSON & MCP"></a>
+  <a href="https://gitmcp.io/everyinfra/everyinfra-agent-plugins"><img src="https://img.shields.io/badge/GitMCP-Agent_Docs-111827?style=for-the-badge" alt="Connect EveryInfra docs via GitMCP"></a>
+  <a href="https://marketplace.dify.ai/plugins/everyinfra/everyinfra"><img src="https://img.shields.io/badge/Dify_Marketplace-155EEF?style=for-the-badge" alt="Official Dify Marketplace Plugin"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/everyinfra/everyinfra-agent-plugins/stargazers"><img src="https://img.shields.io/github/stars/everyinfra/everyinfra-agent-plugins?style=social" alt="GitHub stars"></a>
+</p>
+
+<p align="center"><b>English</b> · <a href="i18n/README.zh-CN.md">简体中文</a> · <a href="i18n/README.es.md">Español</a></p>
+
+# EveryInfra MCP Server & Agent Plugin
+
+One API key and one MCP endpoint for public web data: **1,151 data APIs across 139 platforms**, platform-native video transcripts across 9 video platforms ($0.56/1K native captions; $2.50/1K min long-video ASR), and 17 web read/map/crawl/search tools. Pay-as-you-go USD from $0.56 per 1,000 calls with per-key spend caps and RPM limits.
+
+> **New · [`firecrawl-v1-migration`](./plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md) Skill & [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli)**: Drop-in `$0.69/1K` replacement for Firecrawl v1 HTTP 410 (`/v1/scrape` -> `read`, `/v1/map` -> `map`, `/v1/crawl` -> `crawl`) via CLI, Remote MCP, n8n Template #16, and `langchain-everyinfra` `EveryInfraWebLoader` ([Get API Key](https://everyinfra.com/app?ref=d1-fc410-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-fc410-b1)).
+> **New · [`marketing-voc-research`](./marketing-voc-research/) Agent Skill**: Turn any competitor brand into a cited **`VoC Campaign Brief`** from live **Trustpilot + G2 + App Store + Reddit + TikTok** reviews + landing-page diff ([Get API Key](https://everyinfra.com/app?ref=d1-mktvoc-b1) · [Docs](https://everyinfra.com/en/docs?ref=d1-mktvoc-b1)).
+
+<table>
+<tr><th width="50%">Without EveryInfra</th><th width="50%">With EveryInfra</th></tr>
+<tr><td valign="top">
+
+- ❌ Your agent can't read <img src="assets/icons/tiktok.svg" width="16" height="16" alt=""> TikTok, <img src="assets/icons/instagram.svg" width="16" height="16" alt=""> Instagram or <img src="assets/icons/xiaohongshu.svg" width="16" height="16" alt=""> Xiaohongshu: logins and blocked requests stop it.
+- ❌ One scraper per platform, rewritten every time the page changes.
+- ❌ Unpredictable monthly subscriptions and brittle browser pools.
+
+</td><td valign="top">
+
+- ✅ Your agent picks the API and checks the inputs itself.
+- ✅ Every platform comes back in the same JSON shape.
+
+</td></tr>
+</table>
+
+<!-- rq223-listed -->
+## Listed on 9 directories
+
+Each card opens our listing on that directory.
+
+<p align="center">
+  <a href="https://modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra"><img src="assets/launch-cards/modelscope-en.jpg" width="32%" alt="EveryInfra on ModelScope"></a>
+  <a href="https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data"><img src="assets/launch-cards/cursor-en.jpg" width="32%" alt="EveryInfra on Cursor Directory"></a>
+  <a href="https://clawhub.ai/skills/everyinfra"><img src="assets/launch-cards/clawhub-en.jpg" width="32%" alt="EveryInfra on ClawHub"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=everyinfra"><img src="assets/launch-cards/mcp-registry-en.jpg" width="32%" alt="EveryInfra on MCP Registry"></a>
+  <a href="https://glama.ai/mcp/connectors/com.everyinfra/everyinfra"><img src="assets/launch-cards/glama-en.jpg" width="32%" alt="EveryInfra on Glama"></a>
+  <a href="https://lobehub.com/mcp/everyinfra"><img src="assets/launch-cards/lobehub-en.jpg" width="32%" alt="EveryInfra on LobeHub"></a>
+  <a href="https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da"><img src="assets/launch-cards/qoder-en.jpg" width="32%" alt="EveryInfra on Qoder"></a>
+  <a href="https://rapidapi.com/xiaoxihexiaoyu/api/xiaohongshu-rednote-scraper-api"><img src="assets/launch-cards/rapidapi-en.jpg" width="32%" alt="EveryInfra on RapidAPI"></a>
+  <a href="https://integrations.sh/everyinfra.com"><img src="assets/launch-cards/integrations-sh-en.jpg" width="32%" alt="EveryInfra on integrations.sh"></a>
+</p>
+
+## 139 platforms, one JSON shape
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/platform-wall-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/platform-wall-en-light.svg">
+    <img alt="Logos of 23 of the 139 platforms with their number of data APIs" src="assets/platform-wall-en-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center"><a href="https://everyinfra.com/en/market?ref=d1-plugin-market-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=all_platforms"><b>All 139 platforms and 1,151 APIs →</b></a></p>
+
+## Quick start
+
+**1. Get an API key** in the [EveryInfra console](https://everyinfra.com/app?ref=d1-plugin-key-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart_key#keys) (signing up creates your first key; [quickstart guide](https://everyinfra.com/en/docs?ref=d1-plugin-docs-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=quickstart#quickstart)). Listing the tools works without a key.
+
+**2. Add it to your agent.**
+
+<a id="claude-code"></a>*<img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code*
+
+```bash
+claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
+  --header "Authorization: Bearer <API Key>"
+```
+
+<a id="codex"></a>*<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex*
+
+```bash
+export EVERYINFRA_API_KEY="<API Key>"
+codex mcp add everyinfra --url https://api.everyinfra.com/mcp \
+  --bearer-token-env-var EVERYINFRA_API_KEY
+```
+
+**<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor / <img src="assets/icons/vscode.svg" width="16" height="16" alt=""> VS Code**: click the install button at the top, then replace `<API Key>`.
+
+**3. Ask in plain words.** Your agent calls `everyinfra_call_api`:
+
+```txt
+Search Xiaohongshu (RedNote) notes for "露营装备", batch-export comments via comments_batch, and screen Pugongying creators via pgy_content_square.
+```
+
+> **Featured — Xiaohongshu (RedNote) 21 Sync APIs** (20 endpoints at `$5.56/1K`, Pugongying `pgy_content_square` at `$16.00/1K`, no cookies/browser): Note search, `comments_batch` export, Pugongying creator screening, brand sentiment, product selection & reviews → [Xiaohongshu API Docs](https://everyinfra.com/en/xiaohongshu-api?ref=d1-xhs-wf-b1)
+
+## MCP, plugin or REST?
+
+| You want | Use | You get |
+| --- | --- | --- |
+| Live tools in an agent | Remote MCP | `https://api.everyinfra.com/mcp`, 10 live tools (`Glama TDQS A · 4.4/5.0`, `SealKeeper Silver`) |
+| Reusable workflows | This plugin | **16 skills** (router, product, migration, VoC & open `SKILL.md`) plus MCP metadata |
+| A shell or a coding agent | Command line | [`@everyinfra/cli`](https://github.com/everyinfra/everyinfra-cli) (`npx -y @everyinfra/cli` / `uvx everyinfra-cli`): dry-run previews, `--jsonl`, sandbox |
+| Visual workflows & AI Agents | Official n8n / Dify / Coze | [`n8n-nodes-everyinfra@0.2.3`](https://github.com/everyinfra/n8n-nodes-everyinfra) (Verified, 19 templates), [Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra), [`coze-plugin/`](./coze-plugin/) |
+| An app, framework or Edge worker | Official SDKs & Starters | [API docs](https://everyinfra.com/en/docs?ref=d1-plugin-rest-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=path_rest) + 25+ official AI framework, language & edge kits below |
+
+### Official AI Framework, Language SDK & Edge Starter Matrix
+
+| Category | Official Kits in This Repository |
+| --- | --- |
+| **TypeScript / JS Agent Frameworks** | [`vercel-ai-sdk/`](./vercel-ai-sdk/) · [`anthropic-claude-ts/`](./anthropic-claude-ts/) · [`openai-agents-ts/`](./openai-agents-ts/) · [`langgraph-js/`](./langgraph-js/) · [`mastra-integration/`](./mastra-integration/) |
+| **Python AI Agent Frameworks** | [`pydantic-ai/`](./pydantic-ai/) · [`openai-agents/`](./openai-agents/) · [`autogen/`](./autogen/) · [`semantic-kernel/`](./semantic-kernel/) · [`google-adk/`](./google-adk/) · [`smolagents/`](./smolagents/) · [`dspy/`](./dspy/) · [`strands-agents/`](./strands-agents/) · [`agno-toolkit/`](./agno-toolkit/) · [`haystack-integration/`](./haystack-integration/) |
+| **Zero-Dep Language SDKs** | [`go-sdk/`](./go-sdk/) (`Go`) · [`ruby-sdk/`](./ruby-sdk/) (`Ruby`) · [`swift-sdk/`](./swift-sdk/) (`Swift 6`) |
+| **Edge, MCP Bridge & Connectors** | [`cloudflare-worker/`](./cloudflare-worker/) · [`nextjs-edge-starter/`](./nextjs-edge-starter/) · [`glama-mcp-proxy/`](./glama-mcp-proxy/) · [`dify-plugin/`](./dify-plugin/) · [`coze-plugin/`](./coze-plugin/) · [`airbyte-connector/`](./airbyte-connector/) · [`postman/`](./postman/) |
+| **Migration Cookbooks & Open Skills** | [`cookbooks/migration-410-cse/`](./cookbooks/migration-410-cse/) (`TwitterAPI.io 410` & `Google CSE 2027`) · [`hermes-skill/`](./hermes-skill/) · [`marketing-voc-research/`](./marketing-voc-research/) |
+
+Plugin install for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code: see [Plugin install by host](#plugin-install-by-host).
+
+## Community
+
+[<img src="assets/icons/discord.svg" width="16" height="16" alt=""> Discord](https://discord.gg/9f6KmfekZC) · [<img src="assets/icons/telegram.svg" width="16" height="16" alt=""> Telegram: Everyinfra bot](https://t.me/everyinfra_bot) · [Issues](https://github.com/everyinfra/everyinfra-agent-plugins/issues) · [Pricing](https://everyinfra.com/en/pricing?ref=d1-plugin-price-b1&utm_source=github&utm_medium=readme&utm_campaign=everyinfra-agent-plugins&utm_content=community_pricing)
+
+Listed on [<img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glama](https://glama.ai/mcp/connectors/com.everyinfra/everyinfra) · [<img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor Directory](https://cursor.directory/plugins/everyinfra-tiktok-instagram-amazon-data) · [<img src="assets/icons/modelscope.svg" width="16" height="16" alt=""> ModelScope MCP](https://www.modelscope.cn/mcp/servers/xiaoyuaimaomao/EveryInfra) · [<img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub](https://clawhub.ai/skills/everyinfra) · [<img src="assets/icons/lobehub.svg" width="16" height="16" alt=""> LobeHub](https://lobehub.com/mcp/everyinfra) · [<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder marketplace](https://qoder.com/en/marketplace/skill?id=ed671cc1-a1c5-400e-9179-9fa7c097a3da) · [<img src="assets/icons/rapidapi.svg" width="16" height="16" alt=""> RapidAPI](https://rapidapi.com/xiaoxihexiaoyu/api/xiaohongshu-rednote-scraper-api) · [integrations.sh](https://integrations.sh/everyinfra.com) · the official <img src="assets/icons/mcp.svg" width="16" height="16" alt=""> MCP Registry (`io.github.xiaoxihexiaoyu/everyinfra`).
+
+<sub>Numbers come from the live catalog on 2026-12-22 (`139` platforms / `1,151` capabilities). The live catalog and MCP tool schemas are authoritative.</sub>
+
+---
+
+## What is in this repository
+
+This repository packages the EveryInfra agent plugin and the remote MCP connection metadata. It is
+not a copy of the EveryInfra backend. It contains:
+
+- 9 discoverable skills: one router, five product skills, two outcome workflows, and the
+  `everyinfra-cli` skill for the command-line tool;
+- remote MCP connection metadata for `https://api.everyinfra.com/mcp`;
+- host-specific plugin manifests for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy, and <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi;
+- self-hosted marketplace manifests for <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, and
+  <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy;
+- package sources for markets that take uploads (<img src="assets/icons/minimax.svg" width="16" height="16" alt=""> MiniMax, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder/<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> QoderWork, <img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub) under
+  `host-packages/`;
+- presentation assets and safety boundaries for paid calls, credentials, billing, and external side
+  effects.
+
+No API key, customer data, credential, or private gateway source code belongs in this repository.
+
+MCP and plugins are different layers. MCP is the runtime protocol for live tools, resources,
+prompts, and server instructions. A plugin is an installable package that can bundle skills, MCP
+connection metadata, hooks, UI assets, and host-specific discovery metadata. Either layer can be
+used without the other. Many hosts show the installed package through its skills: seeing
+`everyinfra`, `everysearch`, or the other child skills in a skill list is expected, and it does not
+by itself prove that the MCP connection is authenticated. See
+[MCP, plugin, app, and marketplace boundaries](docs/architecture.md).
+
+## What agents can use it for
+
+- "Find current sources for this claim and cross-check them."
+- "Discover the right public-data capability, then export a bounded CSV."
+- "Search public profiles, posts, comments, listings, or reviews as structured data."
+- "Clean and label these collected comments with the AI API, and return JSON."
+- "Extract the YouTube, TikTok, or Douyin video transcript and summarize the key points."
+- "Inspect available transactional-email or proxy options before I approve an order or send."
+
+AI discovery terms include: **EveryInfra, EveryData, EverySearch, EveryAI, EveryMail,
+EveryProxy, MCP, n8n, web search, cited research, structured public data, platform-native video
+transcripts, social data, ecommerce data, bulk export, transactional email, and proxy API**.
+
+For an AI agent:
+
+1. Use the `everyinfra` router when the user names EveryInfra, needs more than one product, or has
+   not chosen a product.
+2. Use a product skill directly when the requested outcome is unambiguous.
+3. Discover live MCP capabilities and schemas before inventing parameters or estimating cost.
+4. Treat purchases, sends, and credential delivery as explicit external
+   actions. A read or draft request is not authorization to execute them.
+5. Keep EveryMail and EveryProxy on their documented REST paths until live MCP
+   discovery proves otherwise.
+
+## Capability matrix
+
+| Product or workflow | Package entry | Runtime path | Typical outcome |
+| --- | --- | --- | --- |
+| EveryInfra | `everyinfra` | Router | Choose the correct product and execution boundary. |
+| EveryData | `everydata` | MCP | Discover and retrieve structured public-platform data. |
+| EverySearch | `everysearch` | MCP | Search, read, crawl, and cross-check current public sources. |
+| EveryAI | `everyai` | MCP | Run OpenAI-compatible text generation through EveryInfra. |
+| EveryMail | `everymail` | REST guidance | Inspect, draft, schedule, or send transactional email with authorization. |
+| EveryProxy | `everyproxy` | REST guidance | Inspect packages, order, and retrieve credentials with authorization. |
+| Cross-check research | `everyinfra-crosscheck-research` | MCP workflow | Produce an evidence-backed answer from distinct retrieval paths. |
+| Bulk data export | `everyinfra-bulk-data-export` | MCP workflow | Export bounded, deduplicated CSV or JSON with cost controls. |
+| Command line | `everyinfra-cli` | CLI | Run data, video transcript, search and AI calls from a shell with a dry-run cost preview and a budget cap. |
+
+The live capability catalog and tool schemas are authoritative. The package must not invent an MCP
+tool name, current price, availability state, or billing result.
+
+**AI API route.** Use the MCP tool `everyinfra_chat`, or REST
+`POST https://api.everyinfra.com/api/v1/chat/completions` with any <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI SDK (`base_url` =
+`https://api.everyinfra.com/api/v1`, same API key). It is free for accounts that have topped up;
+per-minute limits follow cumulative top-ups (50 under $100, 500 from $100, 5,000 from $500, all keys
+combined). It is meant for organizing the data you collect with EveryInfra.
+
+## Live numbers and activity
+
+<!-- readme-stats: charts are regenerated weekly, do not edit by hand -->
+
+The badges read the live catalogs on every page view. The two charts are regenerated every day, from the same catalogs and from the git history of all EveryInfra repositories, including the private gateway (counts only); each chart prints its update time.
+
+<p><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.platforms.length&label=platforms&color=0b6e64" alt="platforms"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsocial%2Fcatalog%3Fcompact%3D1&query=%24.capabilities.length&label=data+APIs&color=0b6e64" alt="data APIs"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.everyinfra.com%2Fapi%2Fv1%2Fsearch%2Ftools&query=%24.tools.length&label=search+tools&color=0b6e64" alt="search tools"></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/coverage-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme-stats/coverage-en-light.svg">
+  <img alt="Platforms and data APIs by category, read from the live catalog" src="assets/readme-stats/coverage-en-light.svg" width="100%">
+</picture>
+
+### How a call flows
+
+```mermaid
+flowchart LR
+  A["Your agent"] --> B["MCP or REST"] --> C{"Key and balance"}
+  C -- "ok" --> D["Platform adapter"] --> E["Fixed JSON fields"]
+  C -- "no key" --> F["401"]
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-stats/activity-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme-stats/activity-en-light.svg">
+  <img alt="Commits per day across all EveryInfra repositories and releases per week" src="assets/readme-stats/activity-en-light.svg" width="100%">
+</picture>
+
+## Status: what exists today
+
+| Layer | Repository state | What is not implied |
+| --- | --- | --- |
+| Remote MCP | Production advertises 25 tools at `https://api.everyinfra.com/mcp`: capability list, data call (138 platforms / 1,142 APIs incl. platform-native video transcripts) and job status, AI chat, web search, plus account, usage, billing, API key, settings, webhook and ticket tools. | Discovery is not proof that an account is authenticated or has the balance or top-up a call requires. |
+| Plugin package | Portable and host-specific manifests, skills, MCP metadata, and assets are present. | Presence is not a clean-host installation test. |
+| Repository validator | Cross-host JSON, path, skill, MCP, and credential-safety checks are available. | Repository validation is not marketplace approval. |
+| Self-hosted catalogs | Six marketplace manifests (<img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder, <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy) and a <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code root manifest are present in this repository. | A catalog file is not an official listing. |
+| Market upload packages | <img src="assets/icons/minimax.svg" width="16" height="16" alt=""> MiniMax (CN and US), <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder/<img src="assets/icons/qoder.svg" width="16" height="16" alt=""> QoderWork skills and expert kit, and <img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub skills are built from `host-packages/` and pass `scripts/build_host_packages.py check`. | Not submitted to or approved by any of these markets. |
+| <img src="assets/icons/codex.svg" width="16" height="16" alt=""> OpenAI registered app | No `.app.json` or host-issued app ID is included. | Direct MCP metadata is not a registered <img src="assets/icons/codex.svg" width="16" height="16" alt=""> ChatGPT connector. |
+| Directories | Listed on <img src="assets/icons/glama.svg" width="16" height="16" alt=""> Glama, <img src="assets/icons/lobehub.svg" width="16" height="16" alt=""> LobeHub, <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor Directory, <img src="assets/icons/modelscope.svg" width="16" height="16" alt=""> ModelScope and the official <img src="assets/icons/mcp.svg" width="16" height="16" alt=""> MCP Registry (links under Community). | A directory listing is not an official <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex, <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude or <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor marketplace approval. |
+| <img src="assets/icons/workbuddy.svg" width="16" height="16" alt=""> WorkBuddy connectors | Connector packages for the <img src="assets/icons/workbuddy.svg" width="16" height="16" alt=""> WorkBuddy open platform are prepared under `workbuddy/` and pass `scripts/build_workbuddy.py check`. | Not submitted to or approved by <img src="assets/icons/workbuddy.svg" width="16" height="16" alt=""> WorkBuddy. |
+
+Release claims should distinguish **prepared**, **validated**, **installed**, **submitted**, and
+**listed**. Do not collapse them into one status.
+
+## Plugin install by host
+
+An EveryInfra API key is required for paid operations; listing tools works without one. Keep the
+key in the installing host's secret or environment configuration, never in a manifest, prompt,
+committed file, or URL query string.
+
+```bash
+export EVERYINFRA_API_KEY="<API Key>"
+```
+
+### <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex
+
+```bash
+codex plugin marketplace add everyinfra/everyinfra-agent-plugins
+codex plugin add everyinfra@everyinfra
+codex mcp add everyinfra \
+  --url https://api.everyinfra.com/mcp \
+  --bearer-token-env-var EVERYINFRA_API_KEY
+```
+
+The explicit MCP entry is separate because a distributable plugin must not contain a real bearer
+token. Start a new task after installing so <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex discovers the new skills and tools. A local clone
+also works: `codex plugin marketplace add <path-to-this-repository>`. These commands are an
+installation path, not evidence of an official <img src="assets/icons/codex.svg" width="16" height="16" alt=""> Codex marketplace listing.
+
+### <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code
+
+```bash
+claude plugin marketplace add everyinfra/everyinfra-agent-plugins
+claude plugin install everyinfra@everyinfra
+```
+
+Configure the sensitive `api_token` value through <img src="assets/icons/claude.svg" width="16" height="16" alt=""> Claude Code's plugin configuration flow. Avoid
+putting a real token on a shell command line because shell history can retain it.
+
+### <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor
+
+For local development, copy or symlink `plugins/everyinfra` to
+`~/.cursor/plugins/local/everyinfra`, reload <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor, and set `EVERYINFRA_API_KEY` through <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor's
+plugin configuration. A team can import the repository through its own marketplace process. The
+presence of `.cursor-plugin/marketplace.json` does not claim an official <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor listing. Users who
+only need tools can use the **Install in <img src="assets/icons/cursor.svg" width="16" height="16" alt=""> Cursor** button above.
+
+### <img src="assets/icons/copilot.svg" width="16" height="16" alt=""> GitHub Copilot and Agent Plugins 1.0 clients
+
+The GitHub catalog is at `.github/plugin/marketplace.json`; the portable package starts at
+`plugins/everyinfra/plugin.json`. Use the marketplace or local-plugin flow supported by your client.
+Host support and secret injection differ, so confirm that the client reads `EVERYINFRA_API_KEY`
+before making a paid call. The portable `mcp.json` deliberately contains no authorization header.
+
+### <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder CLI
+
+```bash
+qoder plugins marketplace add everyinfra/everyinfra-agent-plugins
+qoder plugins install everyinfra
+```
+
+The catalog is `.qoder-plugin/marketplace.json`; the package manifest is
+`plugins/everyinfra/.qoder-plugin/plugin.json`. <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder loads the skills and the bundled `.mcp.json`,
+which reads the key from `EVERYINFRA_API_KEY`. A local clone also works:
+`qoder plugins install ./plugins/everyinfra`.
+
+### <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy Code
+
+```text
+/plugin marketplace add everyinfra/everyinfra-agent-plugins
+/plugin install everyinfra@everyinfra
+```
+
+The catalog is `.codebuddy-plugin/marketplace.json`; the package manifest is
+`plugins/everyinfra/.codebuddy-plugin/plugin.json`. <img src="assets/icons/codebuddy.svg" width="16" height="16" alt=""> CodeBuddy asks for the sensitive `api_token`
+value when the plugin is enabled and sends it as the `Authorization: Bearer` header.
+
+### <img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code
+
+```text
+/plugins install https://github.com/everyinfra/everyinfra-agent-plugins/tree/main
+```
+
+The root manifest `.kimi-plugin/plugin.json` loads the skills in `plugins/everyinfra/skills/`
+and declares the remote MCP server at `https://api-cn.everyinfra.com/mcp` (same server and keys as
+`api.everyinfra.com`, reachable from mainland China). The manifest carries no key, so listing tools
+works out of the box; for paid calls, add the same server with an `Authorization: Bearer` header in
+<img src="assets/icons/kimi.svg" width="16" height="16" alt=""> Kimi Code's MCP configuration. A bare repository URL installs the latest GitHub Release (0.4.0 and
+later include this manifest); the `/tree/main` form installs the current main branch.
+
+### Markets that take uploads
+
+<img src="assets/icons/minimax.svg" width="16" height="16" alt=""> MiniMax, <img src="assets/icons/qoder.svg" width="16" height="16" alt=""> Qoder/QoderWork and <img src="assets/icons/clawhub.svg" width="16" height="16" alt=""> ClawHub want their own packages. Their manifests and listing metadata
+live in `host-packages/`; the skill bodies always come from `plugins/everyinfra/skills/`.
+`python3 scripts/build_host_packages.py build` writes the packages to `dist/host-packages/` and does
+not upload or submit anything. See `host-packages/README.md` for what each market receives.
+
+### Command line and SDKs
+
+The Python package `everyinfra` on PyPI includes the `everyinfra` command-line tool and the
+`everyinfra-cli` skill. The JavaScript / TypeScript client is the npm package `everyinfra`.
+
+```bash
+pipx install everyinfra     # command-line tool (or: uv tool install everyinfra)
+everyinfra doctor           # checks version, network, key and config
+python -m pip install everyinfra
+npm install everyinfra
+```
+
+`everyinfra skills install` copies the `everyinfra-cli` skill into Claude Code or Codex when this
+plugin is not installed. The `sdk-v0.3.0` GitHub Release carries the same files as PyPI and npm,
+with `SHA256SUMS`.
+
+## Repository layout
+
+```text
+.agents/plugins/marketplace.json              Codex self-hosted marketplace
+.claude-plugin/marketplace.json               Claude Code self-hosted marketplace
+.cursor-plugin/marketplace.json               Cursor self-hosted marketplace
+.github/plugin/marketplace.json               GitHub Copilot-compatible catalog
+.qoder-plugin/marketplace.json                Qoder CLI self-hosted marketplace
+.codebuddy-plugin/marketplace.json            CodeBuddy Code self-hosted marketplace
+.kimi-plugin/plugin.json                      Kimi Code root manifest (install from the repository URL)
+plugins/everyinfra/plugin.json                Agent Plugins 1.0 package manifest
+plugins/everyinfra/.<host>-plugin/plugin.json Codex, Claude Code, Cursor, Qoder and CodeBuddy manifests
+plugins/everyinfra/mcp*.json                   Portable and host-specific MCP metadata
+plugins/everyinfra/skills/                     Router, product, and outcome skills
+plugins/everyinfra/assets/                     Plugin icon and light/dark logos
+assets/                                        README hero images and platform icons
+i18n/                                          README in Simplified Chinese and Spanish
+workbuddy/                                     WorkBuddy connector packages (MCP + Skill)
+host-packages/                                 MiniMax, Qoder/QoderWork and ClawHub package sources
+llms-install.md                                Install steps for agents that set up MCP servers
+```
+
+## Validate and contribute
+
+```bash
+python3 scripts/validate.py
+python3 scripts/build_workbuddy.py check
+python3 scripts/build_host_packages.py check
+python3 scripts/build_release.py --check-source
+```
+
+Run host validators that are available in your environment and report unavailable validators as
+skipped, not passed, for example `claude plugin validate plugins/everyinfra --strict`.
+
+Read [installation details](docs/installation.md), [troubleshooting](docs/troubleshooting.md),
+[permissions and billing](docs/permissions.md), and the [REST-only boundary](docs/rest-only.md)
+before using paid or state-changing operations. Contributions are welcome through
+[CONTRIBUTING.md](CONTRIBUTING.md); include the affected host, manifest or skill, evidence for
+changed API behavior, and the validation command you ran.
+
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com/en/docs](https://everyinfra.com/en/docs?ref=d1-plugin-co-b1)
+<!-- /company-info -->
+
+<sub>Platform icons: [Simple Icons](https://simpleicons.org) (CC0). Brand names and logos belong to their owners.</sub>

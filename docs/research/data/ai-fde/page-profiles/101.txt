@@ -1,0 +1,15 @@
+bytes 160967 | 正文取自 article | 段落 9 | 字数约 1245 | 主题词 7
+标题: Claude Frontier Academy: $100M to train 10,000 engineers \ Anthropic
+描述: Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.
+站点:  | 作者线索: - | 发布时间字段: 2026-10-02T00:00:00.000Z
+日期(最早~最新): 2026-03-12 ~ 2026-12-17
+标题层级(4): h3:The first program trains 10,000 Fronti | h3:The first cohorts are running now | h3:Leading enterprises and consulting fir | h3:The Claude Partner Network
+   The first-of-its-kind Academy trains Frontier Deployed Engineers using the same standard of skills as Anthropic’s own engineers, starting with cohorts from Accenture, Bain, Capgemini, Commonwealth Bank of Australia, Deloitte, McKi
+   Today we are launching Claude Frontier Academy to solve one of the most pressing issues in AI implementation: talent. Backed by a $100 million commitment, Anthropic aims to train 10,000 Frontier Deployed Engineers (FDEs) by the en
+   “ Building deep, hands-on AI engineering capability is critical to helping clients move from experimentation to impact at scale. The Frontier Deployed Engineer Residency will give our engineers the opportunity to sharpen their exp
+   “ What I’m hearing from clients isn’t about certification counts or training volume; it’s about knowing firsthand how to solve real-world problems that create value to our clients. By working side by side with Anthropic’s own engi
+   “ AI is transforming the way we build, deliver and innovate for customers. Our engineers use AI tools every day, and our teams have produced up to 3x more code changes in the past year. The Frontier Deployed Engineer Residency tak
+   “ AI deployment at enterprise scale requires skilled people who can drive a project from first requirements through security review to real adoption. The Claude Frontier Academy’s FDE Residency enables us to scale a discipline we’
+   “ This collaboration between McKinsey and Anthropic is about leveraging frontier AI to create superior business outcomes for clients. Our technologists bring frontier AI expertise, sector depth and a value-creation mindset to our 
+   “ AI is already changing how we discover and develop medicines at Novo. With Claude Science in our R&D workflows, Anthropic’s frontier models in our software development, lab in the loop research in drug discovery, and Anthropic e
+   Claude Frontier Academy builds on the Claude Partner Network , where professionals across 46,000 firms have earned more than 175,000 Claude certifications and nearly 4,000 people have completed Basecamp, an immersive program that 

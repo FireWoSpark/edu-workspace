@@ -1,0 +1,20 @@
+bytes 1876243 | 正文取自 body | 段落 56 | 字数约 1507 | 主题词 4
+标题: Claude Forward Deployed Engineer
+描述: 
+站点: Anthropic | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-11-15 ~ 2026-12-17
+标题层级(8): h1:Claude Forward Deployed Engineer | h1:Claude Forward Deployed Engineer path | h2:Data and Privacy | h3:Core | h3:Role courses for building | h3:Role courses for delivering the pilot | h3:Where next | h3:Go deeper
+   All courses All learning paths Claude Associate Claude Developer Claude Architect Claude Forward Deployed Engineer
+   All certifications and badges Who can take an exam Associate – Foundations Developer – Foundations Architect – Foundations Architect – Professional Claude Code partner badge Exam prep courses Computer and Network Setup Certificati
+   There was an issue with saving this content. Please try again. There was an issue with removing this item from your saved content. Please try again.
+   Claude Forward Deployed Engineer Register | FREE
+   Home / Learning paths / Claude Forward Deployed Engineer
+   Learning path Claude Forward Deployed Engineer path
+   Take a customer from a first use case to a working pilot, on site.
+   What you can do at the end Write a pilot plan for a customer use case: the baseline you’ll measure against, the success measures you agree on before building, the part of the use case you’ll ship first, and how you’ll bring on the
+   Before you start You build software and you have worked directly with client teams. This path shares nine courses with the Claude Developer path, so if you’ve completed that path, two courses remain, about 100 minutes in all.
+   Time and format About 9.5 hours in all. Take the courses in order or one at a time.
+   Core Complete a core course on this site once and it counts toward every path that includes it. 1
+   AI Capabilities and Limitations On Claude Academy, about 60 min. The limits you’ll be explaining to users from the first day of a pilot.
+   AI Fluency for Builders About 45 min. The 4D Framework of delegation, description, discernment, and diligence, applied to building.
+   Claude Platform and Model Foundations About 60 min. The four decisions you make before writing a prompt: entry point, capability features, model, and context.

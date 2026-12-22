@@ -1,0 +1,53 @@
+# 28 文档：发现候选网页（Bing RSS，每个查询取前 10 条）。2026-12-21
+forward deployed engineer roadmap how to become
+forward deployed engineer tutorial getting started
+forward deployed engineering guide playbook
+forward deployed engineer course
+FDE 学习路线 教程 从零 入门
+forward deployed engineer interview prep guide
+what is a forward deployed engineer
+forward deployed engineer salary
+forward deployed engineer companies hiring OpenAI Anthropic Palantir
+forward deployed engineer vs solutions engineer vs AI engineer
+AI FDE 是什么 岗位 职责 薪资
+FDE 前线部署工程师 招聘 要求
+forward deployed engineer blog my experience what I learned
+forward deployed engineer substack newsletter
+forward deployed engineer personal website portfolio
+forward deployed engineer field notes lessons learned customer
+FDE 工程师 个人博客 实战 复盘
+forward deployed engineer site:medium.com
+forward deployed engineer skills required
+forward deployed engineer competencies
+FDE 能力模型 技能 要求
+forward deployed engineer day in the life
+Palantir forward deployed software engineer
+OpenAI forward deployed engineer
+Anthropic forward deployed engineer Claude FDE
+Google Cloud forward deployed engineer
+FDE 前沿部署工程师 腾讯云 认证
+FDE 是什么 36氪
+forward deployed AI engineer
+forward deployed data scientist
+FDE jobs board forward deployed engineer jobs
+forward deployed engineering podcast
+forward deployed engineer site:substack.com
+forward deployed engineer site:dev.to
+forward deployed engineer site:github.io
+forward deployed engineer site:news.ycombinator.com
+forward deployed engineer TechCrunch kingmakers
+forward deployed engineer a16z OR sequoia
+forward deployed engineer Lenny's newsletter
+forward deployed engineer Nabeel Qureshi
+forward deployed engineer resume portfolio
+forward deployed engineer certification
+forward deployed engineering enterprise AI agents pilot to production guide
+FDE 知乎 前沿部署工程师
+FDE 前置部署工程师 腾讯 阿里 字节 招聘
+forward deployed engineer freelance consulting
+forward deployed engineer community discord
+forward deployed engineer tools evals MCP
+Palantir ontology forward deployed engineer guide
+forward deployed engineer Harvard Business Review OR Economist OR "New York Times"
+forward deployed engineer Atlassian playbook
+forward deployed engineer Pragmatic Engineer

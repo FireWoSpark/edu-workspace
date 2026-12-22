@@ -1,0 +1,20 @@
+bytes 123972 | 正文取自 article | 段落 39 | 字数约 1317 | 主题词 23
+标题: Forward deployed engineers: hire them, contract them, or hand deployment to a firm?—Martian Chronicles, Evil Martians’ t
+描述: US postings for forward deployed engineers (FDEs) passed 7,300 in the first nine months of 2026. In this post, read three ways to staff the role, how each one can go wrong, and why we'd rent the first
+站点: evilmartians.com | 作者线索: Irina Nazarova | 发布时间字段: 2026-11-30
+日期(最早~最新): 2026-10-15 ~ 2026-11-30
+标题层级(7): h1:Forward deployed engineers: hire them, | h2:Topics | h2:What does a forward deployed engineer  | h2:Why every AI company is hiring them at | h2:Option one: hire an in-house FDE team | h2:Option two: contracting individual eng | h2:Option three: handing the deployment t
+   Topics AI Implementation partner Agentic development LLMs
+   CEO of Evil Martians. Builds developer tools and studies the market that funds them.
+   The enterprise deal is signed! Then, the customer’s security team sends the requirement: “We can only run on AWS infrastructure and services, nothing else.” So, somebody has to make your product run there. Forward deployed enginee
+   Usually, that work falls to your best engineers, who are pulled off the roadmap. This means the product has to run in the customer’s cloud account, on its managed services, behind its SSO and inside its data rules.
+   Instead of that, there are three ways to get FDEs: you can hire one, contract one, or hand the deployment to a firm. Each one can go wrong: hiring takes months, contractors cost you management time, and a firm can take the playboo
+   What does a forward deployed engineer do?
+   Why every AI company is hiring them at once
+   Option two: contracting individual engineers
+   Option three: handing the deployment to a firm
+   How forward deployed engineering goes wrong
+   Rent the first deployments, hire for the pattern
+   A forward deployed engineer works where your product meets a customer’s systems. For instance, they move it onto the cloud and services the customers allow, connect it to the customer’s tools, get it through the security review, a
+   Palantir coined the title. In 2011, according to a16z’s Tom Hollands , it “ took their solutions engineers and integration engineers ” and renamed them as “forward deployed engineers”. Also nicknamed “Deltas,” like Delta Force. Pa
+   An FDE differs from a solutions engineer because of when they show up. To illustrate the difference: a solutions engineer helps close the deal, an FDE arrives after the signature and stays until the customer is live, writing produ

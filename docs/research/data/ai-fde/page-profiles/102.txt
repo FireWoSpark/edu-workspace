@@ -1,0 +1,16 @@
+bytes 278103 | 正文取自 article | 段落 81 | 字数约 6277 | 主题词 16
+标题: Reflections on Palantir - Nabeel S. Qureshi
+描述: A retrospective of an eight-year stint.
+站点:  | 作者线索: Nabeel S. Qureshi | 发布时间字段: -
+日期(最早~最新): 2025-01-20 ~ 2026-01-13
+标题层级(9): h1:Reflections on Palantir | h2:1. Why I joined | h2:2. Forward deployed | h2:3. Secrets | h2:4. Notes on culture | h2:5. Bat-signals | h2:6. Morality | h2:7. What next? | h3:A retrospective of an eight-year stint
+   Reflections on Palantir A retrospective of an eight-year stint.
+   Palantir is hot now. The company recently joined the S&P 500 . The stock is on a tear, and the company is nearing a $100bn market cap. VCs chase ex-Palantir founders asking to invest. For long-time employees and alumni of the comp
+   I joined in summer 2015, initially in the newly-opened London office, before moving to Silicon Valley, and finally DC – as a forward deployed engineer. For context, the company was around 1500 people at the time; it had offices in
+   First, I wanted to work in ‘difficult’ industries on real, meaningful problems . My area of interest – for personal reasons - was healthcare and bio, which the company had a nascent presence in. The company was talking about worki
+   My goal was to start a company, but I wanted (1) to go deep in one of these industries for a while first and learn real things about it; (2) to work for a US company and get a green card that way. Palantir offered both. That made 
+   Second, talent density . I talked to some of the early people who started the healthcare vertical (Nick Perry, Lekan Wang, and Andrew Girvin) and was extremely impressed. I then interviewed with a bunch of the early business opera
+   "In general, as I begin to survey more startups, I find that the talent level at PayPal is not uncommon for a Silicon Valley startup, but the differentiating factor may have been the level of intensity from the top: both Peter Thi
+   Palantir was an unusually intense and weird place. I remember my first time I talked to Stephen Cohen he had the A/C in his office set at 60, several weird-looking devices for minimizing CO2 content in the room, and had a giant pi
+   I also interviewed with the CEO, Alex Karp and talked to other members of the leadership team. I probably don’t need to convince you that Karp is weird - just watch an interview with him. I can’t say what Karp and I talked about, 
+   I like to meet candidates with no data about them: no résumé, no preliminary discussions or job description, just the candidate and me in a room. I ask a fairly random question, one that is orthogonal to anything they would be doi

@@ -1,0 +1,147 @@
+
+AI role-play, writing coaching and AI literacy for classes | Socrat.ai
+Skip to main content
+Cookies on Socrat
+We use cookies that are needed to sign you in and keep Socrat secure. With your permission we also measure page visits with our own statistics and Google Analytics, let Google tell us whether our ads on Google lead people to sign up (never used to target ads at you), and Socrat Learn loads lesson videos from YouTube or Vimeo, which can set their own cookies. None of this ever runs for student accounts. Your choice applies to every Socrat site. Read the cookie policy and privacy policy.
+ Accept all
+ Reject all
+ Customize
+ Cases
+ Write
+ Learn
+ Build
+ Help
+ Trust
+ About
+ Mission and vision
+ Pilot program
+ Webinars
+ Donate
+ Log in
+ Sign up free
+ Menu
+ Cases
+ Write
+ Learn
+ Build
+ Help
+ Trust
+About
+ Mission and vision
+ Pilot program
+ Webinars
+ Donate
+ Log in
+ Sign up free
+For middle school through intro college classes
+AI tools for classrooms that keep students doing the thinking.
+Four tools from a nonprofit: role-play cases, a writing coach, an AI literacy course, and app building. In each one the AI plays a part or asks questions, and the student does the work.
+ Sign up free
+ Join the pilot
+Free for teachers, with no end date. One account works for Cases, Write, and Build. Students must be 13 or older.
+ Socrat CasesStudents question AI characters in a hearing, negotiation, or crisis, and recommend what to do.
+ →
+ Socrat WriteA coach gives feedback on a student's draft and won't write the essay.
+ →
+ Socrat BuildMiddle and high school students plan, build, and test small apps by prompting an AI.
+ →
+ Socrat LearnAn AI literacy course, opening for a pilot in Winter 2027.
+ →
+Run by a nonprofit
+Socrat.ai is a nonprofit program of PedagogyFutures Inc. We build AI tools that help students think for themselves, and we keep them free for teachers.
+It is also a thought experiment about the ethical and responsible use of technology in education. We're not trying to compete with the ed tech start-ups. We want to imagine what a healthy relationship between humans in the classroom and technologies in the cloud might look like.
+Why we're building Socrat
+“They will appear to be omniscient and will generally know nothing.”
+In Plato's Phaedrus, Socrates tells of an Egyptian king who warned that the new invention of writing would make students look wise without being wise. Socrat takes its name from the teacher who answered questions with more questions, and we try to build tools that do the same.
+What each tool does in a class
+Socrat Cases
+Students talk with two to eight AI characters who each know different facts and want different things, then submit a recommendation and a reflection. A case takes one period or one discussion section, usually 20 to 40 minutes. Start from a library of 80 cases or describe your unit and the generator drafts one. You get the full transcript and a rubric to grade with.
+Try a case without an account or browse the library.
+Socrat Write
+Students draft the argument essay, DBQ, reflection paper, or case memo you already assign, and ask the coach for feedback while they write. The coach points to specific paragraphs, asks questions, and explains the rule behind a fix. It doesn't rewrite their work. If you turn it on for an assignment, you can see how a draft was written, and students are told.
+See Socrat Write
+Socrat Build
+A project runs one to three weeks, alone, in pairs, or in teams. Before any code, students work out who the app is for, what success looks like, and the smallest version worth building. The AI writes the code and says what it assumed. You see each project's full record: the plan, every prompt and version, tests, and the reflection.
+See projects students built or read about Socrat Build.
+Socrat Learn
+Socrat Learn, an AI literacy course with an AI tutor students practice with, opens for a pilot in Winter 2027. It has eight modules on how AI tools work, where they go wrong, how to check what they say, and how to use them fairly in school, for high school through the first years of college. Socrat staff write the course. Students read short lessons, check real AI output, practice with an AI tutor, and write a reflection at the end of each module.
+It will be free for everyone.
+Join the Learn interest list
+Who it's for
+High school social studies teachers, grades 9 to 12
+US and World History, Government and Civics, Economics, and the AP versions of each. Run a Supreme Court oral argument or a city council hearing in one class period, then have students write the argument or DBQ that follows.
+Students must be 13 or older.
+College instructors of intro courses in any discipline
+More than half of the Cases library is written for college courses, from an ethics board reviewing a psychology study to a standardized patient interview for nursing students. Cases work in a large lecture or a discussion section and connect to Canvas, Blackboard, Brightspace and Moodle. Adjuncts and TAs can pilot too.
+Socrat Cases for college courses
+Bring Socrat to a whole school
+Teachers can start on their own. When a school or district wants to support them, it can set up an account with its own admins, settings, and usage reports.
+ Information for schools
+ Request a data privacy agreement
+We don't show ads, sell data, or use student work to train AI models. The trust center explains what we collect, which vendors we use, and how long we keep things.
+Rostering and sign-in. Clever, ClassLink, OneRoster CSV, and Google or Microsoft sign-in.
+Your LMS. LTI 1.3 for Canvas, Schoology, Blackboard, Brightspace, and Moodle, with roster sync and grade passback.
+School accounts. Admin dashboards, usage reports, AI budgets, and settings that a district can set for its schools.
+Privacy and accessibility. A data privacy agreement template and a public accessibility statement.
+How Socrat is paid for
+Socrat is run by PedagogyFutures Inc., a 501(c)(3) nonprofit. It's free for every teacher, with no end date. School and district licenses cover our running costs and pay for free Pro access at Title I schools. Read our mission and vision.
+Free for every teacher. Cases, Write and Build, with up to 3 classes of 25 students each, and a monthly AI allowance for you and your students. No trial period and no end date. Donations and grants pay for it, not your data.
+Socrat Pro for your school. Unlimited classes, our most capable AI models and more AI use. Team, school and district licenses from $1,500 a year, by purchase order or card. Teachers never pay, and adults studying on their own can get Socrat Pro for students. See pricing
+Free Pro for Title I schools. Teachers at Title I schools get Pro at no cost, checked against federal data in a minute. Other schools can ask for financial aid. Socrat Learn will be free for everyone when it opens in Winter 2027. Check your school or donate.
+Pilot Socrat with one class this year
+Pilot schools get Socrat Pro at no cost through June 2027, a short setup call if you want one, and a starter unit for your course, with cases and a writing assignment. We ask that you use it with one class or section two or three times over about four weeks, and tell us what worked. Socrat Learn has its own pilot, which opens in Winter 2027. You can join its interest list.
+ See what a pilot looks like
+ Or sign up and start now
+AI role-play simulations, a writing coach, an AI literacy course, and app building with AI, for middle school through intro college classes. Free for teachers, paid for by donations and grants. Donate.
+[email protected]
+One Beacon Street, Floor 15, Boston, MA 02108
+A program of PedagogyFutures, a 501(c)(3) nonprofit.
+Products
+Socrat Cases
+Socrat Write
+Socrat Learn
+Socrat Build
+Pilot program
+Webinars
+Help
+Help center
+FAQ
+Contact us
+Free for Title I schools
+Financial aid
+For schools: purchasing
+Sign up free
+Log in
+About
+Mission and vision
+PedagogyFutures
+Donate
+Privacy policy
+Terms of service
+Accessibility
+Trust
+Trust center
+Subprocessors
+AI safety
+Parents' Bill of Rights
+Cookie policy
+Data privacy agreements
+Cookie settings
+Your privacy choices
+Get Socrat news
+New modules, webinars and research, now and then. We'll email you a link to confirm first.
+ Your email
+ Website
+ Sign up
+© 2026 PedagogyFutures Inc., One Beacon Street, Floor 15, Boston, MA 02108. Socrat.ai is operated by PedagogyFutures Inc., a 501(c)(3) nonprofit organization that fiscally sponsors Socrat.ai.
+In partnership with Academy 4 Social Civics.
+Socrat team
+Offline. We reply by email.
+We're away right now. Leave a message and we'll email you when we're back, usually within one business day.
+Send another message
+ Name
+ Email
+ Message
+ Website
+We only use your email to reply.
+ Send

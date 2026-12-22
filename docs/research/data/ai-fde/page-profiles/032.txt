@@ -1,0 +1,20 @@
+bytes 178184 | 正文取自 article | 段落 49 | 字数约 2042 | 主题词 49
+标题: What is a forward deployed engineer (FDE)? Do you need one?
+描述: A forward deployed engineer works inside your team and ships the fix. FDE job posts rose 1,165% in 2025. What the role is, and when you need one.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-10-12 ~ 2026-11-30
+标题层级(16): h2:What is a forward deployed engineer? | h2:What does a forward deployed engineer  | h2:Is every “forward deployed engineer” t | h2:What does it look like on a real proje | h2:How is an FDE different from a solutio | h2:When does a company need a forward dep | h2:How do you get one? | h2:What does FDE mean? | h2:Frequently asked questions | h2:My similar case | h2:Related articles | h3:What does FDE stand for? | h3:How much does a forward deployed engin | h3:How do you become a forward deployed e | h3:Is a forward deployed engineer a sales | h3:Can an FDE work remotely?
+   On this page What is a forward deployed engineer? What does a forward deployed engineer actually do? Is every “forward deployed engineer” the same job? What does it look like on a real project? How is an FDE different from a solut
+   I’m Denys, a Forward Deployed Engineer in Porto. I work for small teams, so I describe the role from the inside. The examples below come from my own projects; the market numbers come from the sources linked next to them. If you al
+   A forward deployed engineer is a software engineer who is placed with the people who use the software, writes production code for their problem and owns it until it works. The word “forward” is the point: the engineer works where 
+   The title comes from Palantir. Its FDEs were called “Deltas”, and until 2016 the company had more of them than regular software engineers, as The Pragmatic Engineer reports. Palantir sums the job up as similar to a startup CTO: a 
+   The role is spreading fast. Bloomberry’s analysis counted 1,165% more postings with the FDE title from January to October 2025 than in the same months of 2024. The growth carried into 2026: Indeed postings in April 2026 were about
+   Need an FDE on your team? Let's talk. Contact me Or email me: yes@madsalt.tech
+   The work is a loop, and most of it happens before any code is written.
+   Learn how the work is really done. Sit with the people who do it, read the spreadsheets they use, see where things break.
+   Find the problem worth solving. Often it is not the one in the first call.
+   Build it into production. Real data, real users, real access rules, not a demo.
+   Stay until it works. Fix what users hit in the first weeks, then hand over or keep going.
+   The four steps described in this section.
+   Job postings say the same. In the 1,000 postings Bloomberry analyzed, working directly with customers was the most common responsibility (55%), followed by building and deploying AI/ML systems (37%) and integrating systems and API
+   No. The title now covers three different jobs, and the difference matters when you hire or buy one.

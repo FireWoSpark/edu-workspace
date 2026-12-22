@@ -1,0 +1,13 @@
+bytes 8504 | 正文取自 body | 段落 7 | 字数约 185 | 主题词 3
+标题: Ask HN: Why is the term forward deployed engineer (FDE) popular all of a sudden? | Hacker News
+描述: 
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-06-12 ~ 2026-06-12
+标题层级(0): 
+   Hacker News new | past | comments | ask | show | jobs | submit
+   Ask HN: Why is the term forward deployed engineer (FDE) popular all of a sudden?
+   4 points by palidanx 6 months ago | past | favorite | 4 comments
+   Eridrus 6 months ago | next [–] Why did we invent the term Data Scientist a decade or so ago to replace Business Analyst? To try and give the position a rebrand with more prestige and hire better people for it.
+   sbarre 6 months ago | prev | next [–] Because "Technical Consultant" is associated too strongly with the old-school consulting firms, and the new crop of companies selling into enterprises want a cool new title. It also riffs on m
+   bnova 6 months ago | prev | next [–] I'd guess it's popularized by Palantir which did the FDE model on a large scale (to great success) though it seems now the competitive landscape for AI implementation is broadening (such as ope
+   Bender 6 months ago | prev [–] Mo said to and people listened [1] [1] - https://www.youtube.com/watch?v=juHv_Vi4giU

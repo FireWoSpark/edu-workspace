@@ -1,0 +1,64 @@
+讲题变式	repo	变式题
+讲题变式	repo	举一反三
+讲题变式	repo	题卡
+讲题变式	repo	板书 识别
+讲题变式	repo	手写 识别 题目
+讲题变式	repo	试卷 识别
+讲题变式	repo	拆题
+讲题变式	repo	拍照 搜题 开源
+讲题变式	repo	讲题 AI
+组卷2	repo	智能组卷
+组卷2	repo	自动组卷
+组卷2	repo	组卷 工具
+组卷2	repo	试卷 生成 word
+组卷2	repo	试卷 导出
+组卷2	repo	exam paper latex template
+组卷2	repo	test paper generator
+组卷2	repo	paper generator word
+课堂	repo	课堂互动
+课堂	repo	智慧课堂
+课堂	repo	课堂工具
+课堂	repo	电子教鞭
+课堂	repo	屏幕批注
+课堂	repo	一体机 教学
+课堂	repo	希沃
+课堂	repo	网课 工具
+课堂	repo	在线课堂
+课堂	repo	smartboard
+课堂	repo	digital classroom
+课堂	repo	classroom app
+白板2	repo	白板 教学 工具
+白板2	repo	teacher whiteboard
+白板2	repo	whiteboard app teachers
+白板2	repo	handwriting notes infinite canvas
+白板2	repo	whiteboard handwriting
+AI出题	repo	AI quiz generator
+AI出题	repo	generate quiz from pdf
+AI出题	repo	quiz from notes
+AI出题	repo	question generator LLM
+AI出题	repo	exam question generator
+AI出题	repo	AI test generator
+AI出题	repo	practice questions generator
+AI出题	repo	math worksheet generator
+备课2	repo	lesson plan
+备课2	repo	lesson plan generator AI
+备课2	repo	教案
+备课2	repo	课件 生成
+备课2	repo	课件 PPT 生成
+备课2	repo	teaching slides generator
+备课2	repo	teach with AI
+点名	repo	whiteboard-ai-tutor
+点名	repo	Eduboard
+点名	repo	exameow
+点名	repo	chalklee
+点名	repo	TeacherDB
+点名	repo	ai-whiteboard-tutor
+readme2	repo	"套索" in:readme 出题
+readme2	repo	"变式题" in:readme
+readme2	repo	"组卷" in:readme 白板
+readme2	repo	"题卡" in:readme AI
+readme2	repo	"板书" in:readme AI
+代码2	code	filename:README.md "变式题"
+代码2	code	filename:README.md "板书" 出题
+代码2	code	filename:README.md "智能组卷"
+代码2	code	filename:README.md "题卡"

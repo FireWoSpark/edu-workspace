@@ -1,0 +1,10 @@
+# 28 文档第三轮：仓库配套网站、源头文章、补查（2026-12-21）。行尾写"靠脚本加载"的页面能打开但读不到正文
+https://fde4.ai/
+https://vangong1999.github.io/FDE/
+https://liyuk.github.io/Interview-Book/
+https://priyankavergadia.substack.com/
+https://fde.dropleap.cn/
+https://www.zoescaman.com/  # 靠脚本加载
+https://zoescaman.com/p/the-roots-of-palantirs-success  # 靠脚本加载；这是猜的地址
+https://zoescaman.substack.com/p/the-palantir-model
+https://medium.com/@nabeelqu/reflections-on-palantir-52433cf95439

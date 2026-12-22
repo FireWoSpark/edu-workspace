@@ -1,0 +1,37 @@
+000 | https://acalytica.com/forward-deployed-engineer/ |  | 
+200 | https://arxiv.org/abs/2610.22350 | [2610.22350] FDE-Gym: The Last Mile of AI Delivery | Abstract page for arXiv paper 2610.22350: FDE-Gym: The Last Mile of AI Delivery
+200 | https://blog.csdn.net/lincats/article/details/162164880 | 前沿部署工程师（FDE）是什么？一文说透这个2026年最火的AI岗-CSDN博客 | 文章浏览阅读473次，点赞5次，收藏5次。前沿部署工程师（FDE）是2026年AI行业爆发的新职业，核心职责是将大模型技术深度适配至客户真实业务场景，解决数据格式、合规性与流程匹配等落地难题。FDE需兼具工程能力（Python、LangGraph、Docker、Kubernetes、SQL）、行业理解力与客户协作能力，工作模式为现场驻场、快速原型开发与反馈闭环。其崛起标志着AI商业模式从模型交付转
+200 | https://dev.to/szymonpaluch/how-to-become-a-forward-deployed-engineer-5-steps-4fo4 | How to Become a Forward Deployed Engineer: 5 Steps - DEV Community | How to become a forward deployed engineer: the skills eight live FDE postings ask for, five steps to the job, and whether you need a course or certification. Tagged with career, ai, softwareengineerin
+200 | https://dev.to/truongpx396/the-forward-deployed-engineer-playbook-23d9 | 💻 The Forward-Deployed Engineer 🤖 Playbook 📖 - DEV Community | A practical, straight-to-the-point field manual for the role The New Stack calls "AI's hottest job"... Tagged with ai, webdev, programming, tutorial.
+200 | https://fdelab.dev/ | FDE Lab — Learn Forward Deployed Engineering | Learn forward deployed engineering through practical milestones, guided reading, customer projects, and simulation missions. Pick up where you left off.
+200 | https://fdeops.substack.com/ | FDEOps | Subash | Substack | Practical field notes on deploying AI in the real world, for forward deployed engineers and the teams building with them. Click to read FDEOps, by Subash, a Substack publication.
+200 | https://getperspective.ai/blog/the-forward-deployed-engineer-playbook-how-to-structure-run-and-scale-an-fde-function-in-2026 | The Forward Deployed Engineer Playbook: How to Structure, Run, and Scale an FDE Function i | A forward deployed engineer playbook is the operating manual for a function that embeds engineers inside customer environments to discover problems, prototype…
+200 | https://krishnaik.in/ | Krish Naik - Master AI & Data Science | 1M+ Students Worldwide | Learn AI, Machine Learning, Deep Learning, and Data Science from industry expert Krish Naik. 900K+ Udemy students, 4.8★ rating.
+404 | https://lhbzx1984.github.io/ | Site not found · GitHub Pages | 
+429 | https://nabeelqu.co/the-palantir-philosophy | Vercel Security Checkpoint | 
+404 | https://outcomeschool.com/blog/how-do-you-become-a-forward-deployed-engineer | Page Not Found | Outcome School | 
+403 | https://thenewstack.io/forward-deployed-engineer-is-ais-hottest-job-as-openai-and-google-race-to-hire-heres-how-to-become-one/ | Just a moment... | 
+404 | https://thevccorner.com/p/the-forward-deployed-engineer-playbook-2026 | The VC Corner | Ruben Dominguez | Substack | The VC Corner is where founders stay ahead: sharp news, fundraising strategies, battle-tested playbooks, and the tools to grow. Click to read The VC Corner, by Ruben Dominguez, a Substack publication 
+520 | https://umbrex.com/resources/the-forward-deployed-engineer-playbook |  | 
+200 | https://vibeengines.com/ | The AI Engineering Curriculum, Free | Vibe Engines | Learn AI engineering free: 223 handbooks, 130 system-design builds, 76 coding challenges and 110 papers, in 24 paths. No sign-up.
+200 | https://www.anthropic.com/news/claude-frontier-academy | Claude Frontier Academy: $100M to train 10,000 engineers \ Anthropic | Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.
+200 | https://www.cnblogs.com/xiaobaiysf/ | 小白跃升坊 - 博客园 | 
+200 | https://www.coursera.org/professional-certificates/ibm-forward-deployed-engineer-for-enterprise-ai | IBM Forward Deployed Engineer for Enterprise AI 专业证书 | Coursera | 由 IBM 提供。Prepare for a Forward Deployed Engineer Role. Build the skills to deploy, secure, and run AI systems inside real organizations in about 3 months. 免费注册。
+200 | https://www.csdn.net/detail/weixin_42628941/295014 | FDE是什么？前置部署工程师的真实工作与转型路径全解析 - CSDN | 企业数字化转型进入深水区后，标准化软件与真实业务场景之间的鸿沟愈发明显，业务与技术如何高效衔接成为普遍难题。此时，一种兼顾业务理解与技术落地的复合型角色——前置部署工程师（Forward Deployed Engineer，简称FDE）逐渐走入行业视野。它源于数据与AI项目交付现场，要求工程师深入客户一线，将模糊痛点快速转化为可运行的方案，实现从需求识别到代码交付的闭环。这种岗位既不同于传统研发的
+403 | https://www.datacamp.com/blog/what-is-forward-deployed-engineer | Just a moment... | 
+200 | https://www.emergentmind.com/ | Emergent Mind | AI Product Lab | Emergent Mind is a product lab where Matt Mazur builds experimental things with AI, from an arXiv research assistant to simulations, games and creative tools.
+403 | https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408 | Security verification | Financial Times | 
+200 | https://www.functorz.com/blog_article/blog/what-is-forward-deployed-engineer |  | 
+403 | https://www.iit.edu/blog/forward-deployed-engineer | Just a moment... | 
+429 | https://www.interviewquery.com/p/ai-forward-deployed-engineer-jobs-2025 | Vercel Security Checkpoint | 
+404 | https://www.marinawyss.com/blog/how-to-become-a-forward-deployed-engineer-2026-roadmap | 404: This page could not be found. | Marina Wyss is an AI educator, speaker, and AI/ML career coach. Practical, no-hype guides, videos, and coaching for building AI skills and a career in AI/ML.
+000 | https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-a-forward-deployed-engineer |  | 
+000 | https://www.odaiwithanthropic.com/ |  | 
+200 | https://www.palantir.com/careers/ | Careers | Careers
+200 | https://www.palantir.com/offerings/forward-deployed-engineering/ |  | 
+403 | https://www.udemy.com/course/ai-fde-the-forward-deployed-engineer-agentic-ai-architect/ | Just a moment... | 
+403 | https://www.zhihu.com/question/1920537934953689692 |  | 
+200 | https://www.zoescaman.com/p/the-roots-of-palantirs-success |  | 
+200 | https://xiaohu.ai/ | XiaoHu.AI · 小互 · AI 解读站 | 小互的今天：当天最值得看的 AI 解读、日报里的 5 件事和最新一期播客。已写 824 篇解读，318 期中文播客。
+403 | https://zhuanlan.zhihu.com/p/2058299416394589529 |  | 
+404 | https://zoescaman.substack.com/p/the-roots-of-palantirs-success | Musings Of A Wandering Mind | Zoe Scaman | Substack | Infrequent contemplations on creativity, culture and communications. Click to read Musings Of A Wandering Mind, by Zoe Scaman, a Substack publication with tens of thousands of subscribers.

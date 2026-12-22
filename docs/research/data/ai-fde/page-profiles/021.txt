@@ -1,0 +1,20 @@
+bytes 183143 | 正文取自 article | 段落 45 | 字数约 1624 | 主题词 8
+标题: What FDEs Actually Do All Week - by Milos Mandic - FDE Hub
+描述: Ten clients, fifty hours, and a lot of context-switching.
+站点:  | 作者线索: Milos Mandic | 发布时间字段: -
+日期(最早~最新): 2025-11-16 ~ 2026-12-09
+标题层级(11): h1:What FDEs Actually Do All Week | h2:Monday: Planning the Chaos | h2:The Two Active Builds | h2:The Communication Sprawl | h2:When Things Break | h2:The 50/50 Split | h2:The People Part | h2:Friday: Internal Focus | h2:What This Role Actually Requires | h2:The Honest Version | h3:Ten clients, fifty hours, and a lot of
+   What FDEs Actually Do All Week Ten clients, fifty hours, and a lot of context-switching.
+   Since I started writing this newsletter, I’ve had dozens of people reach out saying they love what I’m sharing about the FDE role. The most common request? Tell us more about the day-to-day. The actual experience. What does a week
+   The week starts with a planning session. Me, the other FDEs, and our head of customer delivery sit down for an hour to review every active client and set priorities for the week.
+   This sounds corporate. It isn’t. It’s survival.
+   When you’re working with ten clients in parallel, you need to know which fires are smoldering before they become infernos. Which PoC is about to hit a deadline. Which client has been quiet for too long, which usually means they’re
+   We use Linear to track everything. Each client has their own project, their own set of tasks, their own status. Without this, I’d be lost within a day.
+   After planning, the rest of Monday is a blur of calls. Status updates with existing clients. A pre-sales call with a prospect trying to figure out if what they want is even possible. By the time I look up, it’s 6pm and I haven’t w
+   Thanks for reading FDE Hub! Subscribe for free to receive new posts and support my work.
+   Right now I have two clients in active build mode.
+   The first is a document processing pipeline for an insurance company. We’re about 80% done, which sounds close to finished but isn’t. The core workflow works. I can take their documents, extract the data they need, and output it i
+   But that 80% covers the happy path. Now comes the hard part.
+   Edge cases. Documents that don’t follow the expected format. Fields that are sometimes there and sometimes not. Handwritten annotations that the OCR struggles with. A customer who sends scanned PDFs at a resolution that makes extr
+   This week I spent hours on prompt tuning. Adding additional context to help the model understand what it’s looking at. Expanding the test sample size to catch failures we hadn’t seen yet. It’s not glamorous work, but it’s the diff
+   The second build is earlier stage. We proved the concept works on a handful of input-output pairs. Now we need to scale to 100+ pairs, which means the architecture that worked for the prototype might not hold.

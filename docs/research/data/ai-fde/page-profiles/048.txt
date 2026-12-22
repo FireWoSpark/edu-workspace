@@ -1,0 +1,20 @@
+bytes 18721 | 正文取自 article | 段落 66 | 字数约 1578 | 主题词 17
+标题: Forward Deployed Engineer Skills: A Beginner's Roadmap | ThinkwithClaude
+描述: Learn the three core skills of a Forward Deployed Engineer: translating business problems, building production AI and proving it works, plus a 90-day plan.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-11-10 ~ 2026-11-10
+标题层级(14): h2:In one minute | h2:Why the role exists: the production ga | h2:The three-track model | h2:Skill 1: Business translation | h2:Skill 2: Production AI engineering | h2:Skill 3: Evaluation and reliability | h2:The FDE interview, briefly | h2:Your 90-day plan | h2:What this teaches about the FDE role | h2:A prompt to plan your own discovery se | h2:FAQs | h2:Try this today | h3:The four pillars | h3:A day in the life
+   Most companies now have AI tools. Very few have AI running inside the work that actually matters, such as approving claims, answering customers or planning stock. Most projects stop at a demo that impressed people once and then we
+   This is Part 2 of FDE Essentials for Coders. In Part 1, What a Forward Deployed Engineer Does, and How AI Got Here, we covered what the role is. Here we look at the skills behind it: how an FDE finds the real problem, builds somet
+   The gap between "we tried AI" and "AI runs our process" is mostly a translation problem between business people and engineers. FDEs close it.
+   The role has three tracks: translate the problem, build the solution, own it in production.
+   A working demo is the starting line. Real data, real users and real failures come next.
+   Healthy servers do not mean good answers. You need ongoing evaluation and regression tests to catch quality drops before the client does.
+   "Production" means the AI is part of a core business process and its output is used for real decisions. A proof of concept (a small trial to show an idea can work) is not production.
+   Projects stall in between because engineers think about latency (response time) and model choice, while clients think about legacy databases, unhappy customers, regulations and cost. They talk past each other.
+   An FDE speaks both languages. A simple way to hold the idea: code without business context is a science project, and business context without code is just an idea. The FDE brings both.
+   Work inside the client's world and domain, not from a distant back office
+   Turn a complaint like "our inventory data is always a day behind" into a system design
+   Write real code: data pipelines, API integrations, business logic
+   Run, check and fix the system after launch. No handing it "over the fence"
+   One point beginners often miss: an FDE is a post-sales role. A solution architect helps win the deal with demos. The FDE makes the solution work after the contract is signed.

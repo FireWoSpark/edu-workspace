@@ -1,0 +1,107 @@
+01	命名	repo	150	20	socratic tutor skill
+02	命名	repo	502	20	socratic skill
+03	命名	repo	61	20	socratic questioning skill
+04	命名	repo	30	20	socratic method skill
+05	命名	repo	11	11	socratic teacher skill
+06	命名	repo	138	20	socratic learning skill
+07	命名	repo	32	20	socratic teaching skill
+08	命名	repo	170	20	socratic tutor agent
+09	命名	repo	1291	20	socratic tutor
+10	命名	repo	717	20	socratic tutor ai
+11	命名	repo	2	2	socratic tutorbot
+12	命名	repo	717	20	socratic ai tutor
+13	命名	repo	1161	20	guided learning skill
+14	命名	repo	7	7	guided inquiry skill
+15	命名	repo	16	16	guided discovery tutor
+16	命名	repo	3	3	inquiry-based learning skill
+17	命名	repo	482	20	learning coach skill
+18	命名	repo	867	20	learning mentor skill
+19	命名	repo	770	20	ai tutor skill
+20	命名	repo	3261	20	tutor skill
+21	命名	repo	130	20	study coach skill
+22	命名	repo	6	6	metacognitive tutor
+23	命名	repo	0	0	reflective tutor skill
+24	命名	repo	38	20	productive struggle
+25	命名	repo	3	3	cognitive forcing function
+26	命名	repo	1	1	cognitive offloading tutor
+27	命名	repo	0	0	khanmigo skill
+28	命名	repo	0	0	khanmigo prompt
+29	命名	repo	2	2	khanmigo clone
+30	命名	repo	364	20	tutor copilot
+31	命名	repo	87	20	study mode skill
+32	命名	repo	494	20	learning mode skill
+33	命名	repo	1592	20	teach me skill
+34	命名	repo	369	20	mentor skill learn
+35	命名	repo	0	0	"do not give the answer" tutor
+36	命名	repo	5	5	"without giving the answer" tutor
+37	命名	repo	13	13	"never gives the answer"
+38	命名	repo	0	0	"not give the answer" skill
+39	命名	repo	15	15	"refuses to" answer tutor
+40	来源	repo	28	20	socratic programming tutor
+41	来源	repo	186	20	socratic code tutor
+42	来源	repo	14	14	socratic cs tutor
+43	来源	repo	1334	20	codehelp
+44	来源	repo	1	1	"code help" "guardrails" llm
+45	来源	repo	4	4	socratic writing tutor
+46	来源	repo	2	2	socratic essay tutor
+47	来源	repo	0	0	argument writing tutor socratic
+48	来源	repo	21	20	research writing coach
+49	来源	repo	18	18	paper reading tutor
+50	来源	repo	0	0	literature review tutor agent
+51	来源	repo	4	4	socratic medical tutor
+52	来源	repo	139	20	socratic math tutor
+53	来源	repo	6	6	math tutor no answers
+54	来源	repo	26	20	feynman technique skill
+55	来源	repo	96	20	feynman tutor
+56	来源	repo	0	0	socratic role play education
+57	来源	repo	6	6	case study simulation students ai
+58	来源	repo	44	20	intelligent tutoring system llm
+59	来源	repo	7	7	intelligent tutoring system open source
+60	来源	repo	23	20	llm tutor guardrails
+61	来源	repo	12	12	socratic vs code
+62	来源	repo	11	11	socratic extension tutor
+63	来源	repo	20	20	teaching agent socratic
+64	来源	repo	40	20	tutoring agent framework
+65	中文	repo	98	20	苏格拉底 skill
+66	中文	repo	30	20	苏格拉底式 教学
+67	中文	repo	23	20	苏格拉底 导师
+68	中文	repo	8	8	苏格拉底 提问 教学
+69	中文	repo	0	0	引导式 教学 skill
+70	中文	repo	56	20	不直接给答案
+71	中文	repo	1	1	不给答案 导师
+72	中文	repo	114	20	费曼 学习法
+73	中文	repo	60	20	费曼 skill
+74	中文	repo	0	0	科研写作 导师
+75	中文	repo	142	20	论文 精读 skill
+76	中文	repo	34	20	文献阅读 skill
+77	中文	repo	17	17	思维脚手架
+78	中文	repo	3	3	启发式 教学 agent
+79	中文	repo	60	20	AI 导师 skill
+80	相邻	repo	0	0	socraeval
+81	相邻	repo	4	4	socraticlm
+82	相邻	repo	5	5	socratic benchmark llm
+83	相邻	repo	1	1	jill watson
+84	相邻	repo	12	12	khanmigo
+85	相邻	repo	62	20	ai literacy tutor
+86	相邻	repo	21	20	"learning mode" claude
+87	相邻	repo	22	20	"guided learning" gemini
+88	相邻	repo	1005	20	ai study mode
+89	命名	code	16416	50	filename:SKILL.md socratic
+90	命名	code	1424	50	filename:SKILL.md "socratic method"
+91	命名	code	393	50	filename:SKILL.md "do not give the answer"
+92	命名	code	126	50	filename:SKILL.md "don't give the answer"
+93	命名	code	148	50	filename:SKILL.md "without giving the answer"
+94	命名	code	148	50	filename:SKILL.md "never give the answer"
+95	命名	code	23	23	filename:SKILL.md khanmigo
+96	命名	code	1008	50	filename:SKILL.md "guided discovery"
+97	命名	code	426	50	filename:SKILL.md "productive struggle"
+98	命名	code	1710	50	filename:SKILL.md 苏格拉底
+99	命名	code	912	50	filename:SKILL.md 费曼
+100	命名	code	432	50	filename:SKILL.md "study mode"
+101	命名	code	11984	50	filename:SKILL.md "learning mode"
+102	命名	code	54	50	filename:SKILL.md "guided inquiry"
+103	来源	readme	3831	20	"socratic tutor" in:readme
+104	来源	readme	316	20	"engagement gate" in:readme
+105	来源	readme	1083	20	codehelp in:readme
+106	来源	readme	957	20	"socratic" "tutor" "SKILL.md" in:readme
+DONE 106 queries -> /tmp/soc/gh

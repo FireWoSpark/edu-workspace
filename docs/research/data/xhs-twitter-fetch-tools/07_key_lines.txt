@@ -1,0 +1,1804 @@
+###### 小红书（单个平台的小红书仓库，加多平台仓库）
+
+#### xpzouying/xiaohongshu-mcp
+  - > #### ✨ 方案 B：x-mcp 浏览器插件版 (推荐给非技术同学 / 追求极简的用户)
+  - > - **安全稳定**：直接在常用浏览器 (Chrome/Edge) 及本地网络运行，无服务器 IP 风险，且能解决 90% 的部署报错。
+  - **支付宝（不展示二维码）：**
+  - 1. 登录和检查登录状态
+  - 第一步必须，小红书需要进行登录。可以检查当前登录状态。
+  - **登录演示：**
+  - **检查登录状态演示：**
+  - 4. 搜索内容
+  - 根据关键词搜索小红书内容。
+  - **搜索帖子演示：**
+  - 6. 获取帖子详情（包括互动数据和评论）
+  - - 互动数据（点赞、收藏、分享、评论数）
+  - - 评论列表及子评论
+  - - 这两个参数可以从 Feed 列表或搜索结果中获取
+  - - 必须先登录才能使用此功能
+  - 7. 发表评论到帖子
+  - 支持自动发表评论到小红书帖子。
+  - - 自动定位评论输入框
+  - - 输入评论内容并发布
+  - - 需要先登录才能使用此功能
+  - - 需要提供帖子 ID、xsec_token 和评论内容
+  - - 这些参数可以从 Feed 列表或搜索结果中获取
+
+#### cv-cat/Spider_XHS
+  - [](LICENSE)
+  - AdsPower 指纹浏览器为每个账号创建独立的浏览器环境，支持“一窗口一账号一 IP”，有效降低封号风险。注册即获周卡会员，购买环境时输入优惠码 **spiderxhs** 享折上折。
+  - **点击注册 AdsPower**
+  - > 本项目封装了小红书平台完整的数据采集与内容发布能力，为开发者构建 AI 运营智能体提供可靠、稳定的底层 API 支撑。
+  - 采集竞品笔记 ──► [Spider_XHS] ──► 你的 AI Agent（改写 / 生成 / 分析）──► 自动上传发布
+  - 小红书没有开放完整的内容运营接口。想要接入 AI 大模型实现内容批量采集、智能改写、一键发布，首先需要能**稳定读写平台数据**。Spider_XHS 解决的正是这个前置问题：
+  - - 逆向还原了小红书 PC 端与创作者平台的签名算法（a1 / web_id / b1 / websectiga / sec_poison_id / gid / x-s / x-t / x-s-common / x-b3-traceid / x-xray-traceid / x-rap-param / search_id / request_id / sign / q-signature 等参数）
+  - - 封装全部核心 HTTP 接口，签名参数已透明处理
+  - - 同时覆盖 **数据采集**（PC端）、**内容发布**（创作者平台）、**KOL数据**（蒲公英）三大场景
+  - 支持绑定多个 PC / Creator 账号，扫码登录、手机验证码、Cookie 导入三种方式。Cookie 加密存储，2 小时自动健康巡检，过期自动通知。
+  - | **小红书 PC 端** | 二维码登录 / 手机验证码登录 | ✅ |
+  - | | 获取主页所有频道 & 推荐笔记 | ✅ |
+  - | | 获取用户主页信息 / 自己的账号信息 | ✅ |
+  - | | 搜索笔记 & 搜索用户 | ✅ |
+  - | | 获取笔记评论 | ✅ |
+  - | | 获取未读消息 / 评论@提醒 / 点赞收藏 / 新增关注 | ✅ |
+  - | **创作者平台** | 二维码登录 / 手机验证码登录 | ✅ |
+  - | | 登录会话级自动重试（406 概率闸门） | ✅ |
+  - | | 发布接口 Creator RAP 本地纯算 | ✅ |
+  - ### 场景一：竞品笔记采集 + AI 改写 + 自动发布
+  - pc_auth = XHSPcAuth.from_cookie(pc_cookie)
+  - creator_auth = XHSCreatorAuth.from_cookie(creator_cookie)
+
+#### white0dew/XiaohongshuSkills
+  - 自动发布内容到小红书（Xiaohongshu/RED）的命令行工具，也支持仅启动测试浏览器（不发布）。
+  - 通过 Chrome DevTools Protocol (CDP) 实现自动化发布，支持图文发布、视频发布、多账号管理、无头模式运行、自动搜索素材与内容数据抓取等功能。
+  - ## 风险提示（重要）
+  - **使用本项目进行小红书自动化，存在被平台风控、限流、封号或封禁账号的风险。**
+  - 建议仅先在测试号上验证，控制发布频率和流量规模，并对最终发布内容进行人工复核。使用者需自行评估并承担由此带来的账号、内容、流量及其他相关风险。
+  - - **多账号支持**：支持管理多个小红书账号，各账号 Cookie 隔离
+  - - **无头模式**：支持后台运行，无需显示浏览器窗口
+  - - **远程 CDP 支持**：可通过 `--host` / `--port` 连接远程 Chrome 调试端口
+  - - **登录检测**：自动检测登录状态，未登录时自动切换到有窗口模式扫码
+  - - **登录二维码导出**：支持返回登录二维码 Base64 图片，便于远程前端展示扫码
+  - - **登录状态缓存**：`check_login/check_home_login` 默认本地缓存 12 小时，减少重复跳转校验
+  - - **首页推荐流抓取**：支持抓取首页推荐 feed 列表
+  - - **内容检索与详情读取**：支持搜索笔记并获取指定笔记详情（含评论数据），详情可选滚动加载更多评论/回复
+  - - **笔记评论**：支持按 `feed_id + xsec_token` 对指定笔记发表一级评论
+  - - **评论回复**：支持按评论定位条件（评论 ID / 作者 / 文本片段）回复指定评论
+  - - **用户页信息提取**：支持抓取用户主页快照与主页笔记列表
+  - - **通知评论抓取**：支持在 `/notification` 页面抓取 `you/mentions` 接口返回
+  - - **内容数据看板抓取**：支持抓取“笔记基础信息”表（曝光/观看/点赞等）并导出 CSV
+  - - Google Chrome 浏览器
+  - ### 1. 首次登录
+  - python scripts/cdp_publish.py login
+  - 在弹出的 Chrome 窗口中扫码登录小红书。
+
+#### Xiangyu-CAS/xiaohongshu-ops-skill
+  - 基于浏览器自动化(CDP)，第一次需要扫码登录，后续无需重复验证
+  - - **03.19**：重点转向AI辅助创作和分析，新增`推荐流分析`,`账号分析`,`选题灵感`,`知识库`
+  - - ✅ 首页推荐流分析：为什么这些高赞笔记能被推荐给你？背后的传播钩子和内容结构是什么？
+  - - ✅ 自动回复评论：通知评论逐个回复
+  - ### 1. 首页推荐流分析
+  - 帮我分析一下我小红书首页推荐流，为什么这些高赞笔记会被推荐给我？
+  - - 可复用模式：先抛情绪冲突，再给具体场景，再引导站队评论
+  - ### 6. 自动回复评论
+  - 帮我检查小红书最新评论并回复
+  - - `references/xhs-comment-ops.md`：评论互动与回复策略
+  - - `references/xhs-home-feed-analysis.md`：首页推荐流分析 SOP
+  - - 近场评论对位回复样例（含偏离与修正对照）
+
+#### Jamailar/Beav
+  - | [](https://www.adspower.net/share/ASzipe) **AdsPower 指纹浏览器**为每个账号创建独立的浏览器环境，实现“一窗口一账号一 IP”，有效降低封号风险。 注册 AdsPower 即获周卡会员，购买环境时输入优惠码 **BeavADS** 享折上折。 |
+  - 免费的 AI 自媒体运营工具
+  - 免费下载 · 一站式图文与视频创作 · 本地优先 · 账号长期记忆 · macOS / Windows / Linux
+  - 1. **建一个空间。** 在欢迎页点「创建第一个空间」，用账号或项目名称给空间命名。创建后，提供主页链接或介绍你的受众。主助理会在后台整理账号档案。
+  - 本仓库公开的源码版本为 2.6.0。运行 3.0 请使用正式安装包，详见开源版本说明。
+  - ## Beav 免费吗？
+  - 可以免费用。桌面端免费下载，**个人免费版包含全部创作功能**和一个个人空间；AI 写稿、生图和视频生成按实际用量消耗积分。个人终身版 ¥238 一次购买（空间不限，可接入自己的第三方 AI，官方 AI 调用 6 折），团队永久版 ¥499 起并含 2 个席位。详见价格页。
+  - 此外还能为 Substack、Medium、Reddit、Snapchat、Naver Blog、note、LINE VOOM、Kwai 等平台生成对应格式的内容。所有平台都是生成素材包后手机扫码领取、由你本人发布，**Beav 不会替你自动发帖**。查看全部支持平台
+  - | 素材管理 | **Eagle** | 图片素材管理专业，适合设计师；不负责采集社交平台内容和写稿 | 读取 Eagle 素材库、在对话中引用图片，也能把生成的图片存回 Eagle |
+  - | 对标内容采集 | **浏览器收藏夹、截图** | 收藏方便，回头很难找到，也没法拆解 | 粘贴链接或用浏览器插件保存，订阅对标账号，一键拆解成选题、结构和文案 |
+  - | 发布前在电脑和手机之间来回传图、复制文案 | 稿件自动打包成各平台**素材包**，排进**内容日历**，手机扫码直接领取图片和文案 |
+  - 灵感大多是在手机上刷到的，创作却要在电脑上完成，最后又得回到手机发布。Beav 把这条路打通了：手机和电脑连同一个 Wi-Fi，扫一下二维码就能互传，不用装手机 App。
+  - 1. **手机刷到，一键存到电脑**：在电脑知识库点「手机上传」，手机扫码打开「保存到知识库」页面。之后在小红书、抖音、B 站、YouTube、微博、知乎、公众号等 App 里复制分享链接，粘贴进来就行，连分享文案一起粘也没关系，一次最多 50 条。手机相册里的照片、视频和录音也能直接传进素材库。配对一次，90 天内收藏页面地址就能直接打开。
+  - 4. **扫码到手机发布**：在素材包、稿件或知识库卡片上点手机图标，手机扫码打开领取页，原图保存到相册，标题和正文一键复制，直接去 App 发布。图片、视频、文档和整个文件夹也都能这样分享到手机。
+  - 手机刷到：扫码配对，粘贴链接存到电脑
+  - 电脑做完：扫码到手机，保存原图、复制文案去发布
+  - - **按分工添加 Bot**。点侧栏搜索旁的「＋」，给新助理起个名字，写一句职责。比如让「选题搭档」筛路线，再让「文案编辑」写成攻略。
+  - - **知识库**：保存小红书、抖音、B 站、YouTube、X、微博、知乎、公众号等链接，也能关联本地文件夹、Obsidian 和 Eagle。视频会自动下载和转写，评论区也能一起存。
+  - - **素材库**：像访达一样管理图片、视频、文案、配乐、提示词和选题；支持文件夹、多选拖放、右键菜单、空格预览、手机扫码上传。入库的素材会被 AI 理解（转写、拆解、视觉索引），之后用一句话就能找出来。
+  - - 搜索、读取和存入 Beav 的素材库、知识库、账号档案和稿件；
+  - 为账号建一个空间，导入自己的主页让 AI 初始化定位和记忆。平时在手机上刷到好内容就顺手存进电脑知识库，值得学的点一下拆解；从热点和选题池挑方向，在对话里写稿、出图，排进日历，发布前手机扫码领取。Beav 会记住你的定位、文风和已经发过的内容，避免选题撞车。
+  - 订阅对标博主每天同步，评论区高频问题沉淀成选题；用模板一次做出封面和整组配图，稿件自动打包成小红书或公众号素材包，公众号还可以发送到草稿箱。
+
+#### jackwener/xiaohongshu-cli
+  - A terminal-first Xiaohongshu (小红书 / RedNote) CLI for humans and AI agents — search, read, comment, interact, and publish via reverse-engineered API with structured YAML/JSON output and browser cookie auth 📕. Install: `uv tool install xiaohongshu-cli`.
+  - - 🔐 **Auth** — auto-extract browser cookies, QR code login, status check, whoami
+  - xhs login # Extract cookies from browser
+  - xhs logout # Clear saved cookies
+  - xhs notifications # 评论和@ notifications
+  - 1. **Saved cookies** — loads from `~/.xiaohongshu-cli/cookies.json`
+  - 2. **Browser cookies** — auto-detects installed browsers and extracts cookies (supports Chrome, Arc, Edge, Firefox, Safari, Brave, Chromium, Opera, Vivaldi, and more)
+  - `xhs login` automatically tries all installed browsers and uses the first one with valid cookies.
+  - Use `--cookie-source ` to specify a browser explicitly, or `--qrcode` for browser-assisted QR login.
+  - Other authenticated commands automatically retry once with fresh browser cookies when the saved session has expired.
+  - ### Cookie TTL
+  - Saved cookies are valid for **7 days** by default. After that, the client automatically attempts to refresh from the browser. If browser extraction fails, the existing cookies are used with a warning.
+  - - All API calls use `x-s` / `x-s-common` / `x-t` signatures (reverse-engineered from web client)
+  - ├── cookies.py # Cookie extraction, TTL management, auto-refresh, token cache
+  - ├── signing.py # Main API x-s / x-s-common signature generation
+  - # Smoke tests (need cookies)
+  - # Integration tests (need cookies)
+  - **Q: `NoCookieError: No 'a1' cookie found`**
+  - 3. Run `xhs login` (auto-detects browser) or `xhs login --cookie-source `
+  - Your cookies have expired. Run `xhs login` to refresh.
+  - - bilibili-cli — Bilibili 视频、用户、搜索与动态 CLI
+  - - 🔐 **认证** — 自动提取浏览器 Cookie，browser-assisted 二维码扫码登录，状态检查，用户信息
+
+#### jackwener/xhs-cli
+  - xiaohongshu-cli 这是逆向 API 出来的版本。
+  - 速度更加快更加稳定。但是风控上应该不如当前这个直接用浏览器操作真实。
+  - [](LICENSE)
+  - 小红书命令行工具 — 在终端中搜索笔记、查看主页、点赞、收藏、评论。
+  - - **搜索** — 按关键词搜索笔记，Rich 表格展示
+  - - **阅读** — 查看笔记内容、数据、评论
+  - - **话题** — 搜索话题标签
+  - - **互动** — 点赞/取消、收藏/取消、评论、删除笔记
+  - - **认证** — 自动提取 Chrome cookie，或 browser-assisted 扫码登录（终端二维码渲染）
+  - - **Token 自动缓存** — `xsec_token` 搜索后自动缓存，后续命令免手动传
+  - | Auth | `login`, `logout`, `status`, `whoami` | 登录、退出、状态检查、查看个人资料 |
+  - | Read | `search`, `read`, `feed`, `topics` | 搜索笔记、阅读详情、推荐 Feed、搜索话题 |
+  - | Engage | `like`, `unlike`, `comment`, `delete` | 点赞、取消点赞、评论、删除笔记 |
+  - 在本地已登录（有 `~/.xhs-cli/cookies.json`）的情况下，直接运行：
+  - ### 登录
+  - # 自动从 Chrome 提取 cookie（推荐）
+  - # 强制使用二维码登录（用于排查登录问题）
+  - # 手动提供 cookie 字符串（至少包含 a1 和 web_session）
+  - xhs login --cookie "a1=xxx; web_session=yyy"
+  - # 快速检查已保存的登录状态（不启动浏览器，不读取浏览器 cookie）
+  - # 退出登录
+  - ### 搜索
+
+#### ReaJason/xhs
+  - [](https://github.com/ReaJason/xhs/blob/master/LICENSE)
+
+#### autoclaw-cc/xiaohongshu-skills
+  - 小红书自动化 Skills，直接使用你已登录的浏览器和真实账号，以普通用户的方式操作小红书。
+  - > **⚠️ 使用建议**：虽然本项目使用真实的用户浏览器和账号环境，但仍建议**控制使用频率**，避免短时间内大量操作。频繁的自动化行为可能触发小红书的风控机制，导致账号受限。
+  - | **xhs-auth** | 认证管理 | 登录检查、扫码登录、手机验证码登录 |
+  - | **xhs-explore** | 内容发现 | 关键词搜索、笔记详情、用户主页、首页推荐 |
+  - | **xhs-interact** | 社交互动 | 评论、回复、点赞、收藏 |
+  - > "搜索刺客信条最火的图文帖子，收藏它，然后告诉我讲了什么"
+  - Agent 会自动执行：搜索 → 筛选图文 → 按点赞排序 → 收藏 → 获取详情 → 总结内容。
+  - - Google Chrome 浏览器
+  - ### 第二步：安装浏览器扩展
+  - 扩展让 AI 能够在你的浏览器中以你的身份操作小红书，使用的是你真实的登录状态和账号信息。
+  - 安装完成后即可使用 — 所有操作都发生在你自己的浏览器里，使用你的真实账号和浏览器环境。
+  - **认证登录：**
+  - > "登录小红书" / "检查登录状态"
+  - **搜索浏览：**
+  - > "搜索关于露营的笔记" / "查看这条笔记的详情"
+  - > "给这条笔记点赞" / "收藏这条帖子" / "评论：写得太好了"
+  - > "搜索竞品账号最近的爆款笔记，分析他们的选题方向"
+  - # 检查登录状态
+  - # 扫码登录
+  - # 搜索笔记
+  - # 点赞 / 收藏 / 评论
+  - python scripts/cli.py post-comment --feed-id FEED_ID --xsec-token XSEC_TOKEN --content "评论内容"
+
+#### autoclaw-cc/xiaohongshu-mcp-skills
+  - | **xhs-login** | 登录管理（扫码登录、状态检查、重新登录） |
+  - | **xhs-search** | 搜索笔记（支持多维度筛选） |
+  - | **xhs-explore** | 浏览推荐流、查看笔记详情和评论 |
+  - | **xhs-interact** | 互动操作（点赞、收藏、评论、回复） |
+  - | **xhs-profile** | 查看用户主页和作品 |
+  - # 首次使用：安装 MCP 服务和登录
+  - # 搜索和浏览
+  - ## 许可证
+
+#### submato/xhscrawl
+  - 1. 本项项目是针对web端。小红书web的api都有加密，主要就是x-s。本项目是用python逆向小红书x-s。
+  - 2.由于小红书风控愈发严格，作者也提供在线获取小红书app端数据接口。
+  - 接口文档：https://dataflow.apifox.cn/
+  - 后台：https://dataflowserver.org/?utm_source=github&utm_medium=repo&utm_campaign=xhs_mcp&utm_content=xhscrawl_readme （如使用chrome浏览器出现安全提醒，请切换浏览器）
+  - - 开源仓库与配置说明：https://github.com/submato/apiserver-xhs-mcp
+  - - 无需小红书账号、无需 Cookie、无需本地装 Playwright，填入 `Authorization: Bearer YOUR_DATAFLOW_TOKEN` 即可直接搜笔记、看详情、拉评论和查达人。
+  - **高频批量采集 / 团队月包（按量 ¥10 起，月度流量包 60万～1,200万 Token 低至 5 折）：**
+  - - 小红书评论批量采集 API（一级评论 + 子评论高并发）
+  - - 小红书关键词搜索 & 笔记详情批量 API
+  - - 小红书达人主页与全部笔记采集 API
+  - # 1) 关键词搜笔记（免 Cookie / 免 x-s）
+  - # 2) 拉取笔记一级评论
+  - ## 感谢以下赞助商
+  - ## 3.提供逆向单个api的源码
+  - 找到demo/xhs.py ,将自己需要的参数、cookie进行手动替换运行即可
+  - |发送评论 |
+  - | 笔记搜索 |
+  - | 用户搜索 |
+  - | 获取笔记评论 |
+  - | 给评论点赞 |
+  - | 获取关键词搜索推荐信息 |
+  - | 消息-评论和@列表 |
+
+#### xisuo67/XHS-Spider
+  - XHS.Spider颜值超高的数据采集工具
+  - XHS.Spider是一款颜值超高的小红书数据采集工具
+  - > 最近这个仓库受到了大量的关注，本身我开源出来这个仓库的目的是提供一种新思路分享给大家学习和了解爬虫。
+  - > 但是随着热度的不断暴涨，随之而来的是该仓库可能给平台方带来不少的服务器压力，以及一些其他不好的影响（虽然我有免责声明，但是不能控制一些使用该仓库的人）
+  - > 所以综合考虑之下，决定清除该仓库，不在维护。我不想给自己带来一些不必要的麻烦，本来就没从中得到些什么，风险还很高！大家江湖再见
+  - | 扫码登录 | ✔ | 扫码登录 |
+  - |自动登录|✔ | |
+  - |博主合集信息|✔ |搜索 |
+  - |关键字搜索|✔ |同上 |
+  - |用户搜索|✔ | |
+  - |评论导出|✔ | |
+  - |评论采集|✔ |采集评论 |
+  - |评论词云导出|✔ |采集评论 |
+  - - **由于XHS.Spider近期一直被各种平台用于付费资源下载，更有甚者甚至连作者名字都改掉了。考虑种种原因，自v1.0.1.4版本后，程序将提供授权文件才可使用，并且不再开源，仅提供下载程序！**
+  - - **XHS.Spider自v1.0.1.5版本后做出重大调整，新增授权文件，并增加持久化，最小化到托盘等功能。以前版本不在维护，并且自该版本后，不再开源。大家可以根据自己需求下载对应版本。最后感谢各位支持，谢谢大家**
+  - - 作者本人欢迎大家帮忙推广XHS-Spider，但未经本人允许不得擅自将XHS-Spider作为资源形式售卖或提供付费下载。
+  - - 以下为其它途径地址，看到的请自行移除下载资源，否者作者将追究相应责任。欢迎大家随时补充，开源不易，且行且珍惜……
+  - ## 免责声明
+  - - 本软件的使用者在下载、安装、运行或使用本工具时，即表示已阅读并同意本免责声明。如有异议，请立即停止使用本工具，并删除所有相关文件。
+  - - 由于维护多个开源项目个人精力有限，不定期更新，勿催
+  - **自v1.0.1.5版本后，永不开源，感谢各位长久以来的支持**
+
+#### iszhouhua/social-media-copilot
+  - 日常工作中，经常会有从需要各社媒平台采集数据的场景，在使用量不大的情况下，手动处理，太麻烦；用其他产品，可能很贵或需要自己配置非常复杂的开发环境。
+  - 所以，本人开发了社媒助手插件，只需在浏览器上安装此插件，即可实现数据采集的自给自足。无需进行任何额外的操作！
+  - 目前开源版支持的平台有小红书、抖音、快手，其他平台敬请期待！
+  - 插件目前共分为三个版本，分别是商店版、开源版、server版
+  - 其中，`商店版`功能最全面，但是不开源。`开源版`和`server版`均开源。
+  - 开源版安装地址：https://chrome.google.com/webstore/detail/ahlgeaindbdacjbpapjmdcdeandimhhn
+  - 商店版拥有最完整的功能，开箱即用，优先维护，但是不开源。目前支持的平台有小红书、抖音、哔哩哔哩、快手、TikTok等。
+  - ### 开源版（当前分支）
+  - 基于社媒助手`v0.x`版本的代码进行开源，维护于main分支中，会做一些基础功能的维护，供大家学习交流使用。
+  - 开源版目前支持的主要功能如下：
+  - | 平台 | 无水印视频/图片下载 | 采集指定作品的数据 | 采集指定作品的评论 | 采集指定创作者的数据 | 采集指定创作者的作品 |
+  - 项目运行成功后，打开自己的Chrome浏览器，进入插件管理面板（`chrome://extensions/`）->开启开发者模式->加载未打包的扩展程序->选择`output/chrome-mv3`目录
+  - ## ⚠️ 免责声明
+  - 本项目可能存在未知的缺陷和风险（包括但不限于设备损坏和账号封禁等），使用者应自行承担使用本项目所产生的所有风险及责任。 作者不保证本项目的准确性、完整性、及时性、可靠性，也不承担任何因使用本项目而产生的任何损失或损害责任。
+  - 使用本项目即表示您已阅读并同意本免责声明的全部内容。如果您对上述声明有任何疑问或不同意，请不要使用本项目的代码和功能。如果您使用了本项目的代码和功能，则视为您已完全理解并接受上述免责声明，并自愿承担使用本项目的一切风险和后果。
+  - 关于本项目的最终解释权归开发者所有。开发者保留随时更改或更新本免责声明的权利。
+
+#### iFurySt/RedNote-MCP
+  - 开始前确保安装了 playwright 环境：
+  - npx playwright install
+  - # 初始化登录，会自动记录cookie到 ~/.mcp/rednote/cookies.json
+  - # 或者直接运行，如初始化登录
+  - - 认证管理（支持 Cookie 持久化）
+  - - 关键词搜索笔记
+  - - [ ] 通过 URL 访问评论内容
+  - ### 1. 初始化登录
+  - 首次使用需要先进行登录初始化：
+  - 1. 会自动打开浏览器窗口
+  - 2. 跳转到小红书登录页面
+  - 3. 请手动完成登录操作
+  - 4. 登录成功后会自动保存 Cookie 到 `~/.mcp/rednote/cookies.json` 文件
+  - 1. 首次使用必须执行 `init` 命令进行登录
+  - 2. Cookie 文件包含敏感信息，避免泄露
+  - 3. 建议定期更新 Cookie，避免失效
+  - ## 许可证
+  - MIT License - 详见 LICENSE 文件
+
+#### cv-cat/XHS_ALL_IN_ONE
+  - **小红书一站式智能运营平台 — 采集、分析、AI 创作、自动发布，全链路闭环**
+  - [](LICENSE)
+  - > **XHS_ALL_IN_ONE 是第一个把「采集 → 内容库 → AI 改写 → 图片润色 → 一键发布 → 定时自动运营」全链路打通的开源平台。**
+  - > 一个浏览器标签页，完成别人用 5 个工具才能做的事。
+  - | **数据采集** | 写脚本 / 用第三方爬虫 | 平台内搜索 + 一键入库，素材自动下载到本地 |
+  - | **自动化** | 没有 / 需要写代码 | 配置关键词 + 频率，全自动：搜索→改写→发布 |
+  - | **多账号** | 反复切换浏览器 | 账号矩阵统一管理，2h 自动健康巡检 |
+  - 支持绑定多个 PC / Creator 账号，扫码登录、手机验证码、Cookie 导入三种方式。Cookie 加密存储，2 小时自动健康巡检，过期自动通知。
+  - ### 笔记发现 — 关键词搜索与详情预览
+  - 输入关键词一键搜索小红书全站笔记，支持排序、类型、时间等多维筛选。点击笔记卡片打开详情抽屉，查看无水印原图、互动数据、评论区，一键保存到内容库。
+  - ### 内容库 — 采集内容的统一管理
+  - 所有采集到的笔记统一沉淀在内容库，属于平台用户而非某个 XHS 账号。卡片/列表双视图，支持自定义标签、关键词搜索、批量操作、JSON/CSV 导出。
+  - 设置关键词和调度频率（每日/每周/自定义间隔），系统自动执行完整管线：搜索热门笔记 → AI 改写标题+正文 → 上传图片素材 → 通过 Creator API 自动发布。真正的无人值守。
+  - ### 底层 SDK（逆向签名算法，透明封装）
+  - | **小红书 PC 端** | 二维码登录 / 手机验证码登录 | ✅ |
+  - | | 搜索笔记 & 搜索用户 | ✅ |
+  - | | 获取笔记评论 | ✅ |
+  - | | 获取用户主页信息 / 自己的账号信息 | ✅ |
+  - | | 获取主页推荐 / 未读消息 | ✅ |
+  - | **创作者平台** | 二维码登录 / 手机验证码登录 | ✅ |
+  - | **账号矩阵** | 多 PC / Creator 账号绑定、Cookie 加密存储、2h 自动健康巡检、过期通知 |
+  - | **笔记发现** | 关键词搜索、URL 直查、多维筛选、已保存标记、一键入库 |
+
+#### cv-cat/XhsSkills
+  - `xhs-apis` 这个 skill 只保留并封装了两组核心接口：
+
+#### pbeenigg/LittleCrawler
+  - # 安装浏览器
+  - playwright install chromium
+  - 🔐 登录
+  - KEYWORDS = "关键词1,关键词2" # 搜索关键词
+  - LOGIN_TYPE = "qrcode" # qrcode | phone | cookie
+  - ENABLE_CDP_MODE = True # CDP模式（推荐，反检测更强）
+  - ## 📄 License
+  - ## 🚀 赞助商
+  - IPWO 提供全球住宅代理资源，为爬虫开发、数据采集和自动化任务提供更灵活的网络环境支持。
+
+#### lucasygu/redbook
+  - 小红书 CLI 工具：搜索笔记、阅读内容、分析博主、发布图文。使用浏览器 Cookie 认证，无需 API Key。
+  - > AI 会自动完成安装、验证连接、处理可能的 Cookie 问题。你只需要确保已在 Chrome 中登录 xiaohongshu.com。
+  - > 安装完成后，试试：**"帮我分析'AI编程'这个话题在小红书上的竞争格局"** —— AI 会自动搜索关键词、分析互动数据、发现头部博主、给出内容建议。
+  - 需要 Node.js >= 22。支持 **macOS、Windows、Linux**。使用 Chrome 浏览器的 Cookie —— 请先在 Chrome 中登录 xiaohongshu.com。
+  - 安装后运行 `redbook whoami` 验证连接。CLI 会自动检测所有 Chrome 配置文件，找到你的小红书登录状态。
+  - - **Windows** —— Chrome 127+ 使用了 App-Bound Encryption，CLI 会自动启动 Chrome headless 模式读取 Cookie（需要先关闭 Chrome）。如果自动提取失败，可以用 `--cookie-string` 手动传入
+  - - **话题研究** —— 搜索关键词，分析哪些话题有流量、哪些是蓝海
+  - - **爆款拆解** —— 分析爆款笔记的标题钩子、互动比例、评论主题
+  - - **评论管理** —— 发评论、回复评论、按策略批量回复（问题优先 / 高赞优先 / 未回复优先）
+  - # 搜索笔记
+  - # 获取评论
+  - # 搜索话题标签
+  - # 发评论
+  - # 回复评论
+  - | `whoami` | 查看当前登录账号 |
+  - | `search ` | 搜索笔记 |
+  - | `comments ` | 获取笔记评论 |
+  - | `topics ` | 搜索话题/标签 |
+  - | `comment ` | 发表评论 |
+  - | `reply ` | 回复指定评论 |
+  - | `batch-reply ` | 按策略批量回复评论（支持预览模式） |
+  - | `auth` | 保存、导出、检查 Cookie 文件，适合云端/OpenClaw 使用 |
+
+#### jobsonlook/xhs-mcp
+  - 一个用于小红书API的MCP（Model Context Protocol）服务器，支持搜索笔记、获取内容、查看评论和发表评论等功能。
+  - - [x] 采用js逆向出x-s,x-t,直接请求http接口,无须笨重的playwright
+  - - [x] 搜索笔记
+  - - [x] 获取笔记的评论
+  - - [x] 发表评论
+  - #### 2. 获取小红书的cookie
+  - 登录后，获取cookie，将cookie配置到下一步的 XHS_COOKIE 环境变量中
+  - "XHS_COOKIE": "你的小红书cookie"
+  - export XHS_COOKIE="你的小红书cookie"
+  - #### 3. 获取小红书的cookie
+  - 登录后，获取cookie，将cookie配置到下一步的 XHS_COOKIE 环境变量中
+  - "XHS_COOKIE": "你的小红书cookie"
+  - - `check_cookie()` - 检测cookie是否失效
+  - - `search_notes(keywords)` - 根据关键词搜索笔记
+  - - `get_note_comments(url)` - 获取笔记评论（需要带xsec_token的完整URL）
+  - - `post_comment(comment, note_id)` - 发布评论到指定笔记
+  - **Q: Cookie如何获取？**
+  - A: 在浏览器中登录小红书网页版，打开开发者工具，在Network标签页中找到任意请求，复制Cookie头的值。
+  - **Q: 为什么提示cookie失效？**
+  - A: 小红书的cookie有时效性，需要定期更新。重新登录网页版获取新的cookie即可。
+  - ## 免责声明
+  - 本项目仅用于学习交流，禁止用于其他用途，任何涉及商业盈利目的均不得使用，否则风险自负。
+
+#### hekaixin66-sketch/xiaohongshuritter
+  - - 需要图文发布、视频发布、搜索、评论、资料查询等自动化能力
+  - G --> H["登录态与会话管理"]
+  - H --> I["浏览器自动化层"]
+  - H --> L["Cookie 隔离存储"]
+  - K --> L["执行二维码登录"]
+  - L --> M["开始发布 / 搜索 / 评论等业务调用"]
+  - - MCP + HTTP API：同时提供 MCP 服务入口和 HTTP 管理接口
+  - - 账号状态管理：支持登录检测、二维码登录、Cookie 隔离
+  - - 登录状态检查
+  - - 登录二维码获取
+  - - 推荐流获取
+  - - 关键词搜索
+  - - 评论与回复
+  - "cookie_path": "./data/default/main/cookies.json",
+  - 本项目在设计与实现上参考了开源项目 xpzouying/xiaohongshu-mcp，并在此基础上扩展了企业级多账号、多并发、OpenClaw 交付、Docker 与多平台部署等能力。
+  - ## 开源协作
+  - 请在账号授权、平台规则和当地法律法规允许的前提下使用本项目。涉及发布、评论、点赞等写操作时，建议接入审核、限流和审计流程。
+
+#### chenningling/Redbook-Search-Comment-MCP2.0
+  - # 小红书自动搜索评论工具（MCP Server 2.0）
+  - 这是一款基于 Playwright 开发的小红书自动搜索和评论工具，作为 MCP Server，可通过特定配置接入 MCP Client（如Claude for Desktop），帮助用户自动完成登录小红书、搜索关键词、获取笔记内容及发布AI生成评论等操作。
+  - - **深度集成AI能力**：利用MCP客户端（如Claude）的大模型能力，生成更自然、更相关的评论内容
+  - - **模块化设计**：将功能分为笔记分析、评论生成和评论发布三个独立模块，提高代码可维护性
+  - - **持久化登录**：使用持久化浏览器上下文，首次登录后无需重复登录
+  - - **两步式评论流程**：先获取笔记分析结果，然后由MCP客户端生成并发布评论
+  - - **AI评论生成**：重构评论功能，将笔记分析结果返回给MCP客户端，由客户端的AI能力生成更自然、更相关的评论
+  - - **功能模块化**：将功能分为笔记分析、评论生成和评论发布三个独立模块，提高代码可维护性
+  - - **搜索结果优化**：解决了搜索笔记时标题不显示的问题，提供更完整的搜索结果
+  - ### 1. 用户认证与登录
+  - - **持久化登录**：支持手动扫码登录，首次登录后保存状态，后续使用无需重复扫码
+  - - **登录状态管理**：自动检测登录状态，并在需要时提示用户登录
+  - - **智能关键词搜索**：支持多关键词搜索，可指定返回结果数量，并提供完整的笔记信息
+  - - **评论数据获取**：支持获取笔记的评论内容，包括评论者、评论文本和时间信息
+  - - **AI评论生成**：利用MCP客户端（如Claude）的AI能力，基于笔记内容生成自然、相关的评论
+  - - **多类型评论支持**：支持四种不同类型的评论生成：
+  - - **结构化数据返回**：将笔记分析结果以JSON格式返回给MCP客户端，便于AI生成评论
+  - - **评论发布反馈**：提供评论发布结果的实时反馈
+  - 5. **安装浏览器**：安装Playwright所需的浏览器：
+  - playwright install
+  - ### 1. 登录小红书
+  - 帮我登录小红书账号
+
+#### JonaFly/RednoteMCP
+  - 小红书自动评论工具（MCP Server）
+  - 这是一款基于 Playwright 开发的小红书自动搜索和评论工具，作为 MCP Server，可通过特定配置接入 MCP Client，帮助用户自动完成登录小红书、搜索关键词、获取笔记内容及发布智能评论等操作。
+  - 自动登录：支持手动扫码登录方式，首次登录成功后会保存登录状态，后续使用无需重复扫码。
+  - 关键词搜索：能依据用户输入的关键词搜索小红书笔记，并可指定返回结果的数量。
+  - 笔记评论获取：通过笔记 URL 获取相应笔记的评论信息。
+  - 智能评论发布：支持多种评论类型，包括引流（引导用户关注或私聊）、点赞（简单互动获取好感）、咨询（以问题形式增加互动）、专业（展示专业知识建立权威），可根据需求选择发布。
+  - 浏览器安装：首次运行工具时，会自动安装所需的浏览器。
+  - 登录小红书：启动工具后，若尚未登录，会打开浏览器窗口，等待用户手动扫码登录。登录成功后，工具会保存登录状态。
+  - 搜索笔记：在代码中调用search_notes函数，示例如下：
+  - # 搜索美食相关的笔记，返回前3条结果
+  - 获取笔记评论：调用get_note_comments函数获取指定 URL 笔记的评论，示例如下：
+  - # 获取指定URL的笔记评论
+  - 发布智能评论：利用post_smart_comment函数在指定笔记发布评论，可选择不同的评论类型，示例如下：
+  - # 在指定笔记发布咨询类型的评论
+  - 评论类型参数可选值：
+  - docs/xiaohongshu_mcp.py：实现主要功能的核心文件，包含登录、搜索、获取内容和评论、发布评论等功能的代码逻辑。
+  - 浏览器模式：工具使用 Playwright 的非隐藏模式运行，运行时会打开真实浏览器窗口。
+  - 登录方式：首次登录需要手动扫码，后续使用若登录状态有效，则无需再次扫码。
+  - 平台规则：使用过程中请严格遵守小红书平台的相关规定，避免进行过度操作，防止账号面临封禁等风险。
+  - 功能兼容性：由于小红书平台可能会进行更新和调整，搜索结果和评论功能的可用性可能会受到影响。若出现异常，请及时关注项目更新或联系开发者。
+  - 七、免责声明
+
+#### xhs996/xhs_spider
+  - # 小红书数据采集
+  - ## 小红数据采集API
+  - **一手资源，全网最稳定代采接口，市面上很多代采服务商都是二次封装我们的服务。**
+  - 实时接口，无需考虑**账号、风控、加密**问题，提供最简单方式调用
+  - 小红书App端接口，更多其他接口也可以联系我们开发。
+  - 详细接口文档联系我们获取
+  - | **接口** | **端** |
+  - | 评论列表 | app |
+  - | 子评论列表 | app |
+  - | app搜索 | app |
+  - **引流：** 小红书爬虫，小红书采集，小红书数据，小红书账号，小红书逆向，小红书web，小红书app
+  - 小红书主页，小红书笔记，小红书作者页，小红书搜索，小红书发送笔记，小红书关注，小红书点赞，小红书评论，小红书作品。
+  - 批量发笔记，批量点赞，批量关注，批量评论，x-legacy-smid、x-legacy-did、x-legacy-fid、x-legacy-sid、x-mini-gid、x-mini-sig、x-mini-mua、xy-common-params、xy-platform-info、main_hmac、App Shield x-mini-mua x-mini-sig x-mini-gid x-mini-s1 算法
+  - Web x-s、x-s-common 算法
+
+#### xiaoxiunique/xhs
+  - - 🎯 帖子, 评论浏览导出功能
+  - - Playwright - 浏览器自动化
+  - # 安装 Playwright 浏览器
+  - npx playwright install
+  - > **注意**: 本项目使用 Playwright 进行浏览器自动化操作，首次安装时需要下载浏览器。如果遇到浏览器相关错误，请确保已执行 `npx playwright install` 命令。
+  - 1. 启动应用后，访问主页面
+  - ## 📄 许可证
+  - MIT License
+
+#### Cloxl/xhshow
+  - [](https://github.com/Cloxl/xhshow/blob/main/LICENSE)
+  - 小红书请求签名生成库，生成 `x-s`、`x-s-common`、`x-rap-param` 等请求头。
+  - cookies = {"a1": "...", "web_session": "...", "webId": "..."}
+  - cookies=cookies,
+  - cookies=cookies,
+  - "x-s": "XYS_...",
+  - "x-s-common": "...",
+  - cookies=cookies,
+  - feed、搜索、笔记发布等接口需要额外的 `x-rap-param` 风控头。传入 `x_rap=True` 即可在签名 headers 中自动生成：
+  - cookies=cookies,
+  - ## 搜索与账号参数
+  - client.get_search_id() # 搜索接口 search_id（base36）
+  - client.get_search_request_id() # 搜索接口 request_id："{random}-{ts_ms}"
+  - Xhshow.generate_a1() # 生成 a1 cookie（52 位）
+  - # x-s 签名（仅需 a1）
+  - # x-s-common（需完整 cookies，支持字典或字符串）
+  - xs_common = client.sign_xsc(cookie_dict=cookies)
+  - cookies=cookies,
+  - ## License
+
+#### Cialle/RedCrack
+  - 小红书 Web端 全站 所有加密参数 Python 纯算逆向。
+  - 本项目旨在通过深入研究小红书平台所采用的数据保护及反爬虫机制，学习并理解其中涉及的安全风控技术和逆向工程技术原理。
+  - 我们将分析这些机制如何有效防止非授权访问与数据抓取，从而更好地认识到构建安全网络环境的重要性。
+  - * 逆向所有参数
+  - * Cookies:
+  - * `x-s`
+  - * `x-s-common`
+  - * 封装大部分常用接口，简单使用 `xhs_session.apis.note.like_note(note_id)` 即可调用
+  - * 预留 app 操作位置， 例如 扫码登录 / 124安全扫码 等 只需要根据注释掉的代码补全你自己的app协议即可。
+  - ## ⚠️ 法律及风险免责声明 (Legal and Risk Disclaimer)
+  - ## 许可证 (License)
+  - 本项目采用**MIT许可证**。
+  - # 方式2: 已有账号登录
+  - # 方式3: app sid 自动扫码登录 (需自行补充app协议, 位置在 request/web/apis/auth.py 48行 与 101行 附近)
+  - # 打印所有cookie
+  - for a,b in xhs_session.cookies.items():
+  - logger.success("笔记评论列表 | " + (await res.text()))
+  - logger.success("搜索笔记 | " + (await res.text()))
+  - ### 4. 增加接口:
+  - - 在 `request/web/apis` 目录下选择所需接口类目对应添加即可， 增加模板如下:
+
+#### xpzouying/x-mcp
+  - X-MCP 是 aredink 提供的小红书浏览器扩展与 MCP 服务，也是 xiaohongshu-mcp 的浏览器插件增强版。
+  - | 找灵感 | 搜索笔记、查看推荐、读取笔记详情、浏览用户主页 |
+  - | 互动与消息 | 点赞、收藏、发表评论、回复评论、查看消息通知 |
+  - **为什么通过浏览器操作？**
+  - - 复用你日常使用的 Chrome 和小红书登录状态，不需要把小红书密码配置到 AI 客户端。
+  - - 搜索、互动和发布都在自己的浏览器中完成，操作过程可见。
+  - ### 2. 连接你的浏览器
+  - 1. 登录 aredink，打开 发布浏览器。
+  - 2. 点击 **“添加浏览器”**，填写一个便于识别的名称，例如“工作电脑”。
+  - 5. 在这台 Chrome 中登录小红书创作服务平台，回到 aredink 点击 **“检查登录”**。
+  - > 授权密钥仅供自己的扩展使用，请勿分享。需要时可以在“发布浏览器”页面再次复制。
+  - 建议先从一个只读任务开始：
+  - 使用 x-mcp 搜索“周末 Citywalk”相关的小红书笔记，挑选 5 篇，整理标题、链接和主要内容。不要点赞、评论或发布。
+  - > 点赞、评论和发布属于实际操作。建议明确告诉 AI：执行前先让你确认，并遵守小红书平台规则、控制操作频率。
+  - 登录同一个 aredink 账户即可继续编辑已同步的笔记和图片。新电脑上的浏览器扩展需要重新连接，Codex 也需要单独授权。
+  - ### 浏览器离线后还能使用吗？
+  - 创作和图片同步可以在扩展离线时进行；搜索、互动和发布等小红书浏览器操作，需要所选浏览器在线。发布前请检查小红书登录状态。
+  - ### 可以免费使用吗？
+  - 可以。aredink 提供免费版，具体创作、工具和发布额度以 官网最新方案 为准。
+
+#### aicu-icu/xhs-mcp-server
+  - - **简单** - 无需复杂配置，浏览器 + 插件即可，2 分钟搞定
+  - - **精准** - 纯接口调用，数据比传统抓取更齐全、精准
+  - > 小红书接口请求频繁或 `xsec_token` 参数不匹配会触发风控，导致账号异常退出。
+
+#### xjh1994/opencli-admin
+  - **现代化的数据采集系统** — 可视化管理多渠道数据采集，接入 opencli 驱动国内外主流平台，支持 AI 处理、多节点分布式调度与实时通知推送。
+  - - **数据看板** — 7 天趋势折线图、采集量柱状图、今日/昨日对比、最近执行一览
+  - - **数据源管理** — opencli、RSS、API、Web 爬虫、CLI 五种渠道；卡片布局，搜索 + 类型筛选，一键测试连通性
+  - - **采集任务** — 实时任务状态、逐步执行链路追踪、错误详情；手动触发可临时指定节点
+  - - **采集记录** — 全文搜索（normalized_data / raw_data），行展开查看格式化 JSON + AI 分析，多选批量删除
+  - - **节点管理** — 采集模式卡片（本地模式 / Agent 模式）一键切换；本地模式展示本地 Chrome 端点及 Bridge/CDP 切换，Agent 模式展示远端节点列表及新增节点向导；在线状态、注册时间线、按站点绑定路由
+  - - **AI 智能体** — 采集后自动分析、摘要、打标签；支持 Claude、OpenAI、DeepSeek、Kimi、GLM、MiniMax、Ollama
+  - ### 多台 Mac Mini 组成采集集群
+  - 家里几台闲置 Mac Mini，各自登录不同账号，中心统一调度：
+  - │ 管理界面 :8030 │◄──────────│ 登录：B站/小红书 │ │ 登录：Twitter/X │
+  - │ API :8031 │ │ 采集国内平台 │ │ 采集海外平台 │
+  - ### 云服务器 + 本地 Mac 混合采集
+  - 本地 Mac 持有登录 Cookie，云端负责公开数据高并发抓取：
+  - │ 登录：微博/知乎 │ │ │
+  - 敏感 Cookie 留在本地，公开数据走云端，不出内网。
+  - ### 单机全能采集（最简部署）
+  - ### 定时抓取 + AI 摘要 + 推送工作流
+  - 3. **AI 智能体** — 采集完成后自动调用 DeepSeek 提取摘要、打标签
+  - 脚本自动创建 venv、安装依赖、初始化数据库、启动 Chrome CDP、后端热重载、前端 HMR。
+  - ./start.sh --cdp-port 9223 # 自定义 Chrome CDP 端口
+  - ### 登录采集账号
+  - opencli 渠道依赖浏览器登录态，首次使用需手动登录各平台账号，之后持久保存。
+
+#### cwjcw/xhs_douyin_content
+  - 由于平台的限制，自己发布的视频/笔记的互动数据，无法通过API接口获取，为了实现对内容效果的有效追踪，我通过一些简单的爬虫来对数据进行下载，清洗，导入，最终可以看到发布的内容的互动数据每天的增长情况。
+  - 自动抓取抖音，小红书创作者中心里的每条视频的播放，完播，点击，2s跳出，播放时长，点赞，分享，评论，收藏，主页访问，粉丝增量等数据
+  - - 如果没有pkl文件，直接运行main.py, 第一次需要扫码登录，登陆后回到代码界面输入回车，即可继续。然后把pkl文件剪切到pkl文件夹
+  - - 如果只是仅仅对抓取抖音和小红书后台内容有兴趣，直接运行spiders文件夹下的douyin.py或xhs.py即可。
+
+#### bonchiang96/xiaohongshu-importer
+  - **License**: MIT
+  - ## License
+  - This plugin is licensed under the MIT License. See the LICENSE file for details.
+  - **许可证**：MIT
+  - 5. 在搜索栏中输入 **Xiaohongshu Importer**。
+  - 6. 在搜索结果中找到插件并点击 **安装**。
+  - ## 许可证
+  - 此插件采用 MIT 许可证。详情请见 LICENSE 文件。
+
+#### chenxiachan/xhs-claude-skills
+  - [](LICENSE)
+  - 一个 Claude Code 插件，把小红书帖子一键提取为简洁的 Obsidian 笔记。支持图文和视频帖子——视频优先使用平台内嵌字幕，无字幕时回退到本地 Whisper 转录；图文帖子支持 OCR 识别图片中的文字内容。不需要 MCP 服务、无头浏览器或任何后端，只用 cookies + HTTP + Claude 多模态。
+  - 首次运行会自动引导你完成 **30 秒 Cookie 设置**：
+  - 1. 🌐 打开 Chrome → xiaohongshu.com（确保已登录）
+  - 2. 🔧 打开 DevTools Console（F12）
+  - 3. 📋 粘贴 skill 给出的代码 → cookies 自动复制到剪贴板
+  - 4. 💾 保存到 `~/cookies.json`
+  - > 🔄 Cookies 过期时 skill 会自动检测并重新引导，无需手动检查。
+  - │ Cookie 认证 │ ← 复用 Chrome 登录态
+  - | Cookies | `~/cookies.json` | 小红书认证 |
+  - MIT License
+
+#### aki66938/xhs-toolkit
+  - # 项目停更说明
+  - 非常感谢大家支持，项目做了自动化及接口算法签名上的一些设计，有兴趣的朋友可以自行fork后继续二开构建属于自己的MCP工具
+  - [](LICENSE)
+  - - 🍪 **Cookie管理**: 安全获取、验证和管理小红书登录凭证
+  - - ⏰ **定时任务**: 支持cron表达式的定时数据采集
+  - - 📊 **数据采集**: 自动采集创作者中心仪表板、内容分析、粉丝数据
+  - - 🎯 **统一接口**: 一个工具解决llm操作小红书自动化需求
+  - ### 登录
+  - - [x] **登录** - 支持传统的命令行登录和通过与AI对话完成登录
+  - - [ ] **内容搜索** - 支持指定搜索（开发计划中）
+  - ### 数据采集
+  - - [x] **仪表板数据** - 采集账号概览数据（粉丝数、获赞数等）
+  - - [x] **内容分析数据** - 采集笔记表现数据（浏览量、点赞数等）
+  - - [x] **粉丝数据** - 采集粉丝增长和分析数据
+  - - [x] **定时采集** - 支持cron表达式的自动定时采集
+  - ### 🌐 浏览器环境
+  - - **Google Chrome 浏览器** (最新版本推荐)
+  - 在Chrome浏览器中访问：`chrome://version/`
+  - > ⚠️ **重要提示**：版本不匹配是最常见的问题原因，请确保ChromeDriver版本与Chrome浏览器版本完全一致！
+  - ### 🌐 远程浏览器连接
+  - # 启用远程浏览器连接
+  - - **开发调试**：连接到已登录的Chrome实例，保持会话状态
+
+#### liangdabiao/XHS_Business_Idea_Validator
+  - 深度！ 评论分析！用户画像！找商机！
+  - 都在说这些，但是感觉都没有人开源，那么我开源一个：
+  - - 📊 **小红书数据抓取**: 自动抓取相关笔记和评论数据（使用用户输入作为搜索关键词，已移除关键词生成功能）
+  - │ 1. 数据抓取阶段 (Scraper Agent) │
+  - │ │ - 使用业务创意作为搜索关键词 │ │
+  - │ │ - 通过 XHS MCP Server 抓取小红书笔记和评论 │ │
+  - │ │ ├── analyze_comments: 分析评论情感和用户反馈 │ │
+  - │ │ ├── comments_tag_analysis: 评论标签分析 │ │
+  - │ │ ├── scraper_agent.py # 数据抓取 Agent
+  - ### 4. **comments_count (评论数)** ✅ 已利用
+  - - **用途**：计算互动评分、分析评论数量
+  - - 评论：权重 3×（参与度高）
+  - - 点赞、收藏、分享、评论数都参与了互动评分计算
+
+#### hl897tech/xhs_content_agent
+  - | 数据采集 | 通过 Playwright 爬取小红书搜索结果，支持按关键词、评论数、点赞数、收藏数过滤，自动跳过视频与广告 |
+  - playwright install chromium
+  - 浏览器访问 `http://127.0.0.1:8000` 进入 Web UI。
+  - | `check_xhs_login` | 检查小红书登录状态 |
+  - - **爬虫**：Playwright（Chromium）
+  - - 爬取功能需要提前完成小红书登录并将 Cookies 保存至 `data/raw/xhs_cookies.json`。
+  - - 发布功能依赖本地运行的小红书 MCP 服务（默认端口 `18060`），需完成扫码登录。
+  - - 飞书同步为可选功能，未配置时相关接口会返回提示信息而不会报错。
+
+#### charstal/xhs_simple_crawler
+  - 搜索,点击卡片,进入到详细页。按道理,在这个无限瀑布流里应该都是
+  - 关于这个搜索结果的。但是使用mitmdump之后只有第一项是相关的, 后面
+  - - 简介: 少量数据推荐。这里是爬取搜索界面每一条笔记的`note_id`, 因为小红书在
+  - 搜索界面下的卡片都是紧跟搜索主体内容的，所以可以保障搜索到的笔记都是相关的
+  - - 缺点: 稍微花点钱, 评论较少, `note_id` 一次最多700条
+  - - 简介: 大量数据推荐, 小红书的网页虽然没有搜索框, 但是可以通过`note_d`获得笔记内容,
+  - 一串就是`note_id`,接下来就到了网页抓取, 方便了许多，不过小心，小红书在web上非常谨慎
+  - - 缺点: 评论只有2条可用, 前期准备`note_id`比较花时间。
+
+#### LuckyTime1025/xiaohongshu
+  - > 项目启动后会先检测 ```cookies.json``` 中的 ```Cookie``` 是否有效，如果没有该文件或 ```Cookie``` 失效，则使用手机号接收验证码登陆，否则使用 ```Cookie``` 自动登陆
+
+#### 63can/xiaohongshu-spider
+  - 自动爬取小红书文章/视频,可自定义爬取内容(标题/正文/评论/回复)
+  - - 安装谷歌浏览器和谷歌浏览器驱动,并配置环境变量
+  - - 火狐浏览器插件->银联(删除)
+  - - 加入搜索的内容,使用空格分隔
+  - - `--target`: 修改匹配数量,默认100个(小红书小程序搜索上限),可以调低
+  - - `--keep`: 因为某些特殊原因小红书搜索过程中强行中断(ctrl+c)后接着之前的位置继续搜索(不建议使用)
+
+#### Big-Buffer/XiaohongshuSpider
+  - 刚开始使用夜神模拟器，使用模拟器自带的浏览器下载小红书安装包的时候会安装失败，不知道为啥，可能是小红书安装包安装的时候会检测设备？？但是之后 使用自己电脑上的浏览器下载好安装包之后再拖到模拟器 进行安装又能够安装成功。。。
+  - 1.使用账号密码登录时会提示“登陆异常，请选择验证码登录”--------->使用py程序跑的时候又可以正常跑了。。。。很奇怪
+  - 2.登陆成功之后加载主页面时提示：
+  - 使用sppium爬取，，，因为每次模拟登录都是用账号，所以没几次就被检测出来了。。。
+  - 3.多次重复登录也会出现登陆异常提醒，十分不方便
+  - 4.抓包得到的链接无法通过浏览器直接访问（我感觉是和请求链接中的trace_id、unread_begin_note_id、unread_end_note_id、unread_note_count这几个参数有关系，trance_id重大嫌疑！！！）
+  - # 登录 TODO：账号密码登录报错，提示登陆异常，要验证码登录
+  - # 手机号码登录按钮
+  - # 选择密码登录
+  - # 点击登录
+
+#### Panniantong/Agent-Reach
+  - 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent
+  - 免费本地安装 · 云端版 · English
+  - ## ❤️赞助商
+  - Bright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求， 立即免费注册 。
+  - RapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB， 支持免费测试 。
+  - BrowserAct 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分， 立即免费试用 。
+  - 现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎：
+  - - **要登录才看得全的内容**：小红书笔记与评论、职场招聘 JD、社交平台动态。
+  - - **中文社区和垂直站点**：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。
+  - - 「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」
+  - | | 免费开源版（本仓库） | 官方云端版 Agent Reach Cloud |
+  - | **适合谁** | 用本机 Agent、不介意自己登录平台账号 | 想免安装、免维护小号，或用网页/手机/云端 Agent |
+  - | **账号与隐私** | 只读不发帖；登录态只留本机，不上传、不读密码库 | **完全不碰你的任何平台账号** |
+  - | **费用** | 完全免费（MIT 开源） | 按量计费、无订阅，按需充值且余额长期有效；只在调用成功时扣费，空结果、报错及 24 小时缓存复用均免费（计费说明） |
+  - ### 1. 用免费开源版（推荐本机 Agent）
+  - 详细步骤见下方 免费本地安装。
+  - 支持远程 MCP 的 Agent，直接把这句话发给它——它会为你准备好配置并打开授权页面，由你确认授权后先做一次免费的连接检查（不会自动发起收费查询）：
+  - 帮我接入 Agent Reach Cloud，按照 https://agent-reach.ai/llms.txt?utm_source=github 完成配置，打开授权页面由我确认授权，然后只做一次免费的账户连接检查。
+  - - **本机 / 开源个人 Agent 与编程 Agent（开源版和云端版都支持）**：**Claude Code**、**Codex**、**Cursor**、**OpenClaw**、**WorkBuddy**，以及任何支持 MCP 或执行本地命令的 Agent。
+  - ## 开源版支持的平台
+  - 下表是当前开源版本的情况。
+  - | bilibili | 默认 | 搜索、视频信息、热门、字幕 | 无；字幕需要登录（扫码） |
+
+#### jackwener/OpenCLI
+  - [](./LICENSE)
+  - OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero co
+  - 3. **Pick auth** — `PUBLIC` / `COOKIE` / `INTERCEPT` / `UI` / `LOCAL`.
+  - | `OPENCLI_CDP_ENDPOINT` | — | Chrome DevTools Protocol endpoint for remote browsers |
+  - | `OPENCLI_CDP_TARGET` | — | Filter CDP targets by URL substring (e.g. `detail.1688.com`) |
+  - ## License
+
+#### EdisonChenAI/agent-reach
+  - 多平台互联网访问工具 — 搜索、阅读、交互 13+ 个平台。
+  - | Twitter/X | `xreach` | Yes (cookies) |
+  - | XiaoHongShu | `mcporter` | Yes (cookies) |
+  - | 网页搜索 | Exa (`mcporter`) | 否 |
+  - | Twitter/X | `xreach` | 是（cookies） |
+  - | 小红书 | `mcporter` | 是（cookies） |
+  - # 网页搜索
+  - - **Twitter 抓取失败？** 确保安装了 `undici`：`npm install -g undici`
+  - ## License
+
+#### 3441293738/creatorhub
+  - 本地优先的 11 平台内容监控采集与矩阵运营工作台，支持 抖音 / 小红书 / 海外小红书 (RedNote) / 快手 / 视频号 / 哔哩哔哩 / TikTok / Instagram / X (Twitter) / Facebook / YouTube 。
+  - 赞助商 ·
+  - 一站打通**多平台账号矩阵与 AdsPower 指纹托管**、**关键词与首页个性化推荐流采集**、**主页作品 / 评论 / 弹幕监控与爆款增长预警**、**三层视频图文文案提取与 AI 爆款拆解**、**跨平台错峰矩阵群发与私信互动**，以及**内置流式 AI 助手与本地 MCP Server**。账号登录态、SQLite 数据库与媒体文件 100% 保存在本机，各平台详细能力以使用指南为准。
+  - > 在线预览使用脱敏示例数据，仅展示界面与交互；真实登录、采集、下载和发布需要在本地运行。
+  - | **采集与选题洞察** | 11 平台关键词采集、**首页个性化推荐流采集与选题去重**、无水印视频/图集/原图封面与命令行下载 | 关键词采集 · 推荐流采集 |
+  - | **监控与增长预警** | 主页作品 / 评论 / 弹幕秒级监控、**作品播放量与点赞量滑动窗口增长监控与预警**、飞书 / 钉钉 / Bark / Telegram / Webhook 推送 | 主页监控 · 增长预警 · 通知中心 |
+  - | **文案提取与 AI 拆解** | 原生字幕直读 / ASR 语音转写 / 视觉 OCR 三层流水线，融合高赞评论输出结构化拆解，支持 TXT / SRT / Markdown / Excel 与旁路归档 | 文案提取与拆解 |
+  - | **矩阵群发与互动** | 11 平台一键/错峰矩阵群发、本地与平台双草稿箱、自定义封面、全平台聚合私信、自动评论与先审后发 | 发布与群发 · 矩阵与私信 |
+  - | **环境隔离与 AI / MCP** | 独立 Profile / 代理池 / **AdsPower 指纹浏览器免扫码托管**、可配置风控中心、全局流式 **AI 助手**与本地只读 **MCP Server** | 浏览器与 AdsPower · AI 助手与 MCP |
+  - | 抖音 | 主页作品 / 评论 / 弹幕监控、关键词与推荐流采集、抖音官方 CLI 增强、下载、发布与私信管理 |
+  - | 小红书 | 主页笔记 / 评论监控、关键词与推荐流采集、下载、图文/视频发布（支持存草稿）与私信管理 |
+  - | 海外小红书 | 四域名隔离（`rednote.com`）、关键词与推荐流采集、主页作品与只读评论监控、下载、本账号作品管理与图文视频发布 |
+  - | 快手 | 主页作品 / 评论监控、关键词与推荐流采集、下载与发布 |
+  - | 视频号 | 本账号作品、数据与发布（支持合集与剧集/小程序/公众号链接挂载）；连接本机微信后支持关键词与推荐流采集、主页作品 / 评论监控与加密视频下载 |
+  - | TikTok | 关键词与推荐流视频采集、主页作品 / 评论监控、下载、视频发布与用户互动 |
+  - | 哔哩哔哩 | 关键词与推荐流采集、UP 主空间视频与动态监控、评论 / XML 弹幕监控、无损下载、分区投稿 / 图文动态发布与私信管理 |
+  - | Instagram | 关键词 / 话题与推荐流采集、主页作品与评论监控、轮播与 Reels 下载、单图 / 轮播 / Reels / Story 发布与 Direct 私信管理 |
+  - | X (Twitter) | 关键词与推荐流推文采集、主页作品与回复监控、原图与最高码率视频下载、纯文本 / 最多 4 图 / 单视频发推（含回复权限与首评串推）、转推 / 引用与私信管理 |
+  - | Facebook | SSR + 动态 GraphQL 协议直采与隔离浏览器回退、关键词与推荐流动态采集、个人/公共主页/群组作品与评论监控、帖子/Reels/Watch 媒体下载、多目标发布（个人动态 / Profile+ 公共主页 `i_user` 切换 / 群组 / Story 与首评）、7 种表情赞/分享/加群/加好友与 Messenger 私信管理 |
+  - | YouTube | SSR `ytInitialData` + Innertube Web (`/youtubei/v1/*`) + `SAPISIDHASH` 协议直采与隔离浏览器回退、关键词筛选与推荐流采集、频道视频与 Shorts 主页监控及评论监控、`yt-dlp` + FFmpeg 无损合流下载、YouTube Studio 视频/Shorts 上传（多频道切换/标签/播单/缩略图/首映/首评）、点赞/点踩/订阅/评论互动与真实观看养号 |
+  - > 以上十一大平台均统一支持**作品播放量/点赞量增长监控预警**、**汇总预览库**、**文案提取与 AI 拆解**及**跨平台矩阵群发**。视频号读取他人内容和下载视频需要先在「设置 → 视频号微信通道」连接本机已登录的桌面微信；TikTok 当前支持单视频发布，暂不支持图文发布与直播。详细能力与限制见使用指南。
+  - 3. 新版启动后自动准备工作台，打开面板并登录账号即可使用。
+
+#### whiteguo233/OpenBiliClaw
+  - [](https://opensource.org/licenses/MIT)
+  - 项目主页 | English | 中文
+  - 模型算力支持：感谢 硅基流动（SiliconFlow） 提供免费模型额度与推理支持 · 合作说明
+  - 平台的推荐替平台工作，OpenBiliClaw 替你工作。它是一个开源、专做全网内容推荐的 **Personal Agent**，跑在你自己的电脑上，只为你一个人工作：从你的浏览、反馈和对话里持续理解你，把这份理解写成你看得懂、也能随时纠正的画像，再带着它主动去 **B 站、小红书、抖音、YouTube、TikTok、X、知乎、Reddit、Linux.do、Bangumi、V2EX、微博、GitHub、Instagram** 以及你用一句话订阅的**任意网站和 RSS** 里替你找内容，并说清楚每一条为什么适合你
+  - | 14 个内置平台 + 自定义网站 / RSS，打破推荐孤岛 | 预置免费大模型与向量服务，无需先配 API Key 也能跑通 | 画像、历史与候选池默认留在你本机的 SQLite | 喜欢、踩雷、对话调教与兴趣探针实时重塑后续推荐 |
+  - 安装浏览器插件
+  - - **最省事 · 桌面安装包**：到 Latest Release 下载 macOS `.dmg`（Apple Silicon / Intel）或 Windows `Setup.exe`，开箱即用、常驻菜单栏/托盘，内置免费模型与本地 BGE-M3 支持。
+  - 3. **连接来源并初始化** —— 在装了插件的浏览器登录 B 站（默认初始化来源），或按需开启小红书 / 抖音 / YouTube / X / 知乎 / Reddit / Linux.do / Bangumi / V2EX / 微博 / GitHub / TikTok / Instagram，在引导页点一下完成首次画像生成（也可以在「聊一聊」直接发网址订阅 RSS 或动态网站）。
+  - - **浏览器侧边栏**：在任意支持站点点击 OpenBiliClaw 扩展图标
+  - - **手机端**：用插件顶部二维码打开移动端 Web `http:// :8420/m/`（可添加到主屏幕），或安装原生 Flutter 客户端（Android / iOS 支持内嵌 Tailnet 跨网络直连回家）
+  - 群号 1073034112 · 扫码加入交流
+  - 扫码或 点击加入 ，链接长期有效
+  - 一套本地后端，五个协同入口：**浏览器插件**负责平台交互、登录会话与只读任务；**桌面 Web（`/web`）**提供大屏推荐与实时看板；**移动 Web（`/m`）**适配手机触屏；独立仓库的 **Flutter 原生 App**（OpenBiliClaw-mobile）覆盖 Android / iOS / 桌面；**DSH 客户端插件**（dsh-openbiliclaw）把推荐流和 22 个 Agent 工具带进 DeepSeek Harness。
+  - **主线 Windows Beta** 支持为官方 Ego Lite 自动准备独立无窗口宿主，可试跑和定时采集网站。安装与验收
+  - - 🔒 **100% 本地，100% 你的**：行为、画像、候选池与对话历史留在本地 SQLite；可直接使用预置免费模型、切换自有 API Key，或实验性复用本机 Codex CLI OAuth。没有云端账号体系，你怎么调教，它就怎么长。
+  - 一个开源的全网内容推荐 Personal Agent。它跑在你自己的电脑上，从你的浏览、反馈和对话里理解你，再替你去 14 个平台和任意网站找内容，每条推荐都附上理由。
+  - 不需要。项目内置硅基流动提供的免费模型和向量服务，装好就能用；也可以换成你自己的 OpenAI、Claude、Gemini、DeepSeek 或本地 Ollama。项目本身 MIT 开源、免费。
+  - 下载 macOS 或 Windows 桌面安装包，再从 Chrome 应用商店装上浏览器插件；在浏览器登录 B 站等平台，到引导页点一下就能生成第一版画像。也可以用 Docker 或让 AI 编程助手部署。
+  - - 🕸️ **聊天一句话加网站 / RSS** — 在「聊一聊」粘贴 RSS/Atom/JSON Feed 或网页 URL 与想看的内容，试跑确认后即可定时抓取。macOS 与 Windows Beta 支持托管 **Ego Lite**，需要登录时可在应用内人工接管。详情
+  - - 🧩 **全主流浏览器插件** — 支持 Chrome / Edge / Brave / Arc / Firefox / Safari，提供侧边栏推荐、行为采集与同源只读任务。
+  - ### 私有、免费与可控
+  - - 🆓 **预置免费模型 & 本地向量** — 开箱内置硅基流动免费 LLM（Qwen3-8B / Qwen3.5-4B）与云端 BGE-M3，也支持 Ollama 本地 `bge-m3` 或任意 OpenAI / Anthropic / Gemini / DeepSeek 实例。
+
+#### cv-cat/catbus
+  - [](LICENSE)
+  - ## License
+
+#### chubbyguan/chubbyskills
+  - 把视频、播客、文章和本地文档保存为 Markdown，整理成能搜索、能回查来源、能交给 Agent 使用的素材库。
+  - [](./LICENSE)
+  - Chubby Skills 是一套面向内容创作者和个人知识库的 **14 个 Agent Skills 与命令行工具**。你可以按需安装技能，让 Agent 处理素材；也可以直接运行命令，把采集、入库、搜索和资料包导出串起来。
+  - 链接 / 本地文档 → Markdown 原文与附件 → 本地搜索 → 带出处的资料包 → Agent 整理选题
+  - | 保存平台素材 | 视频字幕与转录、播客转录、文章和图文采集 |
+  - | 写作时找回证据 | 关键词搜索、可选语义检索、原文读取；采集入库后自动更新索引 |
+  - | 让 Agent 使用知识库 | 独立技能包，以及提供搜索、原文读取等工具的可选 MCP 服务 |
+  - | X / 小红书 | 手动兜底 | 零依赖采集正文；X 长文章可配 `X_COOKIES` 抓登录态全文，失败可手动补全文。凭据怎么拿、上次是否成功：`chubby doctor --credentials` |
+  - 本项目不做反爬对抗，选择轻量接口加手动兜底，原因与适用边界见为什么不对抗风控。
+  - > **平台采集会波动。** 上面是**一条样本**，不构成成功率：没有登录态时可能被风控拦住，X 长文章默认只取到预览。失败时先看平台状态和替代处理方式，或保存正文后走下面这条。
+  - 采集时间：2026-10-05T10:54:57+08:00
+  - **平台采集 `ingest` 同样可用**：14 个 skill 目录随包一起安装（目录名 `bilibili-transcribe` 不是合法 Python 包名，构建时映射为 `bilibili_transcribe`，你不需要关心）。想把这些 skill 直接装进 Agent 而不是通过 CLI 调用，仍从仓库跑 `tools/install_skill.py`；两种方式互不影响。
+  - | X / 小红书图文 | Python 标准库；`bash setup.sh light` 检查环境，登录态与平台限制仍可能影响采集 |
+  - 平台抓取受 Cookie、字幕、地区和页面变化影响。失败时查看平台状态和替代处理方式，也可以保存正文后走本地导入。支持范围与最近的实测结果分开记录，见真实平台验证。
+  - YouTube 在部分出口 IP 上要求登录证明（`Sign in to confirm you are not a bot`）。两个环境变量会透传到所有平台技能的 yt-dlp 调用：`YTDLP_COOKIES_FROM_BROWSER`（如 `chrome`，对应 `--cookies-from-browser`）和 `YTDLP_REMOTE_COMPONENTS`（如 `ejs:github`，让 yt-dlp 下载 JS 挑战求解组件）。两者均为可选，按需配置。
+  - X 长文章（Articles）默认只能抓到预览文本并给出警告；配置 `--cookies` 或 `X_COOKIES`（自己账号的 `auth_token` + `ct0`）后走登录态接口抓全文，失效时回退为预览。详见 x-ingest。
+  - 本地模型默认 SenseVoice-Small，也可选 Qwen3-ASR-0.6B（`--provider local --model qwen3-asr-0.6b`，需自行 `pip install qwen-asr transformers torch`）。2026-10 在 M3 Pro CPU 上的实测：SenseVoice RTF 0.11、Qwen RTF 0.80（慢约 7 倍）；质量互有胜负——Qwen 专名/人名更稳但有幻觉改写风险且无 ITN，SenseVoice 输出带情感标签需清洗。CPU
+  - 可选云端后端为 **阿里云百炼 DashScope 的 `qwen3-asr-flash`**（`--provider dashscope`，需 `DASHSCOPE_API_KEY`）和 **Groq 的 `whisper-large-v3-turbo`**（`--provider groq`，需 `GROQ_API_KEY`；免费层单文件上限 25MB、有速率限制，**长音频自动分片转录并支持断点续传**）。音频发送至云端并可能计费；DashScope 限制为编码后不超过 10MB、时长不超过 5 分钟，超限会
+  - ### 重复采集、批量与重试
+  - 采集入库后和统一查询前，索引会增量同步。更多例子见创作者工作流；已有索引的迁移和重建见知识库自动化。
+  - 定时运行使用 `python3 tools/chubby.py subscribe tick --due --process-limit 3`，交给 macOS launchd 或 Linux cron 每小时触发。`subscribe digest` 把近 N 天的订阅条目汇总成每日情报简报（零 LLM 可用，事件聚簇 + 知识库关联；`--enrich` 可选 DeepSeek 精选摘要，模型内容带标注）；`subscribe site build` 再把聚簇渲染成可发 GitHub Pages 的纯静态日报站
+  - MCP 提供搜索、语义检索、读取原文、最近笔记、重新索引和统计共 6 个工具。上面的命令用临时知识库检查真实服务启动和交互；连接自己的 Agent 时，还需配置服务器命令与 `VAULT_DIR`。见 MCP 配置。
+
+#### iBigQiang/feedgrab
+  - 18+ 主流自媒体与内容平台的一站式抓取、批量采集与 Obsidian Markdown 输出工具
+  - feedgrab 是一个面向主流自媒体与内容平台的 vibe coding 开源抓取工具。输入已支持平台的 URL 或关键词，它会自动识别平台、批量抓取内容，并统一输出为带完整元数据、兼容 Obsidian 的 Markdown 文档。目前支持 18+ 主流平台，核心抓取链路优先使用免费接口，通常无需购买付费 API，使用成本接近 0。
+  - ## ❤️ 赞助商
+  - 点击展开或收起赞助商内容
+  - **👑 冠名赞助商**
+  - 感谢「嗨图象」冠名赞助 feedgrab！嗨图象是一站式 ChatGPT 图像生成工具，支持文生图、图像编辑、风格迁移、背景移除、老照片修复和高清放大。注册即享免费额度，无需信用卡，无水印限制，适合内容创作者、电商和所有需要高效制作图片的用户。 **开启「嗨图象」AI 生图体验** 或通过 **活动链接** 注册并充值套餐，获得 20% 额外积分。
+  - **赞助商**
+  - 感谢 强子手记 支持 feedgrab！强子手记是 BigQiang / iBigQiang 的个人 IP 品牌网站，汇集独立开发、开源项目、产品、文章与合作入口，访问 huangqiang.me
+  - IPWO 提供动态住宅代理、静态住宅代理及不限量住宅代理，覆盖 195+ 地区，支持 HTTP(S) 与 SOCKS5 协议。 对于使用 feedgrab 采集的用户，IPWO 可作为可选的住宅代理资源，支持地区选择与网络连接配置，为跨地区内容获取、数据整理和信息研究提供更多选择。 支持 免费测试 ，优惠折扣码：0200。
+  - 任意 URL → 平台检测 → 抓取内容 → 统一输出
+  - X/Twitter：GraphQL → FxTwitter → Syndication → oEmbed → Jina → Playwright
+  - Python 层负责文本抓取和 YouTube 字幕提取。**Claude Code 技能**（可选）提供完整的 Whisper 视频/播客转录和 AI 内容分析功能。
+  - | **Python CLI/库** | 基础内容抓取 + 统一数据结构 | 见 安装 | 必需 |
+  - | **Claude Code 技能** | 视频转录 + AI 分析 + 内容抓取 | `npx skills add iBigQiang/feedgrab` | 可选 |
+  - # 抓取任意 URL
+  - # 从剪贴板读取 URL 并抓取（解决 PowerShell 中 & 符号报错问题）
+  - # 抓取推文（配置好 Cookie 后自动走 GraphQL 深度抓取）
+  - # 批量抓取书签（需要 X_BOOKMARKS_ENABLED=true；仅主账号登录态可读）
+  - # 批量抓取用户推文（需要 X_USER_TWEETS_ENABLED=true）
+  - feedgrab https://x.com/iBigQiang # 抓取全部推文
+  - # ↑ 超过 ~800 条时自动启动浏览器搜索补充（需 feedgrab login twitter）
+  - # 批量抓取 Twitter 列表推文（需要 X_LIST_TWEETS_ENABLED=true）
+
+#### lonely-dance-lab/viral-topic-distill
+  - 两者用的都是 Monid 的数据接口。YouTube、TikTok、Reddit 免费，X、小红书、抖音按次付费。
+  - 1. **搜什么**（免费）：赛道关键词、YouTube 对标频道、Reddit 社区，再写一句自己的定位，出选题时会参考
+  - 2. **付费对标**（可不填）：X 账号、小红书关键词、抖音关键词
+  - 3. 底部会显示这次免费调用几次、付费调用几次、最多花多少钱，确认后点「开始搜集」
+  - | YouTube、TikTok、Reddit 搜索、频道、字幕、评论 | 免费 |
+  - | 出选题（调用 Monid 上的 Gemini 接口） | 一次约 $0.001。主接口出错会自动换备用接口，最多约 $0.005 |
+  - 免费接口有额度：每小时 50 次、每天 200 次，三个平台合计。一次完整搜集大约用 10 到 20 次。
+  - - Monid 的接口不允许网页直接跨域调用，所以页面会把请求和 Key 一起发给一个转发服务（`app/worker.js`），转发服务原样转给 `api.monid.ai`
+  - - 勾选「记住在这台电脑上」时，Key 只存在你自己浏览器的 localStorage 里；不勾就不存
+  - - 不放心的话，可以按下面的方法在自己电脑上运行，Key 只在你的浏览器和本机之间传递
+  - 浏览器打开 http://127.0.0.1:8765 。
+  - Agent 会按五步走：拆赛道 → 蒸馏频道 → 读评论区和 Reddit → 对标付费平台（可选，跑之前先报价，你确认了才跑）→ 合成选题和报告。
+  - 一次完整流程大约调用 50 到 60 次免费接口，同一天可以换两三个赛道。
+  - | `app/server.py` | 本地版转发服务，接口和 Worker 一样 |
+  - **提示「额度用完」或「Rate limited」**：免费接口每小时 50 次，等提示的时间过了再试。
+  - **某个接口提示「暂时不可用」**：服务商那边偶尔不稳定，页面会自动重试一次。还不行就先跳过。免费接口出错不扣费。
+  - **小红书超时**：小红书接口有几家服务商，有时候某一家不稳定，换个时间再试。
+  - ## License
+
+#### OWWZO/cute-agent
+  - 工作台主页
+  - - **全域采集**：调度多个智能体并行采集网页信息、Reddit 社区讨论、X 平台动态、YouTube 字幕内容、小红书互动数据，以及由真实资金与内幕信息定价的 Polymarket 预测赔率。
+  - 当前主流搜索引擎与大模型均存在天然的信息边界，各大平台各自形成封闭的信息围墙，拥有独立的接口体系、鉴权机制与数据生态，没有任何一款 AI 产品能原生覆盖全部渠道：
+  - | 谷歌搜索 | 无法穿透 Reddit 评论与 X 平台原生内容 |
+  - 而 Cute 支持导入用户自定义密钥与浏览器会话凭证，打通全部平台数据源。它不止于跨平台全域检索，更能对多源信息进行交叉权重评分，过滤噪音与重复信息，精准提炼真正有价值的核心情报。
+  - 跳出过时博客的主观评价，实时拉取GitHub官方接口数据：
+  - | **Reddit** | 高赞热门评论与公开社区讨论；支持 RSS 无密钥接入，提供谷歌搜索触达不到的真实用户观点与社区声量 |
+  - | **YouTube** | 长视频深度解析与评论；基于完整字幕稿提炼核心观点与关键引用 |
+  - | **Hacker News** | 全球开发者技术共识；基于积分与评论热度筛选核心议题，呈现真正的讨论焦点与技术判断 |
+  - | **GitHub** | 开源全链路动态：Issue、PR、版本发布与开发者活跃度，还原技术演进的真实进度 |
+  - 账号拆解、爆款内容分析、数据复盘和评论区观察。
+  - 功能拆解、用户口碑采集和多维度竞品对比。
+  - 策略建模 → 历史数据回测 → 参数敏感性分析 → 风险指标计算。
+  - Cute 将“搜索”视为一个可以继续执行的研究过程，而不是一次关键词查询。
+  - - **DeepResearch公域信息检索**：查询拆解、多轮 `extend/search/report` 阶段、并发检索、正文抓取、去重、摘要和 SSE 流式进度，支持 DuckDuckGo、Exa、Tavily、Brave、Grok/OpenAI-compatible 等搜索引擎。
+  - - **私域媒体检索**：接入 RSS、GitHub、Reddit、Hacker News、Stack Exchange、V2EX、Twitter、Telegram、YouTube、B站、小红书、微博、雪球等授权或公开渠道，补齐搜索引擎拿不到的社区原生内容。
+  - - **情景记忆**：按需检索历史会话。支持跨会话发现、会话内搜索、锚定滚动和最近会话浏览，从工作记忆投影中找回压缩前的对话细节。
+  - - **远程工具运行时**：`cute-tool` 基于 FastAPI 承载搜索、RAG、数据处理、文件服务、文档生成和代码执行等重型能力。
+  - ## 赞助商
+  - AnySearch 是面向 AI Agent 的搜索基础设施，支持通用网络、垂直领域、并行批量搜索与整页内容提取，可通过 Skill 或 CLI 接入多种智能体平台，帮助 Agent 高效获取网页信息。
+  - Cute 把实时 Agent 编排和重型工具执行拆开：Java 负责运行时、策略、会话、HITL 和执行账本；Python 负责搜索、RAG、数据处理、文档生成和代码沙箱；React 负责流式工作台、产物预览和 GenUI 渲染。三者通过 HTTP、SSE、MCP 和文件服务协作。
+  - | E2B / Sandbox | 代码执行隔离边界 | 持久 kernel、工作区同步、超时、权限和产物采集 |
+
+###### 推特（单个平台的推特仓库，加多平台和已归档的仓库）
+
+#### mvanhorn/last30days-skill
+  - **The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
+  - Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores
+  - Google aggregates editors. /last30days searches people.
+  - You can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. ChatGPT has a deal with Reddit but can't search X or TikTok. Gemini has YouTube but not Reddit. Claude has none of the
+  - That's the unlock. Not one better search engine. A dozen disconnected platforms, bridged by an agent.
+  - You have a meeting tomorrow. You Google them. You get their LinkedIn from 2023. /last30days gives you what they're actually doing this month: joined OpenAI to work on Codex, fighting Anthropic's ban on third-party agents, shipping 23 PRs at 85% merge rate, bui
+  - | **Reddit** | The unfiltered take. Top comments with real upvote counts, free, no API key. The real opinions that Google buries. With your OK, it can also search as your own logged-in Reddit account for more threads and live scores. |
+  - | **X / Twitter** | The hot take, the expert thread, the breaking reaction. First to know, first to argue. |
+  - | **YouTube** | The 45-minute deep dive. Full transcripts searched for the 5 quotable sentences that matter. |
+  - | **arXiv** | The papers behind the hype. New research in the window, free, no API key. Auto-enabled when `arxiv-pp-cli` is on PATH (first-run setup installs it). |
+  - | **Techmeme** | The tech-news editorial layer, date-windowed to your 30 days. Free, no API key. Auto-enabled when `techmeme-pp-cli` is on PATH (first-run setup installs it). |
+  - | **Yahoo Finance** | The market's read on a company. The share-price move over your 30 days, next to the S&P 500 for US listings. Free, no API key. Shows when your topic is a listed company or the person who leads one and `yahoo-finance-pp-cli` is on PATH (fi
+  - | **Meta Ads** | What a brand is paying to say. Live Meta ad creatives launched this month, with copy, promo codes, and spoken transcripts. |
+  - | **Threads** | The post-Twitter text layer. Conversations from creators and brands. |
+  - | **Xiaohongshu (RED)** | Chinese lifestyle, product, and creator signals. Requested explicitly with `--search xhs` when a logged-in x-mcp browser plugin or `xiaohongshu-mcp` service is running locally. |
+  - | **Juejin** | Chinese developer write-ups on what just shipped, ranked by likes, comments, saves, and views. Opt in with `--search juejin` or `INCLUDE_SOURCES=juejin`. Free, no API key. |
+  - | **V2EX** | The Chinese developer forum: threads and replies from the top topics. Opt in with `--search v2ex` or `INCLUDE_SOURCES=v2ex`. Free, no API key. |
+  - | **Bilibili** | Videos. Opt in without an API key · `--search bilibili` / `INCLUDE_SOURCES=bilibili` |
+  - | **Douyin** | Short videos via DuckDuckGo and Startpage. Opt in without an API key · `--search douyin` / `INCLUDE_SOURCES=douyin` |
+  - | **Weibo** | Microblog posts. Opt in without an API key · `--search weibo` / `INCLUDE_SOURCES=weibo` |
+  - | **Zhihu** | Questions, answers, and articles. Opt in without an API key · `--search zhihu` / `INCLUDE_SOURCES=zhihu` |
+  - | **Perplexity** | Controlled Agent API synthesis, OpenRouter Sonar fallback, raw Search API rows, and explicit Deep Research. |
+
+#### jackwener/twitter-cli
+  - A terminal-first Twitter/X CLI for humans and AI agents (Claude Code, Cursor, MCP): read timelines, bookmarks, search, articles, and post without API keys — structured YAML/JSON output with browser cookie auth and TLS fingerprint impersonation. Install: `uv to
+  - Sponsored by Swiftproxy — residential rotating proxies for web scraping, automation and AI agents.
+  - Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.
+  - - xiaohongshu-cli — Xiaohongshu (小红书) CLI for notes and account workflows
+  - - bilibili-cli — Bilibili CLI for videos, users, search, and feeds
+  - - discord-cli — Discord CLI for local-first sync, search, and export
+  - - tg-cli — Telegram CLI for local-first sync, search, and export
+  - - Timeline: fetch `for-you` and `following` feeds
+  - - Bookmarks: list saved tweets (with `--cursor` pagination and bookmark folders)
+  - - Search: find tweets by keyword with Top/Latest/Photos/Videos tabs and advanced filters
+  - - Tweet detail: view a tweet and its replies (with `--cursor` pagination); use `show ` to open tweet #N from the last list output
+  - - List timeline: fetch tweets from a Twitter List
+  - - Python library API: import `TwitterClient`, `get_cookies`, models, and serializers directly from `twitter_cli`
+  - - Post: create new tweets and replies, with optional images (up to 4) or video (`--video` / `-V`, MP4/MOV/WebM up to 512 MB)
+  - - Bookmark: bookmark/unbookmark (`favorite/unfavorite` kept as compatibility aliases)
+  - - Cookie auth: browser cookies (Arc, Chrome, Edge, Firefox, Brave, Vivaldi, Zen, custom Chromium dir) or env vars (`TWITTER_COOKIE_STRING` or `TWITTER_AUTH_TOKEN` + `TWITTER_CT0`)
+  - - Full cookie forwarding: extracts ALL browser cookies for richer browser context
+  - - TLS fingerprint impersonation: `curl_cffi` with dynamic Chrome version matching
+  - - Self-healing GraphQL `queryId` resolution with 24h local cache and `TWITTER_QID_ ` overrides
+  - - Request timing jitter and write delays (1.5–4s random) to mitigate rate limits
+  - # Fetch home timeline (For You)
+  - # Fetch Following timeline
+
+#### prinsss/twitter-web-exporter
+  - - 🚚 Export tweets, replies and likes of any user as JSON/CSV/HTML
+  - - 🔖 Export your bookmarks (without the max 800 limit!)
+  - - 🌪️ Export tweets from home timeline and list timeline
+  - - 🔍 Export search results
+  - - 🚀 No developer account or API key required
+  - - 🛠️ Ship as a UserScript and everything is done in your browser
+  - - 💚 Completely free and open-source
+  - 1. Install the browser extension Tampermonkey or Violentmonkey
+  - Once the script is installed, you can find a floating panel on the left side of the page. Click the 🐈 Cat button to close the panel or open it again. You can also open the control panel by clicking the Tampermonkey/Violentmonkey icon in the browser menu bar an
+  - - User profile page (tweets, replies, media, likes)
+  - - Bookmark page
+  - - Search results page
+  - Please set a reasonable value for the "Rate limit" option to avoid downloading too many files at once. The default value is 1000 which means the script will wait for 1 second after downloading each file.
+  - The script does not rely on the official Twitter API and thus does not have the same rate limit. However, the Twitter web app does have its own limit. If you hit that rate limit, try again after a few minutes.
+  - On the contrary, the script can export data that is not available from the official API. For example, the official API has a 800 limit when accessing the bookmarks. The script can export all bookmarks without that limit until it's restricted by the Twitter web
+  - There is also a limitation on downloading media files. Currently, the script downloads pictures and videos to the browser memory and then zip them into a single archive. This could cause the browser to crash if the size of the media files is too large. The max
+  - A. The script itself does not send any request to Twitter API. It installs an network interceptor to capture the response of GraphQL request that initiated by the Twitter web app. The script then parses the response and extracts data from it.
+  - **Q. Do I need a developer account?**
+  - **Q. Is there an API rate limit?**
+  - A. No. Not until you hit the rate limit of the Twitter web app itself.
+  - **Q. Will my account be suspended?**
+  - A: Everything is processed on your local browser. No data is sent to the cloud.
+
+#### vladkens/twscrape
+  - twscrape is an async Python library and CLI for X/Twitter Search and GraphQL endpoints. It runs on your own account pool, keeps sessions in SQLite, rotates accounts when an endpoint is rate-limited, and returns either parsed SNScrape-style models or raw API re
+  - twscrape uses curl-cffi by default, with a browser-like TLS fingerprint that Cloudflare requires on some operations, for example `user_by_id`. If something breaks, `TWS_HTTP_BACKEND=httpx` switches back to `httpx`.
+  - - Search and GraphQL X/Twitter API methods
+  - - Login flow with optional email verification code retrieval
+  - - Cookie-based account setup
+  - - Saved account sessions and per-account proxies
+  - - Automatic account switching across rate-limited operations
+  - ## Sponsor
+  - ## Start With Cookies
+  - twscrape requires authorized X/Twitter accounts. The most stable setup is to add an account from browser cookies containing `auth_token` and `ct0`. The recommended way to export them from your current browser profile is unjar:
+  - unjar x.com -f header | twscrape add_cookie my_account
+  - twscrape accounts
+  - twscrape search "from:xdevelopers lang:en" --limit=20
+  - `my_account` is a local identifier; twscrape does not verify that it matches the X username stored in the cookies. Run the same command again to replace its saved session while preserving credentials, statistics, locks, and proxy settings.
+  - Alternatively, let the CLI prompt securely for cookies copied from x.com -> DevTools (F12) -> Application -> Cookies:
+  - twscrape add_cookie my_account
+  - Cookie accounts that include `auth_token` and `ct0` are activated immediately; no `login_accounts` step is needed.
+  - Ready-to-use cookie accounts are available from this provider. Proxy users can bring their own proxies or use Proxy-Seller. These are referral links.
+  - X/Twitter's Terms of Service discourage using multiple accounts. Use this project responsibly and at your own discretion.
+  - api = API() # or API("accounts.db")
+  - # Add once; the session is stored in the account database.
+  - await api.pool.add_account_cookies("my_account", "auth_token=xxx; ct0=yyy")
+
+#### d60/twikit
+  - > https://github.com/d60/twitter_login (under development)
+  - [](https://twitter.com/intent/tweet?text=Create%20your%20own%20Twitter%20bot%20for%20free%20with%20%22Twikit%22!%20%23python%20%23twitter%20%23twikit%20%23programming%20%23github%20%23bot&url=https%3A%2F%2Fgithub.com%2Fd60%2Ftwikit)
+  - You can use functions such as posting or searching for tweets without an API key using this library.
+  - ### No API Key Required
+  - This library uses scraping and does not require an API key.
+  - ### Free
+  - This library is free to use.
+  - - Search tweets
+  - **Define a client and log in to the account.**
+  - PASSWORD = 'password0000'
+  - await client.login(
+  - password=PASSWORD,
+  - cookies_file='cookies.json'
+  - **Search the latest tweets based on a keyword**
+  - tweets = await client.search_tweet('python', 'Latest')
+
+#### harismuneer/Ultimate-Social-Scrapers
+  - **Cyfy Labs is no longer active.** Thank you for all your support on this journey! 🫶
+  - **Cyfy Labs** provides **modern social media scraping tools**. Our products enable businesses and researchers to collect **hundreds of public data points** for use cases such as lead generation, sentiment analysis, market research, and more.
+  - - 📫 How to Reach Me: To learn more about my skills and work, visit my LinkedIn profile . For collaboration or inquiries, feel free to reach out via email .
+
+#### Altimis/Scweet
+  - Run the hosted version with nothing to manage, or use the Python library with your own accounts.
+  - Both give you the same data. Hosted: you press a button and get the results. Self-hosted: you run the code, and you manage the accounts and the proxies.
+  - Runs on Apify. **You do not need X accounts, cookies or proxies.**
+  - - Configure and run **from your browser**, no code needed, or drive it from code with the Python API
+  - - **Search** tweets, profile timelines, follower / following lists
+  - - **Monitor** accounts, a brand or a token on a schedule, with no server to run
+  - - **Free tier included**; pay-as-you-go pricing is on the Actor page
+  - Bring your own X accounts and proxies. Run it from Python or the CLI, inside your own infrastructure.
+  - s = Scweet(auth_token="YOUR_AUTH_TOKEN")
+  - tweets = s.search("bitcoin", limit=100)
+  - Scweet works with any proxy. A proxy is optional for a small run and recommended for real volume, because many requests from one IP raise the risk to an account. Put the values of your proxy in place of each value that starts with `YOUR_`:
+  - s = Scweet(auth_token="YOUR_AUTH_TOKEN",
+  - proxy="http://YOUR_LOGIN:YOUR_PASSWORD@YOUR_HOST:YOUR_PORT")
+  - With several accounts or a rotating proxy, see Multiple accounts & proxies.
+  - Our proxy sponsor, Swiftproxy, offers rotating and static residential proxies with flexible geo-targeting, non-expiring traffic and free testing. The code `PROXY90` gives 10% off.
+  - - **Profile timelines** — a user's full tweet history, with replies and media tabs
+  - - **Tweets by id** — full data for known tweet ids, their replies, and who reposted them
+  - - **Followers / Following** — full account lists at scale, verified followers included
+  - - **People search & trends** — find accounts by keyword, read what is trending now
+  - Three steps from nothing to tweets. One account, one call, one result.
+  - **2. Get your `auth_token`**
+  - Log into x.com → DevTools `F12` → **Application** → **Cookies** → `https://x.com` → copy the `auth_token` value. That one value is all you need; Scweet builds the rest.
+
+#### trevorhobenshield/twitter-api-client
+  - ## Implementation of X/Twitter v1, v2, and GraphQL APIs
+  - * Search
+  - * Search and Metadata
+  - *As of Fall 2023 login by username/password is unstable. Using cookies is now recommended.*
+  - from twitter.account import Account
+  - email, username, password = ..., ..., ...
+  - account = Account(email, username, password)
+  - ## or, resume session using cookies
+  - # account = Account(cookies={"ct0": ..., "auth_token": ...})
+  - ## or, resume session using cookies (JSON file)
+  - # account = Account(cookies='twitter.cookies')
+  - account.tweet('test 123')
+  - account.untweet(123456)
+  - account.retweet(123456)
+  - account.unretweet(123456)
+  - account.reply('foo', tweet_id=123456)
+  - account.quote('bar', tweet_id=123456)
+  - account.schedule_tweet('schedule foo', 1681851240)
+  - account.unschedule_tweet(123456)
+  - account.tweet('hello world', media=[
+  - account.schedule_tweet('foo bar', '2023-04-18 15:42', media=[
+  - account.schedule_reply('hello world', '2023-04-19 15:42', tweet_id=123456, media=[
+
+#### 6551Team/opentwitter-mcp
+  - Twitter/X Data · User Profiles · Tweet Search · Follower Events · KOL Tracking
+  - | "Search Bitcoin related tweets" | Keyword search |
+  - | "Find tweets with #crypto hashtag" | Hashtag search |
+  - | "Popular tweets about ETH with 1000+ likes" | Search with engagement filters |
+  - | `search_twitter` | Search tweets with `query` and basic filters |
+  - | `search_twitter_advanced` | Advanced search with multiple filters |
+  - | `OPENNEWS_TOKEN` | **Yes** | 6551 API Bearer Token (get from http://app.newsliquid.com/mcp) |
+  - If your client runs in the US (for example AWS us-east-1), connect to the US endpoint instead. It uses the same token, protocol and message format as `wss://ai.6551.io`, so only the URL changes. Measured from us-east-1, most tweets arrive about **250 ms earlie
+  - Subscribe to real-time events from your monitored Twitter accounts.
+  - When a monitored account has activity, the server pushes:
+  - "twAccount": "elonmusk",
+  - - `NEW_FOLLOWER` - This account followed a user
+  - - `NEW_UNFOLLOWER` - This account unfollowed a user
+  - "twAccount": "elonmusk",
+
+#### rohunvora/x-research-skill
+  - # x-research
+  - X/Twitter research agent for Claude Code and OpenClaw. Search, filter, monitor — all from the terminal.
+  - Wraps the X API into a fast CLI so your AI agent (or you) can search tweets, pull threads, monitor accounts, and get sourced research without writing curl commands.
+  - - **Search** with engagement sorting, time filtering, noise removal
+  - - **Watchlists** for monitoring accounts
+  - - **Cost transparency** — every search shows what it cost
+  - git clone https://github.com/rohunvora/x-research-skill.git x-research
+  - git clone https://github.com/rohunvora/x-research-skill.git x-research
+  - 1. **X API Bearer Token** — Get one from the X Developer Portal
+  - export X_BEARER_TOKEN="your-token-here"
+  - X_BEARER_TOKEN=your-token-here
+  - - "Search X for OpenClaw skills"
+  - cd skills/x-research
+  - # Search (sorted by likes, auto-filters retweets)
+  - bun run x-search.ts search "your query" --sort likes --limit 10
+  - bun run x-search.ts profile username
+  - # Thread — full conversation
+  - bun run x-search.ts thread TWEET_ID
+  - bun run x-search.ts tweet TWEET_ID
+  - bun run x-search.ts watchlist add username "optional note"
+  - bun run x-search.ts watchlist check
+  - # Save research to file
+
+#### ythx-101/x-tweet-fetcher
+  - **Fetch X/Twitter tweets, replies, timelines, lists, and articles — no login, no API keys.**
+  - **x-tweet-fetcher (`xtf`) is a Python CLI and library that lets AI agents and developers fetch X/Twitter tweets, replies, timelines, search results, Lists and X Articles without logging in or using the X API — it routes between FxTwitter, Nitter and a browser 
+  - 免登录、免 API key 抓取 X（推特）的推文、回复、时间线、搜索、Lists 和长文（X Articles）。适合给 AI agent（OpenClaw、Claude Code 等能跑命令行的 agent）当“读推特”的工具，无需 API，输出统一 JSON，并可存入本地 SQLite 推文库。单条推文零依赖；时间线/搜索需要 Nitter；Lists 可走 Nitter 或浏览器；X Article 需要浏览器。
+  - X has no free API. Scraping gets you blocked. Browser automation is fragile in headless environments.
+  - **x-tweet-fetcher** solves this with **smart backend routing**: FxTwitter for single tweets (zero deps), Nitter for timelines and search (direct HTTP), a browser driver for everything else — with automatic fallback between them.
+  - # User timeline (needs a Nitter instance, see below)
+  - # Search
+  - xtf --search "openclaw" --limit 10
+  - | **nitter** | A Nitter instance | ⚡ | Timeline, search, replies, mentions, **Lists** |
+  - | **browser** | Camofox *or* Playwright | 🐢 | Everything above + **X Articles** (also the Lists fallback) |
+  - | **auto** (default) | Best available | ⚡→🐢 | Nitter first, browser fallback |
+  - xtf --list 1455045069516357634 # Lists: Nitter first, browser fallback
+  - **Browser driver** defaults to Camofox (`localhost:9377`). Playwright users:
+  - export XTF_BROWSER=playwright # or: --browser-driver playwright
+  - | Reply comments (threaded) | `--url --replies` | nitter / browser |
+  - | User timeline (paginated) | `--user` | nitter / browser |
+  - | Search | `--search` | nitter |
+  - | X List tweets | `--list` | nitter / browser |
+  - | X Article full text | `--article` | browser |
+  - | Mentions monitor (incremental, cron-friendly) | `--monitor` | nitter / browser |
+  - | Search / stats the archive (offline) | `--ledger --query/--stats` | offline |
+  - | Approach | Login / keys | Good for | Trade-off |
+
+#### nirholas/XActions
+  - XActions is an open-source X/Twitter automation toolkit that reads profiles, tweets, followers and search results, runs unfollow, like and posting automations, and gives AI agents an MCP server with 170 tools. Use it from a CLI, a Node.js library, browser cons
+  - Scrapers &nbsp;·&nbsp; MCP Server for AI Agents &nbsp;·&nbsp; CLI &nbsp;·&nbsp; Browser Scripts &nbsp;·&nbsp; Browser Extension
+  - No API keys. No monthly fees. 100% open source.
+  - No API key. No account. No browser. Real data in about a second.
+  - npx xactions tweets nasa --limit 100 --output nasa.csv # timeline to a spreadsheet
+  - npx xactions login # unlock search, followers, DMs
+  - npx xactions search "your brand" --limit 50 # what people are saying
+  - - **Hosted, no install**: run scripts from xactions.app in your browser. Don't Want to Code?
+  - - **Paste a browser script**: into the DevTools console on x.com. Quick Start Examples, or all 337 scripts. Not sure which one? Paste the x.com link you are looking at into xactions.app/ask and it lists the scripts for that page. To be alerted when accounts po
+  - - Tutorials: six guided walkthroughs, from a first scrape with no account to scripting XActions in your own pipelines
+  - - Browser Scripts: 337 console scripts, no install
+  - - Installation: npm, CLI, or browser
+  - - Pricing: free, with optional x402 for a self-hosted remote API
+  - - Common Questions: the questions people search for
+  - - Disclaimer: read before you run anything on a real account
+  - | **No API Key Required** | ✅ | ✅ Cookies | ✅ Account pool | ✅ Browser | ❌ X API keys | ✅ Cookies | ❌ X API keys | ✅ |
+  - | **Browser Console Scripts** | ✅ 337 | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+  - | **Daily action caps that survive a restart** | ✅ Per account, on disk | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+  - | **Account pool with rotation** | ✅ SQLite, per-operation windows | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+  - | **Cookies from your installed browser** | ✅ `--from-browser`, `--cookies-file` | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |
+  - | **Account Export/Migration** | ✅ JSON, CSV, Markdown, HTML, plus the official X archive zip; migrate to Bluesky or Mastodon from a live account or the archive | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+  - | **Multi-platform (X + others)** | ✅ Bluesky, Mastodon, Threads | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+
+#### mahrtayyab/tweety
+  - > Login with Username and Password is no longer supported , there are many third party services which provide the paid service for logging in, but I don't recommend any.
+  - > Login with Cookies and Auth Token is still supports
+  - > Even Twitter Web Client has a lot of rate limits now, Abusing tweety can lead to `read_only` Twitter account.
+
+#### the-convocation/twitter-scraper
+  - > API rate limits. No tokens needed. No restrictions. Extremely fast.
+  - - Several operations require logging in with a real user account via
+  - `scraper.login()`. **While we are not aware of confirmed cases caused
+  - by this library, any account you log into with this library is subject
+  - - Twitter's frontend API does in fact have rate limits
+  - The rate limits are dynamic and sometimes change, so we don't know
+  - exactly what they are at all times. Refer to rate limiting
+  - ### Browser usage
+  - In some cases, Twitter's authentication endpoints may be protected by Cloudflare's advanced bot detection, resulting in `403 Forbidden` errors during login. This typically happens because standard Node.js TLS fingerprints are detected as non-browser clients.
+  - To bypass this protection, you can use the optional CycleTLS `fetch` integration to mimic Chrome browser TLS fingerprints:
+  - await scraper.login(username, password, email);
+  - **Note:** The `/cycletls` entrypoint is Node.js only and will not work in browser environments. It's provided as a separate optional entrypoint to avoid bundling binaries in environments where they cannot run.
+  - ### Cookie-based authentication
+  - If you're encountering `error 399` ("Incorrect. Please try again") or Twitter's suspicious activity detection during login, you can use cookies exported from an already-authenticated browser session instead. This approach:
+  - - Avoids Twitter's anti-bot protection that blocks automated logins
+  - - No need to store or handle passwords in code
+  - - Uses your established browser session
+  - - Bypasses rate limiting on authentication endpoints
+  - **Step 1: Export cookies from your browser**
+  - Using Chrome/Edge:
+  - 1. Log in to X.com in your browser
+  - 2. Open DevTools (F12) → Application tab → Cookies
+
+#### xiaoxiunique/x-kit
+  - Pure-Python protocol tools and research notes for the X.com web client.
+  - - Collect user timelines through `UserTweets`.
+  - - Collect search results through `SearchTimeline`, including date-window pagination for deeper history.
+  - - `auth.auth_token`
+  - - `auth.ct0`
+  - Both values come from an authenticated browser session on `x.com`. `config/settings.json` is ignored by Git.
+  - uv run user.py HiTw93 --auth-token "$AUTH_TOKEN" --ct0 "$CT0"
+  - # Fuller history via search date windows
+  - uv run search.py --from HiTw93 --all -o hitw93_full.json
+  - # Collect public Twitter/X accounts recorded by VibeLoft
+  - uv run collect_vibeloft_twitter_accounts.py
+  - # Collect Twitter/X-side post and follower counts for those accounts
+  - # Sequentially collect all VibeLoft Twitter/X timelines; pauses on X rate limits
+  - - `ANALYSIS.md` records the reverse-engineering findings and current GraphQL operation IDs.
+  - - `data/vibeloft_twitter_accounts.json` records public VibeLoft profiles that expose Twitter/X links.
+  - - `data/user_tweets/sequence_state.json` records the sequential collection cursor. If X returns a rate limit, the sequence pauses and resumes from the same user after the reset window.
+  - - `data/user_tweets/vibeloft/` stores per-user timeline exports collected by the sequential task.
+  - - Write operations can trigger account-level limits and risk controls. Use deliberate delays and avoid automation bursts.
+  - - Do not commit cookies, captured private payloads, or personal datasets.
+
+#### fa0311/TwitterInternalAPIDocument
+  - ### GraphQL API
+  - Internal GraphQL API Document
+  - Twitter Internal GraphQL API Json
+
+#### fa0311/twitter-openapi-typescript
+  - - twitter_api_safe_relay an HTTP relay that runs requests through a logged-in browser; point the client's endpoint at it
+
+#### escape9th/x-post-reader
+  - **Read & browse X/Twitter — no API key, no login, no paid plan.**
+  - **无需 API key、无需登录、免费**地让 AI Agent 读取和浏览 X/Twitter（推特）：
+  - > 关键词 / Keywords：twitter api without key · read tweets without login ·
+  - > x.com scraper · twitter scraping · twitter replies · tweet comments ·
+  - > unroll twitter thread · twitter trending · free twitter search ·
+  - | 看评论区 / 回复 Read the **comments / replies** | `xpost.py replies ` |
+  - | 展开 thread Unroll a thread | `xpost.py thread ` |
+  - | 用户最近推文 A user's recent posts (timeline) | `xpost.py timeline ` |
+  - | 搜帖子 / 搜人 Search posts / people | `xpost.py search\|search-users ` |
+  - likes=510 reposts=88 replies=133 quotes=14 bookmarks=837 views=46918
+  - python scripts/xpost.py replies 2104912748794589515 --count 5
+  - --- replies (51) ---
+  - @xilo2991 (2104956025766121621) [likes=3, reposts=0, replies=1, Tue Sep 29 15:26]
+  - @FreeYoung552022 哇，这个不错啊，拿去国内做知识视频号就很ok了
+  - @FreeYoung552022 (2104956679934919062) [likes=1, reposts=0, Tue Sep 29 15:29]
+  - python scripts/xpost.py timeline elonmusk --count 10
+  - @elonmusk (1234567890123456789) [likes=45231, reposts=8901, replies=3210]
+  - python scripts/xpost.py search-users "OpenAI"
+  - python scripts/xpost.py search "AI agent"
+  - MCP 工具清单（`get_tweet` / `get_replies` / `get_thread` / `get_timeline` /
+  - `search` / `search_users`）见 mcp/README.md。
+
+#### Xquik-dev/x-twitter-scraper
+  - Use this X (Twitter) scraper & X (Twitter) data API by Xquik to search tweets & posts.
+  - Run X (Twitter) search, export X (Twitter) followers & track X (Twitter) trends.
+  - Read profiles, timelines, threads & replies through REST, MCP, SDKs, CLI, webhooks & Apify.
+  - Pay-as-you-go reads cost USD 0.00015 per result, or USD 0.15 per 1,000 results.
+  - It's a pay-per-use X (Twitter) API alternative. Public reads need no X (Twitter) developer account.
+  - lh login
+  - lh skill install https://github.com/Xquik-dev/x-twitter-scraper/tree/master/skills/xquik-social-research
+  - Add the marketplace, install & confirm the plugin, then add the MCP server with your API key.
+  - codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY
+  - `--bearer-token-env-var XQUIK_API_KEY` lets Codex authenticate with your API key
+  - API key steps](https://docs.xquik.com/mcp/overview#codex-api-key-authentication)
+  - The command discovers `x-twitter-scraper`, `xquik-mcp`, and `xquik-social-research`.
+  - account or connected X account.
+  - Connected X accounts serve only posting and write actions such as creating
+  - posts, replies, likes, reposts, bookmarks, follows, and direct messages.
+  - Never send X passwords, cookies, session exports, or 2FA codes.
+  - Create an API key in the
+  - Send that X (Twitter) API key in the `x-api-key` header. Then run this request.
+  - curl -fsS --get 'https://xquik.com/api/v1/x/tweets/search' \
+  - --data-urlencode 'replies=exclude' \
+  - type SearchResponse = {
+  - bookmarkCount: number;
+
+#### DocNow/twarc
+  - **Note: twarc is no longer actively supported after changes to Twitter's API quotas made it unusable.**
+  - If you prefer you can create a page on the wiki to workshop the documentation, and then when/if you think it's ready to be merged with the documentation create an issue. Please feel free to create whatever documentation is useful in the wiki area.
+  - BEARER_TOKEN=CHANGEME
+
+#### xdevplatform/search-tweets-python
+  - Twitter v2 search endpoints now include a 'counts' endpoint that returns time-series totals of matching Tweets.
+  - Python Twitter Search API
+  - search
+  - - Supports 30-day Search and Full Archive Search (not the standard
+  - Search API at this time).
+  - - Automatically handles pagination of search results with specifiable
+  - extraction of relevant data fields from each tweet payload
+  - - Supports the Search Counts endpoint, which can reduce API call usage
+  - Tweet payloads
+  - The ``searchtweets`` library is on Pypi:
+  - pip install searchtweets
+  - git clone https://github.com/twitterdev/search-tweets-python
+  - cd search-tweets-python
+  - The premium and enterprise Search APIs use different authentication
+  - Premium clients will require the ``bearer_token`` and ``endpoint``
+  - fields; Enterprise clients require ``username``, ``password``, and
+  - ``endpoint``. If you do not specify the ``account_type``, we attempt to
+  - discern the account type and declare a warning about this behavior.
+  - For premium search products, we are using app-only authentication and
+  - the bearer tokens are not delivered with an expiration time. You can
+  - handle bearer-token authentication) - a bearer token that you get
+  - more straightforward and letting this library manage your bearer token
+
+#### Infatoshi/x-cli
+  - A CLI for X/Twitter that talks directly to the API v2. Post tweets, search, read timelines, manage bookmarks -- all from your terminal.
+  - | **Read** | `tweet get`, `tweet search`, `user timeline`, `me mentions` | `x-cli tweet search "from:elonmusk"` | OK |
+  - | **Bookmarks** | `me bookmarks`, `me bookmark`, `me unbookmark` | `x-cli me bookmarks --max 20` | Requires Basic+ tier |
+  - | **Like** | `like` | `x-cli like ` | Removed on Free tier (see below) |
+  - 3. Save your **Consumer Key** (API Key), **Secret Key** (API Secret), and **Bearer Token**
+  - X_BEARER_TOKEN=your_bearer_token
+  - x-cli tweet search "machine learning" --max 20
+  - x-cli tweet search "timelapse from:elliotarledge" --archive --all-pages --max 10000
+  - `tweet search` uses recent search by default. Add `--archive` to use X's full-archive endpoint
+  - (`/2/tweets/search/all`), which requires pay-per-use or Enterprise access. Archive search defaults
+  - x-cli user timeline elonmusk --max 10
+  - x-cli me bookmarks
+  - x-cli me bookmark
+  - x-cli me unbookmark
+  - x-cli -j tweet search "ai" | jq '.data[].text'
+  - ### Likes removed from Free tier (Aug 2025)
+  - The `like` endpoint (`POST /2/users/:id/likes`) was removed from the Free API tier in August 2025. If you're on the Free tier, `x-cli like` will return a permissions error. Paid tiers (Basic, Pro, Enterprise) are unaffected.
+  - ### Programmatic replies restricted (Feb 2026)
+  - Replies via the API now only succeed if the original post's author @mentioned you or quoted your post. This applies to **all self-serve tiers** (Free, Basic, Pro, Pay-Per-Use). Only Enterprise is exempt. Use `tweet quote` as a workaround.
+  - ### Bookmarks require Basic+ tier
+  - Bookmark endpoints have never been available on the Free tier. You need at least Basic ($200/mo) to use `me bookmarks`, `me bookmark`, and `me unbookmark`.
+  - Free tier: 500 posts/month. Basic: 10,000/month. Pro: 1,000,000/month.
+
+#### adhikasp/mcp-twikit
+  - To install Twikit Twitter Search for Claude Desktop automatically via Smithery:
+  - "TWITTER_PASSWORD": "secret",
+  - ### Comparing sentiments across different twitter accounts
+  - $ llm compare 20 latest tweet directed @IndiHomeCare, @di_cbn, @BiznetHome, @ID_MyRepublic. What are people sentiment to the product? Do 1 search for each account
+  - I'll help you analyze the latest tweets for these internet service providers in Indonesia to understand the public sentiment. I'll use the search_twitter function for each account.
+  - search_twitter
+  - search_twitter
+  - search_twitter
+  - search_twitter
+  - ### Getting tweets from your home timeline
+  - $ llm what is happening on my twitter timeline?
+  - I'll help you check your Twitter timeline. I'll retrieve the latest tweets from your timeline:
+  - get_timeline
+  - I'll summarize the key highlights from your Twitter timeline:
+  - - @nealtaparia shared a thread about 11 companies built around a single product
+
+#### EnesCinr/twitter-mcp
+  - This MCP server allows Clients to interact with Twitter, enabling posting tweets, searching Twitter and reading your home timeline.
+  - 1. Create a Twitter Developer account and get your API keys from Twitter Developer Portal
+  - - `search_tweets`: Search for tweets
+  - - `get_home_timeline`: Get recent tweets from accounts you follow
+  - ### `get_home_timeline`
+  - Returns your reverse-chronological home timeline (tweets from you and the accounts you follow), newest first. All parameters are optional:
+  - > **Note:** The home timeline endpoint (`GET /2/users/:id/timelines/reverse_chronological`) is not available on the Free X API tier. You need a paid tier (Basic or higher); on the Free tier this tool returns a Twitter API error.
+  - - "Can you search for tweets about Claude AI?"
+  - - "What have the accounts I follow posted in the last 3 days?"
+
+#### ihuzaifashoukat/x-use
+  - **Connect your AI client to X research, inbox reads, and reviewed publishing.**
+  - x-use is an open-source Python Model Context Protocol (MCP) server and CLI for X (Twitter). Connect Claude, Codex, Cursor or another local MCP client to profile research, inbox management and reviewed publishing. It uses your authenticated browser session, sup
+  - - **Research before replying:** search X, inspect a profile, read posts and bounded thread context, and prepare a relevant reply.
+  - - **Publish with context:** stage posts or multi-post threads, inspect the exact text, and approve the draft when it is ready.
+  - - **Organize outreach locally:** maintain leads, opt-outs and campaign drafts with per-account limits and delivery tracking.
+  - **Version 3.3.0 provides 82 tools** for research, inbox management, reviewed publishing and account operations. Upgrade the package and restart your MCP client to load the current tools.
+  - ### 1. Install the server and browser
+  - The wizard configures your account and imports your own X session cookies from a local JSON export. Keep cookies and inbox PINs private. Use the same absolute data directory in your client configuration below; shell environment settings alone do not configure 
+  - Claude Code, Codex, Cursor and Windsurf have their own registration locations or commands. Follow the client setup instructions, then reload the client if required. Ask it to call `list_accounts` before starting browser work.
+  - > Check my account health, research the profile I specify, and summarize its recent visible posts. Prepare one relevant reply draft and show me its ID and exact text. Wait for my approval before publishing.
+  - The flow is `get_account_health` → `get_profile_context` → `prepare_reply` → `reply_to_tweet` → `get_draft`. The reply tool stages a draft under the default policy; `prepare_reply` supplies context. Use `approve_draft` only when authorized.
+  - More workflow examples cover inbox triage, outreach and threads.
+  - On Windows you can use `py -3 scripts/setup_uv.py --dev`; on macOS/Linux use `python3` if needed. Setup installs uv when missing, synchronizes locked dependencies into `.venv`, installs matching Chromium, creates missing sample configuration and runs diagnosti
+  - | Profile and post research | `get_profile_context`, `search_profile`, `search_tweets`, `get_tweet`, `get_thread` | Visible profile, post, media and bounded thread evidence |
+  - | Inbox and notifications | `get_inbox`, `search_conversations`, `get_conversation`, `get_notifications` | Inbox/request folders, read-state evidence and partial message history |
+  - | Publishing and inbox controls (3.1.0) | `get_bookmarks`, `edit_tweet`, `delete_tweet`, `unfollow_profile`, `manage_conversation` | Reviewed changes; supported controls and limitations |
+  - | Reviewed publishing | `post_tweet`, `reply_to_tweet`, `prepare_thread`, `approve_draft` | Persistent drafts and resumable thread progress |
+  - | Account readiness (3.1.0) | `get_account_health`, `get_session_status`, `test_proxy` | Operational score, evidence and recovery advice, plus explicit proxy connectivity checks |
+  - | Scheduling and recovery | `queue_post`, `process_queue`, `get_account_health`, `resolve_action_outcome` | Durable budgets, explicit recovery and uncertain-outcome tracking |
+  - **Version 3.3.0 includes 82 tools, seven prompts, four resource patterns and seven bundled skills.** 3.1.0 added runtime diagnostics, campaign previews, bookmarks, reviewed post edits/deletions, engagement reversal and inbox controls to the 70 tools in 3.0.0; 
+  - The MCP guide documents every tool, prompt and resource. Validation evidence separates local protocol checks, synthetic browser fixtures and authorized live-account checks.
+  - The current MCP runtime uses async Patchright Chromium with separate account contexts. Your configuration, cookies, drafts, queue and action journals live under `X_USE_HOME`. AI-client and optional model-provider data handling depends on the client and provide
+
+#### replica882/twitter-bridge-mcp
+  - Connect Claude.ai to Twitter/X — without paying $100/month for the official API.
+  - Uses bb-browser (open-source browser automation) to control a logged-in Chrome session, wrapped as an MCP server that Claude.ai can talk to.
+  - Claude.ai ──MCP──▶ your-server:8080 ──bb-browser──▶ Chrome (logged in) ──▶ Twitter/X
+  - | `twitter_post` | Browser automation | ✅ |
+  - | `twitter_reply` | Browser automation | ✅ |
+  - | `twitter_like` | GraphQL API | ✅ |
+  - | `twitter_retweet` | GraphQL API | ✅ |
+  - | `twitter_quote` | Browser automation | ✅ |
+  - | `twitter_follow` | Browser automation | ✅ |
+  - | `twitter_unfollow` | Browser automation | ✅ |
+  - | `twitter_undo` | GraphQL API | ✅ |
+  - | `twitter_search` | Browser DOM parsing | ✅ |
+  - | `twitter_timeline` | Browser DOM parsing | ✅ |
+  - | `twitter_bookmarks` | Browser DOM parsing | ✅ |
+  - | `twitter_tweets` | Browser DOM parsing | ✅ |
+  - | `twitter_view_tweet` | Browser DOM parsing | ✅ |
+  - | `twitter_mentions` | Browser DOM parsing | ✅ |
+  - | `twitter_my_replies` | Browser DOM parsing | ✅ |
+  - | `twitter_dm_read` | Browser automation | ⚠️ partial |
+  - | `twitter_screenshot` | bb-browser | ✅ |
+  - | `browser_open` | bb-browser | ✅ |
+  - | `browser_snapshot` | bb-browser | ✅ |
+
+#### Shudesu/x-harness-oss
+  - - `ADMIN_ORIGIN` lists exact dashboard origins. Dashboard login exchanges the master/staff key for a 12-hour session; it never saves the master key.
+  - - Admin: settings, credentials, connections, staff, webhook administration, budgets. Editor: posts, gates, AI drafts/research. Viewer: reads. `/api/staff/me` is available to all authenticated roles. Public user search requires an active `gateId`; CRM search an
+  - - AI outputs are drafts/analyses; they do not post or send messages. Daily digest is opt-in at 08:00 JST. Without Grok, research is a bounded X API search; other features use stored data or rules.
+  - - Scraper installation requires `--enable-scraper`; MCP scraper tools additionally require `X_HARNESS_ENABLE_SCRAPER=true`. `ai_research` is the default research alternative.
+  - X Harnessの製品名、開発者、運営法人、公開コード、研究資料の関係は以下を正本とします。各Researchサイトは開発元が運営する一次情報であり、独立した第三者レビューではありません。
+  - | X Harness Research | 固定Gitコミットを根拠に、API、予約投稿、OAuth、権限、MCP境界を検証した技術資料 |
+  - | Research JSONカタログ | 技術資料を機械可読なSchema.org DataCatalog形式で公開 |
+  - - **無料スクレイピング収集** — twitter-cli(Cookie 認証)で検索・投稿収集・メトリクス取得が X API 課金ゼロ(`scrape_*` MCP ツール)
+  - TWITTER_AUTH_TOKEN = "your-auth-token"
+  - TWITTER_CT0 = "your-ct0"
+  - X の読み取り(検索・投稿収集・メトリクス)を **X API 課金ゼロ**で行えます。twitter-cli(Cookie 認証)を MCP がラップし、`scrape_user_posts` / `scrape_search` / `scrape_post` / `scrape_user` ツールとして使えます。書き込み(投稿・予約)は従来通り X API 経由です。
+  - ### 2. Cookie を取得
+  - ブラウザで x.com にログイン → 開発者ツール → Application → Cookies → `x.com` から `auth_token` と `ct0` の値をコピー。
+  - > ⚠ **凍結リスクの注意**: 収集専用の**サブアカウント**の Cookie を推奨します。投稿(write)は X API 経由なのでメインアカウントの Cookie は不要です。Cookie はローカルの設定ファイルにのみ保存され、サーバー(Worker/D1)には送信されません。
+  - "TWITTER_AUTH_TOKEN": "your-auth-token",
+  - "TWITTER_CT0": "your-ct0"
+  - | | `create_thread` | スレッド投稿 |
+  - | | `search_posts` | ツイート検索 |
+  - | | `search_users` | ユーザー検索 |
+  - | | `scrape_search` | X 検索 — top/latest/videos(無料) |
+  - - X Developer アカウント (Pay-Per-Use 推奨)
+  - curl -X POST https://your-worker.workers.dev/api/x-accounts \
+
+#### BANKA2017/twitter-monitor
+  - ### Graphql
+  - * execute `node apps/scripts/checkGraphqlFeaturesStatus.mjs` for check after updating `queryId`
+  - * open `config.html` by browser to edit and save config file `config.json` as `libs/assets/config.json`
+  - * ~~we use another **bearer authorization token** to crawl more tweets, but this token is not supported some new feature like mix media, you can replace it by the latest token (then not support **nsfw** content)~~
+  - * Account pools are not yet supported. In the future, you will need to prepare a large number of accounts to build account pools.
+  - * You need to prepare a large number of accounts to build an account pool. To learn more about account pool, please read open_account/README.md. Then copy the `guest_accounts.json` created by the script to the project root directory/the same directory as the `
+  - * archive userinfo, most tweets(included **reply**) and nearly **ALL MEDIA**(included avatar and banner) by search api / timeline api, `Following` and `Followers`
+  - * **PLEASE PRECHECK THE ACCOUNT HAVEN BEEN SEARCHBAN**
+  - * You need to prepare a large number of accounts to build an account pool. To learn more about account pool, please read open_account/README.md. Then save the content as `guest_accounts` to kv
+  - ### Rate limit checker
+  - * set env `android_guest_account` likes
+  - "authorization": "Bearer AAAAAAAAAAAAAAAAAAAAAFXzAwAAAAAAMHCxpeSDG1gLNLghVe8d74hl6k4%3DRUMF4xAQLsbeBhTSRrCiQpJtxoGWeyHrDb5te2jpGskWDFW82F",
+  - "oauth_token": "...",
+  - "oauth_token_secret": "..."
+  - ### OAuth open account pool
+  - * Read more in open_account/README.md
+  - - 怎么爬twitter Graphql(zh-Hans)
+  - ### Graphql
+  - * 更新 `queryId` 后运行 `node apps/scripts/checkGraphqlFeaturesStatus.mjs` 进行检查（不通过怎么办？可以来提issue）
+  - * ~~我们使用旧版**bearer authorization token**以获得更多的推文，但这个token并不支持一些新版的特性，比如混合媒体，你可以用新的token替换之（然后不支持 **NSFW** 内容）~~
+  - * 需要自行准备大量帐号构建帐号池，关于帐号池请查看 open_account/README.md。然后将脚本创建的 `guest_accounts.json` 拷贝到 项目根目录/执行脚本相同目录，或者将其内容粘贴到 `libs/assets/setting.mjs` 的变量 `GUEST_ACCOUNTS` 中
+  - * 需要自行准备大量帐号构建帐号池，关于帐号池请查看 open_account/README.md。然后将脚本创建的 `guest_accounts.json` 的内容命名为 `guest_accounts`，保存到 `kv`
+
+#### bocchilorenzo/ntscraper
+  - - search and scrape tweets with a certain term
+  - - search and scrape tweets with a certain hashtag
+  - - term: search term
+  - - mode: modality to scrape the tweets. Default is 'term' which will look for tweets containing the search term. Other modes are 'hashtag' to search for a hashtag and 'user' to scrape tweets from a user profile
+  - - near: location to search tweets from. Default is None (anywhere)
+  - - language: language of the tweets to search. Default is None (any language). The language must be specified as a 2-letter ISO 639-1 code (e.g. 'en' for English, 'es' for Spanish, 'fr' for French ...)
+  - - to: user to which the tweets are directed. Default is None (any user). For example, if you want to search for tweets directed to @github, you would set this parameter to 'github'
+  - - replies: whether to include replies in the search. If 'filters' or 'exclude' are set, this is overridden. Default is False
+  - - filters: list of filters to apply to the search. Default is None. Valid filters are: 'nativeretweets', 'media', 'videos', 'news', 'verified', 'native_video', 'replies', 'links', 'images', 'safe', 'quote', 'pro_video'
+  - - exclude: list of filters to exclude from the search. Default is None. Valid filters are the same as above
+  - Returns a dictionary with tweets and threads for the term.
+  - You can also scrape multiple terms at once using multiprocessing:
+  - terms = ["github", "bezos", "musk"]
+  - results = scraper.get_tweets(terms, mode='term')
+  - NOTE: using multiprocessing on public instances is highly discouraged since it puts too much load on the servers and could potentially also get you rate limited. Please only use it on your local instance.
+  - NOTE: using multiprocessing on public instances is highly discouraged since it puts too much load on the servers and could potentially also get you rate limited. Please only use it on your local instance.
+
+#### sekai-soft/guide-nitter-self-hosting
+  - * A **burner/temporary** Twitter account **without 2FA enabled** (sign up here)
+
+#### kaleedtc/Nitterium
+  - **Nitterium** lets you browse public Twitter/X content through Nitter and Teapot instances without a Twitter/X account. Save profiles as local subscriptions, organize them into groups, and browse their posts in combined feeds.
+  - While browsing Nitter on Android, I needed a way to subscribe to accounts I was interested in following, along with some customization options. That led to the creation of this app!
+  - Nitterium loads pages from your selected Nitter or Teapot instance in an Android WebView, much like browsing the site. Combined feeds use the instance's own timeline pages. The app does not perform background crawling or bulk scraping of tweets.
+  - > - Nitterium depends on independently operated Nitter and Teapot instances. Availability, supported features, and feed limits vary between instances. If one stops working or becomes rate limited, try another
+  - * 🔒 **Privacy First**: No ads, no tracking, and no Twitter/X account required
+
+#### 021-tanko/TweetScraperPro
+  - - **No API Key Required**: Operate without Twitter's API restrictions.
+  - - **Unlimited Scraping**: No rate limits imposed by traditional API use.
+  - - **Privacy Focused**: No need to log in or authenticate, ensuring your privacy remains intact.
+  - - **Supports Advanced Queries**: Use Twitter's search operators for targeted data scraping.
+  - Despite bypassing some of Twitter's API limitations, the tool respects the platform's constraints on data visibility, such as the access to a maximum of the last 3200 tweets from user timelines.
+  - - Dependencies: aiohttp, aiodns, beautifulsoup4, cchardet, elasticsearch, pysocks, pandas (>=0.23.0), aiohttp_socks, schedule, geopy, fake-useragent
+  - - Scrape all tweets from a user's timeline:
+  - - Stream tweets to Elasticsearch:
+  - TweetScraperPro offers flexible storage solutions including plain text, CSV, JSON, SQLite databases, and Elasticsearch.
+  - For support, discussions, or inquiries, feel free to engage with our community channels or check out the project's wiki for more detailed documentation.
+
+#### shaikhsajid1111/twitter-scraper-selenium
+  - Searching X with Xquik
+  - ⚡ Sponsor
+  - Try it free — Plans start from just $0.65/GB .
+  - Swiftproxy offers dependable residential proxy solutions for web scraping, browser automation, and large-scale data collection projects.
+  - 🧪 Free trial available — Test performance before scaling.
+  - Chrome or Firefox browser installed on your machine
+  - Browser Automation
+  - Browser Automation & HTTP Request
+  - search_tweets_with_xquik()
+  - Search public X posts through the Xquik API.
+  - Note: HTTP Request Method sends the request to Twitter's API directly for scraping data, and Browser Automation visits that page, scroll while collecting the data.
+  - Search X with Xquik
+  - Use the optional Xquik helper for authenticated, read-only X search without
+  - launching Selenium. Create an API key, then store it outside your source code:
+  - from twitter_scraper_selenium import search_tweets_with_xquik
+  - page = search_tweets_with_xquik(
+  - next_page = search_tweets_with_xquik(
+  - Search Tweets API documentation
+  - for response fields and search operators.
+  - browser = "firefox"
+  - get_profile_details(twitter_username=twitter_username, filename=filename, browser=browser, headless=headless)
+  - Optional parameter, if user wants to use proxy for scraping. If the proxy is authenticated proxy then the proxy format is username:password@host:port.
+
+#### godkingjay/selenium-twitter-scraper
+  - TWITTER_PASSWORD=# Your Twitter Password
+  - - Add a `username` and `password` to the command line.
+  - python scraper --user=@elonmusk --password=password123
+  - - If you didn't specify a username and password, the program will
+  - ask you to enter a username and password.
+  - Password: password123
+  - --user : Your twitter account Handle.
+  - --password : Your twitter account password.
+  - --password=password123
+  - -q, --query : Twitter query or search.
+  - Scrape tweets from a query or search.
+  - - **Query or Search Scraping**
+  - _(Also works with twitter's advanced search.)_
+  - - **Advanced Search Scraping**
+  - - For tweets that mentions `@elonmusk` with at least `1000` replies from `January 01, 2020 - August 31, 2023`:
+  - python scraper --query="(@elonmusk) min_replies:1000 until:2023-08-31 since:2020-01-01"
+  - - Perform more `Advanced Search` using Twitter's Advanced Search, just setup the advanced query and copy the resulting string query to the program:
+  - - **Twitter Advanced Search**
+  - [](./img/advanced-search-01.png)
+
+#### joeseesun/qiaomu-opencli-skills
+  - - **浏览器自动化**：通过 CDP 直接控制 Chrome，复用登录状态
+  - | **qiaomu-opencli-browser** | 浏览器自动化控制 | 需要直接操作浏览器时（点击、输入、截图） |
+  - | **qiaomu-smart-search** | 智能搜索路由器 | 自动选择最佳搜索源 |
+  - 2. 解压后在 `chrome://extensions` 加载解压后的文件夹
+  - 3. 确保 Chrome 已登录目标网站
+  - npx skills add joeseesun/qiaomu-opencli-skills --skill qiaomu-smart-search
+  - opencli bilibili search --keyword "AI" -f json
+  - opencli zhihu search --keyword "大模型" -f json
+  - opencli youtube search --query "LLM tutorial" -f json
+  - opencli notion search --keyword "meeting notes"
+  - opencli smart-search "最新 AI 论文"
+  - opencli smart-search "React 最佳实践"
+  - ├── qiaomu-opencli-browser/ # 浏览器自动化
+  - └── qiaomu-smart-search/ # 智能搜索
+  - 2. **cookie** - 复用浏览器 Cookie（最常用）
+
+#### claromes/waybacktweets
+  - [](https://colab.research.google.com/drive/1tnaM3rMWpoSHBZ4P_6iHFPjraWRQ3OGe?usp=sharing)
+  - Important: Starting from version 1.0, the web app will no longer receive all updates from the official package. To access all features, prefer using the package from PyPI.
+
+#### timhutton/twitter-archive-parser
+  - 1. Download your Twitter archive (Settings > Your account > Download an archive of your data).
+  - - It shows you tweets you posted with images, but if you click on one of the images to expand it then it takes you to the Twitter website. If you are offline or have deleted your account or twitter.com is down then that won't work.
+  - - https://techcrunch.com/2022/11/21/quit-twitter-better-with-these-free-tools-that-make-archiving-a-breeze/
+  - - https://github.com/Webklex/tbm download Twitter bookmarks incl. download of all media, GUI/search interface via local server
+  - - https://gist.github.com/divyajyotiuk/9fb29c046e1dfcc8d5683684d7068efe#file-get_twitter_bookmarks_v3-py
+  - - https://sk22.github.io/twitter-archive-browser/
+
+#### Panniantong/Agent-Reach
+  - BrowserAct 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分， 立即免费试用 。
+  - > 用的是 **ChatGPT / Claude 网页或 App** 等不支持自动改配置的客户端？在平台的「连接器 / Apps」设置里手动添加远程 MCP 地址 `https://agent-reach.ai/mcp/` 并完成 OAuth 授权即可，详见网页版 Agent 接入指南（也支持 HTTP API Key）。
+  - agent-reach bilibili search "大模型" # agent-reach [参数]
+  - - **登录态只留本机，不上传、不读密码库。** 开源版使用独立后台专用浏览器（不弹窗、只对你这台电脑开放）。首次使用需登录的网站时，会从你 Chrome 复制这一个网站的登录态过去，原浏览器不变；需要重新登录时会打开专用窗口由你本人完成，Agent 从不替你登录，也不会要你的密码。详见会话配置。
+
+#### jackwener/OpenCLI
+  - > **Convert any website into a CLI & run Browser Use on your logged-in Chrome.**
+  - > Turn websites and browser sessions into deterministic interfaces for humans and AI agents.
+  - > Or run Browser Use against any page — navigate, fill forms, click, extract, automate.
+  - [](https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk)
+  - Sponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.
+  - Sponsored by EveryInfra — Pay-as-you-go REST API and hosted MCP server for 126 platforms, including X/Twitter, Xiaohongshu, TikTok, YouTube, Bilibili and Reddit. From $0.56 per 1,000 calls.
+  - Sponsored by Thordata — Give your AI agents live Google and Bing results with Thordata’s SERP API.
+  - Sponsored by IPCrazy — Clean residential &amp; static ISP proxies across 229 countries (HTTP/SOCKS5) with a built-in MCP server (@ipcrazy/mcp-server) for AI agents and browser automation — from $1.69/GB, $1 minimum top-up.
+  - Sponsored by CrazyRouter — One unified AI API gateway for Claude Code, Cursor, and AI agents: access 600+ models (Claude, GPT, Gemini, DeepSeek) with a single key, pay-as-you-go pricing, and zero subscriptions.
+  - OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero co
+  - - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, click, type/fill, extract, and inspect any page through your logged-in browser via `opencli browser` primitives.
+  - - **Write new adapters** end-to-end with `opencli browser` + the `opencli-adapter-author` skill, which guides from first recon through field decoding, code, and `opencli adapter test`.
+  - help, version and completion retain their own formats; browser follow modes use JSON Lines.
+  - opencli browser open https://example.com --session research
+  - opencli browser network --static --session research
+  - opencli browser chrome describe
+  - opencli adapter check github/search
+  - Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
+  - `func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
+  - for setup, diagnostics, updates, browser-login keepalive, and Web → Markdown.
+  - Browser Bridge (Chrome, Edge, Brave, Arc, Chromium), and agent skills.
+  - ### 2. Install the Browser Bridge Extension
+
+#### EdisonChenAI/agent-reach
+  - Multi-platform internet access tool for AI agents — search, read, and interact with 13+ platforms.
+  - | Web Search | Exa (`mcporter`) | No |
+  - | Twitter/X | `xreach` | Yes (cookies) |
+  - | XiaoHongShu | `mcporter` | Yes (cookies) |
+  - # Web search
+  - mcporter call 'exa.web_search_exa(query: "query", numResults: 5)'
+  - xreach search "query" -n 10 --json
+  - gh search repos "query" --sort stars --limit 10
+  - mcporter call 'xiaohongshu.search_feeds(keyword: "query")'
+  - | Twitter/X | `xreach` | 是（cookies） |
+  - | 小红书 | `mcporter` | 是（cookies） |
+  - mcporter call 'exa.web_search_exa(query: "查询内容", numResults: 5)'
+  - xreach search "关键词" -n 10 --json
+  - mcporter call 'xiaohongshu.search_feeds(keyword: "关键词")'
+
+#### 3441293738/creatorhub
+  - | Facebook | SSR + 动态 GraphQL 协议直采与隔离浏览器回退、关键词与推荐流动态采集、个人/公共主页/群组作品与评论监控、帖子/Reels/Watch 媒体下载、多目标发布（个人动态 / Profile+ 公共主页 `i_user` 切换 / 群组 / Story 与首评）、7 种表情赞/分享/加群/加好友与 Messenger 私信管理 |
+  - 基于 **Python 3.10+**、**FastAPI**、**SQLite**、**React 19**、**FFmpeg** 与兼容 Playwright 的浏览器自动化栈（按平台使用系统 Chrome/CDP、Patchright、Fingerprint Chromium 或 **AdsPower Local API**），并支持通过官方 Python SDK 接入本地只读 **MCP Server**。
+  - 本项目用于技术学习与合规的内容管理，不提供账号、Cookie、代理或平台数据。使用时请遵守目标平台规则及所在地法律法规，并尊重内容版权和个人隐私。
+
+#### whiteguo233/OpenBiliClaw
+  - [](https://chromewebstore.google.com/detail/cdfjfkdjjhdaccbldipkjhpibnfbiamg)
+  - | 14 个内置平台 + 自定义网站 / RSS，打破推荐孤岛 | 预置免费大模型与向量服务，无需先配 API Key 也能跑通 | 画像、历史与候选池默认留在你本机的 SQLite | 喜欢、踩雷、对话调教与兴趣探针实时重塑后续推荐 |
+  - 1. **装插件** —— 从 Chrome 应用商店 一键安装（自动更新，支持 Chrome / Edge / Brave / Arc），或从 Latest Release 下载 zip / Firefox / Safari 扩展包获取最新功能。
+  - - 🔒 **100% 本地，100% 你的**：行为、画像、候选池与对话历史留在本地 SQLite；可直接使用预置免费模型、切换自有 API Key，或实验性复用本机 Codex CLI OAuth。没有云端账号体系，你怎么调教，它就怎么长。
+  - **需要自己的 API Key 吗？要花钱吗？**
+  - 下载 macOS 或 Windows 桌面安装包，再从 Chrome 应用商店装上浏览器插件；在浏览器登录 B 站等平台，到引导页点一下就能生成第一版画像。也可以用 Docker 或让 AI 编程助手部署。
+  - - 🧩 **全主流浏览器插件** — 支持 Chrome / Edge / Brave / Arc / Firefox / Safari，提供侧边栏推荐、行为采集与同源只读任务。
+  - | **X（Twitter）** | 初始化 · 搜索 · For-You · 关注作者 | 后端只读会话（`twitter-cli`）复用插件同步的 Cookie，纯文本卡 | source-auth.md |
+  - 插件基于 Manifest V3，支持 **Chrome / Edge / Brave / Arc / Vivaldi / Opera**，同时提供 **Firefox（140+）** 与 **Safari（macOS）** 构建。
+  - - Chrome / Edge / Brave：下载 `openbiliclaw-extension-v*.zip`，在 `chrome://extensions/` 开启「开发者模式」后直接拖入安装。
+  - - **省事自动更新**：从 Chrome 应用商店 一键安装（商店审核原因，版本通常比 Release 晚几天）。
+  - docker exec -it openbiliclaw-backend openbiliclaw set-password
+  - - **局域网 / 远程访问安全**：默认 `[api.auth].enabled=false` 仅允许本机可信调用；手机、局域网或反向代理连接前，请在本机设置启用应用密码（或运行 `openbiliclaw set-password`），远程插件需通过 `openbiliclaw ext-key generate` / `enable` 配对（访问认证 · 手机连接指南）。
+  - │ 浏览器插件 (Chrome/Edge/Firefox/Safari) · 桌面 Web (/web) · 移动 Web (/m) │
+  - ├── extension/ # Chrome / Edge / Firefox / Safari (Manifest V3) 插件
+  - 默认数据流向：浏览器插件 → 你配置的本地 OpenBiliClaw 后端 → 本机 SQLite 与数据文件。插件不会将数据发送到 OpenBiliClaw 开发者运营的服务器；Linux.do `_t` 仅在浏览器内转换为登录布尔，Cookie 与原始响应不上传。若你配置或启用云端 LLM / embedding，仅任务所需的文本与画像上下文会发送至所选模型服务商。主动导出的 `.obcbackup` 迁移包不包含源机 API 密码与设备密钥，但其中模型 API Key、Cookie 与画像为**明文**保存，
+
+#### cv-cat/catbus
+  - catbus is an open-source CLI that drives every platform with one set of commands: RedNote, Douyin, TikTok, Bilibili, X, YouTube, Discord and more. Search, read, download, publish and message, and get the same JSON back every time. Use it yourself, or hand it t
+  - Sponsored by Vectrust @ OpenDev Org & NextRouter Alliance · Want to appear here?
+  - catbus bilibili auth login # scan a QR code
+  - catbus bilibili item search cat --limit 20
+  - Prefer Docker or a source install? See the quick start guide. The full-screen interface is described in Terminal UI. `catbus web` opens a local web UI for searching, reading and downloading across platforms; try the online demo (demo data, no login).
+  - catbus xhs item search camping --limit 20 # search
+  - catbus 12306 ticket search beijing shanghai # find train tickets
+  - "action": "search",
+  - - **No browser, no Python.** catbus signs requests the way the web page does and speaks plain HTTP. Node is all you need, on Windows, macOS and Linux. Two exceptions: YouTube publishing needs a local Chromium, and Jimeng wraps its official CLI on macOS.
+  - - **Your logins stay yours.** Stored in `~/.catbus/`, per platform and account. No telemetry.
+  - Quick start · Login · Output and errors · Configuration · Docker · Platform guides · Examples · FAQ
+  - Disclaimer
+  - - For learning and research only. Not for commercial or unlawful use.
+  - - Follow each platform's terms and your local laws. Do not collect or spread other people's private data, and do not overload platforms.
+  - - Automation can trigger risk control: CAPTCHAs, rate limits, even bans. You bear all consequences.
+
+#### chubbyguan/chubbyskills
+  - | X / 小红书 | 手动兜底 | 零依赖采集正文；X 长文章可配 `X_COOKIES` 抓登录态全文，失败可手动补全文。凭据怎么拿、上次是否成功：`chubby doctor --credentials` |
+  - 核心链路只用 Python 标准库：**不装第三方包、不配 API Key、不下载模型**。需要 Python 3.11 及以上——先 `python3 --version` 确认一下：macOS 自带的是 3.9，核心命令能跑，但 `subscribe` 订阅链路会在导入时失败，建议 `brew install python@3.12` 或直接用下面的 venv 步骤。
+  - python3 tools/chubby.py search "ChatGPT"
+  - python3 tools/chubby.py search "内容复用"
+  - 也可以装成普通包（`pip install .`，或 `pipx install git+https://github.com/chubbyguan/chubbyskills.git`）。非 editable 安装下，知识库命令全部可用——`init` / `import` / `search` / `brief` / `index` / `doctor` / `subscribe`（含 `digest` 与 `site build`），用户状态写在**你当前所在目录**，不会写进安装目录。
+  - python3 tools/chubby.py search "原文中的关键词"
+  - 平台抓取受 Cookie、字幕、地区和页面变化影响。失败时查看平台状态和替代处理方式，也可以保存正文后走本地导入。支持范围与最近的实测结果分开记录，见真实平台验证。
+  - YouTube 在部分出口 IP 上要求登录证明（`Sign in to confirm you are not a bot`）。两个环境变量会透传到所有平台技能的 yt-dlp 调用：`YTDLP_COOKIES_FROM_BROWSER`（如 `chrome`，对应 `--cookies-from-browser`）和 `YTDLP_REMOTE_COMPONENTS`（如 `ejs:github`，让 yt-dlp 下载 JS 挑战求解组件）。两者均为可选，按需配置。
+  - X 长文章（Articles）默认只能抓到预览文本并给出警告；配置 `--cookies` 或 `X_COOKIES`（自己账号的 `auth_token` + `ct0`）后走登录态接口抓全文，失效时回退为预览。详见 x-ingest。
+  - | 平台采集 | 访问来源平台；小红书可按需配置自己的 `XHS_COOKIE`，X 长文章可配 `X_COOKIES`，yt-dlp 路径可配 `YTDLP_COOKIES_FROM_BROWSER` 使用本机浏览器登录态 |
+  - API 服务可能计费，密钥和 Cookie 不要写入笔记或提交到仓库。外部解析工具可以把完整 Markdown 交给本地导入；cue-omni-reader 等入口及其验证状态见可选集成。
+
+#### iBigQiang/feedgrab
+  - X/Twitter：GraphQL → FxTwitter → Syndication → oEmbed → Jina → Playwright
+  - # 抓取推文（配置好 Cookie 后自动走 GraphQL 深度抓取）
+  - # 批量抓取书签（需要 X_BOOKMARKS_ENABLED=true；仅主账号登录态可读）
+  - feedgrab https://x.com/i/history/bookmarks/2015311287715340624 # 指定书签文件夹
+  - feedgrab https://x.com/i/bookmarks # legacy URL，仍然识别
+  - # ↑ 超过 ~800 条时自动启动浏览器搜索补充（需 feedgrab login twitter）
+  - feedgrab https://x.com/ai_xiaomu/with_replies # 用户回复 tab（含自回复）
+  - # v0.23.0: Twitter 人物搜索（SearchTimeline product=People）
+  - # v0.23.0: 抓取被作者隐藏的回复（ModeratedTimeline，仅作者本人 Cookie 可见）
+  - X_FETCH_MODERATED_REPLIES=true feedgrab https://x.com/me/status/... # 自动追加 thread Phase 8
+  - # 批量抓取小红书作者笔记（需要 XHS_USER_NOTES_ENABLED=true + feedgrab login xhs）
+  - # 批量抓取小红书搜索结果（需要 XHS_SEARCH_ENABLED=true + feedgrab login xhs）
+  - feedgrab "https://www.xiaohongshu.com/search_result?keyword=开学第一课&source=web_explore_feed"
+  - # 按公众号账号批量抓取全部历史文章（需要 feedgrab login wechat）
+  - feedgrab login linuxdo # 私有帖或 Cloudflare 严格校验时先登录
+  - feedgrab login idcflare # 私有帖或 Cloudflare 严格校验时先登录
+  - # 抓取飞书文档（需要 feedgrab login feishu 或配置 Open API 凭据）
+  - # 抓取金山文档（默认 CDP 模式，复用 Chrome 登录态，Chrome 未运行时自动降级）
+  - feedgrab login xhs
+  - feedgrab login linuxdo
+  - # Chrome CDP 自动提取 Cookie（Chrome 已登录状态下，免去手动登录流程）
+  - # 前提：Chrome 开启 Remote Debugging（chrome://inspect/#remote-debugging）
+
+#### lonely-dance-lab/viral-topic-distill
+  - 2. 打开 API Keys 页面，新建一个 Key
+  - **提示「额度用完」或「Rate limited」**：免费接口每小时 50 次，等提示的时间过了再试。
+
+#### OWWZO/cute-agent
+  - - **DeepResearch公域信息检索**：查询拆解、多轮 `extend/search/report` 阶段、并发检索、正文抓取、去重、摘要和 SSE 流式进度，支持 DuckDuckGo、Exa、Tavily、Brave、Grok/OpenAI-compatible 等搜索引擎。
+  - - **NL2SQL**：用自然语言直接问业务数据库。Table RAG 先召回相关表结构与列值样例（Qdrant schema + Elasticsearch 列值），再经 query 改写、列过滤和推理生成 SQL 并执行，支持结果预览与流式思考过程。
+  - - **ToolSearch / ToolDescribe / ToolCall**：MCP 工具默认延迟加载，不进 `tools[]`。一次 run 内工具签名冻结。Agent 用 `ToolSearch` 按关键词或 `select:name` 发现，用 `ToolDescribe` 取完整 schema，用 `ToolCall` 执行；ledger / SSE 记录真实 `mcp__*` 名。
+  - - **内置工具**：检索（`deepsearch`、`web_fetch`、`web_search`、Reddit/X/雪球）、知识库（`mragQuery`）、问数（`table_rag`、`nl2sql`）、代码与分析（`code_execution`、`data_analysis`）、产物（`image_generation`、`canvas`、`code_execution` / Skill 脚本生成）、工作区（`workspace_*`）、记忆（`memory`、`session_search`）、协作
+  - AnySearch 是面向 AI Agent 的搜索基础设施，支持通用网络、垂直领域、并行批量搜索与整页内容提取，可通过 Skill 或 CLI 接入多种智能体平台，帮助 Agent 高效获取网页信息。
+  - Tools --> Vector[("Qdrant / Elasticsearch optional")]
+  - | Python Tool Runtime | 重型工具和数据计算 | DeepSearch、MRAG、NL2SQL、CodeAct、文档生成 |
+  - | Qdrant / Elasticsearch | 可选检索基础设施 | 向量召回、表结构检索、列值召回和重排序 |
+  - - Qdrant、Elasticsearch、图像模型、搜索服务和 E2B 沙箱均为可选能力
+  - mysql -u root -p ai-agent-station < db/migrations/20261005_auth_account_session.sql
+  - 旧账号初始化和首个管理员创建属于一次性部署操作，完成后不要保留初始化脚本或初始化密码。正式启动 Backend 前必须配置随机的 `CUTE_AUTH_JWT_SECRET`；生产环境同时设置 `CUTE_AUTH_REFRESH_COOKIE_SECURE=true`。不要把初始化密码或 JWT secret 写入源码、SQL、日志或 Git 跟踪文件。
+  - Backend 默认监听 `http://127.0.0.1:8100`。浏览器遥控扩展连接 `ws://127.0.0.1:8100/api/agent/browser/relay`；生产 Nginx 需为该路径转发 `Upgrade` / `Connection` 头。健康检查：
+  - 浏览器遥控由 Java 后端直接 spawn `Cute-BrowserStack/adapter-host/`（OpenCLI 1.8.8）。先初始化 submodule 并构建 OpenCLI，再设入口路径：
+  - cd Cute-BrowserStack/adapter-host
+  - $env:CUTE_OPENCLI_MAIN = "D:\Java Code\ai-agent\Cute-agent\Cute-BrowserStack\adapter-host\dist\src\main.js"
+  - 插件在线时 Agent 会装配 `opencli` 工具，进程带 `OPENCLI_RELAY_URL=http://127.0.0.1:8100/internal/browser/rpc`。Chrome 加载 unpacked 扩展 `Cute-BrowserStack/browser-extension/`（先 `cd Cute-BrowserStack/browser-extension && npm install && npm run build`）。用户电脑不要再装 OpenCLI daemon。
+  - 启用前，需要在该 API key 所属的 Kernel project 中预置名为 `agent` 的 Profile。服务不会自动创建 Profile；每个用户仍会创建独立的 `rb- ` browser，但新建或重建时统一加载 `agent`，并固定使用 `save_changes: false`。如果需要把登录态写入模板，先用一次性 browser 以 `save_changes: true` 初始化并完成登录，随后删除该 browser 或等待其超时以保存 Profile；正式服务不能使用写入模式。上线时请
+  - #### CLI 文件产物物化（host_cli / browser / agent_browser 共用）
+  - 三条 CLI 工具路径产生的文件（exit code 非零时的部分产物也会登记）统一走同一条交付链路：Java 侧校验文件落在 workspace 内、向文件服务登记拿到 `downloadUrl`/`previewUrl`、绑定到当前 `toolCallId`、写入 Execution Ledger 的 `ai_agent_artifact`，再由前端文件卡片下载。产物元数据只含 workspace 相对路径、文件名、大小、MIME 和文件服务 URL，不返回宿主机绝对路径，也不含 relay 地址、visito
+  - # Dockerfile 会打包 Cute-BrowserStack/adapter-host，首次部署前先初始化子模块
+
+#### NanmiCoder/MediaCrawler
+  - ## 🙏 鸣谢赞助商 / Sponsors & Acknowledgements
+  - 赞助商 / Sponsor
+  - 3. **Compliance Reminder**: The author does not endorse any redistribution, unauthorized data collection, or misuse. Please do not use any historical code or third-party copies in violation of applicable laws, regulations, or platform terms of service.
+  - I continue building and open-sourcing in safer, compliant AI and engineering areas. Here are the projects I am currently maintaining—hope they help, and feel free to share them with others:
+
+#### zedeus/nitter
+  - A free and open source alternative Twitter front-end focused on privacy and
+  - - Uses Twitter's unofficial API (no developer account required)
+  - - Account system with timeline support
+  - [](https://github.com/sponsors/zedeus)
+  - [](https://liberapay.com/zedeus)
+  - browser extensions
+  - you can get accurately tracked with your [browser's
+  - fingerprint](https://restoreprivacy.com/browser-fingerprinting/), [no
+  - Twitter, and in most cases serves pages faster (eg. timelines load 2-4x faster).
+  - In the future a simple account system will be added that lets you follow Twitter
+  - users, allowing you to have a clean chronological timeline without needing a
+  - Twitter account.
+  - Redis is required for caching and in the future for account info. As of 2024
+  - Redis is no longer open source, so using the fork Valkey is recommended. It
+  - Set your hostname, port, HMAC key, https (must be correct for cookies), and
+  - Feel free to join our Matrix channel.
+
+#### twintproject/twint
+  - >No authentication. No API. No limits.
+  - Twint utilizes Twitter's search operators to let you scrape Tweets from specific users, scrape Tweets relating to certain topics, hashtags & trends, or sort out *sensitive* information from Tweets like e-mail and phone numbers. I find this very useful, and you
+  - Twint also makes special queries to Twitter allowing you to also scrape a Twitter user's followers, Tweets a user has liked, and who they follow **without** any authentication, API, Selenium, or browser emulation.
+  - - **No rate limitations**.
+  - Twitter limits scrolls while browsing the user timeline. This means that with `.Profile` or with `.Favorites` you will be able to get ~3200 tweets.
+  - - elasticsearch;
+  - - `twint -u username` - Scrape all the Tweets of a *user* (doesn't include **retweets** but includes **replies**).
+  - - `twint -u username -s pineapple` - Scrape all Tweets from the *user*'s timeline containing _pineapple_.
+  - - `twint -u username -es localhost:9200` - Output Tweets to Elasticsearch
+  - - `twint -u username --timeline` - Use an effective method to gather Tweets from a user's profile (Gathers ~3200 Tweets, including **retweets** & **replies**).
+  - - `twint -u username --resume resume_file.txt` - Resume a search starting from the last saved scroll-id.
+  - c.Search = "great"
+  - twint.run.Search(c)
+  - twint.run.Search(c)
+  - - Elasticsearch.
+  - ## Elasticsearch Setup
+  - Details on setting up Elasticsearch with Twint is located in the wiki.
+  - Twitter can shadow-ban accounts, which means that their tweets will not be available via search. To solve this, pass `--profile-full` if you are using Twint via CLI or, if are using Twint as module, add `config.Profile_full = True`. Please note that this proce
+  - twint.run.Search(c)
+
+#### bisguzar/twitter-scraper
+  - Twitter's API is annoying to work with, and has lots of limitations — luckily their frontend (JavaScript) has it's own API, which I reverse–engineered. No API rate limits. No restrictions. Extremely fast.
+  - | replies | integer | Replies count of tweet |
+
+#### n0madic/twitter-scraper
+  - No API rate limits. No tokens needed. No restrictions. Extremely fast.
+  - #### Login
+  - err := scraper.Login("username", "password")
+  - Use username to login, not email!
+  - err := scraper.Login("username", "password", "email")
+  - err := scraper.Login("username", "password", "code")
+  - Status of login can be checked with:
+  - If you want save session between restarts, you can save cookies with `scraper.GetCookies()` and restore with `scraper.SetCookies()`.
+  - For example, save cookies:
+  - cookies := scraper.GetCookies()
+  - js, _ := json.Marshal(cookies)
+  - f, _ = os.Create("cookies.json")
+  - and load cookies:
+  - f, _ := os.Open("cookies.json")
+  - var cookies []*http.Cookie
+  - json.NewDecoder(f).Decode(&cookies)
+  - // load cookies
+  - scraper.SetCookies(cookies)
+  - // check login status
+  - #### Open account
+  - If you don't want to use your account, you can try login as a Twitter app:
+  - err := scraper.LoginOpenAccount()
+
+#### JustAnotherArchivist/snscrape
+  - snscrape is a scraper for social networking services (SNS). It scrapes things like user profiles, hashtags, or searches and returns the discovered items, e.g. the relevant posts.
+  - * Mastodon: user profiles and toots (single or thread)
+  - * Reddit: users, subreddits, and searches (via Pushshift)
+  - * Twitter: users, user profiles, hashtags, searches (live tweets, top tweets, and users), tweets (single or surrounding thread), list posts, communities, and trends
+  - * `--with-entity` to get an item on the entity being scraped, e.g. the user or channel. This is not supported on all scrapers. (You can use this together with `--max-results 0` to only fetch the entity info.)
+  - This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+#### x0rz/tweets_analyzer
+  - - Sources used (mobile application, web browser, ...)
+  - There are plenty of things that could be added to the script, feel free to contribute! 👍
+  - ⚠ First, update your API keys in the *secrets.py* file. To get API keys go to https://apps.twitter.com/
+  - timezone (rate limit = 15 requests)
+  - If this tool has been useful for you, feel free to thank me by buying me a coffee
+
+#### jonbakerfish/TweetScraper
+  - `TweetScraper` can get tweets from Twitter Search.
+  - The crawled data is not as *clean* as the one obtained by the APIs, but the benefits are you can get rid of the API's rate limits and restrictions. Ideally, you can get all the data from Twitter Search.
+  - where `query` is a list of keywords seperated by comma and quoted by `"`. The query can be any thing (keyword, hashtag, etc.) you want to search in Twitter Search. `TweetScraper` will crawl the search results of the query and save the tweet content and user in
+
+#### markowanga/stweet
+  - This tool helps you to scrap tweets by a search phrase, tweets by ids and user by usernames. It uses
+  - If you want to sponsor me, in thanks for the project, please send me some crypto 😁:
+  - def try_search():
+  - search_tweets_task = st.SearchTweetsTask(all_words='#covid19')
+  - output_jl_tweets = st.JsonLineFileRawOutput('output_raw_search_tweets.jl')
+  - output_jl_users = st.JsonLineFileRawOutput('output_raw_search_users.jl')
+  - st.TweetSearchRunner(search_tweets_task=search_tweets_task,
+  - try_search()
+  - control_password='test1234'
+  - search_tweets_task = st.SearchTweetsTask(all_words='#covid19')
+  - output_jl_tweets = st.JsonLineFileRawOutput('output_raw_search_tweets.jl')
+  - output_jl_users = st.JsonLineFileRawOutput('output_raw_search_users.jl')
+  - st.TweetSearchRunner(search_tweets_task=search_tweets_task,
+  - Twitter on guest client block multiple pagination. Sometimes in one query there is possible to call for 3 paginations.
+
+#### ytorg/Yotter
+  - ## This project is no longer maintained. Visit this repo for an alternative.
+  - Yotter allows you to follow and gather all the content from your favorite Twitter and YouTube accounts in a *beautiful* feed so you can stay up to date without compromising your privacy at all. Yotter is written with Python and Flask and uses Semantic-UI as it
+  - Youtube and Twitter are well-known by their invasive and data-stealing *'privacy policies'*. You give them a **lot** of data; from ideology to music taste, your likes and dislikes, your free-time schedule, and much more than you think. This much data gives suc
+  - So we need platforms and spaces where we can freely watch and listen content without these watchful eyes upon us. Ideally, everyone would use a free (as in freedom) and decentralized platform like Peertube, Odysee, Mastodon or Pleroma but things are not like t
+  - - [x] Search on Twitter and Youtube.
+  - - [x] Follow Twitter accounts.
+  - - [x] Follow Youtube accounts.
+  - - [x] Terminal-browser friendly.
+  - - [x] Fair non-adictive UX - No recommendations, no trending, no tops. Just your feed and your searches.
+  - At first I started working on this project as a solution for following Twitter accounts (a thing that can't be done with Nitter) and getting a Twitter-like feed. Weeks later the leader of Invidious, Omar Roth, announced that he was stepping away from the proje
+  - 2. Yotter allows users to follow accounts and have a custom feed. This needs an account to save your followed users and generate a feed.
+  - You get your feed from followed accounts and you can search for any video you like. Only thing I would consider implementing would be some kind of page where you can ask for recommendations for a particular video. This way the user would, voluntarily, ask for 
+  - * Salted hash of the password
+  - Only the salted hash of your password is stored in the database, so no admin can see or guess your plain-text password ever. Also, no personal information of any kind is required nor kept, if a hacker gets access to the database the only thing they could do wo
+  - We have a Matrix room where we discuss anything related with Yotter, feel free to enter the room and start talking or reading. You can choose a Matrix client from this list of Matrix clients. Also you will need to choose an instance to host your account, you c
+  - This project is completely free and Open Source and will always be.
+  - #### Twitter search
+  - #### Youtube search
+
+#### mendel5/alternative-front-ends
+  - - Do you know any other **free/open-source** projects that are not included in the overview yet? (front ends, alternatives to websites, apps, etc.)
+  - - Just create an issue and let me know. I'm always looking for new free/open-source projects to add.
+  - - Google Search
+  - - FreeTube: Open source YouTube desktop player for privacy on Windows, Mac and Linux
+  - - Official Instance: https://freetubeapp.io/
+  - - pipe-viewer: A lightweight application (fork of straw-viewer) for searching and playing videos from YouTube.
+  - - ViewTube: An alternative front-end for YouTube, written in Vue.js, uses Plyr video player; supports SponsorBlock, multiple Invidious instances support, chapters
+  - - youtube-local: Browser-based client for watching Youtube anonymously and with greater page performance
+  - - yt-local: Browser-based client for watching Youtube anonymously without forcing javascript (Fork of youtube-local)
+  - - SmartTubeNext: SmartTubeNext is an advanced YouTube app for Android TVs and TV boxes, free and open source. It is not a live TV client and does not support "YouTube TV"
+  - - minitube: Lightweight youtube client with a kid-friendly interface. Can make playlists from search keywords
+  - - yattee: Alternative YouTube frontend for iOS, tvOS and macOS built with Invidious and Piped, supports sponsorblock
+  - - ytcast: Cast YouTube videos to your smart TV from the command line. This program does roughly the same thing as the "Play on TV" button that appears on the player bar when you visit youtube.com with Chrome or when you use the YouTube smartphone app
+  - - Tweet-app: Desktop Twitter client only for tweeting. Timeline never shows up
+  - - Fritter: A free, open-source Twitter client for Android
+  - - Stealth: Account-free, privacy-oriented, and feature-rich Reddit client
+  - - Slide: Open source, ad free Reddit browser for Android
+  - - Omgur: Omgur is a free and open-source alternative Imgur front-end focused on privacy. Inspired by the Invidious, Nitter, and Teddit projects.
+  - - imgrs: Imgrs is a free and open-source alternative Imgur front-end focused on privacy. It's a Rust rewrite of a previous Imgur proxy project, Omgur.
+  - - spot: Gtk/Rust native Spotify client for the GNOME desktop. Only works with premium accounts
+  - - spotube: A lightweight and free Spotify crossplatform-client which handles playback manually, streams music using Youtube & no Spotify premium account is needed
+  - - kotify: Requires Spotify Account - Multiplatform desktop client for Spotify focused on library organization for power users. Relies on official Spotify client for playback

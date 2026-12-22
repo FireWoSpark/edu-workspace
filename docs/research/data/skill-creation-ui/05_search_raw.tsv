@@ -1,0 +1,116 @@
+Hmbown/Wizards-of-the-Ghosts	116	CC0-1.0	2026-04-05	Unofficial Hermes Agent skill pack built from fantasy spell and skill names	skill wizard in:name,description
+ineslourenco-leadfeeder/pm-workspace-wizard	115	MIT	2026-03-20	A Claude Cowork skill that builds your entire PM operating system in under 5 minutes. Free.	skill wizard in:name,description
+emersimeon/claude-elementor-kit	88	MIT	2026-04-28	Build WordPress sites with Claude Code via the Elementor MCP — a kit with skill, setup wizard, 	skill wizard in:name,description
+free-dam-man/warp-zerotrust-masque-skill	82	NOASSERTION	2026-10-25	Guided Muse auto-deployment: Cloudflare WARP on your own Zero Trust team with MASQUE protocol (	skill wizard in:name,description
+vlad-ko/claude-wizard	77	MIT	2026-09-11	Turn Claude Code into a senior software architect that orchestrates a team of specialist agents	skill wizard in:name,description
+1andrevich/re-sputnik	71	GPL-3.0	2026-07-27	Desktop wizard that sets up and manages your own VPN router — no terminal or special skills req	skill wizard in:name,description
+galojix/roster-wizard	65	MIT	2026-12-15	An automatic rostering system that can handle skill mix requirements, staff requests and shift 	skill wizard in:name,description
+MindGoblinStudios/grim-tome	53	MIT	2026-12-19	Grimoire's Tome & The Grim Council. A Prompt Spellbook of /skills. The #1 Coding Wizard 🧙‍♂️📖	skill wizard in:name,description
+lishix520/academic-paper-skills	1548	MIT	2026-01-04	Systematic framework for planning and writing academic papers using Claude Code. Includes strat	skill composer in:name,description
+roxblnfk/skills	67	BSD-3-Clause	2026-11-30	Distribute AI Skills as Composer dependencies	skill composer in:name,description
+giginet/apple-icon-composer-skill	61	Apache-2.0	2026-10-01	Create and validate Apple Icon Composer .icon packages — installable as a Claude Code plugin, a	skill composer in:name,description
+fayzan123/claude-workflow-composer	36	MIT	2026-07-25	Visual desktop app for composing multi-agent coding workflows. Drag agents,   attach skills and	skill composer in:name,description
+MrLesk/codex-agents-composer	29	MIT	2026-03-17	A desktop application for managing your Codex agents and their skills.	skill composer in:name,description
+invinciblemight-li/ai-music-composer	27	MIT	2026-04-09	AI Music Composer Skill 是一个专业的 AI 音乐生成系统。它不仅支持自动作词作曲和和弦推荐，还内置了强大的多格式转谱引擎（支持 ABC、简谱、MIDI）。项目特色在于	skill composer in:name,description
+vitorsreis/sift	15	MIT	2026-12-07	Composer-native skills and agent-friendly tooling for PHP projects.	skill composer in:name,description
+chandrudp29/skillhub	14	MIT	2026-07-03	The skill composer for AI agents — merge skills from Anthropic, OpenAI, GitHub Copilot, Microso	skill composer in:name,description
+selmakcby/claude-agents-skills	154	MIT	2026-04-21	Multi-Agent Claude Code setup — 4 uzman ajan (planner · ui-agent · builder · reviewer) + skills	skill builder ui in:name,description
+suntay44/buildable-plugin-skills	54	MIT	2026-09-15	Local-first AI app-builder brain for Claude Code, Codex, and Cursor: archetypes, golden templat	skill builder ui in:name,description
+Array-Ventures/coworker	45	Apache-2.0	2026-02-25	Open-source AI agent with MCP UI, app builder, A2A protocol, skills marketplace, and multi-prov	skill builder ui in:name,description
+ziguishian/premium-ui-builder-skill	34	MIT	2026-05-17	A reusable AI Skill that turns vague “make it premium” UI requests into concrete design and fro	skill builder ui in:name,description
+syncfusion/maui-ui-builder	27	NONE	2026-06-01	AI-powered agent skill that transforms UI requirements into production-ready .NET MAUI componen	skill builder ui in:name,description
+olbboy/motion-site-builder	5	MIT	2026-07-21	A retrieval-driven engine + 17-rule linter that plans, builds, and grades motion UI across five	skill builder ui in:name,description
+ktczakutnyi/Software-I-C482	5	NONE	2024-05-24	WGU-Software-I-C482 COMPETENCIES 430.02.05 : Classes and Interfaces  The graduate designs softw	skill builder ui in:name,description
+jeasonholders089-cell/AI-Coding-builder	4	NONE	2026-07-13	# AI Coding Product Builder  AI Coding Product Builder 是一个面向产品经理、运营、创始人、设计师和非技术开发者的 Codex Skill	skill builder ui in:name,description
+FlorianBruniaux/claude-code-ultimate-guide	7740	CC-BY-SA-4.0	2026-12-17	The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizze	guided skill in:name,description
+heilcheng/awesome-agent-skills	6515	MIT	2026-12-14	Tutorials, Guides and Agent Skills Directories	guided skill in:name,description
+0xNyk/awesome-hermes-agent	6179	CC-BY-4.0	2026-12-18	Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides 	guided skill in:name,description
+learntocloud/learn-to-cloud	5766	NOASSERTION	2026-02-14	A courseware built on the belief that anyone can learn foundational cloud engineering skills wi	guided skill in:name,description
+libukai/awesome-agent-skills	5257	NONE	2026-10-25	Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resource	guided skill in:name,description
+zebbern/claude-code-guide	4754	MIT	2026-12-19	Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to	guided skill in:name,description
+AlephAITech/WorkBuddyGuide	4031	MIT	2026-11-15	A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBudd	guided skill in:name,description
+wondelai/skills	3624	MIT	2026-12-19	Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50	guided skill in:name,description
+artokun/comfyui-mcp	1023	MIT	2026-12-20	Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates	skill authoring in:name,description
+coreyhaines31/makerskills	996	MIT	2026-12-18	AI agent skills for the personal operator's craft — decisions, research, second-brain, content 	skill authoring in:name,description
+FeijiangHan/PaperForge	933	NONE	2026-11-30	An active paper-reading skill that reconstructs author reasoning, explains methods mechanistica	skill authoring in:name,description
+ekar-is/okf-skills	470	MIT	2026-12-09	The OKF toolkit for Claude Code — author, maintain, validate & visualize Open Knowledge Format 	skill authoring in:name,description
+Alto-R/nature-figure-craft	434	MIT	2026-12-16	Built by a Nature portfolio first author and active researcher. Research-tested AI skills for c	skill authoring in:name,description
+Sfedfcv/redesigned-pancake	290	NONE	2021-05-16	Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Se	skill authoring in:name,description
+deathcats4/scientific-manuscript-editor	226	MIT	2026-12-11	Author-centered scientific manuscript writing and editing skill for Codex	skill authoring in:name,description
+smixs/skill-conductor	225	MIT	2026-12-12	Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, 	skill authoring in:name,description
+guidone/node-red-contrib-chatbot	981	MIT	2026-12-11	Visually build a full featured chat bot for Telegram, Facebook Messenger, Whatsapp and Slack wi	skills no-code in:name,description
+skills/expand-your-team-with-copilot	201	MIT	2026-11-02	Let Copilot coding agent tackle your issues directly on GitHub. No coding environment needed.	skills no-code in:name,description
+openbotx/openbotx	105	MIT	2026-03-03	An open-source platform for orchestrating AI agents — secure, simple, and built for everyone. M	skills no-code in:name,description
+vanillaflava/llm-wiki-skills	74	MIT	2026-07-11	Turn your markdown vault into a compounding knowledge wiki (Karpathy inspired). Six agent skill	skills no-code in:name,description
+itsdecodingai/llm-wiki-workshop	58	MIT	2026-09-18	Learn to design an LLM wiki from first principles. Used as agent memory. Workshop with 3 exerci	skills no-code in:name,description
+Calinou/GDevelop-website	54	NONE	2015-04-11	Website for GDevelop, the open source game creator requiring no coding skills	skills no-code in:name,description
+SvenFrankson/PlanetBuilder	46	MIT	2017-05-17	Unity3D pluggin allowing you to build minecraft-like planets. No coding skills required !	skills no-code in:name,description
+Hasankanso/gui_automation	40	GPL-3.0	2021-05-21	GUI automation.  python as backend and flutter desktop as frontend, drag and drop tool, no codi	skills no-code in:name,description
+AgriciDaniel/claude-seo	36363	MIT	2026-12-16	Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-	skill schema in:name,description agent
+sno-ai/mda	618	Apache-2.0	2026-05-26	MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to dro	skill schema in:name,description agent
+umutxyp/Seo-Promt-Master	610	MIT	2026-12-16	Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Curso	skill schema in:name,description agent
+microsoft/skills-for-copilot-studio	512	MIT	2026-12-17	A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML — with sc	skill schema in:name,description agent
+activeing123/mcptoon	453	Apache-2.0	2026-12-20	All agents share one set of skills and MCP, saving up to 99% of context tokens: tiktoken-measur	skill schema in:name,description agent
+lgwrightlab/schematic-figure	249	MIT	2026-10-14	Skill for AI agents that draws publication-quality scientific schematic figures as vector code	skill schema in:name,description agent
+seranking/seo-skills	234	MIT	2026-11-25	Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content brief	skill schema in:name,description agent
+Superior-Trade/superior-skills	231	MIT	2026-09-10	Open agent skills and tool schemas for Superior Trade — build, backtest, and deploy trading str	skill schema in:name,description agent
+buluslan/gpt-image2-ecommerce	473	MIT	2026-09-17	E-commerce product image generator skill — 39 scenario templates, GPT-Image-2/2.5 (Flare/Sunbur	skill template generator in:description
+ferdinandobons/brand-docs	317	MIT	2026-07-10	BrandDocs is a set of agent skills that learn your existing Word, PowerPoint and Excel template	skill template generator in:description
+shyman159/seedance-prompts-skill	23	MIT	2026-06-05	专业的 Seedance 2.0 AI 视频脚本与分镜提示词生成 Claude Skill：把文章/故事转为标准剧本、资产提示词与分镜，含 10 条铁律 + 17 个模板，同步火山引擎官方指	skill template generator in:description
+boffti/github-profile-readme	13	MIT	2026-06-15	A Claude skill that builds a great GitHub profile README — 9 archetypes distilled from 181 real	skill template generator in:description
+Raysamatoken/anima-prompt-gen-skill	10	NONE	2026-06-14	Anima3 text-to-image model prompt generator skill for Codex - structured v3.0 template with slo	skill template generator in:description
+grunion-ai/decklet	7	MIT	2026-12-16	AI slide generator for coding agents: a Claude Code and Codex skill plus CLI that turns any con	skill template generator in:description
+vishalharkal15/github-readme-generator	5	NONE	2026-04-17	GitHub README Generator is a powerful, browser-based tool that lets developers create professio	skill template generator in:description
+dorlarosendo434-hub/seedance-prompt-generator	4	MIT	2026-09-15	Seedance 2.5 video prompt generator skill with templates and validation tools	skill template generator in:description
+sno-ai/mda	618	Apache-2.0	2026-05-26	MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to dro	skill json in:description SKILL.md
+pazz11/Jnpz	14	MIT	2026-08-17	改配置+重启才能加 MCP？DeepSeek Harness (DSH) 插件「技能配置」解决：设置页粘贴 JSON 即连 MCP 服务器、热加载免重启；上传 zip/.skill 自动识别	skill json in:description SKILL.md
+Kanvis-chen/kanvis-director	10	MIT	2026-12-14	Kanvis AI talking-head director & 50-lens storyboard Skill (SKILL.md + lenses.json)	skill json in:description SKILL.md
+faidavid7/paper-12-step-review	8	NOASSERTION	2026-12-20	12-step ML paper review skill: md report + color-annotated PDF from one issues.json	skill json in:description SKILL.md
+tinyhumansai/skill-registry	7	NONE	2026-06-07	Agent Skills registry for OpenHuman — index.json catalog of installable SKILL.md skills	skill json in:description SKILL.md
+jlssjia178-collab/txt-SillyTavern-legacy	6	NOASSERTION	2026-08-22	把 TXT 剧本一键转成 AI 跑团角色卡：酒馆卡(JSON/PNG) / 世界书 / Agent Skill 包(SKILL.md + 判定/地图/存档工具)。剧本原文零删减，只拆分不改写	skill json in:description SKILL.md
+meyiLNET/gsc-custom-regex-filters	6	MIT	2026-12-13	Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web 	skill json in:description SKILL.md
+ythx-101/skill-loader	5	MIT	2026-11-12	Zero-dependency Python loader that detects and parses Claude Code skills (SKILL.md, marketplace	skill json in:description SKILL.md
+MengTo/Skills	11453	MIT	2026-12-20	Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents	agent skill builder in:description
+refly-ai/refly	7604	NOASSERTION	2026-11-02	The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code,	agent skill builder in:description
+Appllama/appllama-skills	6264	MIT	2026-11-21	A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-	agent skill builder in:description
+BankrBot/skills	1225	NONE	2026-12-19	Bankr Skills equip builders with plug-and-play tools to build more powerful agents.	agent skill builder in:description
+withkynam/vibecode-pro-max-kit	1199	MIT	2026-06-21	Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEO	agent skill builder in:description
+dp-archive/archive	1105	Apache-2.0	2026-03-04	Skill Compose is an open-source agent builder and runtime platform for skill-powered agents. No	agent skill builder in:description
+thedivergentai/Game-Dev-Agentic-Skills	1090	LGPL-3.0	2026-10-16	Multi-engine long-term memory for game AI agents. Deep Godot 4.7+ (99 skills, 27 genre blueprin	agent skill builder in:description
+superhero-tech/superhero-skills	327	MIT	2026-11-22	Battle-tested agent skills for Product Builders. Part of the Product Builder OS by Superhero.te	agent skill builder in:description
+amvicioushecs/soup-llama	0	NOASSERTION	2026-09-25	Soup CLI + llama.cpp: local chat UI, OpenAI-compatible API, and Anthropic skill-creator	skill-creator in:description ui
+MT1L0AN/SkillCreateTool	0	NONE	2026-04-03	CodeBuddy Skill Creator Tool - A web UI for creating, editing and managing AI agent skills with	skill-creator in:description ui
+Jashan-khass/jashan-insta	0	NONE	2026-08-25	A responsive personal portfolio website with an Instagram-inspired dark UI, showcasing my educa	skill-creator in:description ui
+adithyavemuri/LocalHarness	0	MIT	2026-12-12	Universal agent skills: browser-testing, code-review, context7, graphify, ian-xiaohei-illustrat	skill-creator in:description ui
+fighting41love/funNLP	85138	NONE	2024-05-10	中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转	技能创建 in:name,description
+Dujltqzv/Some-Many-Books	27522	NONE	2026-06-18	个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　	技能创建 in:name,description
+chaitin/PandaWiki	10685	AGPL-3.0	2026-12-15	PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等	技能创建 in:name,description
+cirosantilli/x86-bare-metal-examples	5492	NOASSERTION	2022-07-18	Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 hos	技能创建 in:name,description
+cirosantilli/china-dictatorship	3414	CC-BY-SA-4.0	2026-02-05	反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁	技能创建 in:name,description
+gege-circle/.github	2168	NONE	2025-10-04	这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and 	技能创建 in:name,description
+BinNong/meet-libai	1896	GPL-3.0	2025-07-12	​ 李白 :bust_in_silhouette: 作为唐代杰出诗人，其诗歌作品在中国文学史上具有重要地位。近年来，随着数字技术和人工智能的快速发展，传统文化普及推广的形式也面临着创新与变革	技能创建 in:name,description
+mfish-qf/mfish-nocode	753	Apache-2.0	2026-12-17	摸鱼低代码平台，是一款致力于让开发像摸鱼一样轻松的低代码/无代码平台。首创微服务单体服务一体化架构。基于SpringBoot4、Spring Ai、Vue3等最新前后端技术栈。已用于多个成熟	技能创建 in:name,description
+samluescher/django-form-designer	313	BSD-3-Clause	2017-10-18	A Django admin app with a GUI to create complex forms without any programming skills; complete 	create skill in:description form
+Sfedfcv/redesigned-pancake	290	NONE	2021-05-16	Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Se	create skill in:description form
+bookworm52/EthicalHackingFromScratch	122	NONE	2020-12-26	Welcome to my comprehensive course on python programming and ethical hacking. The course assume	create skill in:description form
+swati1024/torrents	112	NONE	2020-02-23	Skip to content   Search… All gists Back to GitHub Sign in Sign up Instantly share code, notes,	create skill in:description form
+sanusanth/Python-Basic-programs	101	NONE	2023-02-15	What is Python? Executive Summary Python is an interpreted, object-oriented, high-level program	create skill in:description form
+Aryia-Behroziuan/References	81	NONE	2022-09-02	 Poole, Mackworth & Goebel 1998, p. 1.  Russell & Norvig 2003, p. 55.  Definition of AI as the 	create skill in:description form
+sanusanth/javascript-basic-program	69	NONE	2021-01-10	What is JavaScript and what does it do?   Before you start learning something new, it’s importa	create skill in:description form
+Mdshobu/Liberty-House-Club-Whitepaper	37	Apache-2.0	2022-04-22	# Liberty House Club **A Parallel Binance Chain to Enable Smart Contracts**  _NOTE: This docume	create skill in:description form
+emilkowalski/skills	66910	MIT	2026-12-17	Skills for Designers and Engineers.	skill designer in:name,description
+MengTo/Skills	11455	MIT	2026-12-20	Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents	skill designer in:name,description
+unoplatform/uno	10146	Apache-2.0	2026-12-20	Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps	skill designer in:name,description
+Owl-Listener/designer-skills	3753	MIT	2026-11-30	Designer Skills Collection: agentic skills, commands, and plugins for design — from research to	skill designer in:name,description
+Tejashmakwana/motionmaxxing	2326	Apache-2.0	2026-10-06	Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look	skill designer in:name,description
+kylezantos/design-motion-principles	1763	MIT	2026-05-30	A motion design skill with two modes — build interactive components with purposeful motion, or 	skill designer in:name,description
+ZWD11/house-plan-designer	1228	MIT	2026-11-13	一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用	skill designer in:name,description
+julianoczkowski/designer-skills	627	Apache-2.0	2026-07-06	A collection of agent skills for designers who prototype and build with AI coding tools. These 	skill designer in:name,description
+flutter/genui	1795	BSD-3-Clause	2026-12-16		genui in:name
+omdsh-dev/dsh-genui	1173	MIT	2026-12-19	GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via 	genui in:name
+brevent/genuine	415	NONE	2023-11-19		genui in:name
+vercel-labs/ai-sdk-preview-rsc-genui	385	NONE	2026-04-19	Generative UI with React Server Components and Vercel AI SDK	genui in:name
+sagarmainkar/hermes-genui	217	MIT	2026-12-18	Generative UI for Hermes Agent: charts, tables, plans, calculators and explainers drawn right i	genui in:name
+opentiny/genui-sdk	198	MIT	2026-12-19	A Generative UI SDK for Vue, Angular and React	genui in:name
+SALT-NLP/GenUI	140	NOASSERTION	2025-10-07	Code for the paper: Generative Interfaces for Language Models	genui in:name
+Theclues/TradeGenuis-box	136	NONE	2026-09-06	箱体形态识别工具，适用于A股和加密货币	genui in:name

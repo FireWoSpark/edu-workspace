@@ -1,0 +1,20 @@
+bytes 43531 | 正文取自 article | 段落 37 | 字数约 1654 | 主题词 24
+标题: Understanding Forward Deployed Engineering
+描述: 
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-02-10 ~ 2026-02-10
+标题层级(7): h1:Understanding Forward Deployed Enginee | h2:Born in the field | h2:R&D vs. COGS | h2:FDE, take the wheel | h2:When does full-on "Forward Deployed En | h2:What we do at Hex | h2:Footnotes
+   Originally posted November 2024, updated March 2026
+   Palantir is en vogue right now. So of course, folks are cargo-culting elements of its culture, especially “Forward Deployed Engineering”. Lots of companies are trying to imitate this, and some other founders have even reached out 
+   For most people, the answer is simple: "absolutely f%#&ing not!" .
+   Slapping a title on your field team because it sounds cool is one thing – building a truly “Forward Deployed” culture is another. It doesn’t work without complete commitment to the benefits and costs, and unless you’re willing to 
+   I spent almost 5 years in a “Forward Deployed” role (called “Deployment Strategist” externally, and “Echo” internally). I worked side-by-side with some wildly talented engineers, and got to see this model at its best – and worst. 
+   There have recently been a couple of great posts explaining a bit about how Palantir works, including this masterful piece by Nabeel and this FDE-specific piece from Ted . But I want to go a bit further, and talk specifically abou
+   The core of “Forward Deployed” culture is a radical deference to teams in the field. They are empowered to do whatever they need to solve a problem, even if it bears only a thin – even begrudging – relationship to the base platfor
+   This is the story of Foundry , the enterprise platform Palantir sells today. The core elements were first developed in places as far-flung as Zurich and Houston, São Paulo and Toulouse, Westport and Baku. They were born of necessi
+   Customer deployments were proving grounds for new technologies – and those that worked were migrated toward the core and taken over by Dev teams, while FDEs fanned out in search of the next frontier problems. This development cycl
+   And this happened entirely bottoms-up. In 2014, at our annual “Hobbitcon” conference, our stated product strategy was literally “strong opinions, weakly held” – basically throwing things at a wall and seeing what stuck. We were ju
+   But eventually things started sticking, and today Foundry is generating billions in revenue and relied on to power decisions at many of the world’s most important institutions (and the stock price is trading over $146 as I write t
+   This may sound like a success story to replicate – but this approach is not for the faint of heart, nor right for most startups.
+   Amongst all the mystique and hagiography, it’s easy to lose sight of the tradeoffs. Truly doing “Forward Deployed Engineering” comes with exorbitant taxes that almost no one is actually willing to pay.
+   This model requires a high hiring bar and a lavish budget. At Palantir, we hired top-tier software engineers – the kind that could work at Google or Facebook or wherever – as FDEs, because they were there to build systems, not jus

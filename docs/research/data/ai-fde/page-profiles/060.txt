@@ -1,0 +1,20 @@
+bytes 909275 | 正文取自 main | 段落 76 | 字数约 1759 | 主题词 7
+标题: IBM Forward Deployed Engineer for Enterprise AI Professional Certificate | Coursera
+描述: Offered by IBM. Prepare for a Forward Deployed Engineer Role. Build the skills to deploy, secure, and run AI systems inside real ... Enroll for free.
+站点: Coursera | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-12-02 ~ 2026-12-21
+标题层级(38): h1:IBM Forward Deployed Engineer for Ente | h1:See how employees at top companies are | h2:IBM Forward Deployed Engineer for Ente | h2:What you'll learn | h2:Skills you'll gain | h2:Tools you'll learn | h2:Details to know | h2:Advance your career with in-demand ski | h2:Professional Certificate - 7 course se | h2:Why people choose Coursera for their c | h2:What brings you to Coursera today? | h2:Frequently asked questions | h3:Technical Discovery and Requirements f | h3:Designing Enterprise Solutions and Int | h3:Deploying and Integrating Solutions in | h3:Secure, Repeatable Delivery with Terra | h3:Designing AI Operations: Monitoring, G | h3:Troubleshooting, Scaling, and Deliveri | h3:Capstone: An End-to-End Enterprise AI  | h3:Earn a career certificate | h3:Instructor | h3:Offered by | h3:Felipe M. | h3:Jennifer J. | h3:Larry W. | h3:Chaitanya A. | h3:Save on learning for the career goals  | h3:Stay ahead of how AI is reshaping your
+   Get 50% off a year of Coursera Plus today and grow from the very beginning of 2027. Save now .
+   IBM Forward Deployed Engineer for Enterprise AI Professional Certificate Prepare for a Forward Deployed Engineer Role. Build the skills to deploy, secure, and run AI systems inside real organizations in about 3 months.
+   Earn a career credential that demonstrates your expertise
+   Earn a career credential that demonstrates your expertise
+   Run technical discovery, map stakeholders, and turn a business problem into requirements a reviewer can test
+   Design AI solutions that fit a company's existing systems, and plan IBM watsonx deployments and access to IBM Z
+   Make AI delivery repeatable and secure with infrastructure as code in HashiCorp Terraform and secrets in Vault
+   Plan how to monitor, govern, troubleshoot, and scale AI in production, then measure and report its results
+   See how employees at top companies are mastering in-demand skills Learn more about Coursera for Business
+   Advance your career with in-demand skills Receive professional-level training from IBM Demonstrate your technical proficiency Earn an employer-recognized certificate from IBM
+   Professional Certificate - 7 course series
+   Forward deployed engineers work where AI meets the business: inside a company's real systems, with its people, and accountable for results. This IBM Professional Certificate helps you build the skills for that role. It is designed
+   Technical Discovery and Requirements for Enterprise AI Course 1 , 8 hours
+   Define what an AI project owns, what it does not, and which projects to take on

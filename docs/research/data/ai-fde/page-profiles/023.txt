@@ -1,0 +1,20 @@
+bytes 22415 | 正文取自 body | 段落 26 | 字数约 602 | 主题词 14
+标题: Blog — Forward Deployment Engineers
+描述: Articles on forward deployment engineering, rapid prototyping, and deploying software that solves real business problems.
+站点: FDE Guide | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-07-21 ~ 2026-07-22
+标题层级(25): h1:The FDE Blog | h2:FDE Fundamentals | h2:FDE vs. Software Engineer: What's Actu | h2:What Is a Forward Deployed Engineer? | h2:Hiring & Careers | h2:Forward Deployed Engineer Salary: What | h2:Contractor vs. Full-Time FDE: Which Fi | h2:Industry Playbooks | h2:The FDE Playbook for Law Firms | h2:The FDE Playbook for Franchise Operato | h2:AI & Data | h2:Shipping AI Agents to Production: The  | h2:From AI Pilot to Production: Where Pro | h2:Prototyping & Delivery | h2:The FDE Rapid Prototyping Playbook | h2:Killing Features: The Skill Nobody Pra | h2:ROI & Business Case | h2:How Much Does a Forward Deployment Eng | h2:The FDE ROI Calculation: A Spreadsheet | h2:Tools & Stack | h2:The FDE Stack: Tools for Embedded Engi | h2:Local-First Apps for Field Work | h2:Case Studies & Stories | h2:90 Days in Logistics: A Full Engagemen | h2:The Quick Win That Funded a Two-Year P
+   Practical writing on forward deployment engineering, rapid prototyping, and turning messy operations into working software.
+   FDE Fundamentals Hiring & Careers Industry Playbooks AI & Data Prototyping & Delivery ROI & Business Case Tools & Stack Case Studies & Stories
+   FDE Fundamentals What forward deployment engineers are, what they actually do all day, and why the role exists in the first place. FDE Fundamentals July 22, 2026 · 6 min read
+   Same compiler, different physics: how FDE and software engineering roles actually differ in work, metrics, and career path, and who should pick which.
+   A forward deployed engineer embeds with your team and ships working software inside your business. What the role is and why it's suddenly everywhere.
+   Hiring & Careers How to hire a great FDE, how to interview them, what to pay them — and how to become one. Hiring & Careers July 22, 2026 · 6 min read
+   Forward deployed engineer salaries run from $150K at startups to $500K+ at AI labs. Real pay bands and what drives the spread.
+   Full-time for continuity, contractor for speed. Here's the real cost comparison and a decision framework for hiring an embedded engineer.
+   Industry Playbooks How forward deployment works on the ground in legal, healthcare, finance, logistics, SaaS, and beyond. Industry Playbooks July 22, 2026 · 6 min read
+   Law firms leak billable hours into document chaos and copy-paste work. How an embedded engineer finds and fixes the expensive problems.
+   Franchise operators stuck between franchisor tools and real ops needs — how an embedded engineer builds the reporting layer that actually runs the business.
+   AI & Data Applied AI, LLMs, agents, and the data engineering that makes them useful in the real world. AI & Data July 22, 2026 · 6 min read
+   AI agents are easy to demo and brutal to ship. The FDE playbook: evals, guardrails, human escalation, and phased rollout.
+   Most AI pilots die in the handoff to production — here's the deployment checklist that gets them across the valley of death and into stable operations.

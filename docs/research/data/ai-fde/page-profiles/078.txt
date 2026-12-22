@@ -1,0 +1,20 @@
+bytes 198797 | 正文取自 article | 段落 48 | 字数约 1513 | 主题词 32
+标题: Palantir's fondness for French food cooked up tech's latest fad – forward-deployed engineers
+描述: Embedded consultants who get you up to speed on new tech in a hurry aren’t new, but they meet the AI moment
+站点: theregister | 作者线索: Simon Sharwood | 发布时间字段: 2026-10-03T08:02:00.000Z
+日期(最早~最新): 2025-10-09 ~ 2026-12-19
+标题层级(6): h1:Palantir's fondness for French food co | h3:READ MORE | h3:They’re crazy enough to get on a last- | h3:Stop us if you've heard this one befor | h3:The idea of an expert embedded on-site | h3:Debt and dependency
+   Embedded consultants who get you up to speed on new tech in a hurry aren’t new, but they meet the AI moment
+   Simon Sharwood Simon Sharwood APAC Editor
+   READ MORE Cisco inferno: 10.0-rated firewall flaw already under attack 3 days ago
+   The pundits are wrong – this year's AWS re:Invent was one of the best 5 days ago
+   Hostile AI agents are like teenage boys – easily distracted by a video game 6 days ago
+   Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17 7 days ago
+   NHS spending on Palantir project will be three times more than planned 9 days ago
+   “I always laugh at the IT industry’s terms,” says Ryan Sheehan, a senior vice president at $16 billion global solutions integrator SHI. And right now the jargon that gets him giggling is “forward-deployed engineer” (FDE) because, 
+   “Doing FDE” involves sending top consultants to a client, without tying them to a project. Instead they get a mission to build something valuable using new technology, and carte blanche to make that happen in a hurry.
+   Sheehan has company in believing FDEs aren’t fundamentally new. AI and cloud cost management company DoiT told The Register it has used FDEs since 2011, but only started using the term in the last quarter of 2025, when it changed 
+   That decision came as services companies adopted the term FDE to describe the work needed to build AI proofs of concept.
+   The name has its origins at Palantir, whose chief technology officer Shyam Sankar claims he coined it in 2007 after a conversation in which his CEO Alex Karp asked him why French restaurants are so good.
+   They’re crazy enough to get on a last-minute plane to Iraq, they’re smart enough to ship quality, same-day code
+   Karp apparently answered his own question by saying, “The wait staff is actually part of the kitchen staff. They intimately understand the food, the methodology, and the technique. They are not merely carrying the food from the ki

@@ -1,0 +1,20 @@
+bytes 242388 | 正文取自 main | 段落 34 | 字数约 1184 | 主题词 22
+标题: Forward-deployed engineers are the AI industry’s latest talent obsession | TechCrunch
+描述: A new study estimates only 2,000 U.S. engineers have the expertise to deliver meaningful AI ROI, as enterprises race to hire forward-deployed engineers to implement AI at scale.
+站点: TechCrunch | 作者线索: Rebecca Bellan | 发布时间字段: 2026-07-30T15:00:00+00:00
+日期(最早~最新): 2025-01-28 ~ 2026-12-20
+标题层级(8): h2:Most Popular | h3:Thinking Machines launches its real-ti | h3:UC Berkeley professor launches platfor | h3:A new kind of cyberattack is targeting | h3:AI agents are running into a busywork  | h3:Oracle said it immediately sold Micros | h3:OpenAI’s Skydive offers high-speed voi | h3:This iPhone app re-creates the iPod — 
+   Executive search firm Christian & Timbers estimates that there are only about 2,000 engineers in the U.S. with the special cocktail of sector know-how, gravitas, and hands-on applied AI experience needed to consistently help enter
+   As enterprises move from trying to access the best models to figuring out how to implement them into workflows that meaningfully improves their bottom line, it appears the forward-deployed engineer (FDE) — engineers who work withi
+   Demand for FDEs is already rising rapidly, according to the C&T study, which projects demand for these specialists to surge by 2,100% by the end of the year.
+   The research draws on interviews with more than 250 C-suite hiring executives across 180 companies, a focused survey of 80 Fortune 500 executives, and interviews with more than 300 FDEs and applied AI engineers between January and
+   At the start of the year, only 5% to 10% of companies were planning to hire FDEs, and mostly only for small pilots. By the end of the second quarter, however, that number jumped to 70%, with the largest consulting and services fir
+   “This is all happening at a speed I’ve never seen. Enterprises are hiring in the middle of summer,” Jeff Christian, founder of C&T told TechCrunch.
+   That kind of demand will outstrip supply, if C&T’s study is accurate. The report found that there are roughly 17,000 U.S. FDEs on the market today, a good chunk of whom are already employed by Palantir, which invented the concept 
+   Only a fraction of the FDEs out in the wild are apparently elite enough to deliver true ROI, which these days is measured as “multiple tens of millions of dollars of ROI impact,” according to Christian. That could manifest as reve
+   As Chris Taylor, CEO of Ode with Anthropic (a new FDE-focused services firm), put it: “Many FDEs are well equipped to help you roll Claude Code out to your workforce. Very few are capable of building your flagship AI product featu
+   Now that tokenmaxxing has morphed into valuemaxxing, and enterprises are taking a harder look at their balance sheets, accounting for AI spending is becoming more important than ever.
+   “This fall, [Wall Street] is about to say, ‘Hey, we’ve given you two years to figure this out…and you haven’t. There’s no ROI. So we’re going to start punishing those that have spent hundreds of millions, maybe even billions on th
+   AI companies are under pressure, too, as they’ve already spent tens of billions to train and deploy their models. For frontier AI firms, reaching profitability will depend on whether they can inject their technology into as many e
+   That’s why firms like OpenAI and Anthropic have set up their own ventures — Ode with Anthropic and OpenAI’s Deployment Company — and staffed them with FDEs whose sole purpose is to go forth and spread their tech around the enterpr
+   It’s not only top AI firms and large consultancies clamoring for FDEs, however. Enterprises from insurance and fintech to healthcare and gaming are seeking out these specialists, Christian said.

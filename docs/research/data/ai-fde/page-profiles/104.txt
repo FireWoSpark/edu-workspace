@@ -1,0 +1,16 @@
+bytes 346394 | 正文取自 article | 段落 96 | 字数约 1262 | 主题词 13
+标题: How Palantir built the ultimate founder factory | Nabeel S. Qureshi (founder, writer, ex-Palantir)
+描述: Lessons from eight years at Palantir: forward-deployed teams, AI strategy, and unconventional hiring
+站点:  | 作者线索: Lenny Rachitsky | 发布时间字段: -
+日期(最早~最新): 2025-03-13 ~ 2026-12-15
+标题层级(1): h2:How Palantir built the ultimate founde
+   Lenny's Podcast: Product | Career | Growth
+   How Palantir built the ultimate founder factory | Nabeel S. Qureshi (founder, writer, ex-Palantir)
+   Current time: 0:00 / Total time: -1:37:28
+   How Palantir built the ultimate founder factory | Nabeel S. Qureshi (founder, writer, ex-Palantir) Lessons from eight years at Palantir: forward-deployed teams, AI strategy, and unconventional hiring
+   WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs Attio —The powerful, flexible CRM for fast-growing startups OneSchema —Import CSV data 10x faster
+   Nabeel Qureshi is an entrepreneur, writer, researcher, and visiting scholar of AI policy at the Mercatus Center (alongside Tyler Cowen). Previously, he spent nearly eight years at Palantir, working as a forward-deployed engineer. 
+   Why almost a third of all Palantir’s PMs go on to start companies
+   How the “forward-deployed engineer” model works and why it creates exceptional product leaders
+   How Palantir transformed from a “sparkling Accenture” into a $200 billion data/software platform company with more than 80% margins
+   The unconventional hiring approach that screens for independent-minded, intellectually curious, and highly competitive people

@@ -1,0 +1,20 @@
+bytes 338539 | 正文取自 main | 段落 27 | 字数约 1097 | 主题词 1
+标题: Outcome School | Get a High-Paying Tech Job
+描述: Software engineers like you join Outcome School to achieve the outcome that is a high-paying tech job.
+站点: Outcome School | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-01-20 ~ 2026-12-21
+标题层级(28): h1:Get a High-Paying Tech Job | h2:Designed for Outcome | h2:We teach Internals | h2:Eligibility | h2:Programs | h2:Your Teacher | h2:Our Students' Growth | h2:What students are saying about us | h2:Ready to get a high-paying tech job ? | h2:Recent Blogs | h3:Recorded Classes | h3:Two Programs | h3:Learn from Anywhere | h3:AI and Machine Learning | h3:Android Development | h3:Amit Shekhar | h3:Got Salary Hike | h3:Notable Transition | h3:Open Source | h3:Kiran Rao Chavan | h3:Aman Shekhar | h3:Khush Panchal | h3:MCP vs CLI | h3:OAuth vs OpenID Connect | h3:RAG vs CAG | h3:What is the Saga Pattern in Microservi | h3:How does the TLS Handshake work? | h3:What is an Agentic Workflow? AI Agent 
+   Get a High-Paying Tech Job Software engineers like you join Outcome School to achieve the outcome that is a high-paying tech job.
+   AI Engineer AI Agent Engineer Harness Engineer Voice AI Engineer AI Architect LLM Engineer LLM Inference Engineer Gen AI Engineer MLOps Engineer Forward Deployed Engineer ML Engineer Deep Learning Engineer Staff Engineer Senior So
+   Designed for Outcome Programs to help developers get a high-paying job by learning the internals of how things work and mastering system design.
+   Self-paced recorded classes for AI and ML, and Android. Simple explanations for complex topics.
+   You can choose from "AI and Machine Learning" or "Android".
+   As this program is completely online, you can join it from anywhere in the world.
+   We teach Internals To get a high-paying tech job, you must know the internals and be great at system design. Knowledge comes to those who crave for it.
+   Eligibility Working professionals - anyone already working in tech but looking for a high-paying tech job by learning the internals and System Design.
+   Programs You can choose anyone from the below.
+   100 hours of recorded classes to master AI and ML at your own pace by learning the internals of how things work and system design to get a high-paying job in AI.
+   70 hours of recorded classes to master Android Development at your own pace by learning the internals of how things work and system design to get a high-paying job in Android.
+   Amit Shekhar Founder @ Outcome School • IIT 2010-14 • I have taught and mentored many developers, and their efforts landed them high-paying tech jobs, helped many tech companies in solving their unique problems, and created many o
+   Got Salary Hike CTC Change: 4 LPA → 24 LPA, 9 LPA → 24 LPA, 13 LPA → 46 LPA, 20 LPA → 60 LPA
+   Notable Transition Software Engineer → VP of Engineering, Software Engineer → Staff Engineer

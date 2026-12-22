@@ -1,0 +1,20 @@
+bytes 46357 | 正文取自 main | 段落 18 | 字数约 601 | 主题词 8
+标题: [2610.22350] FDE-Gym: The Last Mile of AI Delivery
+描述: Abstract page for arXiv paper 2610.22350: FDE-Gym: The Last Mile of AI Delivery
+站点: arXiv.org | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-10-15 ~ 2026-10-15
+标题层级(14): h1:Computer Science > Artificial Intellig | h1:Title: FDE-Gym: The Last Mile of AI De | h1:Bibliographic and Citation Tools | h1:Code, Data and Media Associated with t | h1:Demos | h1:Recommenders and Search Tools | h1:arXivLabs: experimental projects with  | h2:Submission history | h2:Access Paper: | h2:BibTeX formatted citation | h3:Additional Features | h3:Current browse context: | h3:References & Citations | h3:Bookmark
+   Computer Science > Artificial Intelligence
+   Authors: Dongxu Yang , Hongda Yan , Renxin Wang , Baoli Zhang , Haojia Zuo , Ying Zhao , Youmin Chen , Xiaojian Liao , Congming Gao , Tianyang Jiang , Yixiao Chen , Qing Wang , Zhiguo Yu , Xiaqing Li , Yuhao Zhang , Jiawen Sun , R
+   View a PDF of the paper titled FDE-Gym: The Last Mile of AI Delivery, by Dongxu Yang and 25 other authors
+   Abstract: Existing agent benchmarks typically evaluate agents on well-specified tasks defined by issue reports, specifications, or task tickets. Real-world customer delivery is different: forward-deployed engineers (FDEs) must cla
+   Comments: 14 pages, 8 figures, 4 tables. Website: this https URL ; Code: this https URL ; Data: this https URL Subjects: Artificial Intelligence (cs.AI) ; Computation and Language (cs.CL); Software Engineering (cs.SE) Cite as: arX
+   Submission history From: Dongxu Yang [ view email ] [v1] Thu, 15 Oct 2026 17:57:23 UTC (5,295 KB)
+   Full-text links: Access Paper: View a PDF of the paper titled FDE-Gym: The Last Mile of AI Delivery, by Dongxu Yang and 25 other authors
+   References & Citations SciX Google Scholar Semantic Scholar
+   Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle
+   Bibliographic Explorer ( What is the Explorer? )
+   Connected Papers ( What is Connected Papers? )
+   scite Smart Citations ( What are Smart Citations? )
+   Code, Data and Media Associated with this Article alphaXiv Toggle
+   CatalyzeX Code Finder for Papers ( What is CatalyzeX? )

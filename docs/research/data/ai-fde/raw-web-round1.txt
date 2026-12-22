@@ -1,0 +1,160 @@
+
+=== forward deployed engineer roadmap how to become ===
+ 1 | https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap |      | 2 days ago - | GitHub - amitshekhariitbhu/forward-deployed-engineer-roadmap: Forward Deployed Engineer R… | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic.
+ 2 | https://roadmap.sh/forward-deployed-engineer |      | 1 month ago - | Forward Deployed Engineer | Step-by-step guide to becoming a Forward Deployed Engineer in 2026
+ 3 | https://simplilearn.com/home/career-roadmap/forward-deployed-engineer-roadmap | 推断 | 1 month ago - | Forward Deployed Engineer Roadmap: A Step-by-Step Guide | Most employers expect 2+ years of software engineering, solutions engineering, or consulting experience.
+ 4 | https://github.com/thecoder8890/forward-deployed-engineer-roadmap |      |  | GitHub - thecoder8890/forward-deployed-engineer-roadmap: A practical roadmap to become a … | …YYYY-MM-DD axisFormat %b %Y section Foundations Programming + Git + SQL :a1, 2026-04-06, 12w DS and algorithms for interviews :a2, 2026-05-04, 16w…
+ 5 | https://fde.academy/blog/the-forward-deployed-engineer-roadmap |      | September 14, 202… | Forward Deployed Engineer Roadmap 2026: Skills, Projects & Career Path | …stack, portfolio project blueprints, and a 12-month gated timeline to take you from foundational engineering to landing an FDE role.
+ 6 | https://krishnaik.in/tutorials/ai-forward-deployed-engineer-roadmap | 推断 |  | AI Forward Deployed Engineer Roadmap · Krish Naik | This roadmap follows the six months of the AI FDE Bootcamp: three months to build skills (backend engineering, LLM engineering, agents) and three to…
+ 7 | https://forward-deployed-engineer.com/home/fde-roadmap | 推断 | October 6, 2026 - | How to Become a Forward Deployed Engineer: 2026 Roadmap | Short answer: become a solid software engineer who ships full-stack apps, then add data integration, LLM apps in production and…
+ 8 | https://marinawyss.com/home/blog/how-to-become-a-forward-deployed-engineer:-2026-roadmap | 推断 |  | How to Become a Forward Deployed Engineer: 2026 Roadmap | Marina Wyss | The short answer: it's a mid-level role that wants three things at once: production software engineering, AI engineering (especially…
+ 9 | https://kdnuggets.com/7-steps-to-become-a-forward-deployed-engineer-in-2026 |      | September 10, 202… | 7 Steps to Become a Forward Deployed Engineer in 2026 - KDnuggets | Become a strong software engineer. Learn how databases, APIs, cloud infrastructure, and production systems work. Add applied AI engineering.
+10 | https://github.com/pierpaolo28/Awesome-FDE-Roadmap |      |  | GitHub - pierpaolo28/Awesome-FDE-Roadmap: 🚀 The definitive roadmap to becoming a Forward … | The definitive roadmap to becoming a Forward Deployment Engineer (FDE). Master AI Agents, Enterprise Data Architecture, and Strategic Consulting.
+
+=== forward deployed engineer tutorial getting started ===
+ 1 | https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap |      | 2 days ago - | GitHub - amitshekhariitbhu/forward-deployed-engineer-roadmap: Forward Deployed Engineer R… | Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with a blog for every topic.
+ 2 | https://dev.to/szymonpaluch/how-to-become-a-forward-deployed-engineer-5-steps-4fo4 |      | 1 month ago - | How to Become a Forward Deployed Engineer: 5 Steps - DEV Community | Build one end-to-end portfolio project in a realistic stack, with permissions, evals and a measured result.
+ 3 | https://aicodex.to/learn/forward-deployed-engineer |      |  | Becoming a Forward Deployed Engineer — AI Codex | To become one, learn what the role involves, take Anthropic's FDE learning path or the free courses that cover most of it, and build a small portfolio.
+ 4 | https://fdelab.dev/fde-lab/how-to-become-a-forward-deployed-engineer | 推断 | September 14, 202… | How to become a forward deployed engineer | FDE Field Guide | Read stack traces and use a debugger. Choose Python for this path; it is a practical starting choice, not a universal FDE requirement.
+ 5 | https://roadmap.sh/forward-deployed-engineer |      | 1 month ago - | Forward Deployed Engineer | Step-by-step guide to becoming a Forward Deployed Engineer in 2026
+ 6 | https://acalytica.com/forward-deployed-engineer/index.html |      |  | Forward Deployed Engineer Tutorial: Skills, Workflow, 30/60/90 Plan | A practical tutorial on the Forward Deployed Engineer role: responsibilities, skills, workflow, templates, and a 30/60/90 plan.
+ 7 | https://vibeengines.com/home/forward-deployed-engineer-learning-path | 推断 |  | Forward Deployed Engineer Learning Path | Vibe Engines | A free, structured path to becoming a forward deployed engineer: a placement quiz, seven phases, practice labs, case studies and…
+ 8 | https://kdnuggets.com/7-steps-to-become-a-forward-deployed-engineer-in-2026 |      | September 10, 202… | 7 Steps to Become a Forward Deployed Engineer in 2026 - KDnuggets | You should understand pods, deployments, services, scaling, configuration, secrets, health checks, logging, and why Kubernetes exists.
+ 9 | https://fde.academy/blog/a-beginners-guide-to-forward-deployed-engineers |      | August 17, 2026 - | A Beginner's Guide to Forward Deployed Engineers | FDE Academy | Start with systems integration APIs, authentication, and working with enterprise data formats alongside enough applied AI knowledge (RAG…
+10 | https://devshreebharatia.substack.com/devshree’s-substack/starter-kit-to-become-a-forward-deployed-engineer | 推断 | 2 weeks ago - | Starter kit to become a Forward Deployed Engineer | Practise: Anthropic’s Interactive Prompt Engineering Tutorial: free, hands-on notebooks that teach prompting step by step.
+
+=== forward deployed engineering guide playbook ===
+ 1 | https://umbrex.com/resources/the-forward-deployed-engineer-playbook |      | August 11, 2026 - | Forward Deployed Engineer Playbook for Tech Leaders | The Forward Deployed Engineer Playbook is a practical guide to designing, launching, managing, and scaling an FDE model for complex…
+ 2 | https://fde.academy/blog/forward-deployed-engineer-playbook |      | August 17, 2026 - | The Forward Deployed Engineer Playbook Explained | …version of the same six phases: discovery, MVP scoping, prototyping against real data, building the evaluation harness, production…
+ 3 | https://fdeops.substack.com/the-forward-deployed-engineering-playbook | 推断 | 3 weeks ago - | The Forward Deployed Engineering Playbook - by Subash | A practical guide to forward deployed engineering, from customer discovery and AI deployment to measuring value and handover.
+ 4 | https://thevccorner.com/the-vc-corner/the-forward-deployed-engineer-playbook-(2026) | 推断 | September 5, 2026… | The Forward Deployed Engineer Playbook (2026) | How to hire, pay, deploy, and keep forward deployed engineers. Interview scripts, a scorecard, comp bands, the pod model, a deployment…
+ 5 | https://getperspective.ai/blog/the-forward-deployed-engineer-playbook-how-to-structure-run-and-scale-an-fde-function-in-2026 |      | June 12, 2026 - | The Forward Deployed Engineer Playbook: How to Structure, Run, and Scale an FDE Function … | The function works when it runs a disciplined five-phase lifecycle (discovery, prototype, deploy, productize, scale back to product)…
+ 6 | https://dev.to/truongpx396/the-forward-deployed-engineer-playbook-23d9 |      | June 21, 2026 - | 💻 The Forward-Deployed Engineer 🤖 Playbook 📖 - DEV Community | This playbook covers: what the role actually is, the 5-phase deployment method, the skill stack, a 30/60/90 plan, how to break in…
+ 7 | https://agilefever.com/home/generative-ai-&-llms/the-forward-deployed-engineer-playbook:-from-discovery-to-production | 推断 | 2 weeks ago - | Forward Deployed Engineer Playbook: Discovery to Production | Short answer. The forward deployed engineer playbook is a seven-step sequence: shadow the work, baseline it, pick one narrow win, choose…
+ 8 | https://zarifautomates.com/home/blog/ai-careers/the-forward-deployed-engineering-playbook:-discovery-to-production | 推断 | October 2, 2026 - | The Forward Deployed Engineering Playbook: Discovery to Production | This playbook splits an engagement into eight steps. Each step has a question to answer, something you produce, and a decision you make…
+ 9 | https://atlassian.com/home/guides-and-research/atlassian’s-forward-deployed-engineering-playbook | 推断 | October 6, 2026 - | Atlassian’s Forward Deployed Engineering Playbook - Inside Atlassian | The Atlassian FDE playbook shares what our Forward Deployed Engineers learned taking enterprise AI agents from pilot to production.
+10 | https://vibeengines.com/home/cheatsheets/the-forward-deployed-engineer-playbook | 推断 |  | The Forward Deployed Engineer Playbook | Vibe Engines | The whole role on one sheet — discover the problem, prototype fast, integrate, deploy in the customer’s world, demo, harden, hand off.
+
+=== forward deployed engineer course ===
+ 1 | https://udemy.com/development |      | November 17, 2026… | AI FDE: The Forward Deployed Engineer & Agentic AI Architect | What you'll learn: Identify the skills of an AI Architect and Forward Deployed Engineer (FDE) with the roadmap to get there
+ 2 | https://coursera.org/home/categories/information-technology/cloud-computing | 推断 | 2 weeks ago - | IBM Forward Deployed Engineer for Enterprise AI Professional Certificate | Coursera | Offered by IBM. Prepare for a Forward Deployed Engineer Role. Build the skills to deploy, secure, and run AI systems inside real ...
+ 3 | https://fde.academy/home |      | 1 month ago - | Become an AI Forward Deployed Engineer | 8-Month FDE Program | A Forward Deployed Engineer course teaches the technical, problem-solving, and deployment skills needed to work on real-world AI systems.
+ 4 | https://datacamp.com/home/python/forward-deployed-engineer | 推断 | 4 days ago - | Forward Deployed Engineer | DataCamp | You'll go from calling LLM APIs to building complete AI systems: Use the OpenAI API and Responses API, and write effective prompts
+ 5 | https://interviewkickstart.com/courses/forward-deployed-engineering |      | 1 week ago - | Become a Forward Deployed Engineer | FDE Program | Courses · / Live · / Forward Deployed Engineering ProgramForward Deployed Engineering · Live with a cohort: 8 guided projects, two…
+ 6 | https://mygreatlearning.com/academy/learn-for-free/courses/forward-deployed-engineering |      | 3 weeks ago - | Free Forward Deployed Engineering Course with Certificate (2026) | The free forward deployed engineering course connects customer discovery with technical delivery.
+ 7 | https://scaler.com/ai-forward-deployed-engineer-course |      |  | Forward Deployed Engineer Course with Specialisation in Applied AI | Scaler's AI Forward Deployed Engineer course is a 12-month online program that trains working engineers to take AI and software products into a…
+ 8 | https://productschool.com/courses/forward-deployed-engineering-certification | 推断 | November 4, 2026 - | Forward Deployed Engineering Certification (FDE Course) | Product School | Product School's Forward Deployed Engineering Certification is a live, instructor-led FDE course that trains experienced engineers to…
+ 9 | https://joinplank.com/home/ai-accelerator | 推断 | June 14, 2026 - | Plank AI Accelerator | Become a forward-deployed engineer (FDE) | The Accelerator’s 2-month program is the AI FDE Course, free and open to anyone: 40 days building and shipping production AI, each day…
+10 | https://educative.io/home/courses/forward-deployed-engineer-for-ai-systems | 推断 | October 27, 2026 - | Forward Deployed Engineer for AI Systems | 138 lessons across 17 modules · 71 quizzes with instant feedback · in preconfigured environments · with no setup required
+
+=== FDE 学习路线 教程 从零 入门 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer interview prep guide ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== what is a forward deployed engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer salary ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer companies hiring OpenAI Anthropic Palantir ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer vs solutions engineer vs AI engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== AI FDE 是什么 岗位 职责 薪资 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE 前线部署工程师 招聘 要求 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer blog my experience what I learned ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer substack newsletter ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer personal website portfolio ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer field notes lessons learned customer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE 工程师 个人博客 实战 复盘 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer medium.com ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer skills required ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer competencies ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE 能力模型 技能 要求 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineer day in the life ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== Palantir forward deployed software engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== OpenAI forward deployed engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== Anthropic forward deployed engineer Claude FDE ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== Google Cloud forward deployed engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE 前沿部署工程师 腾讯云 认证 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE 是什么 36氪 ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed AI engineer ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed data scientist ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== FDE jobs board forward deployed engineer jobs ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)
+
+=== forward deployed engineering podcast ===
+!! HTTP 429（429 是被限流，等一会儿再跑）
+(没有网页结果)

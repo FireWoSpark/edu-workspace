@@ -1,0 +1,127 @@
+# ---- 来文点名（核对用）
+OpenCut-app/OpenCut
+opencut-app/opencut-classic
+Ekaanth/OpenCut-AI
+jub0t/Concat
+WeftCut/WeftCut
+yuchen-ya/reelterminal
+krillinai/OpenCreator
+# ---- video-editor 自己
+oil-oil/video-editor
+oil-oil/screen-studio-editor
+# ---- 剪辑器与 Agent 时间轴
+heygen-com/hyperframes
+browser-use/video-use
+kajisho5/ffmpeg-skill
+openfilm/openfilm
+Augani/openreel-video
+storytold/filmcraft
+palmier-io/palmier-pro
+nexu-io/openmotion
+cartesiancs/cartcut
+GVCLab/CutClaw
+mltframework/shotcut
+KDE/kdenlive
+olive-editor/olive
+OpenShot/openshot-qt
+remotion-dev/remotion
+OpenMontageInc/OpenMontage
+GuanYixuan/pyJianYingDraft
+isYangs/jianying-editor-skill
+Agentchengfeng/chengfeng-videocut-skills
+remotion-dev/skills
+# ---- 找片段（切片、高光、语义检索、看懂画面）
+zhouxiaoka/autoclip
+zhouxiaoka/autoclip_mvp
+Anil-matcha/AI-Youtube-Shorts-Generator
+ssrajadh/sentrysearch
+iamajmeena/neonclipping
+haziqahmedqasmi/PeakCut
+chn-lee-yumi/MaterialSearch
+IliasHad/orcah-studio
+Geniusay/ChopperBot
+mli/autocut
+WyattBlue/auto-editor
+modelscope/FunClip
+serengil/deepface
+vladmandic/human
+gaomingqi/Track-Anything
+facebookresearch/sam2
+ultralytics/ultralytics
+openai/CLIP
+mlfoundations/open_clip
+QwenLM/Qwen2.5-VL
+QwenLM/Qwen3-VL
+# ---- 听清说的话（转写、字幕、翻译）
+openai/whisper
+ggml-org/whisper.cpp
+SYSTRAN/faster-whisper
+m-bain/whisperX
+chidiwilliams/buzz
+thewh1teagle/vibe
+jianchang512/pyvideotrans
+Huanshere/VideoLingo
+WEIFENG2333/VideoCaptioner
+QwenAudio/SenseVoice
+k2-fsa/sherpa-onnx
+smacke/ffsubsync
+readbeyond/aeneas
+baxtree/subaligner
+ThioJoe/Auto-Synced-Translated-Dubs
+YaoFANGUK/video-subtitle-remover
+ptnghia-j/ChordMiniApp
+# ---- 声音分层（人声、伴奏、欢呼、人声增强）
+Anjok07/ultimatevocalremovergui
+adefossez/demucs
+ZFTurbo/Music-Source-Separation-Training
+nomadkaraoke/python-audio-separator
+SUC-DriverOld/MSST-WebUI
+sigsep/open-unmix-pytorch
+jianchang512/vocal-separate
+tsurumeso/vocal-remover
+modelscope/ClearerVoice-Studio
+resemble-ai/resemble-enhance
+facebookresearch/denoiser
+lucidrains/BS-RoFormer
+wladradchenko/wunjo.wladradchenko.ru
+# ---- 画面（稳、清、补帧、修脸、暗光）
+gyroflow/gyroflow
+georgmartius/vid.stab
+k4yt3x/video2x
+xinntao/Real-ESRGAN
+bilibili/ailab
+XPixelGroup/BasicSR
+hzwer/ECCV2022-RIFE
+hzwer/Practical-RIFE
+google-research/frame-interpolation
+Justin62628/Squirrel-RIFE
+nihui/rife-ncnn-vulkan
+TencentARC/GFPGAN
+sczhou/CodeFormer
+sczhou/ProPainter
+AaronFeng753/Waifu2x-Extension-GUI
+riponcm/nextgenUp
+AdamSpannbauer/python_video_stab
+zkawfanx/StableLLVE
+# ---- 节拍与同步
+CPJKU/beat_this
+mjhydri/BeatNet
+librosa/librosa
+CPJKU/madmom
+adamstark/BTrack
+Nezreka/SoulSync
+Merserk/BeatSync-Engine
+mfahsold/montage-ai
+codonaft/sync-audio-tracks
+# ---- 中文与场景
+YILS-LIN/short-video-factory
+jianjieyiban/JJYB_AI_VideoAutoCut
+FutureUniant/Tailor
+linyqh/NarratoAI
+# ---- 抠像与音频延展（另列）
+PeterL1n/RobustVideoMatting
+nadermx/backgroundremover
+facebookresearch/audiocraft
+# ---- 通用底座（另列）
+FFmpeg/FFmpeg
+mifi/lossless-cut

@@ -1,0 +1,67 @@
+命名	repo	extract css skill
+命名	repo	css extractor skill
+命名	repo	css extraction skill
+命名	repo	extract-css skill
+命名	repo	extract styles skill
+命名	repo	style extraction skill
+命名	repo	style extractor skill
+命名	repo	style-extraction skill
+命名	repo	extract design tokens skill
+命名	repo	design tokens extractor skill
+命名	repo	design extractor skill
+命名	repo	design system extractor skill
+命名	repo	style guide extractor skill
+命名	repo	theme extractor skill
+命名	repo	extract stylesheet skill
+命名	repo	css reverse engineering skill
+来源	repo	screenshot to css skill
+来源	repo	screenshot to css
+来源	repo	image to css skill
+来源	repo	figma to css skill
+来源	repo	figma to code skill
+来源	repo	url to css skill
+来源	repo	html to css skill
+来源	repo	web to css skill
+来源	repo	website to css skill
+来源	repo	site style extractor skill
+来源	repo	html to tailwind skill
+来源	repo	extract tailwind skill
+来源	repo	computed styles skill
+来源	repo	css to tailwind skill
+来源	repo	extract colors website skill
+来源	repo	palette extractor skill
+来源	repo	design system from website skill
+来源	repo	scrape styles skill
+中文	repo	提取样式 skill
+中文	repo	样式提取
+中文	repo	提取 CSS
+中文	repo	复刻网页 skill
+中文	repo	网页克隆 skill
+中文	repo	网站克隆 skill
+中文	repo	设计稿还原 skill
+中文	repo	截图还原 skill
+中文	repo	仿站 skill
+相邻	repo	clone website skill
+相邻	repo	web clone skill
+相邻	repo	website cloner skill
+相邻	repo	screenshot to code skill
+相邻	repo	pixel to css skill
+相邻	repo	design to code skill
+相邻	repo	code to design skill
+相邻	repo	css skill
+readme	repo	"extract css" in:readme stars:2..4000
+readme	repo	"style extraction" in:readme stars:2..4000
+readme	repo	"extract styles" skill in:readme stars:2..4000
+readme	repo	"design tokens" extract skill in:readme stars:2..5000
+代码	code	filename:SKILL.md "extract css"
+代码	code	filename:SKILL.md "style extraction"
+代码	code	filename:SKILL.md "extract styles"
+代码	code	filename:SKILL.md "extract design tokens"
+代码	code	filename:SKILL.md getComputedStyle
+代码	code	filename:SKILL.md "screenshot to css"
+代码	code	filename:SKILL.md "figma to css"
+代码	code	filename:SKILL.md "computed styles" extract
+代码	code	filename:SKILL.md "style guide" extract
+代码	code	filename:SKILL.md 提取样式
+代码	code	filename:SKILL.md "css variables" extract
+代码	code	filename:SKILL.md "url to css"

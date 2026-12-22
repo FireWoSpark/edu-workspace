@@ -1,0 +1,73 @@
+A	repo	video editor in:name,description stars:>800 archived:false
+A	repo	video editing in:name,description stars:>800 archived:false
+A	repo	video generation in:name,description stars:>800 archived:false
+A	repo	programmatic video in:name,description stars:>100 archived:false
+A	repo	"create video" in:name,description stars:>500 archived:false
+A	repo	"video creator" in:name,description stars:>500 archived:false
+A	repo	"video maker" in:name,description stars:>500 archived:false
+A	repo	video composition in:name,description stars:>100 archived:false
+A	repo	"video rendering" in:name,description stars:>200 archived:false
+A	repo	animation engine in:name,description stars:>1000 archived:false
+A	repo	manim in:name stars:>200 archived:false
+A	repo	topic:video-editor stars:>300 archived:false
+A	repo	topic:video-editing stars:>300 archived:false
+A	repo	topic:video-generation stars:>100 archived:false
+A	repo	"screen recorder" in:name,description stars:>1000 archived:false
+A	repo	"video cutter" in:name,description stars:>300 archived:false
+A	repo	"ffmpeg gui" in:name,description stars:>200 archived:false
+A	repo	"subtitle editor" in:name,description stars:>300 archived:false
+A	repo	视频剪辑 in:name,description stars:>100 archived:false
+A	repo	剪辑 in:name stars:>100 archived:false
+A	repo	slideshow video in:name,description stars:>300 archived:false
+C	repo	AI video generation in:name,description stars:>500 archived:false
+C	repo	"text to video" in:name,description stars:>300 archived:false
+C	repo	"text-to-video" in:name,description stars:>300 archived:false
+C	repo	"video generation" in:name,description stars:>500 archived:false
+C	repo	"video generator" in:name,description stars:>300 archived:false
+C	repo	"short video" in:name,description stars:>200 archived:false
+C	repo	shorts generator in:name,description stars:>200 archived:false
+C	repo	MoneyPrinter in:name
+C	repo	NarratoAI in:name
+C	repo	VideoLingo in:name
+C	repo	文生视频 in:name,description stars:>100 archived:false
+C	repo	视频生成 in:name,description stars:>200 archived:false
+C	repo	短视频 in:name,description stars:>200 archived:false
+C	repo	AI视频 in:name,description stars:>100 archived:false
+C	repo	topic:ai-video-generation stars:>100 archived:false
+C	repo	topic:text-to-video stars:>100 archived:false
+C	repo	topic:ai-video stars:>200 archived:false
+C	repo	"video studio" in:name,description stars:>200 archived:false
+C	repo	"video agent" in:name,description stars:>200 archived:false
+C	repo	storyboard in:name,description video stars:>200 archived:false
+C	repo	wan video in:name,description stars:>500 archived:false
+C	repo	ComfyUI in:name stars:>2000 archived:false
+C	repo	video dubbing in:name,description stars:>1000 archived:false
+C	repo	"video translation" in:name,description stars:>500 archived:false
+C	repo	"video summar" in:name,description stars:>1000 archived:false
+C	repo	faceless video in:name,description
+C	repo	"youtube shorts" generator in:name,description stars:>200
+C	repo	HunyuanVideo in:name stars:>300
+C	repo	"LTX-Video" in:name stars:>300
+B	repo	"video skill" in:name,description archived:false
+B	repo	"video skills" in:name,description archived:false
+B	repo	"remotion skill" in:name,description
+B	repo	"ffmpeg skill" in:name,description
+B	repo	"video production" skill in:name,description
+B	repo	claude skill video in:name,description archived:false
+B	repo	agent skill video in:name,description archived:false
+B	repo	"video editing" skill in:name,description archived:false
+B	repo	短视频 skill in:name,description
+B	repo	视频 skill in:name,description
+B	repo	视频制作 skill in:name,description
+B	repo	topic:agent-skills video in:name,description
+B	repo	topic:claude-skills video in:name,description
+B	code	filename:SKILL.md video
+B	code	filename:SKILL.md ffmpeg
+B	code	filename:SKILL.md remotion
+B	code	filename:SKILL.md "video editing"
+B	code	filename:SKILL.md 短视频
+B	code	filename:SKILL.md 视频制作
+B	code	filename:SKILL.md subtitles
+B	code	filename:SKILL.md manim
+B	code	filename:SKILL.md "text-to-video"
+B	code	filename:SKILL.md storyboard

@@ -1,0 +1,206 @@
+deanpeters/Product-Manager-Skills	8427	NOASSERTION	2026-12-11	Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Cod	skills-manager in:name
+xingkongliang/skills-manager	8176	MIT	2026-12-20	A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools	skills-manager in:name
+jiweiyeah/Skills-Manager	1078	MIT	2026-09-10	Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI cod	skills-manager in:name
+MichengAI/dsh-skills-manager	690	Apache-2.0	2026-12-19	DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage loca	skills-manager in:name
+buzhangsan/skills-manager-client	500	NONE	2026-02-15		skills-manager in:name
+yibie/skills-manager	480	MIT	2026-08-05	A native macOS app to manage skills across coding agents — Claude Code, Cursor, Copilot CLI, Co	skills-manager in:name
+shenysun/skills-manager	225	MIT	2026-11-04	CLI-first hub for agent skills: one npx install, manage in chat, distribute to 70+ agents	skills-manager in:name
+tddworks/SkillsManager	221	NONE	2026-05-28	A macOS application for discovering, browsing, and installing skills for AI coding assistants. 	skills-manager in:name
+deanpeters/Product-Manager-Skills	8427	NOASSERTION	2026-12-11	Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Cod	skill-manager in:name
+xingkongliang/skills-manager	8176	MIT	2026-12-20	A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools	skill-manager in:name
+Dimillian/CodexSkillManager	1376	MIT	2026-01-18	macOS app to manage your Codex skills	skill-manager in:name
+jiweiyeah/Skills-Manager	1078	MIT	2026-09-10	Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI cod	skill-manager in:name
+MichengAI/dsh-skills-manager	690	Apache-2.0	2026-12-19	DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage loca	skill-manager in:name
+buzhangsan/skills-manager-client	500	NONE	2026-02-15		skill-manager in:name
+yibie/skills-manager	480	MIT	2026-08-05	A native macOS app to manage skills across coding agents — Claude Code, Cursor, Copilot CLI, Co	skill-manager in:name
+buzhangsan/skill-manager	322	NONE	2026-02-06		skill-manager in:name
+tddworks/SkillsManager	221	NONE	2026-05-28	A macOS application for discovering, browsing, and installing skills for AI coding assistants. 	skillsmanager in:name
+Homchen/SkillsManager	9	MIT	2026-12-07	把散落在各个 AI 编程工具里的 Skills 收拢到一处。编辑一份，各处共用。	skillsmanager in:name
+talktoajayprakash/skillsmanager	7	NOASSERTION	2026-03-25	Skillsmanager CLI allows you to maintain a registry of all the skills whether its your skills o	skillsmanager in:name
+daim2tsos/SkillsManager	3	NONE	2026-04-30	Cross-platform desktop + CLI manager for AI Skill files (PySide6 + SQLite)	skillsmanager in:name
+Feiyu-Liu/SkillsManager	1	MIT	2026-07-12		skillsmanager in:name
+r-stata/SkillsManager	1	GPL-3.0	2026-12-04	Browse, search and sync your WorkBuddy Skills	skillsmanager in:name
+lixiaonatongxue/Agent-SkillsManager	1	MIT	2026-10-25		skillsmanager in:name
+EcossistemaTHZ/THZ-SkillsManager	1	NONE	2026-08-22	Sistema completo de gerenciamento de skills para IA. Crie, valide, organize e compartilhe skill	skillsmanager in:name
+tripleyak/SkillForge	922	MIT	2026-07-29	A skill creator that proves its skills work. Evidence-driven skill creation for Claude Code and	skillforge in:name
+mmlong818/skillforge	89	NOASSERTION	2026-07-16	SkillForge — AI Agent Skills Generator. A structured 4-step prompt system that forges productio	skillforge in:name
+nlelouche/Unity-SkillForge	84	MIT	2026-03-18	A collection of skills for video Games development within Unity3D and Antigravity.	skillforge in:name
+25031554083-web/nba-2k26-skillforge-utility	55	NONE	2026-12-09	NBA 2K26 PC Trainer Ultimate Guide 2026 Edition	skillforge in:name
+HaddenHunter/SkillForge	26	Apache-2.0	2026-08-10	给 AI Coding Agent（Claude Code / Cursor / Codex / Gemini CLI）用的 **技能版 npm** —— 本地优先、模型无关、MCP 原生。	skillforge in:name
+wwyharry/SkillForge-Core	25	NOASSERTION	2026-04-15	SkillForge is a local-first repository distillation workbench.	skillforge in:name
+Humaam-04-06/SkillForge	23	NONE	2026-07-19	🚀 AI-powered developer growth platform that analyzes your GitHub profile, identifies skill gaps	skillforge in:name
+YuyaoGe/SkillForge	22	MIT	2026-10-08	[NeurIPS'26] Official Code for the paper "SkillForge: Co-Evolving Skills and Agents via Dynamic	skillforge in:name
+YangYuHou/github-skill-forge	1088	NONE	2026-01-22	一个"制造技能的技能"。这个工具自动化了将任意 GitHub 仓库转换为标准化技能的全过程，是扩展 AI Agent 能力的核心工具。	skill-forge in:name
+tripleyak/SkillForge	922	MIT	2026-07-29	A skill creator that proves its skills work. Evidence-driven skill creation for Claude Code and	skill-forge in:name
+AgriciDaniel/skill-forge	197	MIT	2026-04-10	Ultimate Claude Code skill creator — design, scaffold, build, review, evolve, and publish produ	skill-forge in:name
+YIKUAIBANZI/forge-skill	142	MIT	2026-04-08	人格蒸馏引擎 · 蒸馏自己看清自己，蒸馏亲友留住余温与回声 · Claude Code Skill	skill-forge in:name
+armelhbobdad/bmad-module-skill-forge	103	NOASSERTION	2026-12-20	A standalone BMAD module that transforms code repositories, documentation websites, and develop	skill-forge in:name
+nlelouche/Unity-SkillForge	84	MIT	2026-03-18	A collection of skills for video Games development within Unity3D and Antigravity.	skill-forge in:name
+Atharv919697/skill-forge	73	NONE	2026-12-20	Best Open Source Skills Repository for Developers to Master in 2026	skill-forge in:name
+mordor-forge/study-skill	56	NONE	2026-12-16	Claude Code skill for interactive learning with FSRS-6 spaced repetition, research agents, book	skill-forge in:name
+leenbj/novel-creator-skill	752	NONE	2026-03-10	AI长篇小说创作系统 - 基于文件级长期记忆的Smart State模式，支持百万字级长篇小说持续创作	skill-creator in:name
+sandiiarov/skill-creator	601	MIT	2026-06-03	Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime.	skill-creator in:name
+tachikomared/character-animation-creator-skill	387	NONE	2026-05-08	Character Animation Creator Skill for Codex and GPT Web Agent — generates game-ready animations	skill-creator in:name
+AGI-comming/functional-skill-creator	244	MIT	2026-06-29	fskill-creator turns your long-text SKILL into functions, making it modular, testable and track	skill-creator in:name
+Narylr350/book-source-creator-skill	239	NONE	2026-12-02	Legado / 阅读 AI 书源生成 Skill：生成并验证阅读书源 JSON，支持Claude Code / Codex等	skill-creator in:name
+antongulin/opencode-skill-creator	208	Apache-2.0	2026-12-15	Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from	skill-creator in:name
+kangarooking/promo-creator-skills	134	MIT	2026-05-12	产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流	skill-creator in:name
+JasonColapietro/suede-creator-skills	121	MIT	2026-12-20	Claude Code skills and Codex skills: 67 open-source agent skills for SEO, AI search (GEO and AE	skill-creator in:name
+nagi-studio/skills	1096	MIT	2026-12-17	《Re:从零开始的AI学习》配套 skills，每个 skill 有一期视频讲为什么。Companion skills for the Bilibili series.	skills-studio in:name
+bitwize-music-studio/claude-ai-music-skills	786	CC0-1.0	2026-12-16	Human + AI music production workflow for Suno - skills, templates, and tools	skills-studio in:name
+microsoft/skills-for-copilot-studio	512	MIT	2026-12-17	A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML — with sc	skills-studio in:name
+machina-exm/film-studio-skills	208	NONE	2026-08-14	7 installable agent skills that run the pipeline behind $2M AI video productions — script to lo	skills-studio in:name
+Soul-Brews-Studio/arra-oracle-skills-cli	133	MIT	2026-12-07	Install Oracle skills to Claude Code, OpenCode, Cursor, and 12+ AI coding agents	skills-studio in:name
+aj47/autogen-studio-skills	68	NONE	2024-03-28	skills for autogen studio agents. python code skills. copy and paste into autogen studio	skills-studio in:name
+Nice-Wolf-Studio/unity-claude-skills	40	MIT	2026-09-15	Comprehensive Unity 6 game engine Claude Code skills plugin. 20 skills covering the entire Unit	skills-studio in:name
+nigo-studio/ai-film-skills	37	MIT	2026-08-23	Claude Code skills from an AI action-film pipeline: video prompt direction and character consis	skills-studio in:name
+NarratorAI-Studio/narrator-ai-cli-skill	3521	MIT	2026-07-05	AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用	skill-studio in:name
+scrolltide/ai-studio-skill	1665	NOASSERTION	2026-12-03	Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-	skill-studio in:name
+microsoft/skills-for-copilot-studio	512	MIT	2026-12-17	A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML — with sc	skill-studio in:name
+aaitor/skill-video-studio	421	MIT	2026-11-27	Claude Code skill for product videos: real browser capture, branded composition, and local mast	skill-studio in:name
+skilltoAI/skillto-ai-studio	250	NOASSERTION	2026-12-19	Skillto.ai|个人工作台	skill-studio in:name
+machina-exm/film-studio-skills	208	NONE	2026-08-14	7 installable agent skills that run the pipeline behind $2M AI video productions — script to lo	skill-studio in:name
+dacnay816y62-hub/character-casting-studio-skill	166	NONE	2026-11-20	Material-reference-driven photorealistic character casting skill for Codex	skill-studio in:name
+studioigor/studioigor-skill	164	MIT	2026-09-28		skill-studio in:name
+waynesutton/builder-skills	410	Apache-2.0	2026-12-09	Workflow, security, and writing skills for builders shipping Convex apps. npx builder-skills	skill-builder in:name
+awarexone/public-skills-builder	268	NONE	2026-11-29	Generate Claude Code bug bounty skills from public HackerOne reports and GitHub writeups — 18 v	skill-builder in:name
+tamdogood/builder-essential-skills	234	MIT	2026-11-27	A repository for skills that are essential to my daily work	skill-builder in:name
+Jichengyuuuuu/resume-builder-skill	198	NONE	2026-11-05	AI resume skill，适用于任何 Agent 或 LLM —— 可以基于模糊的背景信息快速生成专业中文简历（HTML + DOCX），支持 ATS 优化、岗位定制技能、高阶顾问建议	skill-builder in:name
+amplitude/builder-skills	169	NONE	2026-07-24	Open-source AI skills for product managers — battle-tested by PMs at Amplitude.	skill-builder in:name
+dabydat/resume-builder-skill	151	MIT	2026-03-20	Turn Claude AI into your personal resume expert — Harvard standards, ATS-optimized, battle-test	skill-builder in:name
+metaskills/skill-builder	112	NONE	2025-12-22	Claude Code Agent Skills Builder	skill-builder in:name
+vivekmishraishere/ultimate-prompt-builder-skill	81	NONE	2026-04-28		skill-builder in:name
+appariciojunior/video-editor-skills	542	NOASSERTION	2026-10-23	Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcript cu	skills-editor in:name
+Calliope-Editor/writing-skills	22	MIT	2026-07-16	Augmentation-only Claude Agent Skills for fiction writers — editors, critique simulators, chara	skills-editor in:name
+cc8887/UE-Editor-MCPServer-Skills	17	NONE	2026-09-07	与UE-Editor-MCPServer配套使用的Skills	skills-editor in:name
+KimPlaybit/Starcraft-2-Editor-Skills	14	NONE	2026-10-06	A plug-and-play Copilot skillset for SC2 map makers — specialized agents covering Galaxy script	skills-editor in:name
+linkc-skills/podcast-editor-skill	13	NONE	2026-08-10	把播客逐字稿(SRT)一键变成可拖拽剪辑的重组台 + 录制分析面板的 AI skill	skills-editor in:name
+brycehamrick/editorial-skills	8	NONE	2026-03-23	Six-stage nonfiction editorial workflow for AI agents. Structural, developmental, line, copy, t	skills-editor in:name
+GreyZhang/editors_skills	3	GPL-3.0	2024-01-11	Summary for some common editor skills I used.	skills-editor in:name
+lancegui/economic-editor-skills	3	NONE	2026-05-19	A Claude Code skill that edits LaTeX manuscripts for applied economics research into polished, 	skills-editor in:name
+isYangs/jianying-editor-skill	708	MIT	2026-10-15	剪映 (JianYing) AI 自动化剪辑 Skill。通过自然语言告诉 AI 你想做什么视频，它帮你完成从写文案、配音、加字幕、选音乐、上特效到最终导出的整套流程。	skill-editor in:name
+appariciojunior/video-editor-skills	542	NOASSERTION	2026-10-23	Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcript cu	skill-editor in:name
+ancientElement/AE_SkillEditor_Plus	250	NONE	2024-07-07	AE_Skill_Editor的Plus版本	skill-editor in:name
+harveyzhang/jianying-editor-skill	176	NOASSERTION	2026-12-03	剪映 / CapCut AI 自动化剪辑 Skill — 社区延续版（原始作者 luoluoluo22，MIT License），适配 Claude Code / Codex / Antig	skill-editor in:name
+YouwantLee/Joker_Unity_SkillEditor	165	NONE	2023-01-05	Joker 老师的 《ARPG系列课程》-->Unity技能编辑器源码，同步课程内容更新（已经Joker老师同意开源代码）	skill-editor in:name
+ashblue/unity-skill-tree-editor	129	NONE	2016-02-26	Example Unity custom graph editor for editing skill trees.	skill-editor in:name
+wqaetly/SkillEditorBasedOnSlate	115	MIT	2021-09-04	基于ParadoxNotion Slate的技能编辑器	skill-editor in:name
+lsunky/SkillEditorDemo	111	NONE	2022-12-06	基于unitytimeline的一个技能编辑器，支持调试，运行。	skill-editor in:name
+qufei1993/skills-hub	1936	MIT	2026-12-20	A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI c	skills-hub in:name
+binance/binance-skills-hub	1253	NONE	2026-12-04	Binance Skills Hub is an open skills marketplace that gives AI agents native access to crypto	skills-hub in:name
+zhuyansen/agent-skills-hub	537	MIT	2026-12-20	Agent Skills Hub (agentskillshub.top) — security-graded directory of open-source Claude skills,	skills-hub in:name
+20240610ldx-hub/mao-chiang-wisdom-skills	201	MIT	2026-08-24	毛泽东和蒋介石skill——通过自研蒸馏工程化管线制作，严格遵循AI对齐原则	skills-hub in:name
+agent-skills-hub/agent-skills-hub	154	MIT	2026-12-01	Agent Skills Hub is a global library of AI agent skills that work across OpenClaw, Claude Code,	skills-hub in:name
+zhensherlock/skills-hub	109	MIT	2026-04-04		skills-hub in:name
+liuxingqitd/skills-hub	83	MIT	2026-08-31	A local dashboard to manage AI coding agent skills — sync, install, and organize skills across 	skills-hub in:name
+TomGranot/hubspot-admin-skills	81	MIT	2026-11-24	Claude Code skills for auditing, cleaning, enriching, and automating your HubSpot CRM	skills-hub in:name
+yunshu0909/yunshu_skillshub	799	MIT	2026-12-15	云舒精选的 Claude Code Skills 集合，提升开发和产品管理效率	skillshub in:name
+ComeOnOliver/skillshub	68	MIT	2026-06-24	🧠 The right skill, one API call. AI agent skills registry with token-efficient skill resolution	skillshub in:name
+cyj4578/chen-skillshub	15	MIT	2026-12-02	自创自用的skills。	skillshub in:name
+Caho1/SkillsHub	9	NONE	2026-01-28	SkillsHub 是一个专为 AI Agent 开发者设计的技能管理工具。它可以自动扫描和管理多个 AI Agent（Claude Code、Codex、Gemini 等）的技能文件，提供	skillshub in:name
+EYH0602/skillshub	8	NONE	2026-12-19	Unified package manager for agent skills, with version control!!	skillshub in:name
+Eli-yu-first/skillshub	7	NONE	2026-03-03	The Open Platform for AI Skills Sharing & Collaboration - Inspired by Hugging Face	skillshub in:name
+ruhi-akhi/skillsHub	3	NONE	2025-12-03		skillshub in:name
+carolinapc/skillshub	3	NONE	2020-08-20	Website:	skillshub in:name
+Jinze-Lee/codex-skills-workbench	109	NONE	2026-05-02		skills-workbench in:name
+oyorf/personal-workbench-skills	9	MIT	2026-08-07	用于社交洞察研究与抖音账号分析的Agent Skills	skills-workbench in:name
+beifeng724/personal-workbench-skills	8	NOASSERTION	2026-08-02	个人工作台生成 Skills：用 AI 发现、设计、搭建专属工作台 | Personal Workbench Skills for AI-built work systems.	skills-workbench in:name
+kabuda0371/pm-skills-workbench	1	NONE	2026-09-19	AI产品经理，产品经理 AI SKILL工作台：137 个技能的分类导航、版本固定、安装工具与使用指南。	skills-workbench in:name
+Kvxw1105/ai-skills-workbench	1	NONE	2026-08-28	Local-first Agentic Desktop Control Plane for managing AI Agent skills across multiple platform	skills-workbench in:name
+simingzhe0206-creator/feishu-whiteboard-workbench-skills	1	NONE	2026-08-10		skills-workbench in:name
+ibm-skills-network/author-workbench-knowledgebase	0	NONE	2026-12-19	Knowledge base for Author Workbench made with docusaurus.io	skills-workbench in:name
+wfheredia0/skills-workbench	0	NONE	2026-06-08	Repositorio personal para crear, organizar y mantener skills reutilizables para agentes de IA. 	skills-workbench in:name
+alirezarezvani/claude-code-skill-factory	929	MIT	2025-11-12	Claude Code Skill Factory — A powerful open-source toolkit for building and deploying productio	skill-factory in:name
+Romanescu11/hermes-skill-factory	572	NONE	2026-03-18	 A meta-skill plugin for Nous Research's Hermes AI agent that watches your workflows and automa	skill-factory in:name
+AirsupHQ/factory-skill	355	NOASSERTION	2026-10-12	Describe a factory in one line. Claude builds it as a live 3D simulation you can run. Open sour	skill-factory in:name
+lexler/skill-factory	242	Apache-2.0	2026-11-24		skill-factory in:name
+T8mars/video-replacement-skill-factory-T8	81	NONE	2026-11-19		skill-factory in:name
+IoET-y/robot-skill-factory	76	Apache-2.0	2026-11-10		skill-factory in:name
+quantskills/skill-quant-factor-skill-factory	72	GPL-3.0	2026-07-16	QuantSkills factor Skill repository	skill-factory in:name
+luccacerfz/character-factory-skills	59	MIT	2026-12-05	7 Claude Code skills that take a game character from a one-page brief to an animated, measured 	skill-factory in:name
+DauzTroublemaker/desktop-agents-skills-hub	1	MIT	2026-12-10	Cross-agent full-source skills hub (19,310 sanitized skills from Antigravity, ZCode, Cline, Her	agent-skills in:name desktop
+Platypeak/mini-agentic-skills-claude-desktop	1	NONE	2026-04-26	A collection of mini agentic skills for Claude Desktop MCP workflows	agent-skills in:name desktop
+podman-desktop/agent-skills	0	Apache-2.0	2026-12-18	Skills to work with Podman Desktop installed	agent-skills in:name desktop
+podman-desktop/extension-agent-skills	0	Apache-2.0	2026-12-18	extension installing agents skills 	agent-skills in:name desktop
+Bemyjob-HK/BMJ-Desktop-Agent-Skills	0	NONE	2026-08-31	This is the repository to place the skillset for the BMJ Desktop Agent.	agent-skills in:name desktop
+saifoojoestar/ui-craft-and-desktop-agent-skills	0	NOASSERTION	2026-12-14	Curated coding-agent skills for high-craft UI design, WCAG accessibility, responsive layouts, a	agent-skills in:name desktop
+peditx/tauri-skills	55	NONE	2026-07-27	PhD-level Tauri 2 desktop app skills: Rust, React, Python, MCP, streaming, CI/CD — parallel exe	skills in:name tauri
+full-stack-skills/tauri-skills	41	Apache-2.0	2026-12-15	Tauri v2 skills - 52 desktop/mobile app development skills	skills in:name tauri
+dchuk/claude-code-tauri-skills	36	NONE	2026-01-20	Comprehensive Claude Code skills for Tauri v2 development - 39 skills covering setup, security,	skills in:name tauri
+fxckcode/tauri-skills	4	MIT	2026-12-04	Agent skills for building secure, cross-platform desktop and mobile apps with Tauri 2.	skills in:name tauri
+pinkpixel-dev/tauri-skills	4	Apache-2.0	2026-08-08	53 agent skills for building, debugging, securing, and shipping Tauri v2 apps.	skills in:name tauri
+lispking/tauri-skills	4	Apache-2.0	2026-01-28	Best practices for Tauri v2 - Build desktop applications with web technologies	skills in:name tauri
+NikolaKaplin/tauri-react-skills	1	Apache-2.0	2026-07-21	Agent skills for building production-ready Tauri v2 apps with React, TypeScript, and Rust.	skills in:name tauri
+jcongaku/skillswitch-tauri	0	MIT	2026-09-05	A macOS window over the same library as Skillswitch: context-cost readout, presets, and a skill	skills in:name tauri
+full-stack-skills/electron-skills	10	Apache-2.0	2026-12-15	Electron desktop app skills - Electron, Electron EGG	skills in:name electron
+yufeiyufei888/electronic-design-skills-toolkit	10	NONE	2026-10-02	嘉立创EDA / EasyEDA 的 Codex skills、连接记忆、原理图与 PCB 自动化参考	skills in:name electron
+roman01la/embedded-electronics-skills	3	NONE	2026-09-07		skills in:name electron
+crazyswedishguy/electronics-skills	2	NONE	2026-05-09	Claude Code skills for electronics hardware projects — wiring tables and parts checklists	skills in:name electron
+ohvignas/claude-electron-skills	1	MIT	2026-06-03	Electron 42 reference skills + workflow commands for Claude Code	skills in:name electron
+OolongBao/electronic-engineering-skills	1	NONE	2026-08-12		skills in:name electron
+Scuzz/electron-tests-skills	1	NONE	2016-10-31	Tests for the electron project for Jibo	skills in:name electron
+JefroB/Electronic-Music-Genre-Skills	1	NONE	2026-08-17		skills in:name electron
+istib/raycast-agent-skills	2	MIT	2026-04-19	Raycast extension to search local agent skills and apply them to clipboard text.	skills in:name raycast
+rbaumier/raycast-skills	1	NONE	2026-05-12		skills in:name raycast
+TimoBechtel/raycast-skillset	1	NONE	2026-05-20	Adds skills support to Raycast AI	skills in:name raycast
+chrismessina/raycast-extensions-skills	1	MIT	2026-12-20	Claude Code skills for building, shipping, and reviewing Raycast extensions	skills in:name raycast
+Visual-Studio-Coder/raycast-import-dia-skills	1	NONE	2026-07-30		skills in:name raycast
+alecharmon/raycast-skills	0	NONE	2026-08-26	Raycast extension for managing agent skills in an Obsidian vault	skills in:name raycast
+wyattjoh/claude-skills-raycast	0	NONE	2026-06-29	Raycast extension to search and browse Claude Code skills and agents	skills in:name raycast
+techczech/skills-sh-search-raycast	0	NONE	2026-10-11	Raycast extension: search the skills.sh directory and install agent skills with the skills CLI.	skills in:name raycast
+jeremylongshore/tons-of-skills-marketplace	3003	MIT	2026-12-20	Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, an	skill-marketplace in:name
+mhattingpete/claude-skills-marketplace	705	Apache-2.0	2026-12-15	Claude Code Skills for software engineering workflows - Git automation, testing, and code revie	skill-marketplace in:name
+Tadapay-ai/marketplace-skill	112	MIT	2026-09-29	Agent skill for discovering TadaPay Marketplace merchants and products	skill-marketplace in:name
+adrianpuiu/claude-skills-marketplace	100	NONE	2026-06-07	A comprehensive skill that establishes Claude as a Project Architect to generate detailed plann	skill-marketplace in:name
+bradautomates/company-skills-marketplace-template	93	MIT	2026-05-10	Fork-and-go template for a private team skills marketplace usable from Claude Code and Codex CL	skill-marketplace in:name
+a-pavithraa/springboot-skills-marketplace	83	MIT	2026-12-20	Spring Boot Skill for Claude Code and Codex	skill-marketplace in:name
+rawveg/skillsforge-marketplace	43	NONE	2026-12-13	A Claude Code Marketplace 	skill-marketplace in:name
+frank-luongt/faos-skills-marketplace	41	Apache-2.0	2026-07-08	930+ AI-powered skills and 31 agent plugins for Claude Code, OpenAI Codex, Gemini CLI, GitHub C	skill-marketplace in:name
+jeremylongshore/tons-of-skills-marketplace	3003	MIT	2026-12-20	Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, an	skills-marketplace in:name
+mhattingpete/claude-skills-marketplace	705	Apache-2.0	2026-12-15	Claude Code Skills for software engineering workflows - Git automation, testing, and code revie	skills-marketplace in:name
+adrianpuiu/claude-skills-marketplace	100	NONE	2026-06-07	A comprehensive skill that establishes Claude as a Project Architect to generate detailed plann	skills-marketplace in:name
+bradautomates/company-skills-marketplace-template	93	MIT	2026-05-10	Fork-and-go template for a private team skills marketplace usable from Claude Code and Codex CL	skills-marketplace in:name
+a-pavithraa/springboot-skills-marketplace	83	MIT	2026-12-20	Spring Boot Skill for Claude Code and Codex	skills-marketplace in:name
+rawveg/skillsforge-marketplace	43	NONE	2026-12-13	A Claude Code Marketplace 	skills-marketplace in:name
+frank-luongt/faos-skills-marketplace	41	Apache-2.0	2026-07-08	930+ AI-powered skills and 31 agent plugins for Claude Code, OpenAI Codex, Gemini CLI, GitHub C	skills-marketplace in:name
+dukelyuu/skills-marketplace	37	Apache-2.0	2026-02-11	Skill Marketplace is the first open-source marketplace purpose-built for AI agent skills — the 	skills-marketplace in:name
+remotion-dev/skills	9842	NONE	2026-12-14	Agent Skills	skills-dev in:name
+romenrg/evergreen-skills-developers	2277	MIT	2022-12-17	List of evergreen skills, based on software development best practices & cross-framework princi	skills-dev in:name
+BagelHole/DevOps-Security-Agent-Skills	1260	MIT	2026-05-22	Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills acr	skills-dev in:name
+thedivergentai/Game-Dev-Agentic-Skills	1090	LGPL-3.0	2026-10-16	Multi-engine long-term memory for game AI agents. Deep Godot 4.7+ (99 skills, 27 genre blueprin	skills-dev in:name
+posit-dev/skills	600	MIT	2026-12-17	A collection of Claude Skills from Posit	skills-dev in:name
+microsoft/win-dev-skills	540	MIT	2026-12-18	Agent plugins for building Windows apps with GitHub Copilot, Claude Code, OpenAI Codex, and mor	skills-dev in:name
+Prisma-Labs-Dev/apple-skills	362	MIT	2026-09-26	Apple development skills for Claude Code and Codex — latest iOS 26+ APIs, SwiftUI, Liquid Glass	skills-dev in:name
+akin-ozer/cc-devops-skills	354	Apache-2.0	2026-07-26	DevOps skills for Claude Code and Codex.	skills-dev in:name
+zsyggg/paper-craft-skills	1669	NONE	2026-05-29	Claude Code skills for academic papers: deep analysis, comics, summaries | 论文工艺：深度解读、漫画生成、速览总结	skill-craft in:name
+ZSeven-W/craft-skills	247	Apache-2.0	2026-09-22	Research-backed, eval-driven skills for AI agents	skill-craft in:name
+shiqichen17/SkillCraft	108	NONE	2026-03-13		skill-craft in:name
+michtio/craftcms-claude-skills	93	Apache-2.0	2026-12-15	Production-ready Claude Code skills, agents, and project templates for Craft CMS 5 development	skill-craft in:name
+nik1t7n/research-craft-skill	50	MIT	2026-06-15	Agent skill for better research loops	skill-craft in:name
+maverickgao8848/mav-slide-craft-skill	47	NOASSERTION	2026-06-15	build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch with unique 	skill-craft in:name
+HengChilde/business-model-craft-skill	42	NONE	2026-03-27		skill-craft in:name
+3stoneBrother/skill-craft	39	NONE	2026-04-21	评估 / 修复 / 创建 / 系统审计，覆盖 Skill 全生命周期	skill-craft in:name
+gregor-tokarev/skillsui	2	MIT	2026-10-04	skillsui	skillsui in:name
+sripadma-git/SkillSuitSaaS-App	1	NONE	2025-07-28		skillsui in:name
+AshifAli007/skillsui	0	NONE	2022-06-04	This is the project for Amantaya	skillsui in:name
+HIKE-Capital/skillsui	0	MIT	2026-12-14	Portable local GUI for the vercel-labs skills CLI — no terminal required	skillsui in:name
+RadhaKrishna2116/SkillsUI	0	NONE	2025-07-01		skillsui in:name
+truian/skillsui	0	NONE	2022-10-03		skillsui in:name
+jamiejefferson/skillsuite-skills	0	NONE	2026-08-17	SkillSuite skill library — Claude Code skills curated for Equator projects	skillsui in:name
+evertoncastro/skillsuite	0	NONE	2022-02-13		skillsui in:name
+zakariaf/Flutter-Skills	82	MIT	2026-09-23	General, reusable Flutter engineering skills for AI coding agents — architecture, Riverpod 3.x,	skills in:name flutter
+Harishwarrior/flutter-claude-skills	74	MIT	2026-10-31	Claude skills for Flutter!	skills in:name flutter
+draz26648/flutter_craft_skills	29	MIT	2026-10-30		skills in:name flutter
+junsuk5/survival-flutter-skills	26	NONE	2026-05-13	19년 차 개발자의 근본 아키텍처 스킬 (MVI + Root Component) - AI 에이전트를 수석 엔지니어로 만드는 Flutter 가이드	skills in:name flutter
+zyferlink/skills-training-flutter-dart	23	MIT	2024-11-06	A repository for mastering Flutter development, from basics to intermediate concepts. Ideal for	skills in:name flutter
+thienqo/flutter-skills	21	BSD-3-Clause	2026-12-05	Focused Agent Skills for complete Flutter and Dart app delivery, based on real-world projects.	skills in:name flutter
+lh17708357536-gif/flutter-cn-overseas-app-skills	20	MIT	2026-07-13	中国+海外双市场 Flutter+NestJS 多平台 App 开发 Agent Skills：三 flavor 发布/第三方登录/测试/CI-CD/可观测性，适配 Claude Code、	skills in:name flutter
+RobertAlvv/flutter-skills	16	NONE	2026-03-10	AI skills focused on Flutter development — prompts, workflows, and tools designed to help AI ag	skills in:name flutter
+twostraws/Swift-Agent-Skills	3157	MIT	2026-11-25	A curated directory of open-source AI agent skills for Swift and Apple platform development.	skills in:name swift
+dpearson2699/swift-ios-skills	1367	NOASSERTION	2026-12-14	Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks	skills in:name swift
+FloWritesCode/fwc-swiftui-skills	477	MIT	2026-12-19	Coding Agent Skills for modern SwiftUI development	skills in:name swift
+ameyalambat/swiftui-skills	127	MIT	2026-11-23	Agent skills for SwiftUI, built from Apple's Xcode AI documentation.	skills in:name swift
+sambitcreate/Swift-Foundation-Models-Skills	26	MIT	2026-03-08	A collection of Agent Skills for building iOS/macOS applications with Apple's Foundation Models	skills in:name swift
+zyferlink/skills-training-cli-swift	25	MIT	2024-10-21	A collection of simple Swift command-line programs aimed at helping beginners practice fundamen	skills in:name swift
+fal3/swift-apple-skills	23	MIT	2026-12-15	Reusable Swift and Apple platform skills for coding agents, with portable installation, tested 	skills in:name swift
+melissa-pereira-deel/claude-code-server-side-swift-skills	15	MIT	2026-04-07	Production-ready Claude Code skills for server-side Swift (Vapor, Hummingbird) and Xcode Cloud 	skills in:name swift

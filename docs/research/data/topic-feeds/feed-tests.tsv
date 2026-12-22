@@ -1,0 +1,117 @@
+编号	HTTP	格式	条数	最近一条距今天数	AI×教育命中	仅教育命中	标题
+c01-jiemodui-rsshub	000		0	-	0	0	
+c02-jiemodui-rss	200	rss	50	2	22	14	芥末堆
+c03-duozhi	000		0	-	0	0	
+c04-jingmeiti	000		0	-	0	0	
+c05-36kr-flash	000		0	-	0	0	
+c06-36kr-news	000		0	-	0	0	
+c07-jiqizhixin	200	html	0	-	0	0	机器之心·数据服务
+c08-qbitai	200	rss	10	0	0	0	量子位
+c09-zhidx	500	html	0	-	0	0	WordPress›错误
+c10-leiphone	200	rss	20	0	1	0	雷峰网
+c11-cyol	000		0	-	0	0	
+c12-huxiu	000		0	-	0	0	
+c13-geekpark	000		0	-	0	0	
+c14-iyiou	000		0	-	0	0	
+d01-iresearch	000		0	-	0	0	
+d02-itjuzi	000		0	-	0	0	
+d03-runto	000		0	-	0	0	
+d04-questmobile	200	html	0	-	0	0	QuestMobile-中国专业的移动互联网商业智能服务平台-QuestMobile
+e01-edsurge	404	html	0	-	0	0	EdSurge
+e02-edsurge2	404	html	0	-	0	0	EdSurge
+e03-edsurge3	000		0	-	0	0	
+e04-edweek	403	html	0	-	0	0	ERROR: The request could not be satisfied
+e05-the74	200	rss	25	0	2	19	The 74
+e06-hechinger	200	rss	10	1	2	8	The Hechinger Report
+e07-ednext	200	rss	10	2	2	8	Education Next
+e08-edtechdigest	000		0	-	0	0	
+e09-edtechinsiders	000		0	-	0	0	
+e10-oneusefulthing	200	rss	20	19	0	0	One Useful Thing
+e11-aiforeducation	404	html	0	-	0	0	AI for Education
+e12-edtechreview	403	html	0	-	0	0	Just a moment...
+e13-techcrunch-edu	404	html	0	-	0	0	Page not found
+e14-the	200	html	0	-	0	0	Client Challenge
+e15-insidehighered	200	rss	10	1	1	6	Inside Higher Ed
+e16-us-ed	403	html	0	-	0	0	Service unavailable
+e17-uk-dfe	200	atom	20	1	0	13	Department for Education - Activity on GOV.UK
+e18-eef	403	html	0	-	0	0	Just a moment...
+e19-khan	200	rss	10	4	0	6	Khan Academy Blog
+e20-duolingo	200	rss	15	2	0	4	Duolingo Blog
+e21-openai	200	rss	1481	1	166	60	OpenAI News
+e22-anthropic	404	html	0	-	0	0	Not Found \ Anthropic
+e23-googleblog	200	rss	20	1	2	1	News from Google
+p01-moe-rsshub	000		0	-	0	0	
+p02-gov-zuixin	000		0	-	0	0	
+p03-cac-rsshub	000		0	-	0	0	
+p04-moe-home	200	html	0	-	0	0	中华人民共和国教育部政府门户网站
+p05-cernet	200	html	0	-	0	0	中国教育和科研计算机网CERNET
+p06-ict-edu	412	html	0	-	0	0	
+p07-jyb	200	html	0	-	0	0	中国教育新闻网 - 全天候中国教育报
+r01-arxiv	200	atom	40	2	26	7	arXiv Query: search_query=abs:"intelligent tutoring" OR abs:
+r02-nature-nhb	200	rss	8	3	0	0	Nature Human Behaviour
+r03-pnas	200	rss	90	4	1	4	Proceedings of the National Academy of Sciences: Proceedings
+r04-science	200	rss	42	2	0	1	AAAS: Science: Table of Contents
+r05-bjet	200	rss	42	3	19	23	Wiley: British Journal of Educational Technology: Table of C
+r06-edworkingpapers	404	html	0	-	0	0	EdWorkingPapers.com
+r07-hf-daily-papers	000		0	-	0	0	
+r08-worldbank-edu	404	html	0	-	0	0	404 Error - Page Not Found
+r09-oecd	403	html	0	-	0	0	Just a moment...
+r10-jpal	200	rss	2	2098	0	0	The Abdul Latif Jameel Poverty Action Lab
+r11-brookings-edu	000		0	-	0	0	
+r12-edtechhub	200	rss*	12	3	6	1	EdTech Hub
+r13-unesco	000		0	-	0	0	
+t01-producthunt	200	atom	50	1	0	0	Product Hunt — The best new products, every day
+t02-hnrss-aitutor	502	html	0	-	0	0	502 Bad Gateway
+t03-hn-algolia	200	api	50	0	22	3	
+t04-reddit-edtech	000		0	-	0	0	
+t05-zhihu-hot	000		0	-	0	0	
+t06-weibo-hot	000		0	-	0	0	
+x01-rsshub-rssforever	503	html	0	-	0	0	Welcome to RSSHub!
+x02-rsshub-kuangaa	000		0	-	0	0	
+x03-rsshub-pseudoyu	000		0	-	0	0	
+x04-rsshub-feeded	200	html	0	-	0	0	porkbun.com
+x05-wechat2rss	200	html	0	-	0	0	Wechat2RSS
+x10-duozhi-http	404	html	0	-	0	0	404 Not Found
+x11-duozhi-home	000		0	-	0	0	
+x12-jingmeiti-http	404	html	0	-	0	0	404 Not Found
+x15-hf-papers	000		0	-	0	0	
+x16-brookings	000		0	-	0	0	
+x17-edtechhub2	200	rss*	12	3	6	1	EdTech Hub
+x18-edsurge-home	200	html	0	-	0	0	Latest
+x19-worldbank-edu-home	200	html	0	-	0	0	Education for Global Development
+x20-36kr-home	200	html	0	-	0	0	
+x21-cac-home	200	html	0	-	0	0	中央网络安全和信息化委员会办公室
+x22-gov-zuixin	200	html	0	-	0	0	最新政策_政策_中国政府网
+x23-moe-zcwj	200	html	0	-	0	0	中央文件 - 中华人民共和国教育部政府门户网站
+x24-moe-gzdt	200	html	0	-	0	0	工作动态 - 中华人民共和国教育部政府门户网站
+x25-moe-xxhjs	200	html	0	-	0	0	其他部门文件 - 中华人民共和国教育部政府门户网站
+x26-edweek-market	403	html	0	-	0	0	ERROR: The request could not be satisfied
+x27-eschool	403	html	0	-	0	0	Just a moment...
+x28-edscoop	200	rss	10	53	4	6	EdScoop
+x29-k12dive	404	html	0	-	0	0	Page not found
+x30-highereddive	404	html	0	-	0	0	Page not found
+x31-the74-ai	200	rss	0	-	0	0	Comments on:
+x32-edresearch	404	html	0	-	0	0	
+x33-deepmind	000		0	-	0	0	
+x34-nature	200	rss	30	0	4	19	Education : nature.com subject feeds
+x35-arxiv-csCL	200	atom	30	2	15	9	arXiv Query: search_query=abs:"educational" AND cat:cs.CL&id
+x36-openalex	200	api	25	-285	10	10	
+x37-semanticscholar	429	api?	0	-	0	0	
+x38-hnrss-front	200	rss	20	0	0	0	Hacker News: Front Page
+x39-jyb-list	200	html	0	-	0	0	Not Found- 中国教育新网网
+x40-smartedu	200	html	0	-	0	0	国家智慧教育公共服务平台
+y01-k12dive	200	rss	10	1	1	8	K-12 Dive - Latest News
+y02-highereddive	200	rss	10	1	0	9	Higher Ed Dive - Latest News
+y04-npj-scil	200	rss	8	2	0	4	npj Science of Learning
+y05-ijaiied	400	html	0	-	0	0	Service Unavailable
+y06-compedu	200	rss	10	-	6	4	ScienceDirect Publication: Computers & Education
+y07-ceai	200	rss	81	-	57	24	ScienceDirect Publication: Computers and Education: Artifici
+y08-learninstr	200	rss	49	-	3	46	ScienceDirect Publication: Learning and Instruction
+y09-edresearcher	000		0	-	0	0	
+y10-hnrss-edu	000		0	-	0	0	
+y11-hnrss-aitutor	000		0	-	0	0	
+y13-worldbank-1	404	html	0	-	0	0	404 Error - Page Not Found
+y14-worldbank-2	404	html	0	-	0	0	404 Error - Page Not Found
+y27-crossref	200	api?	0	-	0	0	
+y28-edscoop	200	rss	10	53	4	6	EdScoop
+z13-hn-algolia-edu	200	api	50	0	34	4	

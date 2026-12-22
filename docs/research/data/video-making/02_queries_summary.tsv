@@ -1,0 +1,73 @@
+01	A	repo	48	20	video editor in:name,description stars:>800 archived:false
+02	A	repo	70	20	video editing in:name,description stars:>800 archived:false
+03	A	repo	106	20	video generation in:name,description stars:>800 archived:false
+04	A	repo	14	14	programmatic video in:name,description stars:>100 archived:false
+05	A	repo	12	12	"create video" in:name,description stars:>500 archived:false
+06	A	repo	2	2	"video creator" in:name,description stars:>500 archived:false
+07	A	repo	4	4	"video maker" in:name,description stars:>500 archived:false
+08	A	repo	20	20	video composition in:name,description stars:>100 archived:false
+09	A	repo	2	2	"video rendering" in:name,description stars:>200 archived:false
+10	A	repo	20	20	animation engine in:name,description stars:>1000 archived:false
+11	A	repo	23	20	manim in:name stars:>200 archived:false
+12	A	repo	70	20	topic:video-editor stars:>300 archived:false
+13	A	repo	179	20	topic:video-editing stars:>300 archived:false
+14	A	repo	590	20	topic:video-generation stars:>100 archived:false
+15	A	repo	8	8	"screen recorder" in:name,description stars:>1000 archived:false
+16	A	repo	2	2	"video cutter" in:name,description stars:>300 archived:false
+17	A	repo	6	6	"ffmpeg gui" in:name,description stars:>200 archived:false
+18	A	repo	4	4	"subtitle editor" in:name,description stars:>300 archived:false
+19	A	repo	82	20	视频剪辑 in:name,description stars:>100 archived:false
+20	A	repo	0	0	剪辑 in:name stars:>100 archived:false
+21	A	repo	7	7	slideshow video in:name,description stars:>300 archived:false
+22	C	repo	43	20	AI video generation in:name,description stars:>500 archived:false
+23	C	repo	30	20	"text to video" in:name,description stars:>300 archived:false
+24	C	repo	30	20	"text-to-video" in:name,description stars:>300 archived:false
+25	C	repo	111	20	"video generation" in:name,description stars:>500 archived:false
+26	C	repo	31	20	"video generator" in:name,description stars:>300 archived:false
+27	C	repo	42	20	"short video" in:name,description stars:>200 archived:false
+28	C	repo	8	8	shorts generator in:name,description stars:>200 archived:false
+29	C	repo	589	20	MoneyPrinter in:name
+30	C	repo	24	20	NarratoAI in:name
+31	C	repo	66	20	VideoLingo in:name
+32	C	repo	91	20	文生视频 in:name,description stars:>100 archived:false
+33	C	repo	143	20	视频生成 in:name,description stars:>200 archived:false
+34	C	repo	119	20	短视频 in:name,description stars:>200 archived:false
+35	C	repo	308	20	AI视频 in:name,description stars:>100 archived:false
+36	C	repo	34	20	topic:ai-video-generation stars:>100 archived:false
+37	C	repo	221	20	topic:text-to-video stars:>100 archived:false
+38	C	repo	158	20	topic:ai-video stars:>200 archived:false
+39	C	repo	8	8	"video studio" in:name,description stars:>200 archived:false
+40	C	repo	14	14	"video agent" in:name,description stars:>200 archived:false
+41	C	repo	25	20	storyboard in:name,description video stars:>200 archived:false
+42	C	repo	6	6	wan video in:name,description stars:>500 archived:false
+43	C	repo	35	20	ComfyUI in:name stars:>2000 archived:false
+44	C	repo	13	13	video dubbing in:name,description stars:>1000 archived:false
+45	C	repo	8	8	"video translation" in:name,description stars:>500 archived:false
+46	C	repo	0	0	"video summar" in:name,description stars:>1000 archived:false
+47	C	repo	980	20	faceless video in:name,description
+48	C	repo	6	6	"youtube shorts" generator in:name,description stars:>200
+49	C	repo	6	6	HunyuanVideo in:name stars:>300
+50	C	repo	3	3	"LTX-Video" in:name stars:>300
+51	B	repo	2096	20	"video skill" in:name,description archived:false
+52	B	repo	966	20	"video skills" in:name,description archived:false
+53	B	repo	177	20	"remotion skill" in:name,description
+54	B	repo	74	20	"ffmpeg skill" in:name,description
+55	B	repo	618	20	"video production" skill in:name,description
+56	B	repo	6433	20	claude skill video in:name,description archived:false
+57	B	repo	4903	20	agent skill video in:name,description archived:false
+58	B	repo	1232	20	"video editing" skill in:name,description archived:false
+59	B	repo	558	20	短视频 skill in:name,description
+60	B	repo	4126	20	视频 skill in:name,description
+61	B	repo	218	20	视频制作 skill in:name,description
+62	B	repo	2971	20	topic:agent-skills video in:name,description
+63	B	repo	1417	20	topic:claude-skills video in:name,description
+64	B	code	435200	50	filename:SKILL.md video
+65	B	code	81792	50	filename:SKILL.md ffmpeg
+66	B	code	31680	50	filename:SKILL.md remotion
+67	B	code	8544	50	filename:SKILL.md "video editing"
+68	B	code	10704	50	filename:SKILL.md 短视频
+69	B	code	3316	50	filename:SKILL.md 视频制作
+70	B	code	36032	50	filename:SKILL.md subtitles
+71	B	code	6288	50	filename:SKILL.md manim
+72	B	code	8640	50	filename:SKILL.md "text-to-video"
+73	B	code	36992	50	filename:SKILL.md storyboard

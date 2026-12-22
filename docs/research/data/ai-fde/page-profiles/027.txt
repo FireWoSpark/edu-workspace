@@ -1,0 +1,20 @@
+bytes 713407 | 正文取自 main | 段落 68 | 字数约 1034 | 主题词 7
+标题: FDE as a Service | Forward-Deployed AI Engineering | Plank
+描述: Plank engineers embed with your team to build and ship production AI. On one engagement that cut a three-to-four week delivery cycle to four days.
+站点: Plank | 作者线索: Plank | 发布时间字段: 2026-06-11
+日期(最早~最新): 2026-06-11 ~ 2026-12-08
+标题层级(31): h1:On-demand AI-native engineers FDE team | h2:Proven across 50+ AI companies | h2:Build, deploy, and validate production | h2:How Plank develops AI-native engineers | h2:Harness-driven SDLC | h2:Built for production AI from day one | h2:Put an embedded AI team on your roadma | h3:Developer tools | h3:Construction | h3:Cybersecurity | h3:Fintech | h3:Healthcare | h3:Retail | h3:Manufacturing | h3:Energy & hardware | h3:AI-native product engineering | h3:Forward-deployed AI engineering | h3:On-demand QA pods | h3:Agentic dev workflow | h3:AI applications | h3:Agents & retrieval | h3:Voice & multimodal | h3:Production & deployment | h3:Forward deployment | h3:AI pair-coding | h3:Conductor + worker pool | h3:Quality, woven in | h3:Start the same day
+   On-demand AI-native engineers FDE teams QA pods engineers Plank trains and embeds forward-deployed engineers into technical teams that need to build, deploy, and validate production AI faster than they can hire. Build · AI-native 
+   Integration infrastructure for AI agents. $25M Series A · Lightspeed
+   An AI agent that generates thousands of edge-case network tests. 10M+ downloads
+   LLM kernel optimization and benchmarking platform. $15M · Touring Capital · AGI House
+   Browser infrastructure for AI agents and web automations. Y Combinator
+   AI-native engineering intelligence platform. $25M raised
+   AI risk platform for fraud and compliance. $145M raised
+   Computer-vision site safety: worker ID, geofencing, and PPE detection. Public · NYSE: PCOR
+   AI code review for engineering teams. Backed by Mayfield
+   AI equipment sourcing, from a team that has managed $5B+ in equipment. $5.1M seed · The Westly Group
+   AI-powered credit-risk underwriting engine. $400M+ raised
+   Enterprise gateway for the Model Context Protocol.
+   Universal Checkout API for agentic commerce. $14M seed · a16z crypto
+   Real-time power-outage intelligence API.

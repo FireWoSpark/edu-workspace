@@ -1,0 +1,16 @@
+bytes 147147 | 正文取自 article | 段落 61 | 字数约 2477 | 主题词 47
+标题: How to Become a Forward Deployed Engineer: 5 Steps - DEV Community
+描述: How to become a forward deployed engineer: the skills eight live FDE postings ask for, five steps to the job, and whether you need a course or certification. Tagged with career, ai, softwareengineerin
+站点: DEV Community | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-02-04 ~ 2026-12-21
+标题层级(13): h2:What FDE employers ask for, counted fr | h2:Step 1: ship an LLM system that real u | h2:Step 2: learn discovery with the peopl | h2:Step 3: build a portfolio project an e | h2:Step 4: structure your learning | h2:Step 5: get client delivery experience | h2:Frequently asked questions | h3:Is there a forward deployed engineer c | h3:Do I need a certification to become a  | h3:Do I need customer-facing experience t | h3:How much experience do FDE postings as | h3:How much do forward deployed engineers | h3:SOURCES
+   Ship a system built on a large language model (LLM) that real users depend on. Learn discovery: sit with the people who do the work and agree what success means before you build. Build one end-to-end portfolio project in a realist
+   The top two rows set the direction. All eight employers want an engineer who works with customers and owns delivery from the first prototype to production. The experience bar varies more. Palantir asks for one year after college, 
+   The title comes from Palantir, which still says it pioneered the position. If you first want the role itself, read how the job started at Palantir and what a forward deployed engineer does . This guide covers how you get there.
+   Search beyond the exact title. Ramp posts the job as Software Engineer, Forward Deployed. Palantir and Scale AI use Forward Deployed Software Engineer, and Google levels it as Forward Deployed Engineer III. Some AI companies use n
+   Production experience is the line that repeats. OpenAI wants engineers who "have built or deployed systems powered by LLMs or generative models and understand how model behaviour affects product experience". Anthropic asks for "pr
+   Start in the job you already have. A backend engineer can put a model behind an internal API. A data engineer can extract fields from documents the team still copies by hand. A QA engineer can generate test cases and measure how m
+   Backend experience carries over. Palantir calls its FDEs forward deployed software engineers (FDSEs), and its blog features one who joined in September 2020 after almost two years as a backend engineer at a Nigerian fintech compan
+   Then keep your system in production for a few months. Log every input and output. Write down each failure a user reports and the change you made. Track cost per request and latency. Salesforce asks candidates to "explain why a pro
+   If you can, make it an agent that calls tools. Five of the eight postings name agents, and Anthropic's London posting lists the deliverables: "MCP servers, sub-agents, and agent skills that will be used in production workflows". W
+   OpenAI's FDE posting lists the job in order: "You will own discovery, technical scoping, system design, build, and production rollout". Discovery comes first. Scale AI says it in plainer words: "You'll sit with the people whose pr

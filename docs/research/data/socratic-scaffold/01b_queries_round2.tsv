@@ -1,0 +1,42 @@
+命名2	repo	hint-only tutor
+命名2	repo	"hints instead of" tutor
+命名2	repo	"refuses to write" code tutor
+命名2	repo	"teaches instead of" skill
+命名2	repo	"learning by teaching" skill
+命名2	repo	maieutics tutor
+命名2	repo	maieutic
+命名2	repo	socra tutor
+命名2	repo	"socratic mode"
+命名2	repo	socratopia
+命名2	repo	educhat
+命名2	repo	"tutor mode" skill
+命名2	repo	"teacher mode" skill
+命名2	repo	khanmigo system prompt
+命名2	repo	"study mode" prompt
+命名2	repo	pedagogical agent open source
+科研2	repo	"research advisor" skill
+科研2	repo	"paper writing" skill agent
+科研2	repo	"literature review" skill agent
+科研2	repo	"paper reading" skill
+科研2	repo	thesis writing skill agent
+科研2	repo	"topic selection" research skill
+科研2	repo	"argument map" skill
+科研2	repo	"concept map" skill agent
+科研2	repo	academic writing coach agent
+阅读2	repo	"close reading" skill
+阅读2	repo	reading coach skill agent
+阅读2	repo	"knowledge map" skill conversation
+学习科学2	repo	"retrieval practice" skill
+学习科学2	repo	"active recall" skill
+学习科学2	repo	"zone of proximal development" skill
+学习科学2	repo	metacognitive skill tutor
+命名2	code	filename:SKILL.md "Socratic tutor"
+命名2	code	filename:SKILL.md "withhold the answer"
+命名2	code	filename:SKILL.md "hints, not solutions"
+命名2	code	filename:SKILL.md "teach instead of"
+命名2	code	filename:SKILL.md "not directly give" answer
+科研2	code	filename:SKILL.md "literature review" "research" "socratic"
+科研2	code	filename:SKILL.md "IMRaD"
+科研2	code	filename:SKILL.md 科研 选题
+阅读2	code	filename:SKILL.md "concept map" "learn"
+阅读2	code	filename:SKILL.md "费曼学习法"

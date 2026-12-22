@@ -1,0 +1,43 @@
+01	命名2	repo	4	4	hint-only tutor
+02	命名2	repo	24	20	"hints instead of" tutor
+03	命名2	repo	1	1	"refuses to write" code tutor
+04	命名2	repo	6	6	"teaches instead of" skill
+05	命名2	repo	1	1	"learning by teaching" skill
+06	命名2	repo	2	2	maieutics tutor
+07	命名2	repo	99	20	maieutic
+08	命名2	repo	568	20	socra tutor
+09	命名2	repo	12	12	"socratic mode"
+10	命名2	repo	10	10	socratopia
+11	命名2	repo	340	20	educhat
+12	命名2	repo	7	7	"tutor mode" skill
+13	命名2	repo	2	2	"teacher mode" skill
+14	命名2	repo	0	0	khanmigo system prompt
+15	命名2	repo	8	8	"study mode" prompt
+16	命名2	repo	4	4	pedagogical agent open source
+17	科研2	repo	14	14	"research advisor" skill
+18	科研2	repo	120	20	"paper writing" skill agent
+19	科研2	repo	94	20	"literature review" skill agent
+20	科研2	repo	348	20	"paper reading" skill
+21	科研2	repo	34	20	thesis writing skill agent
+22	科研2	repo	13	13	"topic selection" research skill
+23	科研2	repo	10	10	"argument map" skill
+24	科研2	repo	7	7	"concept map" skill agent
+25	科研2	repo	2	2	academic writing coach agent
+26	阅读2	repo	38	20	"close reading" skill
+27	阅读2	repo	10	10	reading coach skill agent
+28	阅读2	repo	0	0	"knowledge map" skill conversation
+29	学习科学2	repo	15	15	"retrieval practice" skill
+30	学习科学2	repo	64	20	"active recall" skill
+31	学习科学2	repo	0	0	"zone of proximal development" skill
+32	学习科学2	repo	0	0	metacognitive skill tutor
+33	命名2	code	592	50	filename:SKILL.md "Socratic tutor"
+34	命名2	code	99	50	filename:SKILL.md "withhold the answer"
+35	命名2	code	14	14	filename:SKILL.md "hints, not solutions"
+36	命名2	code	17	17	filename:SKILL.md "teach instead of"
+37	命名2	code	2	2	filename:SKILL.md "not directly give" answer
+38	科研2	code	991	50	filename:SKILL.md "literature review" "research" "socratic"
+39	科研2	code	4048	50	filename:SKILL.md "IMRaD"
+40	科研2	code	474	50	filename:SKILL.md 科研 选题
+41	阅读2	code	2104	50	filename:SKILL.md "concept map" "learn"
+42	阅读2	code	220	50	filename:SKILL.md "费曼学习法"
+DONE 42 queries -> /tmp/soc/gh2

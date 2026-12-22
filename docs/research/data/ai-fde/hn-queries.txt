@@ -1,0 +1,9 @@
+# 28 文档：Hacker News Algolia 接口用过的 8 组查询（2026-12-21，每组建 hn-1.json … hn-8.json）
+forward deployed engineer
+forward deployed engineering
+forward deployed engineers
+forward-deployed engineer
+FDE
+forward deployed AI engineer
+forward deployed software engineer
+FDE AI

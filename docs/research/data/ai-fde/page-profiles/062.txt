@@ -1,0 +1,20 @@
+bytes 209244 | 正文取自 article | 段落 43 | 字数约 1912 | 主题词 42
+标题: How you can determine what the FDE job at Company X really entails.
+描述: Forward-deployed engineering isn't one role. It's seven. Here's how to tell them apart.
+站点:  | 作者线索: Sanjay Saraf | 发布时间字段: -
+日期(最早~最新): 2026-05-29 ~ 2026-08-20
+标题层级(7): h1:How you can determine what the FDE job | h3:Forward-deployed engineering isn't one | h3:Question 1: Where in the sales cycle a | h3:Question 2: How technically complex is | h3:Question 3: What is your platform and  | h3:So what are the different types of FDE | h3:What if I’m building a team? Which fla
+   How you can determine what the FDE job at Company X really entails. Forward-deployed engineering isn't one role. It's seven. Here's how to tell them apart. Jul 01, 2026
+   👋 Hey there - I’m Sanjay . I’ll be writing a little bit each week about what’s going on in the world of FDE. As always, would love to hear from you about how to make the newsletter more useful, and please do send along links or th
+   If you’re a job seeker looking for a step by step guide to what an FDE actually does, you’re going to be searching for a a while. "FDE" has gone from a Palantir-specific title to the most overloaded term in the valley.
+   Everyone is using it. And everyone seems to mean different things.
+   That said, there is hope! I’ve talked to dozens of companies running their version of the FDE playbook, and the roles all pretty much all fall into the same 7 categories. With just a few questions, you can figure out which categor
+   Before we get into the details, here’s the summary in diagram form:
+   Overall, our goal is to understand what a company means when they say “FDE”. You can get there with just 3 questions.
+   The first thing to determine is where and at what stage are you doing work with a customer or potential customer. In vertical or horizontal “traditional” SaaS, there is always a step before the prospect signs the deal where you sh
+   How you show it usually depends on what what you’re selling, its price point, and the value it drives.
+   But in general you either show the value with A) a set of slides, or B) a demonstration of the software.
+   For most B2B customers, the demo resonates best if it’s custom-fit to the potential customer. Perhaps it shows the platform integrated with the customer’s existing source systems, or shows example data that replicates the kind of 
+   In the AI era, it’s now possible (or even expected) to be able to show a lot of what the platform can do tailored to the specific customer requirements, use case, and problem statement, even if the customer knows that the problem 
+   The second parameter is around what’s actually being built.
+   The least technically complex work is just talking or presenting the software in a nice way. A set of slides, or a spreadsheet showing a value calculation, or just providing a vocal narrative to the prospect or customer.

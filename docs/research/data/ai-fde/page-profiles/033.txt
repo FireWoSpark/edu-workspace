@@ -1,0 +1,20 @@
+bytes 282211 | 正文取自 article | 段落 77 | 字数约 2394 | 主题词 31
+标题: Rise of the Forward Deployed Engineer
+描述: Why it's the hottest new role in GTM. This covers its origin story, stages of adoption, and analysis of 100s of job openings to better understand the FDE.
+站点:  | 作者线索: Alex Lindahl | GTM Engineering | 发布时间字段: -
+日期(最早~最新): 2026-03-10 ~ 2026-12-02
+标题层级(13): h1:Rise of the Forward Deployed Engineer | h1:Rise of the Forward Deployed Engineer | h2:Origin story at Palantir | h2:The 4 waves of Forward Deployed Engine | h2:How is this panning out in 2026? | h3:Why the role has exploded and is criti | h3:Chart: ‘26 Growth of US FDE Job Openin | h3:Forward Deployed Engineering at Clay | h3:What are Forward Deployed Engineers’ r | h3:What are the job requirements for Forw | h3:How much do Forward Deployed Engineers | h3:What’s the difference between CSM, TAM | h3:What this means for AI product GTM?
+   Rise of the Forward Deployed Engineer Why the role has exploded and is critical for today's GTM.
+   If you were forwarded this post, welcome to the GTM Engineering newsletter . Join 7,000+ GTM operators, founders, and investors. Hi, I’m Alex, one of the first GTM Engineers at Clay and here to share what I’m building for customer
+   AI Agents broke the SaaS delivery model.
+   Enterprises buying AI are like your grandma getting an iPhone. They want to use it. They just need someone to set it up.
+   We see this at Clay , too. Customers need help to figure out how to take existing business context, workflows that aren’t well documented, and then integrate AI into it all.
+   That’s why Clay is building a Forward Deployed GTM Engineering team and we’re not alone.
+   Hundreds of companies from Salesforce to seed stage AI startups are hiring Forward Deployed Engineers. Job openings have ballooned this year (see chart below).
+   OpenAI even launched The OpenAI Deployment Company (aka DeployCo ) to scale their implementations.
+   SaaS products are fairly straightforward.
+   AI products? Another story… there’s more complexity, customization (infinite?), and building solutions into companies existing workflows.
+   Current AI capabilities require significant customization to deliver reliable business outcomes. This is particularly evident in enterprise deployments where data variability is extreme, workflow complexity is high, and performanc
+   There’s a trend here in how AI is changing how companies develop an bring products to market.
+   First - AI gives software engineers superpowers to 100x their output for software development.
+   Next - The GTM Engineer role is born to rethink GTM with AI to bring products to market more effectively and to grow faster.

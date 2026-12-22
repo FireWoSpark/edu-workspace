@@ -1,0 +1,6 @@
+bytes 5384 | 正文取自 body | 段落 0 | 字数约 0 | 主题词 0
+标题: Forward Deployed Engineering | Ramp Builders
+描述: FDE has become a hot role in tech — here are the lessons we learned from scaling it at Ramp to win enterprise.
+站点: Ramp Builders | 作者线索: Leo Mehr <https://www.linkedin.com/in/leomehr> | 发布时间字段: 2025-08-05T15:00:00.000Z
+日期(最早~最新): 2025-08-05 ~ 2025-08-05
+标题层级(0): 

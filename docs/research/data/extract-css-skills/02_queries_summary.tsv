@@ -1,0 +1,68 @@
+01	命名	repo	132	20	extract css skill
+02	命名	repo	131	20	css extractor skill
+03	命名	repo	30	20	css extraction skill
+04	命名	repo	2	2	extract-css skill
+05	命名	repo	193	20	extract styles skill
+06	命名	repo	78	20	style extraction skill
+07	命名	repo	202	20	style extractor skill
+08	命名	repo	13	13	style-extraction skill
+09	命名	repo	46	20	extract design tokens skill
+10	命名	repo	46	20	design tokens extractor skill
+11	命名	repo	526	20	design extractor skill
+12	命名	repo	163	20	design system extractor skill
+13	命名	repo	5	5	style guide extractor skill
+14	命名	repo	26	20	theme extractor skill
+15	命名	repo	0	0	extract stylesheet skill
+16	命名	repo	3	3	css reverse engineering skill
+17	来源	repo	27	20	screenshot to css skill
+18	来源	repo	365	20	screenshot to css
+19	来源	repo	523	20	image to css skill
+20	来源	repo	210	20	figma to css skill
+21	来源	repo	251	20	figma to code skill
+22	来源	repo	48	20	url to css skill
+23	来源	repo	29306	20	html to css skill
+24	来源	repo	14512	20	web to css skill
+25	来源	repo	15912	20	website to css skill
+26	来源	repo	4	4	site style extractor skill
+27	来源	repo	578	20	html to tailwind skill
+28	来源	repo	33	20	extract tailwind skill
+29	来源	repo	29	20	computed styles skill
+30	来源	repo	3564	20	css to tailwind skill
+31	来源	repo	8	8	extract colors website skill
+32	来源	repo	9	9	palette extractor skill
+33	来源	repo	66	20	design system from website skill
+34	来源	repo	18	18	scrape styles skill
+35	中文	repo	0	0	提取样式 skill
+36	中文	repo	186	20	样式提取
+37	中文	repo	85	20	提取 CSS
+38	中文	repo	1	1	复刻网页 skill
+39	中文	repo	2	2	网页克隆 skill
+40	中文	repo	3	3	网站克隆 skill
+41	中文	repo	3	3	设计稿还原 skill
+42	中文	repo	2	2	截图还原 skill
+43	中文	repo	0	0	仿站 skill
+44	相邻	repo	2233	20	clone website skill
+45	相邻	repo	2927	20	web clone skill
+46	相邻	repo	1897	20	website cloner skill
+47	相邻	repo	224	20	screenshot to code skill
+48	相邻	repo	115	20	pixel to css skill
+49	相邻	repo	6484	20	design to code skill
+50	相邻	repo	6484	20	code to design skill
+51	相邻	repo	74855	20	css skill
+52	readme	repo	701	20	"extract css" in:readme stars:2..4000
+53	readme	repo	307	20	"style extraction" in:readme stars:2..4000
+54	readme	repo	91	20	"extract styles" skill in:readme stars:2..4000
+55	readme	repo	1311	20	"design tokens" extract skill in:readme stars:2..5000
+56	代码	code	868	50	filename:SKILL.md "extract css"
+57	代码	code	1252	50	filename:SKILL.md "style extraction"
+58	代码	code	327	50	filename:SKILL.md "extract styles"
+59	代码	code	2036	50	filename:SKILL.md "extract design tokens"
+60	代码	code	7152	50	filename:SKILL.md getComputedStyle
+61	代码	code	1	1	filename:SKILL.md "screenshot to css"
+62	代码	code	51	50	filename:SKILL.md "figma to css"
+63	代码	code	4576	50	filename:SKILL.md "computed styles" extract
+64	代码	code	25824	50	filename:SKILL.md "style guide" extract
+65	代码	code	49	49	filename:SKILL.md 提取样式
+66	代码	code	18176	50	filename:SKILL.md "css variables" extract
+67	代码	code	0	0	filename:SKILL.md "url to css"
+DONE 67 queries -> /tmp/cssx-data

@@ -1,0 +1,20 @@
+bytes 166566 | 正文取自 article | 段落 27 | 字数约 2061 | 主题词 26
+标题: Sorry, that isn't an FDE - by Ted Mabrey - Ted’s Substack
+描述: The replicants take the form but not the function, and miss the soul
+站点:  | 作者线索: Ted Mabrey | 发布时间字段: -
+日期(最早~最新): 2025-03-02 ~ 2025-03-02
+标题层级(2): h1:Sorry, that isn't an FDE | h3:The replicants take the form but not t
+   Sorry, that isn't an FDE The replicants take the form but not the function, and miss the soul
+   One of Palantir’s secrets in the Zero to One sense of the word has been the FDE. We were criticized for a very long time for this approach to building and delivering software. This criticism was annoying in the moment but in a ful
+   They are not committing to aligning their interests with their customers. As a result they are replicating the form but not the function of the FDE. In an ironic twist, by doing so people are now reinforcing what they misunderstoo
+   The FDE works for Palantir because it is intrinsically linked to the unique ambition, product strategy, and business strategy we pursue. The tribute bands go half way. They capitulate on needing an FDE like role, but are still stu
+   The full embodiment of the role requires a full commitment to the customer. Below is my version of what an FDE actually is and how it integrates with the fabric of Palantir.
+   The FDE role was famously inspired by Karp’s observation of how excellent French restaurants operate. The waitstaff is an intrinsic part of the kitchen. If you want to order the wrong wine with the fish, the wait staff will simply
+   The role is intrinsically connected to the ambition of Palantir’s products. A worthwhile product thesis for Palantir requires 1) identifying a problem that is impossible to solve, 2) with major societal implications, 3) where if y
+   The product thesis for Gotham was to provide enhanced security and enhanced civil liberties. Karp believed society would not work with constant terror attacks and would not work if we were forced to forfeit our privacy in exchange
+   The product thesis for Foundry was to enable perfect truth in individual decision making and perfect truth in organizational decision making. Individuals on the frontlines are not equipped with everything they need to know to make
+   These mission statements, and similar ones we have for all of our products, mean that no matter how much product you have built, you have only built a fraction of what needs to be built. When the things you need to build are de fa
+   A Business Strategy of Unabashed Alignment
+   The FDE role is also intertwined with an unconventional business strategy: having the right clients is a better way to build an enduring, scaleable business than trying to have all the clients. We publicly disclose that we generat
+   We have the exact same philosophy in the commercial sphere: the more we are aligned with our customers, the more we will win. Much like the sometimes abrasive French waiter cares more about you having the best meal than you do, FD
+   For the FDE’s tasked with this impossible mission a large part of their job is navigating the intricacies of how to use technology to overcome challenges that are often not technical on the surface: organizational alignment, techn

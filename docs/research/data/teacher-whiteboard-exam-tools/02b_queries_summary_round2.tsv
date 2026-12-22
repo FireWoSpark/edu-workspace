@@ -1,0 +1,64 @@
+01	讲题变式	repo	499	20	变式题
+02	讲题变式	repo	92	20	举一反三
+03	讲题变式	repo	2942	20	题卡
+04	讲题变式	repo	10	10	板书 识别
+05	讲题变式	repo	11	11	手写 识别 题目
+06	讲题变式	repo	81	20	试卷 识别
+07	讲题变式	repo	879	20	拆题
+08	讲题变式	repo	1	1	拍照 搜题 开源
+09	讲题变式	repo	20	20	讲题 AI
+10	组卷2	repo	189	20	智能组卷
+11	组卷2	repo	183	20	自动组卷
+12	组卷2	repo	53	20	组卷 工具
+13	组卷2	repo	38	20	试卷 生成 word
+14	组卷2	repo	89	20	试卷 导出
+15	组卷2	repo	11	11	exam paper latex template
+16	组卷2	repo	132	20	test paper generator
+17	组卷2	repo	53	20	paper generator word
+18	课堂	repo	421	20	课堂互动
+19	课堂	repo	208	20	智慧课堂
+20	课堂	repo	503	20	课堂工具
+21	课堂	repo	8	8	电子教鞭
+22	课堂	repo	42	20	屏幕批注
+23	课堂	repo	11	11	一体机 教学
+24	课堂	repo	246	20	希沃
+25	课堂	repo	78	20	网课 工具
+26	课堂	repo	470	20	在线课堂
+27	课堂	repo	748	20	smartboard
+28	课堂	repo	1734	20	digital classroom
+29	课堂	repo	17231	20	classroom app
+30	白板2	repo	8	8	白板 教学 工具
+31	白板2	repo	226	20	teacher whiteboard
+32	白板2	repo	25	20	whiteboard app teachers
+33	白板2	repo	19	19	handwriting notes infinite canvas
+34	白板2	repo	120	20	whiteboard handwriting
+35	AI出题	repo	3259	20	AI quiz generator
+36	AI出题	repo	279	20	generate quiz from pdf
+37	AI出题	repo	337	20	quiz from notes
+38	AI出题	repo	426	20	question generator LLM
+39	AI出题	repo	672	20	exam question generator
+40	AI出题	repo	3146	20	AI test generator
+41	AI出题	repo	274	20	practice questions generator
+42	AI出题	repo	220	20	math worksheet generator
+43	备课2	repo	6410	20	lesson plan
+44	备课2	repo	128	20	lesson plan generator AI
+45	备课2	repo	3632	20	教案
+46	备课2	repo	307	20	课件 生成
+47	备课2	repo	80	20	课件 PPT 生成
+48	备课2	repo	7	7	teaching slides generator
+49	备课2	repo	2576	20	teach with AI
+50	点名	repo	141	20	whiteboard-ai-tutor
+51	点名	repo	298	20	Eduboard
+52	点名	repo	8	8	exameow
+53	点名	repo	3	3	chalklee
+54	点名	repo	21	20	TeacherDB
+55	点名	repo	141	20	ai-whiteboard-tutor
+56	readme2	repo	22	20	"套索" in:readme 出题
+57	readme2	repo	786	20	"变式题" in:readme
+58	readme2	repo	47	20	"组卷" in:readme 白板
+59	readme2	repo	5272	20	"题卡" in:readme AI
+60	readme2	repo	1226	20	"板书" in:readme AI
+61	代码2	code	188	50	filename:README.md "变式题"
+62	代码2	code	76	50	filename:README.md "板书" 出题
+63	代码2	code	165	50	filename:README.md "智能组卷"
+64	代码2	code	3276	50	filename:README.md "题卡"

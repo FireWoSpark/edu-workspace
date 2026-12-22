@@ -1,0 +1,17 @@
+bytes 105505 | 正文取自 main | 段落 11 | 字数约 710 | 主题词 13
+标题: Forward deployed engineer - Wikipedia
+描述: 
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-10-13 ~ 2026-11-19
+标题层级(2): h2:See also | h2:References
+   (Redirected from Forward Deployed Engineer )
+   Customer-facing software engineering role
+   A forward-deployed engineer ( FDE ), also called a forward-deployed software engineer ( FDSE ), is a customer-facing software engineer who works for a company that makes a product and helps implement that product within a client c
+   The responsibilities of forward-deployed engineers overlap with those of solutions architects , sales engineers , customer engineers , professional services engineers, systems integrators , and information technology consultants .
+   The role was popularized by Palantir Technologies , [ 4 ] which used this title for staff by 2009. [ 6 ] Large companies including Anthropic , OpenAI , Amazon Web Services , Microsoft , and Google Cloud announced new divisions ori
+   A professor of management wrote that this type of "unconventional title is not a response to occupational novelty but a strategic external projection of organizational identity, designed to shape how applicants, employees, and con
+   Sales engineer or field applications engineer, performing a similar role for industrial machinery
+   1 2 Burns, Matthew (May 16, 2026). "Forward deployed engineer is AI's hottest job as OpenAI and Google race to hire. Here's how to become one" . The New Stack . Archived from the original on May 16, 2026 . Retrieved May 18, 2026 .
+   Retrieved from " https://en.wikipedia.org/w/index.php?title=Forward_deployed_engineer&oldid=1386683102 "
+   Categories : Information technology occupations Software engineering
+   Hidden categories: Use mdy dates from September 2026 Use American English from September 2026 All Wikipedia articles written in American English Articles with short description Short description is different from Wikidata

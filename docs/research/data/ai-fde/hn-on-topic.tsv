@@ -1,0 +1,108 @@
+points	comments	date	title	url	author	story_title
+140	74	2022-11-07	So I lost my OpenBSD FDE password (2016)	https://words.filippo.io/so-i-lost-my-openbsd-fde-password/	_wldu	
+106	98	2026-07-13	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers	saisrirampur	
+24	36	2026-04-29	Rise of the Forward Deployed Engineer	https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/	rib3ye	
+9	2	2026-06-02	Forward Deployed Engineer	https://en.wikipedia.org/wiki/Forward_Deployed_Engineer	wslh	
+8	0	2026-11-30	Hire or outsource forward deployed engineers?	https://evilmartians.com/chronicles/forward-deployed-engineers-hire-contract-or-firm	camimirabal	
+7	2	2026-08-28	Forward-deployed engineer: a $247k to $552k salary jump	https://www.reddit.com/r/Salary/comments/1vbawdb/comment/p6e2dtm/	igor_ryabenkiy	
+7	0	2025-11-15	Forward deployed engineer, the new full-stack developer	https://kairollmann.de/2025/11/06/forward-deployed-engineer-the-new-full-stack-frontier/	kadrian12	
+6	1	2026-08-25	#1 skill an FDE Forward Deployed Engineer Needs, it's not what you think	https://www.youtube.com/watch?v=CYF7T2HiLfc	pvergadia	
+6	2	2026-06-30	AWS puts $1B into new AI unit to embed engineers with customers	https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html	leopoldj	
+5	0	2025-11-02	The new hot job in AI: forward-deployed engineers	https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408	jamesblonde	
+5	1	2026-07-02	Amazon launches new $1B FDE org, following OpenAI and Anthropic	https://techcrunch.com/2026/06/30/amazon-launches-new-1-billion-fde-org-following-openai-and-anthropic/	mgh2	
+5	1	2016-05-24	Ask HN: How would you implement key escrow for FDE on a Linux workstation?	https://news.ycombinator.com/item?id=11765689	walrus01	
+5	0	2016-08-31	So I lost my OpenBSD FDE password – reversing the metadata and bruteforcing	https://blog.filippo.io/so-i-lost-my-openbsd-fde-password/	FiloSottile	
+4	4	2026-06-12	Ask HN: Why is the term forward deployed engineer (FDE) popular all of a sudden?	https://news.ycombinator.com/item?id=48507410	palidanx	
+4	4	2026-01-19	A Week in the Life of a Forward Deployed Engineer (10 clients, 50 hours)	https://fdehub.substack.com/p/what-fdes-actually-do-all-week	milos-mandic	
+4	2	2025-11-18	I analyzed 1000 forward deployed engineering jobs – here's what I learned	https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/	AznHisoka	
+4	0	2026-03-27	Do you need Forward Deployed Engineers?	https://www.aienablementinsider.com/p/do-you-really-need-forward-deployed-engineers	dylancollins	
+4	0	2025-11-06	New Book:Forward Deployed Engineer Rule Book	https://www.amazon.com/dp/B0FXSZW5HB	STEM-AI-FDE	
+4	0	2024-10-16	Sorry, That Isn't an FDE	https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde	herbertl	
+4	0	2024-02-16	Some Weird Tricks to Break FDE and Bypass Attestation	https://hacky.solutions/blog/2024/02/tpm-attack	xenophonf	
+3	3	2026-10-30	Ask HN: Are You a Forward Deployed Engineer?	https://news.ycombinator.com/item?id=50310641	tkdb	
+3	1	2026-06-01	Rise of the Forward Deployed Engineer	https://newsletter.gtmengineering.ai/p/forward-deployed-engineering-101	alexjl1226	
+3	0	2026-10-16	Open Forward Deployed Engineer Roles	https://www.forwarddeployed.fun/	cebert	
+3	0	2026-08-05	Forward-deployed engineers are the AI industry's latest talent obsession	https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/	mgh2	
+3	0	2026-08-01	Why 95%+ of Startups Get the Forward Deployed Engineer Role Wrong	https://www.flybridge.com/ideas/the-bow/why-95-of-startups-get-the-forward-deployed-engineer-role-completely-wrong	nlpnerd	
+3	0	2026-07-19	Why no one is interested to become a Forward Deployed Engineer	https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e	USTECH_WORKER	
+3	0	2026-01-06	Forward Deployed Engineers	https://www.svpg.com/forward-deployed-engineers/	gpi	
+3	0	2025-08-06	Forward Deployed Engineering Principles	https://builders.ramp.com/post/forward-deployed-engineering	memset	
+3	2	2026-07-06	Ask HN: Do you guys struggle with finding a right person for your FDE role?	https://news.ycombinator.com/item?id=48802217	getelementbyiq	
+3	1	2025-01-31	FOSDEM 2024: systemd with UKIs, TPMs, immutable initrds, FDE, System Integrity [video]	https://archive.fosdem.org/2024/schedule/event/fosdem-2024-1985-ukis-tpms-immutable-initrds-and-full-disk-encryption-what-distributions-should-keep-in-mind-when-hopping-onto-the-system-integrity-train/	transpute	
+3	0	2026-07-21	FDE Interview Questions	https://superml.org/tutorials/fde-interview-questions	bps1418	
+3	0	2026-06-24	How to Measure the ROI of FDE	https://jaygoel.com/posts/building-an-fde-motion/	memset	
+3	0	2024-08-07	Arch Linux Installation Guide with Btrfs, LUKS, FDE, and UKIs	https://saxophone.is-a.dev/arch	saxophone-man	
+3	0	2023-09-01	Mashing Enter to bypass [FDE] with TPM, Clevis, dracut and systemd	https://pulsesecurity.co.nz/advisories/tpm-luks-bypass	moviuro	
+3	0	2019-10-14	Developer job requirement: “You are an awesome person”	https://spectrum.chat/palmer/careers/forward-deployed-software-engineer-frontend~aaf75ac7-f20a-49b5-9067-b95c0129774a	magicbuzz	
+3	0	2026-05-07	The Field Deployed Engineer's Handbook: Production AI in the Real World	https://leanpub.com/fde-handbook	dvaughan	
+2	7	2026-03-27	Ask HN: What's the Deal with Forward Deployed Engineers?	https://news.ycombinator.com/item?id=47542553	rubyrenegade	
+2	2	2026-12-07	US LinkedIn job posts for "forward deployed engineer" in one week [video]	https://www.youtube.com/watch?v=Xa6rrKzNTIg	shivansh3121	
+2	1	2026-11-10	Demand for Forward-Deployed Engineers Is Leading to $1.5M Paychecks	https://www.wsj.com/cio-journal/demand-for-forward-deployed-engineers-is-leading-to-1-5-million-paychecks-c1cd713a	bookofjoe	
+2	1	2026-07-29	The Forward Deployed Engineer	https://theagenticfounder.com/fde-guide	peteridah	
+2	1	2026-06-02	AI Forward Deployed Engineer (FDE)	https://twitter.com/AndrewYNg/status/2061477558693384395	pretext	
+2	1	2026-05-21	Forward Deployed Engineering 101	https://twitter.com/vasuman/status/2057177266984226892	taubek	
+2	1	2025-11-08	800% jump in postings for a new kind of AI role: forward-deployed engineers	https://www.interviewquery.com/p/ai-forward-deployed-engineer-jobs-2025	birdculture	
+2	1	2022-10-27	Forward Deployed Engineer	https://www.segmed.ai/careers	michelle-segmed	
+2	0	2026-11-03	Understanding Forward Deployed Engineering	https://www.barry.ooo/posts/fde-culture	barrrrald	
+2	0	2026-10-21	We have forward deployed engineers. Do we need forward deployed agents?	https://github.com/AgentWorkforce/agentrelay.com/wiki/We-have-forward-deployed-engineers.-Do-we-need-forward-deployed-agents%3F	khaliqgant	
+2	0	2026-10-16	What is a forward deployed engineer, and do you need one?	https://madsalt.tech/blog/what-is-a-forward-deployed-engineer/	shon_marshall	
+2	0	2026-10-03	Palantir's fondness for French food led to 'forward-deployed engineers'	https://www.theregister.com/channel/2026/10/03/palantirs-fondness-for-french-food-cooked-up-techs-latest-fad-forward-deployed-engineers/5300360	joebuckwilliams	
+2	0	2026-08-18	Every Forward Deployed Engineer Just Got Promoted	https://www.furtherai.com/blog/every-forward-deployed-engineer-just-got-promoted	sgondala_ycapp	
+2	0	2026-08-04	What Founders Should Steal from the Forward-Deployed Engineer Model	https://www.mercuryconsulting.ai/insights/forward-deployed-engineer-model	dmujic	
+2	0	2026-05-24	Forward deployed engineering heats up again	https://blog.pragmaticengineer.com/the-pulse-forward-deployed-engineering-heats-up-again/	logickkk1	
+2	0	2025-08-13	AI Models Are the Gold, Forward-Deployed Engineers Are the Gold Miners	https://www.emcap.com/thoughts/ai-models-are-the-gold-forward-deployed-engineers-are-the-gold-miners	yarapavan	
+2	5	2016-07-03	Android (Marshmallow) phone with FDE connects to network prior to password input	https://news.ycombinator.com/item?id=12026415	g1dv5ek8ctfymm0	
+2	1	2026-07-23	AI-Native FDE for the RNC	https://rnc.dev/	arionhardison	
+2	1	2026-01-25	Prototyping NixOS with FDE, tang and Podman using Claude.AI	https://claude.ai/public/artifacts/e7cdb55a-3960-4dc9-bd1a-3c73a3145fb9	cptnslow	
+2	0	2026-12-11	FDE Cookbook	https://github.com/priyankavergadia/fde-cookbook	priyankavergadi	
+2	0	2026-08-02	Hiring FDE's (full stack software eng) // 100K+ & equity // AI for Manufacturing	https://www.tryharmony.ai/	georgeharmony	
+2	0	2026-07-01	Flavors of FDE	https://www.fdeverything.com/p/how-you-can-determine-what-the-fde	svsaraf	
+2	0	2026-05-28	The A16Z FDE Fellowship	https://www.a16z.news/p/introducing-the-a16z-fde-fellowship	Zhenya	
+2	0	2026-05-09	We built agents to automate FDE work	https://news.ycombinator.com/item?id=48075735	faradaystack	
+2	0	2022-06-15	TPM sniffing attacks on non-Bitlocker targets [re: LUKS FDE with discrete TPM]	https://www.secura.com/blog/tpm-sniffing-attacks-against-non-bitlocker-targets	mrkoot	
+2	1	2023-03-13	Functional Data Engineering Tutorial in Airflow and Python	https://github.com/sbalnojan/FDE-airflow-tutorial	sbalnojan	
+1	6	2026-03-27	What's the Deal with Forward Deployed Engineers?	https://news.ycombinator.com/item?id=47538813	rubyrenegade	
+1	4	2026-10-08	Show HN: Forward Deployed Engineering Jobs	https://topfdejobs.com/	tonysurfly	
+1	1	2026-10-24	Who Owns the Roadmap? Six Ways to Build a Forward Deployed Engineering Business	https://mwvdveld.substack.com/p/who-owns-the-roadmap-six-ways-to	RenaissanceDad	
+1	1	2026-10-23	Forward deployed engineers are the future	https://keithbrown.com/forward-deployed-engineers	drewlem	
+1	1	2026-03-15	Am I a Forward Deployed Engineer? Maybe. Take the Quiz	https://wanjiko.substack.com/p/am-i-a-forward-deployed-engineer	contextwindow	
+1	1	2025-06-23	The Forward Deployed Engineer	https://a16z.com/services-led-growth/	simonpure	
+1	0	2026-11-25	Claude Forward Deployed Engineer Path	https://anthropic-partners.skilljar.com/path/claude-fde	marciob	
+1	0	2026-09-21	Forward Deployed Engineers from the Trenches	https://javisantana.com/fde/en/	adastral	
+1	0	2026-09-15	The Rise of the Forward Deployed Engineer – and How to Do the Job Right	https://www.latent.space/p/forward-deployed-engineer-best-practices	yarapavan	
+1	0	2026-02-01	Updated for 2026: Forward Deployed Engineer Rule Book	https://www.amazon.com/Forward-Deployed-Engineer-Rule-Book/dp/B0FXSZW5HB	STEM-AI-FDE	
+1	0	2025-09-02	What are the best resources to learn about FDE role?	https://news.ycombinator.com/item?id=45101541	RoopeRipatti	
+1	1	2026-10-23	What FDE Means at OpenAI	https://openai.com/index/forward-deployed-engineering-means/	shenli3514	
+1	0	2026-12-09	Why Enterprise AI Projects Struggle to Move from Pilot to Production?	https://saxon.ai/ai-accelerator/forward-deployed-engineering-services/	saxon_ai	
+1	0	2026-12-07	Actava Agent Cloud automates FDE workflow	https://cloud.actava.ai/	Raven603	
+1	0	2026-10-17	FDE-Gym: The Last Mile of AI Delivery	https://arxiv.org/abs/2610.22350	Betelbuddy	
+1	0	2026-08-03	Awesome-FDE-Roadmap	https://github.com/pierpaolo28/Awesome-FDE-Roadmap	asasidh	
+1	0	2012-11-21	NASA, FDE Weaknesses, & Our Reactive Society	https://www.novainfosec.com/2012/11/20/nasa-fde-weaknesses-our-reactive-society/	grecs	
+1	0	2021-04-16	Airstrike Attack – FDE bypass and EoP on domain joined Windows workstations	https://shenaniganslabs.io/2021/04/13/Airstrike.html	simonpure	
+1	0	2011-04-05	WhisperYAFFS: Encryption comes to the YAFFS Filesystem (Android FDE)	https://github.com/WhisperSystems/WhisperYAFFS/wiki	trotsky	
+1	0	2026-11-29	Show HN: Multi Agent Orchestration Setup	https://github.com/robertodf99/fde-toolkit	rdelgadoferr	
+0	0	2015-01-15	Citus Data Is Hiring a Forward Deployed Engineer	https://news.ycombinator.com/item?id=8893837	spathak	
+0	0	2026-09-16	Kyber (YC W23) Is Hiring a Forward Deployed Engineer	https://www.ycombinator.com/companies/kyber/jobs/eturrAR-forward-deployed-engineer	asontha	
+0	0	2026-09-11	Zep AI (YC W24) Is Hiring a Head of Forward Deployed Engineering	https://www.getzep.com/careers/	roseway4	
+0	0	2026-08-21	SalesPatriot (YC W25) Is Hiring Forward Deployed Engineers	https://www.ycombinator.com/companies/salespatriot/jobs/M46X6YX-forward-deployed-engineer	maciejSz	
+0	0	2026-01-31	Insane Growth Goldbridge (YC F25) Is Hiring a Forward Deployed Engineer	https://www.ycombinator.com/companies/goldbridge/jobs/78gGEHh-forward-deployed-engineer	alvinsalehi	
+0	0	2026-01-16	Zep AI (Agent Context Engineering, YC W24) Is Hiring Forward Deployed Engineers	https://www.ycombinator.com/companies/zep-ai/jobs/	roseway4	
+0	0	2025-11-12	OmniAI (YC W24) Is Hiring Forward Deployed Engineers	https://www.ycombinator.com/companies/omniai/jobs/fuTMf2w-forward-deployed-engineer	themanmaran	
+0	0	2026-04-29	Rise of the Forward Deployed Engineer	https://news.ycombinator.com/item?id=47952331	mentalgear	Rise of the Forward Deployed Engineer
+0	0	2026-04-29	Rise of the Forward Deployed Engineer	https://news.ycombinator.com/item?id=47952205	FrustratedMonky	Rise of the Forward Deployed Engineer
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48904558	mcv	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-12-07	US LinkedIn job posts for "forward deployed engineer" in one week [video]	https://news.ycombinator.com/item?id=50800201	shivansh3121	US LinkedIn job posts for "forward deployed engineer" in one week [video]
+0	0	2026-05-29	Cedana (YC S23) Is Hiring	https://www.ycombinator.com/companies/cedana/jobs/d1vYocG-forward-deployed-engineer-ai-hpc	neelm	
+0	0	2026-01-19	A Week in the Life of a Forward Deployed Engineer (10 clients, 50 hours)	https://news.ycombinator.com/item?id=46681866	milos-mandic	A Week in the Life of a Forward Deployed Engineer (10 clients, 50 hours)
+0	0	2025-05-08	Artifact (YC W25) Is Hiring	https://www.ycombinator.com/companies/artifact-2/jobs/8j2BXI0-forward-deployed-software-engineer	antonysamuel	
+0	0	2026-04-29	Rise of the Forward Deployed Engineer	https://news.ycombinator.com/item?id=47952698	asjh127	Rise of the Forward Deployed Engineer
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48901821	stingraycharles	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48900844	yieldcrv	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-04-29	Rise of the Forward Deployed Engineer	https://news.ycombinator.com/item?id=47952518	Eextra953	Rise of the Forward Deployed Engineer
+0	0	2026-05-21	Forward Deployed Engineering 101	https://news.ycombinator.com/item?id=48218322	FDETalkDotCom	Forward Deployed Engineering 101
+0	0	2026-08-28	Forward-deployed engineer: a $247k to $552k salary jump	https://news.ycombinator.com/item?id=49479165	jgbuddy	Forward-deployed engineer: a $247k to $552k salary jump
+0	0	2026-04-30	Rise of the Forward Deployed Engineer	https://news.ycombinator.com/item?id=47966165	bzmrgonz	Rise of the Forward Deployed Engineer
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48909178	cweld510	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48904956	tesnorindian	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-07-14	What are Forward Deployed Engineers, and why are they so in demand? (2025)	https://news.ycombinator.com/item?id=48903150	porridgeraisin	What are Forward Deployed Engineers, and why are they so in demand? (2025)
+0	0	2026-06-12	Ask HN: Why is the term forward deployed engineer (FDE) popular all of a sudden?	https://news.ycombinator.com/item?id=48507475	bnova	Ask HN: Why is the term forward deployed engineer (FDE) popular all of a sudden?

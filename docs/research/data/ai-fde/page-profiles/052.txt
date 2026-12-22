@@ -1,0 +1,20 @@
+bytes 244014 | 正文取自 article | 段落 34 | 字数约 753 | 主题词 19
+标题: Introducing the a16z FDE Fellowship
+描述: A new 8-week cohort of FDEs at the forefront of how AI is deployed into enterprises.
+站点:  | 作者线索: Erik Torenberg | 发布时间字段: -
+日期(最早~最新): 2025-09-15 ~ 2026-11-17
+标题层级(7): h1:Introducing the a16z FDE Fellowship | h2:How it works | h2:What you’ll get | h2:Who you’ll be joining | h2:The rising need for FDEs | h2:We’re looking for fellows who: | h3:A new 8-week cohort of FDEs at the for
+   Introducing the a16z FDE Fellowship A new 8-week cohort of FDEs at the forefront of how AI is deployed into enterprises.
+   Erik Torenberg , David Booth , and Katie Schwartz
+   America | Tech | Opinion | Culture | Charts
+   Today we’re introducing the a16z FDE Fellowship - an 8-week cohort for FDEs and Applied AI leaders at the forefront of deploying AI into real-world enterprises.
+   Demand for FDEs is growing rapidly as startups race to close the gap between what customers need and what AI agents can deliver. But best-in-class FDEs are rare and hard to reach. They’re siloed, scattered, and heads down with the
+   We’re launching this fellowship to bring together the people at the center of this shift to share what’s working, level up, and define the future of forward-deployed engineering.
+   Applications have now closed - but sign up below to hear when the next cohort starts.
+   Tight network of FDEs and Applied AI leaders at the fastest-growing companies in the world
+   In-person dinner series in SF (and more cities, by demand)
+   You’ll break bread with founding fellows and industry leaders like:
+   Senta Knuth - Enterprise Product Deployment at ElevenLabs
+   Rohan Chandra - Regional Director, AI Deployment at Cursor
+   Conor Murphy - Director, AI Forward Deployed Engineering at Databricks
+   Niko Grupen - Head of Applied Research at Harvey

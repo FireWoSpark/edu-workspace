@@ -1,0 +1,11 @@
+bytes 261278 | 正文取自 article | 段落 5 | 字数约 246 | 主题词 5
+标题: The Forward Deployed Engineer Playbook: How to Structure, Run, and Scale an FDE Function in 2026 | Blog | Perspective AI
+描述: A forward deployed engineer playbook is the operating manual for a function that embeds engineers inside customer environments to discover problems, prototype…
+站点:  | 作者线索: Perspective AI Team | 发布时间字段: 2026-06-12
+日期(最早~最新): 2026-06-12 ~ 2026-06-12
+标题层级(3): h2:TL;DR # | h3:Talk to users at scale | h3:Stakeholder Interview
+   TL;DR # A forward deployed engineer playbook is the operating manual for a function that embeds engineers inside customer environments to discover problems, prototype solutions, deploy them, and feed the learnings back into the co
+   Launch a research agent template and run structured interviews with every user, not a sample of twelve. Free to start.
+   What does success look like for this initiative?
+   Reducing customer onboarding from 6 weeks to 2 — if we can't do that by Q3, the board will cut the budget.
+   Stakeholder Interview Interviewer agent · 2.2K uses

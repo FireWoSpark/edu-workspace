@@ -1,0 +1,20 @@
+bytes 787072 | 正文取自 main | 段落 154 | 字数约 3208 | 主题词 73
+标题: Forward Deployed Engineer Course with Specialisation in Applied AI
+描述: Forward Deployed Engineer course by Scaler - a 12-month live online FDE course in production AI, RAG, agents and client skills, taught with working FDEs.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-08-18 ~ 2026-12-20
+标题层级(67): h1:AI Forward Deployed Engineer Program | h2:The only program to become Industry-re | h2:Can you build AI that works in product | h2:One Client Engagement. Fourteen Module | h2:Deep dive into the curriculum for a Fo | h2:Every project ships into one living cl | h2:Learn from the top 0.1% of practitione | h2:This isn't a course library. It's a sy | h2:Will you be certified? Of course, and  | h2:AI didn't shrink engineering careers.  | h2:Real AI-era career moves, not generic  | h2:37,000+ tech professionals. Your next  | h2:Forward Deployed Engineering Skills yo | h2:Register for a Free Masterclass | h2:Forward Deployed Engineering is the hi | h2:Featured in the News | h2:From the Scaler editorial desk | h2:Got Questions? We've Got Answers | h2:Ready to upskill in Forward Deployed E | h3:One Continuous Client Engagement | h3:Client Engagement Starts on Day One | h3:Built for Enterprise Client Readiness | h3:Early-Career Software Engineers & Full | h3:Data Engineers, Backend Engineers, Ful | h3:Solutions Engineers, Technical Consult | h3:Senior Engineers, Tech Leads & Archite | h3:From First Principles to Signed-Off Sy | h3:One Client. Twelve Months. Every Curve
+   Full-stack engineering, production AI, and client-facing consulting come together in one curriculum, built around a single continuous client engagement you run from messy first call to production scale.
+   One Continuous Client Engagement Every module extends the same live client engagement, building one production platform instead of disconnected assignments or standalone projects.
+   Client Engagement Starts on Day One Begin with client discovery, PRD-lite, SOW, stakeholder communication, and executive summaries before writing production code.
+   Built for Enterprise Client Readiness Master communication through discovery calls, design reviews, executive briefings, incident war rooms, and real stakeholder presentations.
+   AI Shift The only program to become Industry-ready FDEs Developed for engineers who own end-to-end deployment in production
+   The Rise of FDE: Enterprise Demand, Readiness, Compensation and Career Pathways
+   who it is for? Can you build AI that works in production? Your current profile covers only half of what customer-embedded AI engineering demands.
+   I can build features, but I've never owned a client outcome end to end.
+   Early-Career Software Engineers & Full Stack Developers Get handed an entire client platform, data, backend, frontend, AI, cloud, and make every layer yours, with client-facing craft graded from the first module.
+   What you'll gain End-to-end ownership of one continuous build Production AI skills (RAG, evals, guardrails, agents, MCP) most peers don't have A portfolio engagement + capstone that reads like work experience
+   I can build features, but I've never owned a client outcome end to end.
+   From First Principles to Signed-Off Systems Three dedicated AI modules take you past prototypes into production, RAG, agents, LangGraph orchestration, MCP, and vector search at scale GPU capacity planning. Not AI in a notebook, AI
+   One Client. Twelve Months. Every Curveball. You're deployed onto a single enterprise client on day one, and the ask never stops moving. Legacy data behind a firewall. A support copilot that then has to act on real orders. A peak-s
+   Evidence, Not Demos Golden sets, retrieval precision/recall/MRR, RAGAS faithfulness scoring, PII guardrails, prompt-injection red-teaming, cost/latency routing, canary rollouts, and drift detection. Anyone can make an LLM look goo

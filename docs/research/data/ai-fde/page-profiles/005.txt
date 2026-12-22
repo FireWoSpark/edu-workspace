@@ -1,0 +1,18 @@
+bytes 352451 | 正文取自 main | 段落 12 | 字数约 284 | 主题词 12
+标题: AWS Forward Deployed Engineering Competency Partners | Amazon Web Services
+描述: AWS Forward Deployed Engineering Competency Partners deliver production agentic AI systems through AWS-credentialed engineers and a repeatable delivery practice.
+站点: Amazon Web Services, Inc. | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-12-16 ~ 2026-12-16
+标题层级(12): h1:AWS Forward Deployed Engineering Compe | h2:Overview | h2:Connect with an AWS FDE Competency Par | h2:Success stories | h2:Become an FDE Competency Partner | h2:Did you find what you were looking for | h3:Caylent + Glean | h3:NTT Data + Dataflow Group | h3:SoftwareOne + Mediacorp | h3:1. Join the AWS Partner Network | h3:2. Earn FDE Credentials | h3:3. Apply
+   Become a Partner Overview Partner Programs Sell in AWS Marketplace Resources Success Stories
+   AWS Forward Deployed Engineering Competency Partners Take agentic AI from opportunity to production with FDE Competency Partners
+   The AWS Forward Deployed Engineering (FDE) Competency recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers, who work directly with customer teams to bring agen
+   Connect with an AWS FDE Competency Partner
+   Engagements with FDE Competency Partners are designed to reach production in 45 to 90 days and leave you with a system your team can run and extend. Find an AWS FDE Competency Partner
+   Caylent streamlined Glean deployments across 14 enterprise accounts with reusable agents and security patterns.
+   Dataflow Group cut case-handling costs by 52% with AI agents built by Zero&One (part of NTT Data) on Amazon Bedrock AgentCore.
+   SoftwareOne cut Mediacorp's generative AI token costs by 55% with an AI observability layer on Amazon CloudWatch.
+   1. Join the AWS Partner Network Sign in to the console and complete AWS Partner Central registration to join the AWS Partner Network (APN).
+   2. Earn FDE Credentials Have your engineers earn AWS Partner FDE credentials at no cost through hands-on validation in AWS Skill Builder, a requirement for achieving the Competency.
+   3. Apply Review the Program Guide in AWS Partner Central (login required)
+   Did you find what you were looking for today? Let us know so we can improve the quality of the content on our pages

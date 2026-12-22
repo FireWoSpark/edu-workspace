@@ -1,0 +1,20 @@
+bytes 57515 | 正文取自 article | 段落 18 | 字数约 1211 | 主题词 7
+标题: Forward-Deployed Engineers: Why Every Business Needs One for AI | Keith Brown
+描述: Forward-deployed engineers are how businesses will adopt AI. Why SaaS, consultancies and dev shops can't close the gap, and why embedded builders connect business demand with people reskilling for AI.
+站点: Keith Brown | 作者线索: Keith Brown | 发布时间字段: -
+日期(最早~最新): 2025-08-18 ~ 2026-10-23
+标题层级(9): h2:Two groups that need each other | h2:Who used to fill that role | h2:Why SaaS is turning on itself | h2:Every company will rebuild its stack | h2:What a forward-deployed engineer does | h2:What makes this model hard | h2:How we're approaching it | h2:Where to start | h2:Related reading
+   Forward-deployed engineers sit between businesses that need help adopting AI and people who need new skills. SaaS, consultancies and dev shops used to fill that spot. They can't anymore.
+   Most businesses I talk with don't need another AI model or another software license. They need someone who can take the tools they already have, messy systems and all, and make AI work inside their day-to-day operations. That pers
+   The biggest change is access. A company that bought Salesforce never spoke with the people building it. Today, leaders can work directly with the engineer doing the work, which cuts delays and speeds up every growth loop. I wrote 
+   Access. Many leaders have never worked side by side with an engineer, and it takes practice.
+   Belonging. An embedded builder has to be part of the team, with the same context and goals as everyone else.
+   Timelines. Software rollout timelines don't apply. The work moves in days, and the plan changes as the team learns.
+   These problems won't be solved with old assumptions. Leaders will need fresh thinking about what employment looks like, who their partners are and what their technology stack should be.
+   This is the model we're building at Outperform Ventures . It isn't an agency or a dev shop, and there's no client list. The problems are too complicated and nuanced for that, so we put builders inside the business instead. You can
+   Pick one messy process that costs your team time every week, rather than a big AI initiative.
+   Pair a builder with the people who do that work, and let them talk directly.
+   Measure progress in weeks instead of a year-long rollout plan.
+   Decide what you'd rather build than rent. My AI-Proof Test is a quick place to start.
+   Build real things for real businesses, even small ones.
+   Spend time with operators and understand the work before you write code.

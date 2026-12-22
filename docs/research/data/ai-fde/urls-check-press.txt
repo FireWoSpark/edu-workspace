@@ -1,0 +1,11 @@
+200 | https://fortune.com/2026/07/03/microsoft-big-bet-swiss-army-knife-enterprise-ai-frontier/ | Microsoft’s next big bet isn’t on a model but on becoming the Swiss Army knife of enterpri | The tech giant is investing $2.5 billion in a new business unit called Microsoft Frontier.
+403 | https://journals.aom.org/doi/full/10.5465/amr.2024.0311 | Just a moment... | 
+403 | https://thenewstack.io/forward-deployed-engineer-fde-openai/ | Just a moment... | 
+200 | https://www.cnbc.com/2026/07/02/microsoft-commits-2point5-billion-6000-employees-ai-implementation-unit.html | Microsoft commits $2.5 billion, 6,000 employees AI implementation unit | Microsoft is the latest tech company to form a business focused on helping customers understand and implement artificial intelligence.
+403 | https://www.fastcompany.com/91541878/google-box-ceos-say-this-is-the-most-in-demand-job-in-tech | fastcompany.com | 
+403 | https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408 | Security verification | Financial Times | 
+401 | https://www.marketwatch.com/story/palantir-pioneered-the-hottest-job-in-tech-its-legions-of-copycats-may-not-succeed-bdd581e3 | marketwatch.com | 
+403 | https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html | nytimes.com | 
+401 | https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/ | reuters.com | 
+200 | https://www.theinformation.com/briefings/google-hire-hundreds-engineers-help-customers-adopt-ai | Google to Hire Hundreds of Engineers to Help Customers Adopt Its AI — The Information | Google plans to hire hundreds of engineers to help customers start using its business-focused AI products, according to a person familiar 
+401 | https://www.wsj.com/articles/ai-startups-have-a-new-old-secret-weapon-forward-deployed-engineers-d18ee609 | wsj.com | 

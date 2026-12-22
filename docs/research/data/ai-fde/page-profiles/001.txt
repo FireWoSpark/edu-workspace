@@ -1,0 +1,20 @@
+bytes 218553 | 正文取自 main | 段落 55 | 字数约 3435 | 主题词 8
+标题: Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups | Andreessen Horowitz
+描述: Enterprises buying AI are like your grandma getting an iPhone: they want to use it, but they need you to set it up.
+站点: Andreessen Horowitz | 作者线索: Joe Schmidt, a16z | 发布时间字段: 2025-06-04T14:48:20+00:00
+日期(最早~最新): 2025-06-04 ~ 2025-06-04
+标题层级(11): h1:Trading Margin for Moat: Why the Forwa | h2:The PLG obsession vs. historical reali | h2:The implementation necessity | h2:Agents become active coworkers | h2:Agent onboarding can learn from human  | h2:Startups should aim to become the syst | h2:Best practices for teams building thei | h2:Addressing the counterarguments | h2:A critical element of any elite agenti | h2:Expert News by a16z | h2:Expert News by a16z
+   Enterprise Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups Joe Schmidt Posted June 4, 2025
+   Trading Margin for Moat: Why the Forward Deployed Engineer Is the Hottest Job in Startups Table of Contents
+   It turns out dethroning Salesforce isn’t as simple as spinning up an OpenAI-enabled voice agent. Companies attempting to replace core workflows owned by legacy systems of record with lightweight, wrapper-like integrations too ofte
+   For the better part of the last decade, it’s been broadly assumed that product-led growth (PLG) is superior to implementation-heavy enterprise software. The allure is obvious: PLG promises greater scalability and higher margins. T
+   During platform shifts, however, companies have room to experiment and build more intricate products that don’t follow this standardized formula. Salesforce, ServiceNow, and Workday did this during the transition from on-premise t
+   Salesforce, ServiceNow, and Workday were able to achieve success because they did a significant amount of implementation work. Enterprise AI products have an even more pronounced implementation requirement, as they require deep in
+   Category-defining companies like Salesforce and ServiceNow became indispensable largely because of their ability to integrate with a company’s internal systems and context:
+   Salesforce is only valuable when configured with the right fields for tracking sales data
+   ServiceNow only works when ITSM workflows are properly integrated and orchestrated
+   Workday requires extensive HR data migration and configuration
+   This customization effort initially results in lower gross margins and higher burn rates. At IPO, ServiceNow’s gross margin was 63.2%, and Workday’s was just 54.1% — far below the ideal ~80% for software. Even Salesforce, generall
+   These complex businesses are easiest to build early in a platform shift, when workflows are still taking shape and the payoff for replacing an entire system of record is highest. No company would replace a core system like a CRM w
+   The AI platform shift is different from — and in some ways more exciting than — the previous transitions to cloud or mobile because the implementation work required to make agentic experiences can itself be streamlined and automat
+   Once those workflows and behaviors are established, these companies possess “moats” that allow them to increase prices and build implementation ecosystems. Such pricing power is reflected in increased gross margin percentages over

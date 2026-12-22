@@ -1,0 +1,20 @@
+bytes 54274 | 正文取自 article | 段落 42 | 字数约 3059 | 主题词 38
+标题: The Forward Deployed Engineer — Peter Idah
+描述: Job postings grew 800% in a year. $7 billion committed in six months. And the structural mistake almost everyone is making. A complete guide to what the FDE role actually is.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-12-01 ~ 2026-07-22
+标题层级(11): h2:The moment that explains everything | h2:The two steps, and why almost everyone | h2:The question worth asking | h2:Why a software company reached for a m | h2:What the role actually looks like | h2:Three roles wearing the same name | h2:The career risk nobody mentions upfron | h2:What a real FDE actually is | h2:How to tell if a function is really co | h2:How to hire for this | h2:If you are already in this role
+   There is a job title spreading through the market right now faster than almost any other in the history of software engineering. Forward Deployed Engineer. Job postings grew over 800 percent in a single year. [1] In the first half
+   The two steps, and why almost everyone stops at one A real forward deployed function has two steps. Step one 01 Deploy and deliver The engineer deploys. They solve the customer's problem, get the product working in a difficult env
+   Step two 02 Bring it back Everything discovered in the field flows back into the product. The broken thing becomes a feature. The workaround becomes a roadmap item. The gap becomes the next version. Most companies stop at step one
+   When step two works, every hard deployment makes the product stronger for every deployment that follows. The most difficult customers produce the most product learning. The pain one engineer absorbs in the field becomes the moat a
+   The practitioners who have lived this role have a phrase for it: the pain is the moat.
+   When companies only do step one, they have a deployment team. A useful team. A team that generates revenue. But a team whose value is entirely transactional. Customer goes live, FDE moves on, the product is identical to what it wa
+   That is where most companies running this function right now are. They hired the title. They built step one. They measured deployment speed. And they called it a forward deployed engineering function.
+   The question worth asking The $7 billion committed to FDE-style deployment in the first half of 2026 is mostly funding step one at industrial scale. Faster deployments. More clients per engineer. Lower cost per seat. Every enterpr
+   A BCG study of 800 public companies published in February 2026 put numbers behind the intuition. [6] The correlation between a company's automation potential and its actual margin growth: essentially zero. "Gen AI is delivering re
+   The venture capital framing is sharper still: the moat is not the model. Every company can access the same frontier models. The advantage has shifted to how organisations convert common tools into something uncommon.
+   There is AI that makes a company faster. And there is AI that makes a company genuinely harder to copy. Most companies chasing FDE deployments right now are building the first kind and calling it transformation.
+   The second kind is AI that compounds, that builds on what the company uniquely knows, that makes each deployment smarter than the last because of what was learned in the previous one. That is what step two actually produces. Not a
+   Speed without compounding is just expensive. And right now, most of the $7 billion is buying exactly that.
+   Why a software company reached for a military term Forward deployed is a military concept. In combat operations, forward deployed units operate at the edge of the known, ahead of the support infrastructure, inside the environment 

@@ -1,0 +1,11 @@
+bytes 292339 | 正文取自 article | 段落 5 | 字数约 587 | 主题词 24
+标题: What’s a forward deployed engineer? A hybrid tech consulting role on the rise | CIO
+描述: As AI becomes increasingly commonplace and complex, a consulting-type role has emerged to help customers and clients bridge the transition when integrating AI services and products into business proce
+站点: CIO | 作者线索: - | 发布时间字段: December 14, 2026
+日期(最早~最新): 2026-03-02 ~ 2026-12-21
+标题层级(4): h2:What is a forward deployed engineer? | h2:Forward deployed engineer roadmap | h2:FDE certification and training | h2:Forward deployed engineer salary
+   What is a forward deployed engineer? Forward deployed engineer (FDE) is an emerging customer-facing role in tech that helps organizations bridge gaps between engineering and clients or customers by embedding workers directly in a 
+   Forward deployed engineer roadmap FDEs are primarily responsible for managing and solving customer problems in a short window of time. They’re typically placed at organizations short-term, so it’s a role that can require regular t
+   This engineering role requires a basic understanding of programing fundamentals, backend and databases, AI engineering, cloud and deployment, and enterprise problem-solving. Relevant technical skills include: Python fundamentals o
+   As the role becomes more popular, you can find a handful of FDE-specific online learning courses that can help you develop further. AWS Partner: Forward Deployed Engineer (FDE) GSDC Certified Forward Deployed Engineer IBM Forward 
+   Careers Data Engineering Analytics Artificial Intelligence Emerging Technology IT Management

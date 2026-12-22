@@ -1,0 +1,106 @@
+命名	repo	socratic tutor skill
+命名	repo	socratic skill
+命名	repo	socratic questioning skill
+命名	repo	socratic method skill
+命名	repo	socratic teacher skill
+命名	repo	socratic learning skill
+命名	repo	socratic teaching skill
+命名	repo	socratic tutor agent
+命名	repo	socratic tutor
+命名	repo	socratic tutor ai
+命名	repo	socratic tutorbot
+命名	repo	socratic ai tutor
+命名	repo	guided learning skill
+命名	repo	guided inquiry skill
+命名	repo	guided discovery tutor
+命名	repo	inquiry-based learning skill
+命名	repo	learning coach skill
+命名	repo	learning mentor skill
+命名	repo	ai tutor skill
+命名	repo	tutor skill
+命名	repo	study coach skill
+命名	repo	metacognitive tutor
+命名	repo	reflective tutor skill
+命名	repo	productive struggle
+命名	repo	cognitive forcing function
+命名	repo	cognitive offloading tutor
+命名	repo	khanmigo skill
+命名	repo	khanmigo prompt
+命名	repo	khanmigo clone
+命名	repo	tutor copilot
+命名	repo	study mode skill
+命名	repo	learning mode skill
+命名	repo	teach me skill
+命名	repo	mentor skill learn
+命名	repo	"do not give the answer" tutor
+命名	repo	"without giving the answer" tutor
+命名	repo	"never gives the answer"
+命名	repo	"not give the answer" skill
+命名	repo	"refuses to" answer tutor
+来源	repo	socratic programming tutor
+来源	repo	socratic code tutor
+来源	repo	socratic cs tutor
+来源	repo	codehelp
+来源	repo	"code help" "guardrails" llm
+来源	repo	socratic writing tutor
+来源	repo	socratic essay tutor
+来源	repo	argument writing tutor socratic
+来源	repo	research writing coach
+来源	repo	paper reading tutor
+来源	repo	literature review tutor agent
+来源	repo	socratic medical tutor
+来源	repo	socratic math tutor
+来源	repo	math tutor no answers
+来源	repo	feynman technique skill
+来源	repo	feynman tutor
+来源	repo	socratic role play education
+来源	repo	case study simulation students ai
+来源	repo	intelligent tutoring system llm
+来源	repo	intelligent tutoring system open source
+来源	repo	llm tutor guardrails
+来源	repo	socratic vs code
+来源	repo	socratic extension tutor
+来源	repo	teaching agent socratic
+来源	repo	tutoring agent framework
+中文	repo	苏格拉底 skill
+中文	repo	苏格拉底式 教学
+中文	repo	苏格拉底 导师
+中文	repo	苏格拉底 提问 教学
+中文	repo	引导式 教学 skill
+中文	repo	不直接给答案
+中文	repo	不给答案 导师
+中文	repo	费曼 学习法
+中文	repo	费曼 skill
+中文	repo	科研写作 导师
+中文	repo	论文 精读 skill
+中文	repo	文献阅读 skill
+中文	repo	思维脚手架
+中文	repo	启发式 教学 agent
+中文	repo	AI 导师 skill
+相邻	repo	socraeval
+相邻	repo	socraticlm
+相邻	repo	socratic benchmark llm
+相邻	repo	jill watson
+相邻	repo	khanmigo
+相邻	repo	ai literacy tutor
+相邻	repo	"learning mode" claude
+相邻	repo	"guided learning" gemini
+相邻	repo	ai study mode
+命名	code	filename:SKILL.md socratic
+命名	code	filename:SKILL.md "socratic method"
+命名	code	filename:SKILL.md "do not give the answer"
+命名	code	filename:SKILL.md "don't give the answer"
+命名	code	filename:SKILL.md "without giving the answer"
+命名	code	filename:SKILL.md "never give the answer"
+命名	code	filename:SKILL.md khanmigo
+命名	code	filename:SKILL.md "guided discovery"
+命名	code	filename:SKILL.md "productive struggle"
+命名	code	filename:SKILL.md 苏格拉底
+命名	code	filename:SKILL.md 费曼
+命名	code	filename:SKILL.md "study mode"
+命名	code	filename:SKILL.md "learning mode"
+命名	code	filename:SKILL.md "guided inquiry"
+来源	readme	"socratic tutor" in:readme
+来源	readme	"engagement gate" in:readme
+来源	readme	codehelp in:readme
+来源	readme	"socratic" "tutor" "SKILL.md" in:readme

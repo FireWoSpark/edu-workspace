@@ -1,0 +1,19 @@
+bytes 257458 | 正文取自 body | 段落 13 | 字数约 2336 | 主题词 26
+标题: Stop treating FDE as optional: Your AI Flywheel will not spin without it - HFS Research
+描述: Who actually wires AI into your live systems, governs it in production, and makes it keep working?
+站点: HFS Research | 作者线索: Phil Fersht,Saurabh Gupta | 发布时间字段: 2026-03-09T14:44:41+00:00
+日期(最早~最新): 2026-03-06 ~ 2026-03-10
+标题层级(8): h1:Stop treating FDE as optional: Your AI | h2:Authors | h2:Related | h2:Related | h3:Login | h3:Register | h3:Phil Fersht CEO and Chief Analyst | h3:Saurabh Gupta President, Research and 
+   Market & provider research Challenger Series
+   Research Coverage Enterprise Innovation Generative Enterprise
+   OneOffice Mindset & Horizon 3 Innovation
+   Business Services Customer and Employee Experience
+   Industries Banking and Financial Services
+   About Us About HFS Our Team The HFS OneCouncil Global Advisory Board Strategic Alliances In the News Careers
+   If you don't have an account, Register here
+   Point of View Stop treating FDE as optional: Your AI Flywheel will not spin without it March 9, 2026
+   Enterprise technology leaders are drowning in AI commentary. LLMs. Agents. Vibe coding. The analyst decks keep coming. But the hard question nobody is answering is this: Who actually wires AI into your live systems, governs it in 
+   Sign in to view or download this research.
+   Register Insight. Inspiration. Impact. Register now for immediate access of HFS' research, data and forward looking trends. Get Started
+   Authors Phil Fersht CEO and Chief Analyst Saurabh Gupta President, Research and Advisory Services Related Outcome-based AI pricing is a fantasy until you define the outcome Give employees a benefits budget that outlasts the job Le
+   The trusted analyst partner to help you tackle challenges, make bold moves, and bring big ideas to life.

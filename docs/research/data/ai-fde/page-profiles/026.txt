@@ -1,0 +1,20 @@
+bytes 9817 | 正文取自 article | 段落 22 | 字数约 824 | 主题词 24
+标题: Building an FDE Motion | Jay Goel
+描述: How to think about building an FDE org
+站点: Jay Goel | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-06-05 ~ 2026-06-05
+标题层级(3): h2:How to measure ROI | h2:To charge or not to charge? | h2:Summary
+   This is an opinionated guide on how, as an organization, to structure your FDE motion. The goal is to share a financial framework for decideing where and how you deploy the team.
+   This assumes that you have identified a need for FDE: there’s a last-mile gap between what the product does out of the box and what a customer needs to activate. These are high-value customers and you’ve decided it’s worth putting
+   FDEs, by definition, are engineers. They are building new features, fixing bugs, writing one-off scripts to pull data, and bulk loading customer configurations into the system. As with all engineering, FDE output should be multipl
+   It's helpful to have a sense of the ROI for FDE projects. (Certainly your finance team will want justification when FDE inevitably wants more headcount.)
+   Revenue attribution. FDEs should track revenue associated with things they've built. That is, “without FDE’s involvement, we would not have landed the deal.” This can be further broken down to pre-sales (new account activation) an
+   Multiplicative efforts. A common failure mode is to forever build one-off features. FDEs should either build things that can be fully launched in the product, or have a commitment from the rest of eng to “productionize” the work. 
+   Reduce onboarding costs. FDEs should be building tools and automation that make it easier to onboard and support customers. Every manual SQL query should turn into a user-downloadable report or a CSV import. Invest in working demo
+   As a bonus: in the year 2026 you should be enabling your CSMs to vibe code their own tools. What are the safe, observable, roll-back-able APIs you can build to enable this?
+   I am generally in favor of charging customers for FDE work.
+   Customers have skin in the game and tend to move quicker to make good on their investment.
+   It is a fantastic lever to reduce scope creep and agree upon a definition of “done.” Fees help separate nice-to-have features from actual blockers.
+   Pricing conversations give information about PMF (”your competitor already offers this for free out of the box”)
+   The dollar (and the hour) is the lingua franca across all business units on both your and the customer’s side. For example, it helps a decision-maker unblock when someone in the chain is delaying a project - and running up a tab. 
+   FDE may or may not choose to take on a project - they’re in the driver's seat for prioritization.

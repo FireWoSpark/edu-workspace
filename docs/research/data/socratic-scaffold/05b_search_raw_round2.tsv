@@ -1,0 +1,606 @@
+ECNU-ICALK/EduChat	974	111	2025-07-18	False	None	命名2	An open-source educational chat model from ICALK, East China Normal University. 开源中英教育对话大模型。(通用基座模型，GPU部署，数据清理	
+FeijiangHan/PaperForge	932	35	2026-12-20	False	None	科研2	The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years 	
+WenyuChiou/ai-research-skills	758	56	2026-12-20	False	MIT	科研2	Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscr	
+lingzhi227/agent-research-skills	505	51	2026-02-27	False	None	科研2	Skills for Claude Code — deep-research: systematic academic literature review	
+yushui2022/MathModel-Skill	466	29	2026-12-15	False	MIT	科研2	Agent-native mathematical modeling workflow skills for Trae, Claude Code, and Codex, covering problem parsing,	
+chtc66/academic-skills	384	28	2026-04-05	False	MIT	科研2	Academic workflow skills for paper reading, survey writing, experiment summarization, rebuttal drafting, and w	
+zheng95z/teach-yourself-research	336	12	2024-04-30	False	CC0-1.0	科研2	This repo is expected to help you develop basic research skills, including technical writing, paper reading, p	
+KalarisLabs/research-agent-skills	316	43	2026-12-20	False	NOASSERTION	科研2	Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypothes	skills/scientific-writing/SKILL.md
+ymx10086/ResearchClaw	311	34	2026-04-04	False	NOASSERTION	科研2	ResearchClaw is a personal AI assistant built for research: fast to set up, easy to run locally or in the clou	
+ai4s-research/ai4s-skills	285	28	2026-07-28	False	MIT	科研2	Open-source agent skills for AI for Science: topic exploration, literature survey, experiments, paper writing,	
+stephenlzc/AI-Powered-Literature-Review-Skills	255	29	2026-09-07	False	MIT	科研2	AI驱动的系统性学术文献回顾工具 | AI-Powered Literature Survey Tool with 8-Phase Workflow & Agent Swarm Architecture	
+Polaris-Aeterna/loom-notes	184	13	2026-06-29	False	NOASSERTION	学习科学2	A gorgeous XeLaTeX class + Claude skill for fill-in study notes — read and fill, learn by active recall.	
+sodalone/paper-reading-skill	157	10	2026-08-05	False	None	科研2		
+Gaoyuan-0423/biomedical-paper-reader	153	2	2026-12-01	False	MIT	科研2	生物医学论文精读 Skill 与本地阅读 App：逐图解析、证据评估、研究设计借鉴，支持中文、英文及双语报告。 | Biomedical paper-reading skill & local app: figure a	
+junshi-research/research-junshi	135	6	2026-09-16	False	Apache-2.0	科研2	A Claude Code/Codex skill that acts as your daily 军师 (strategic research advisor).	
+xingtaxueshu/literature-review-skills	135	7	2026-11-02	False	MIT	科研2	五个开源文献综述 agent skills：问题提炼、综述模块、方法比较、矛盾梳理、研究空白发现 | Five open agent skills for literature reviews: question ref	
+ShaishavMaisuria/research-paper-lifecycle-skills	130	32	2026-10-24	False	Apache-2.0	科研2	42 AI agent skills for literature review, academic writing, citation verification, conference submission, rebu	
+ktaletsk/learn-codebase	128	5	2026-10-18	False	MIT	命名2,学习科学2	The anti-vibe-coding skill. A Socratic tutor that teaches you codebases through questioning and active recall.	SKILL.md
+MrGeDiao/paper-reading-zh	122	4	2026-11-09	False	MIT	科研2	中文论文精读 skill：先说读了什么，数字标出处，查不到写未核验。Codex / Claude Code / Claude & ChatGPT Project	
+tririver/arc	122	22	2026-10-15	False	MIT	科研2	Agent Research Copilot (ARC) is a set of skills and tools (CLI) for theoretical physics literature review, ide	
+galaxyxora-cloud/paper-reading-skill	120	9	2026-09-28	False	MIT	科研2		
+didixuxu/didi-skills	88	9	2026-05-30	False	None	科研2	Claude Code Skills: competitive analysis, market sizing, and academic paper reading	
+Delores-Lin/paper-close-reading	73	6	2026-12-19	False	MIT	科研2,阅读2	论文精读 Skill (Paper Close Reading / Paper Reading Skill) for Claude Code, Codex & AI Agents — structured academi	
+Xiangyu-Ge/sci-writing-geors	70	5	2026-11-03	False	None	科研2	面向地理学、遥感科学、土壤学、生态学的 Claude Agent Skill 四件套：研究论文写作（sci-paper-writing）、综述与 Meta 分析（geo-review-writing）、审稿意见回复（ge	
+brycewang-stanford/lit-review-agent-tools	70	8	2026-12-21	False	CC0-1.0	科研2	🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categor	
+ZinSheng/paper-notes	68	0	2026-10-01	False	MIT	阅读2	A paper close-reading skill that turns every paper into research sense.	
+ECNU-ICALK/EduChat-Math	62	7	2024-10-20	False	None	命名2	[MM 2025] CMM-Math: A Chinese Multimodal Math Dataset To Evaluate and Enhance the Mathematics Reasoning of Lar	
+santifs/thesis-writing-skill	62	8	2026-06-11	False	MIT	科研2	AI-agent skill for scoping, structuring, drafting, and reviewing empirical theses and dissertations	
+Xinhui-Luo/research-lets-go	57	4	2026-12-17	False	MIT	科研2	「AI 深度读论文 × Obsidian 本地知识库」共同管理方法与开源 Agent Skill | Paper Reading × Obsidian Vault Co-Management (Antigravity ·	
+jaehunjung1/Maieutic-Prompting	52	5	2023-10-24	False	Apache-2.0	命名2		
+lowwwbank/anything-to-course	47	3	2026-07-07	False	MIT	命名2,学习科学2	Universal AI agent skill that turns any material into learning-science-based self-study courses with retrieval	
+xx-hub/craft-your-textbook	46	11	2026-11-16	False	MIT	命名2	本项目是 Socratopia（破卷）生态的衍生项目，是其"造书"环节的方法论沉淀，已固化为一个可复用的 skill。 让你具备亲手为自己造一本教材的能力——把一本教材（或一个领域的知识）加工成 AI 老师能拿去上课的教	
+yishuai778/paper-reading	38	4	2026-04-01	False	None	科研2	一个把论文以ppt风格给你全方位讲透，还带交互式做题理解的skill	
+sanjarbek404/Socratic-Math-Tutor	37	0	2026-04-15	False	None	命名2		
+LunarXuan/paper-reading-tutor	36	1	2026-09-05	False	None	科研2	A Codex skill for detailed, source-grounded academic paper reading	
+279object/phd-paper-reading-skill	35	1	2026-06-01	False	MIT	科研2	A Codex skill for fast batch paper reading and generating polished blog-style paper reports, used to support t	
+Kingslayer-bot/paper-reading-skill	35	1	2026-10-06	False	MIT	科研2	面向 AI agent 的通用学术论文阅读 Skill，适配实验、理论、方法、综述及观点文章。采用四问题框架与三种阅读深度，支持段落、公式和图表精读，交付可下载 Markdown 笔记并在对话中完整展示正文，兼容 Obs	
+Agentchengfeng/paper-reading-skills	33	7	2026-07-09	False	Apache-2.0	科研2	Installable Claude Code and Codex paper-reading skill with HTML annotation bridge	
+lmonkt/ostep-socratic-tutor	33	11	2026-03-11	False	None	命名2	基于苏格拉底式教学法的《操作系统导论》(OSTEP) AI 助学系统。提供核心 Prompts (main 分支) 及 包含自动化转换脚本与完整配置的参考实现 (demo-full 分支)。	
+neverbiasu/awesome-research-skills	33	13	2026-12-21	False	CC0-1.0	科研2	Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 158 skills curated one directory	
+Zsun79/LitReviewSkill	31	6	2026-06-08	False	None	科研2	LitReview Skill is an installable agent skill for end-to-end literature review generation. It helps agents con	
+fuhaoda/stats-paper-writing-agent-skills	31	2	2026-02-13	False	NOASSERTION	科研2		
+smashburger-dev/socratic-workshop	31	2	2026-12-14	False	MIT	命名2	AI tutor / learning skill for Claude Code & Codex. Learn any topic by explaining it: Socratic hints, source-gr	
+LvvUP/academic-writing-assistant	30	1	2026-12-01	False	AGPL-3.0	科研2	让 AI 帮你改论文，但不改你的数据和结论。适用于各学科的学术写作 Agent Skill：论文润色、中英互译、章节起草、学位论文与开题报告、基金申请书、审稿回复、投稿材料与参考文献格式整理；数值、引用和结论强度原样保留	
+michael-uplive021/learning-practice-coevolution	30	0	2026-07-21	False	MIT	学习科学2	An agent skill that turns reading into active recall, critique, and real-task practice—so you can use what you	
+nodo-labs-uk/socratui	30	3	2026-12-11	False	NOASSERTION	命名2	A Socratic tutor in your terminal: a skill map that persists, spaced review by questioning, and flashcards for	
+Linchunhui/PaperReading-skills	29	4	2026-12-02	False	MIT	科研2	论文阅读skills for claude code	
+xiaofengShi/paper-reading-skill	29	4	2026-12-17	False	MIT	科研2	Agent skill for visual, source-grounded paper reading: one standalone HTML atlas of methods, equations, and ex	
+AlessandroCaforio/Academic-Writing	28	10	2026-03-31	False	MIT	科研2	Multi-agent Claude Code workflow for writing an empirical economics Master thesis — 17 agents, 8 rules, 11 ski	
+ericluo04/claude-academic-workflow	28	3	2026-12-16	False	NOASSERTION	科研2	Academic research workflow for Claude Code: 20 skills covering causal inference (DiD, RDD, IV, synthetic contr	
+Zhangyanbo/vibe-paper-writing	27	1	2026-02-28	False	MIT	科研2	An Agent Skill for writing academic papers in natural language — integrates chat logs, emails, and notes into 	
+Piaoxuemoli/Auto-college	26	0	2026-10-10	False	MIT	科研2	Agent-neutral skills for verifiable AI output: realistic terminal screenshots, lab reports, auto-research, pap	
+ozzyzhou99/critical-integrative-review-skill	26	1	2026-08-09	False	MIT	科研2	Portable Agent Skill for critical integrative literature reviews	
+vukrosic/training-law-finder	26	10	2026-12-05	False	MIT	科研2	Find formulas that predict AI training behaviour in a few days: agent team prompts, a small transformer testbe	
+MetaQiu/Trivium	24	3	2026-02-15	False	None	科研2	A multi-agent collaborative paper writing workflow, implemented as a Claude Code skill. It orchestrates Claude	
+buhuikongpan/chinese-academic-paper-writing	23	1	2026-12-20	False	MIT	科研2	中文论文/研究报告/本科毕业论文写作规范 pi Agent Skill（GB/T 7714-2015 + 知网联动文献工作流 + 去AI味质检）	
+snake-fan/Paper-Reading-Skills	23	2	2026-09-12	False	MIT	科研2	读paper的时候发现，很多时候在开始前都没明白自己要从paper中获得什么，思路总是到处跳跃，阅读效率极低。于是乎打算做这个 skills，帮助自己更快定位阅读动机，让每一次读论文可以目的明确，产出明确，不费无用功。	
+bootition/Socratopia-Local	22	4	2026-09-14	False	None	命名2		
+dsebastien/ai-skill-scholar	20	1	2026-04-16	False	MIT	科研2	Agent Skills suite for research paper discovery via OpenAlex (free, no API key): scholar-search, scholar-citat	
+Ayanami0730/paper-read-skill	19	6	2026-07-02	False	None	科研2	AI Agent prompts for deep paper reading — auto-routes to benchmark, methodology, or survey/opinion analysis fr	
+WizerdBaChe/research-advisor-kit	19	1	2026-12-10	False	NOASSERTION	科研2	Two Claude Code skills as a pair: a research-methodology advisor and a literature service whose citations are 	
+hungdn1701/bachelor-thesis-skill	19	2	2026-12-14	False	CC-BY-4.0	科研2	Agent skills for writing and reviewing bachelor theses in engineering, with honesty, logic, structure, format 	
+a-attia/scicomp-research-skills	17	1	2026-10-14	False	MIT	科研2	Agent skills + workflow templates for scientific-computing research (papers and software). Forked from Master-	
+FOURTEEN1416/academic-agent-toolkit	16	3	2026-11-18	False	NOASSERTION	科研2	250+ academic Agent skills + orchestration engine: math modeling · paper writing · LaTeX · scientific figures 	
+IcyCreamDAS/shidi-skill	16	1	2026-10-28	False	MIT	科研2	AI4S 科研 Agent 技能 | AI-for-Science research workflow skill for coding agents: literature review · experiment de	
+Windy3f3f3f3f/socratic-math-tutor	16	5	2025-12-28	False	None	命名2	SOCRATES: 基于工具增强与视觉感知智能体的数学教学系统	
+gpoesia/socratic-tutor	16	4	2023-01-26	False	None	命名2	Math tutor based on question asking	
+jsalsman/EduChat	16	8	2026-02-27	False	MIT	命名2	A Constrained LearnLM Tutor	
+icalk-nlp/Personalized-EduChat	14	2	2023-11-03	False	None	命名2		
+stephenlzc/MBA-thesis-writing-guidance	13	2	2026-08-21	False	MIT	科研2	中国 MBA/EMBA 毕业论文 AI 辅助写作指导：选题闸门、五章制、八方向理论菜单与方法规范。标准 Agent Skill，建议项目级安装。不代写。	
+sunjongos/paper-orchestra-for-claude-code	12	1	2026-04-10	False	None	科研2	World Best Practice SCI Paper Writing Skill for Claude Code — 12-Agent Pipeline with HITL, exceeding Google Pa	
+XingXingYuoos/dialectical-paper-writing	11	0	2026-12-08	False	MIT	科研2	v2.0 Agent Skill for top-venue scientific writing, Gate-0 real-demand framing, anti-Goodhart/anti-defensive-bo	
+xtr0928/socratic-tutor	11	1	2026-08-06	False	None	命名2	一个苏格拉底式的agent辅助学习工具，支持读取纯图片pdf，删去非核心功能的轻量版破卷socratopia	
+Liangzhen-Chen/literature-guide-read	10	0	2026-10-30	False	MIT	科研2	Agent skill that turns a course PDF or paper into an offline reading page: the argument mapped, close/skim/ski	
+Niko-mzz/Doctor-Ge-SCI-paper-Writing	10	3	2026-08-02	False	None	科研2	SCI paper writing Agent Skills download manifest and one-click installers for Codex	
+benrosche/socratic-tutor	10	0	2026-08-28	False	MIT	命名2	A Socratic AI tutor for VS Code that hints instead of solving	
+bstellato/ai-teaching-skills	10	1	2026-09-04	False	MIT	命名2	Harness-agnostic AI skills for Socratic tutoring and learning by teaching a novice.	ai-socratic-tutor/SKILL.md
+geonm/socratic-models-demo	10	0	2022-07-26	False	None	命名2	simple interactive web-based demo for socratic models; image captioning, auto tagging, keyword generation	
+isomoes/skills	10	0	2026-04-29	False	MIT	科研2	Custom skills for agents to support academic paper writing and thesis management	
+nuwaves/socratic-tutor	10	2	2026-11-09	False	MIT	命名2	Agent skill: strict Socratic tutor with skill map, spaced review and saved progress. Derived from Jane Street 	
+Arcadiastra/ieee-paper-writing-zh	9	0	2026-12-01	False	MIT	科研2	使用简体中文规划、撰写、修改和审查 IEEE 学术论文写作的模块化 Agent Skill，涵盖章节写作、贡献论证、引用核验与投稿规范检查。	
+JhonHander/academic-agent-toolkit	9	1	2026-06-09	False	MIT	科研2	Install MCP tools and AI research skills for literature review, deep research, paper writing, peer review, exp	
+RobbieRao/hci-paper-writing	9	0	2026-10-26	False	MIT	科研2	An open-source agent skill that diagnoses HCI contributions, traces claims to evidence, and red-teams papers b	
+mao-yifan/organize-research-literature	9	0	2026-06-30	False	MIT	科研2	A reusable agent skill for deep PDF literature review, Excel knowledge-base organization, and relevance-based 	
+peditx/research-methodology-academic-writing	9	1	2026-07-19	False	None	科研2	Comprehensive Research Methodology & Academic Writing Skill for Hermes Agent - bilingual (Persian/English), co	
+xx-hub/socratic-lens	9	5	2026-07-18	False	None	命名2	这个仓库是为了更好的利用Socratopia学习而建立的，目的是审计你造的书是否能教会读者你想教会给他们的东西	
+Haimbeau1o/leo-skill	8	1	2026-03-09	False	None	科研2	学术论文全生命周期智能 Agent 工具箱：支持初步撰写、查重降重优化与最终答辩 PPT 生成 | Academic AI Agent toolbox for the full lifecycle of thesis w	
+bblack-jewENT/-sage-socratic-math-tutor	8	0	2026-03-05	False	None	命名2		
+magic-bubblez/socratic-tutor	8	0	2026-10-25	False	None	命名2	skill to help you against passive ai consumption and spoonfeeding	
+yuanzh0u/embodied-learning	8	0	2026-12-01	False	MIT	科研2	Evidence-first Embodied AI research hub for VLA, world models, multimodal sensing, literature reviews, claim a	
+zhaochangfeng-phi/philosophy-scholar-reading	8	0	2026-09-17	False	None	阅读2	Codex skill for philosophical close reading, argument evaluation, relation mapping, and research analysis	
+Xuzhen-Li/literature-review-skills	7	4	2026-10-24	False	MIT	科研2	An agent-agnostic skill suite for writing literature reviews that stops at human gates, with every claim tied 	
+Zovo314/paper-maker	7	0	2026-04-03	False	Apache-2.0	科研2	Agent Skill for Chinese undergraduate/master's thesis writing. Hallucination-free literature search, chapter-b	
+better1593/academic-writing-rhetoric	7	0	2026-05-10	False	None	科研2	Academic writing rhetoric skill distilled from PhD thesis writing training, helping AI agents diagnose, struct	
+nodo-labs-uk/awesome-socratic-tutor	7	0	2026-11-13	False	CC0-1.0	命名2	Resources on Socratic tutoring: the method, the research, and the prompts, models and apps that teach by askin	
+wuliRothschild/scientific-review	7	0	2026-12-08	False	Apache-2.0	科研2	Agent skill for systematic literature reviews on PubMed with enforced full-text verification and independent a	
+AgileVentures/EduChat	6	9	2014-03-31	False	MIT	命名2	Embedding Chat in Educational Places	
+SuperZooper3/Voiceflow-EduChat	6	1	2024-07-22	False	None	命名2	An educational learning app where you can read expert content while discussing it with an LLM powered professo	
+ankush2204/EduChat	6	2	2017-04-09	False	None	命名2		
+08ops/Socrates	5	0	2026-12-13	False	MIT	命名2	Free PDF tutor for Windows: read your books with an AI tutor that asks questions, plus notes, highlights and s	
+JennyYan2001/review-article-synthesis	5	0	2026-08-02	False	None	阅读2	生物医学综述逐段精读及痛点分析：面向生物医学与生命科学综述的逐段精读与证据综合：评价证据强弱，识别共识、争议、研究空白与领域痛点，并支持文献核查和课题设计。A Codex skill for close reading 	
+Rayhaan1345/socratic-tutor	5	0	2026-10-23	False	MIT	命名2	Socratic Tutor by Mumbai AI Lab: a Claude plugin that teaches by asking questions	
+Xyzbolt/EduChat	5	0	2026-12-21	False	None	命名2	A Uni-Wide Chat App, working through the LAN without needing a server or internet access.	
+dungnotnull/Genealogy-Family-History-Research-Advisor-agent-skill	5	0	2026-08-13	False	None	科研2	📜 Educational AI skill for family history & genealogical research. Operationalizes the Board for Certification	
+jangtrinh/design-os-pedagogy	5	3	2026-11-17	False	NOASSERTION	命名2	Agent Teacher: a pedagogy knowledge library with open review status, a local teaching rehearsal on 3 authored 	
+nanhe17/study-flywheel-skill	5	0	2026-08-09	False	MIT	学习科学2	An evidence-driven Codex learning coach that turns any topic into a flywheel of model building, active recall,	
+profeleonp/tutor_socratico_calculo	5	0	2026-08-30	False	CC0-1.0	命名2	Un mentor socrático experto en cálculo diferencial e integral, cálculo vectorial multivariado, álgebra lineal 	
+Danny-L-Huang/Paper_CloseReading_and_Translation_skills	4	0	2026-12-05	False	MIT	阅读2	两个独立的论文辅助阅读 agent skill ，将论文变成以中文为主的本地html文件，并可在上面自由批注。面向需要高效阅读大量文献的中文母语者，尤其是对阅读的论文领域不太熟悉的人。中文将允许你更高效地阅读和理解，精读	
+GGrassia/Socratic	4	0	2026-12-16	False	Apache-2.0	命名2	Socratic mode for AI agents	
+Gabriel-Ney/llm-socratic-tutor	4	3	2026-09-16	False	MIT	命名2	System prompt de tutoria socrática para Lógica de Sistemas e Modelagem de Dados (funciona em qualquer LLM com 	
+GitExcited/Socratic	4	0	2026-01-28	False	MIT	命名2	Agent tutor that helps you code	
+Rezkymaulanaidh/rezky-agent-skill	4	0	2026-12-19	False	MIT	科研2	Quality gate for AI agent deliverables: papers, slides, spreadsheets, code, and analyses. Four tiers, source-t	
+RiccardoBiosas/maieutic-v1	4	0	2025-12-07	False	None	命名2	Redux-style immutable state management for LLM conversations, with deterministic replay, time-travel debugging	
+TawanaH/Note-Creator	4	0	2026-12-08	False	MIT	学习科学2	A Claude Code skill that generates comprehensive, interactive study guides from raw course materials. Feed it 	
+TheAIbreakfastclub/scientific_english_agents-public	4	0	2026-12-17	False	NOASSERTION	命名2	Open-source AI pedagogical system for teaching scientific English (EST/EAP) in higher education. Aligned with 	
+cadillacyz/CPA-tutor	4	0	2026-08-10	False	MIT	学习科学2	Free US CPA exam tutor skill for Claude Code — grounds answers in the real AICPA Blueprint, quizzes via active	
+dungnotnull/Forensic-Document-Examination-Research-Advisor-agent-skill	4	0	2026-08-13	False	None	科研2	🔍 Evidence-based forensic document analysis advisor grounded in ASTM standards and NAS 2009 scientific validit	
+dungnotnull/Historical-Cartography-Antique-Map-Research-Advisor-agent-skill	4	0	2026-08-13	False	MIT	科研2	🗺️ Research-backed historical map advisor bridging cartographic projection history (Mercator 1569, Bonne 1752,	
+dungnotnull/animal-behavior-research-analyst-agent-skill	4	0	2026-08-13	False	None	科研2	🐾 Evidence-based animal behavior research advisor integrating 35+ peer-reviewed papers. Features 9 comprehensi	
+dungnotnull/epigraphy-inscription-research-advisor-agent-skill	4	0	2026-08-13	False	None	科研2	🏛️ Research-backed epigraphic research advisor. Cross-references ancient inscriptions with global databases (T	
+dungnotnull/speed-reading-active-recall-coach-agent-skill	4	0	2026-07-02	False	None	学习科学2,阅读2	🧠 An evidence-based reading and retention coach. Combines realistic speed-reading diagnostics with active reca	
+eatdolronbeen-dot/claude-academic-skill	4	0	2026-05-21	False	MIT	科研2	Agent-Native academic research skill for Claude Code: paper search, structured reading, Socratic review, metho	
+gxgeek-n/wenqu-mem	4	0	2026-11-08	False	NOASSERTION	科研2	浙大MEM工程管理硕士学位论文全流程写作技能包｜21个Claude Code+Codex技能：写作·范文语体·降AIGC去AI味·文献·审稿·LaTeX(zjuthesis)·Word·答辩 | MEM master t	
+huashu996/Paper-agent	4	1	2026-11-14	False	None	科研2	面向科研论文与学位论文写作、修订、引用和排版的 Codex 技能，注重证据核验与内容保真。 | A Codex skill for research paper and thesis writing, revision,	
+kaixiad/RetainCraft	4	1	2026-05-24	False	MIT	学习科学2,阅读2	基于循证学习科学的AI互动学习协议skill.AI agent skill for evidence-based interactive learning: spaced repetition, active recal	SKILL.md
+kayaduster607-jpg/learning-planner-skill	4	0	2026-10-26	False	MIT	学习科学2	Claude Code 学习规划师 | 出卷测评定位水平→科学规划个性化学习路径 | Supports programming, languages, exams (IELTS/TOEFL/CET), design, m	
+melisasvr/Socratic-Math-Tutor	4	1	2026-12-19	False	MIT	命名2		
+memgrafter/pi-socratic-tutor-mode-extension	4	0	2026-02-19	False	None	命名2		
+mhyrzt/virastar	4	0	2026-08-16	False	MIT	科研2	Virastar — A production-oriented agent skill for Persian academic writing, proofreading, and thesis editing, w	
+siberius/study-prompts	4	0	2026-11-24	False	CC0-1.0	命名2	Source-based study prompt library: master prompt + 15 study modes for Gemini Notebook, ChatGPT, Claude and oth	
+BettyXu2001/awesome-academic-writing-skills	3	1	2026-08-09	False	MIT	科研2	A discipline-agnostic Agent Skills suite for literature review, research design, data analysis, thesis writing	
+Bingtuu/maieutics	3	0	2026-07-03	False	MIT	命名2	A Socratic AI skill that gives zero answers — one disciplined question at a time, until you birth clarity from	
+HwanieKim/Socratic_Tutor	3	1	2025-08-18	False	MIT	命名2		
+all666666all/mastery-loop	3	2	2026-06-20	False	MIT	学习科学2	Turn any study material into a spaced-repetition mastery loop: AI-generated active-recall items plus a real FS	
+ayoubelfaqir1-ops/concept-map-skill	3	0	2026-12-17	False	MIT	科研2	Turn any technical topic into an interactive, step-by-step concept map. An AI agent skill for Claude, Codex an	
+cli1980/manuscript-studio	3	0	2026-11-22	False	NOASSERTION	阅读2	An open collection of composable Agent Skills for literary writing, close reading, editing, and translation—wi	
+dungnotnull/Gemstone-Precious-Metal-Authentication-Research-Advisor-agent-skill	3	0	2026-08-13	False	None	科研2	💎 Educational AI skill for gemstone & precious metal authentication research. Grounded in GIA 4Cs diamond fram	
+ooooooomygosh/paper-research-coach	3	0	2026-11-24	False	MIT	阅读2	A source-grounded research reading coach with a local PDF workbench, Zotero sync, and portable agent skill.	
+JunChenRUC/Deep-Learning-Seminar	2	3	2016-06-17	False	None	阅读2	The Deep Learning Seminar is for both graduate and undergraduate students that have special interests on Deep 	
+Norma-Vault/recall-quiz	2	0	2026-06-23	False	MIT	学习科学2	Agent Skill that quizzes you on its own answers — one multiple-choice question after each substantive reply, g	
+Poisoneddiety/claude-skills-for-humanities	2	0	2026-07-30	False	MIT	阅读2	Five ready-made Claude Skills for students in disciplines that run on close reading, argument, and citation ra	
+RabiahKadir/Educhat-v1.0-openai	2	0	2023-08-02	False	None	命名2		
+RabiahKadir/Educhat-v2.1.0	2	0	2023-08-02	False	None	命名2		
+RabiahKadir/Educhat-v2.1.1	2	0	2023-08-02	False	None	命名2		
+RabiahKadir/Educhat-v3	2	0	2023-08-02	False	None	命名2		
+SinanHammer/thesis-style-learner	2	0	2026-11-09	False	MIT	科研2	Agent Skill that distills writing style from previous theses and generates style-consistent academic content.	
+William7j/socratopia-card-forge	2	0	2026-07-23	False	None	命名2	Local Anki card conversion tool with OpenAI-compatible generation and AnkiConnect import	
+agencekoeki/seo-audit-for-claude-code	2	0	2026-12-19	False	MIT	命名2	Technical SEO audit toolkit powered by Claude Code. Each audit is a maieutic agent that guides you through dat	
+ahpxex/readaware.skill	2	0	2026-06-12	False	None	阅读2	陪你精读一本长篇的 Claude Code 插件：onboarding 访谈阅读偏好、ingest 把书导入成可定位结构、read 逐段共读。A close-reading companion plugin.	
+flexfengfeng/LearnAnything	2	1	2026-07-17	False	None	学习科学2	Claude Code skill: 10-step AI-assisted learning loop (STORM perspectives, active-recall exam, Feynman loop, ch	
+govinda610/teacher-mode-skill	2	0	2026-05-31	False	None	命名2	Adaptive Socratic teacher skill for AI coding agents — Pi, Claude Code, Codex, Antigravity, Gemini CLI, and mo	
+gracewylu/educhat	2	0	2016-03-13	False	None	命名2		
+kaztronaut1014/EduChatbot	2	0	2026-06-10	False	None	命名2		
+kkcalarouy/active-recall-coach	2	0	2026-11-24	False	MIT	学习科学2	本地优先的 Codex Skill，将笔记、PDF 和 DOCX 课程资料转换为带来源引用的主动回忆题，追踪薄弱主题并安排间隔复习。	
+mio929/jiege-writing	2	0	2026-11-30	False	MIT	科研2	把中文课程论文从作业要求做到可提交的 Word 成稿：读要求、核验文献、写正文、排版、自检。面向 Claude Code / Codex / Antigravity 的 Agent Skill。	
+mohamedhadyashry/medical-research-thesis-supervisor	2	1	2026-07-14	False	MIT	科研2	A Claude Agent Skill that turns Claude into a rigorous medical research supervisor — search strategy, evidence	
+proindra/handbook-anything	2	0	2026-12-10	False	MIT	科研2	Turn anything you learn into illustrated PDF handbooks, concept maps and study notes. An open-source Agent Ski	
+qinjin1021/Socratis	2	0	2026-09-08	False	None	命名2	A Socratic tutor using maieutic questioning. It poses thoughtful prompts to help you reason through problems a	
+sheepxux/closebook	2	0	2026-11-02	False	MIT	学习科学2	Make knowledge actually stick, with the most efficient methods: an Agent Skill for retrieval practice, spaced 	
+socralab/socratopia	2	0	2026-11-26	False	NOASSERTION	命名2	📚 Learn any book with AI companions who teach the way Socrates did. 730+ free textbooks, 7 languages. Official	
+spencerbraun/socratic_models_app	2	0	2022-06-24	False	None	命名2	A Streamlit app to run Socratic Models over YouTube videos.	
+victorSejournes22005043/MaieutIC	2	0	2025-06-11	False	None	命名2	M@ieutIC	
+xiaolu-ai26/video-close-reading	2	1	2026-10-22	False	MIT	阅读2	拉片 Skill：用原片帧号和视听证据拆解视频，输出复刻规格与可视化报告	
+yggie/EduChatSpike	2	2	2014-03-12	False	MIT	命名2		
+zhangjunhuan846-hash/research-topic-selection-skill	2	0	2026-06-21	False	None	科研2	分享一点自己做的skill，基于检索领域的论文摘要，汇总研究报告	
+2000222/Socratic-Models-ChatGLM	1	0	2026-04-04	False	MIT	命名2	Multi-modal Interactive Control of Robotic Arm based on Offline Large Language Models	
+AgenticJack/Maieutic	1	0	2026-09-27	False	MIT	命名2	An AI managed and facilitated PKM system using Obsidian	
+ArasaniRohithReddy/LearningOS	1	0	2026-08-09	False	MIT	命名2	LearningOS (Drona) — an AI Learning Operating System for GitHub Copilot: 129 specialist agents, 510 reusable s	
+Calvinkub/awesome-claude-study-skills	1	0	2026-11-21	False	MIT	学习科学2	Curated Claude Skills for studying: active recall, flashcards, exam quizzes, study guides, mind maps	
+CamellionKid/philosophy-original-text-commentary	1	0	2026-04-26	False	MIT	阅读2	Obsidian Raw-to-Wiki close-reading commentary skill for philosophy original texts	
+Daniel-Sun-9527/study-coach-skill	1	0	2026-05-16	False	MIT	学习科学2	A Chinese-first study coach skill for Codex and SKILL.md-compatible agents. Turns learning materials into stud	
+Gaoliang05/humanities-research-suite	1	0	2026-06-06	False	None	阅读2	人机协作式人文学术研究 Codex 技能套件，支持选题设计、史料批判、细读、论证规划、论文修订与引文核验。Human-in-the-loop humanities research skill suite for res	
+Icarus603/biz-research-skills	1	0	2026-06-04	False	MIT	科研2	Claude Code skill suite for academic research in business/social science — literature discovery, reading, topi	
+Imad7777/research-design	1	0	2026-12-17	False	None	科研2	科研选题与实验设计 Agent Skill / Research Topic Selection & Experiment Design skill for HCI & CSCW	
+Jin-C137/read-paper	1	0	2026-08-11	False	MIT	阅读2	A Claude Code skill that turns a research paper PDF into a single self-contained HTML close-reading note, with	
+Loffee5422/study-papers-skill	1	0	2026-09-01	False	MIT	学习科学2	AI skill for active research-paper study using cascading reveal, prediction, retrieval practice, critique, and	
+NDT0808/educhat	1	0	2026-05-27	False	None	命名2	Scientific research topic	
+P60tdi/claude-code-concept-map	1	0	2026-02-28	False	MIT	科研2	Interactive concept map for understanding Claude Code's plugin system — Plugins, Skills, Agents, Hooks, MCP Se	
+This-is-wwtVk/vk-bilingual-study-notes	1	0	2026-09-22	False	MIT	阅读2	An Agent Skill that turns English academic materials into structured Chinese close-reading study notes.	
+Vithanco/mapping-skills	1	0	2026-12-20	False	Apache-2.0	科研2	Draw and review IBIS maps, Concept Maps, Timelines and other Vithanco diagrams, locally: the engine runs in No	
+William7j/socratopia-anki-mcq-converter	1	0	2026-06-22	False	MIT	命名2	Convert Socratopia txt flashcards into clickable Anki multiple-choice cards.	
+Zfinity-alph/language-study-coach	1	0	2026-10-09	False	None	阅读2	A Russian and English learning skill for Chinese-speaking learners, featuring close reading, grammar explanati	
+aalzo/maieutics	1	0	2024-05-27	False	MIT	命名2		
+abertanha/socrates	1	1	2026-10-09	False	None	命名2	Maieutic agent harness for conceptual domain modeling, built on deepagents	
+aravindakrishnanl/educhat-recommender	1	3	2025-11-18	False	None	命名2		
+autoloading8822/concept-to-story-skill	1	0	2026-09-20	False	MIT	学习科学2	Turn book PDFs into concrete stories, memory anchors, and active-recall lessons for deeper learning.	
+carlosceja27/ai-tutor	1	0	2026-07-02	False	NOASSERTION	学习科学2	Evidence-based AI tutoring skill grounded in cognitive science. Enforces retrieval practice, spaced repetition	
+constantin2088/zhu-xi-close-reading-skill	1	0	2026-10-11	False	MIT	阅读2	朱熹·把一段材料真正读懂：读长文只剩印象、需要逐段理解和检验先入观点。Chinese Thinkers as Skills 系列。	
+cove9988/maieutic	1	0	2026-12-01	False	CC-BY-SA-4.0	命名2		
+dbsdurjs/socratic-model-with-langchain-streamlit	1	0	2023-11-27	False	None	命名2		
+dingdinglz/paper-annotated-html	1	0	2026-11-12	False	MIT	科研2	Claude Agent Skill: turn a paper PDF into a single-file, two-column bilingual (EN⇄中文) annotated HTML with five	
+dsspirit/study_coacher	1	0	2026-09-30	False	MIT	学习科学2	AI study coach skill: spaced repetition, retrieval practice & deliberate drills as a daily AI-driven loop — wi	
+edu-chatbot-java/Educhatbot	1	2	2026-07-15	False	None	命名2		
+flowyan/educhat	1	0	2023-07-19	False	None	命名2		
+ghostflyby/Maieutics	1	0	2026-12-21	False	Apache-2.0	命名2		
+guan-yiyun/Humanities-Academic-Paper-Reading-Studying	1	0	2026-05-11	False	None	阅读2	A humanities and social-science academic reading tutor skill for close reading, argument reconstruction, liter	
+hardychen-19/douyin-ip-growth	1	0	2026-07-17	False	MIT	科研2	Evidence-first Douyin personal IP research, topic selection, scripting, governance, and iteration skill	
+heilerm/maieutic-erp-architecture	1	0	2026-08-23	False	NOASSERTION	命名2	Open teaching materials for maieutic AI sparring in ERP architecture education	
+hikarilucky79/agent-learn-skills	1	0	2026-11-29	False	MIT	学习科学2	Repositório open-source de Agent Skills (SKILL.md) para aprendizagem ativa — Active Recall, SRS, Técnica Feynm	
+hugobenedettimedicina/feynman-obsidian-study	1	0	2026-12-12	False	MIT	学习科学2	Claude Code skill: sesiones de estudio médico con método Feynman + active recall sobre un vault de Obsidian	
+jasonburnell98/educhat	1	0	2020-12-13	False	None	命名2		
+jpab/maieutic-tools	1	0	2026-10-20	False	MIT	命名2	Agentic tools for developers who lead their AI, not follow it.	
+jpage4986-collab/study-companion	1	0	2026-10-05	False	NOASSERTION	学习科学2	A learner-focused AI agent skill for conversational learning notes, active recall, and review.	
+k-jinma/dogo-tutor	1	0	2026-08-31	False	MIT	命名2	dogo-tutor is a chat-based AI tutor for coding exercises that gives hints instead of answers. It was built for	
+keiserapp/maieutica	1	0	2026-12-19	False	None	命名2	Maieutica's download page and releases. The source is not here.	
+kurumi5252012-arch/kaoyan-english-coach	1	0	2026-10-19	False	MIT	学习科学2	Evidence-grounded Chinese study skill for postgraduate entrance exam English: cloze, reading, essay revision a	
+lhs1308781604-droid/dataset-driven-research-workflow	1	0	2026-05-20	False	MIT	科研2	Dataset-driven research topic selection and analysis execution skills	
+lochuung/learning-skill	1	1	2026-12-18	False	MIT	学习科学2	Evidence-based 5-skill learning loop for AI agents: personalized roadmaps, Socratic tutoring, deliberate pract	
+lukaskurz/active-recall-tutor.md	1	0	2026-09-19	False	None	学习科学2	A set of LLM Skill.md files meant to help you study better and more efficient.	
+nick461/paper-precision-writing	1	0	2026-12-16	False	None	阅读2	Academic paper writing and close-reading revision skill	
+ploki/Maieutics	1	0	2026-10-07	False	MIT	命名2	Socrates never wrote anything down. Your agent does.	
+putto11262002/build-to-learn	1	0	2026-08-21	False	MIT	命名2	Learn a technology by building a real project over many sessions, with an agent that teaches instead of writin	
+semani01/maieutic	1	0	2026-03-23	False	None	命名2		
+sethmblack/skill-maieutic-dialogue	1	0	2026-02-19	False	None	命名2	Paks skill: maieutic-dialogue	
+srichandrak/maieutic	1	9	2026-04-26	False	None	命名2	Pedagogical IDE using Claude Opus 4.7 as a structured interlocutor — Anthropic Builder Hackathon MVP	
+summersummer-liu/dsh-socratic-mode	1	0	2026-10-30	False	MIT	命名2	Socratic learning mode for DeepSeek Harness — a tutoring agent preset that gives one piece of real knowledge t	
+tatianaalessandrarathunde-bit/-maieutica-	1	0	2026-02-08	False	None	命名2	index.html,package.json, vite.config.ts, srec/ main.tsx, app. tsx	
+theodoorakkerboom/DL2_socratic_models_team_2	1	1	2023-06-01	False	None	命名2		
+thunder4688/paper-close-reading	1	0	2026-10-08	False	MIT	阅读2	学术论文七阶段精读 Codex skill：26问、证据笔记与阅读进度恢复	
+to-real/study-mode-tutor	1	0	2026-05-13	False	MIT	命名2	Evolved from the ChatGPT Study Mode prompt / 由 ChatGPT 学习模式的提示词演化而来	
+yutongcai0628/master-writing-skill	1	2	2026-08-11	False	MIT	阅读2	Turn one book into a goal-oriented close-reading and writing practice handbook with optional Feishu Docs and W	
+zaoshuidy/AI-learning-skill	1	0	2026-05-17	False	MIT	学习科学2	A Claude Code skill for personalized learning guidance using evidence-based learning science: active recall, s	
+zzk1699/thesis-writing-skills	1	0	2026-12-03	False	MIT	科研2	两个中文学位论文／期刊长文的 agent skill：顶刊体裁体检与压缩、导师盲审视角评审	
+24kchengYe/human-skill-tree	0	None		False	None	命名2,科研2	🌳 AI-Powered Skill Tree for Lifelong Human Learning. 30+ skills from K-12 to career & social intelligence, bui	app/content/skills/00-tutor-persona/SKILL.md;app/content/skills/03-research-methodology/SKILL.md;skills/00-tutor-persona/SKILL.md
+2Steaks/skills	0	None		False	None	阅读2		skills/build-to-learn/SKILL.md
+520limited/research-idea-diagnostic-skill	0	None		False	None	科研2	科研选题诊断 Skill：把"这个点能不能做、做出来能中什么会"变成可复用的结构化流程。含新颖性检索、可行性研判、分档投稿评级、实验方案与周期设计，输出可导出的诊断报告（HTML/PDF）。	SKILL.md
+9fpqm4vqvq-ops/stock-market-ai-coach	0	0	2026-12-06	False	None	阅读2	Beginner-first Agent Skill for global stock and ETF day-trading education: chart reading, long/short strategy 	
+AI4Scientist/nano-scientist	0	None		False	None	科研2	An autonomous research agent that turns a topic into a peer-reviewed technical report	skills/paper-poster/SKILL.md
+AMinerOrg/aminer-research-skills	0	None		False	None	科研2	Official Research Skills Powered By AMiner.cn	skills/aminer-topic-selection/SKILL.md
+AYDXB09/Lumina-v2	0	0	2026-11-23	False	MIT	命名2	A Socratic AI tutor for Canvas students: guides you to the answer with hints instead of handing it over. React	
+AlexanderShi/nvwa-skill	0	None		False	None	科研2	会大闪的女娲 — 基于花叔 nuwa-skill（MIT）二次开发的人物思维蒸馏工具	SKILL.md
+Alkhasyyatulloh/muse-skill-genuine-comment-replies	0	None		False	None	命名2	Reply to viewer comments genuinely, thank supporters, answer questions, and handle criticism or trolls calmly.	SKILL.md
+Alpha-Park/genpark-multi-step-function-calling-dag-planner-skill	0	0	2026-09-06	False	None	科研2	GenPark AI Agent Skill - Multi-step agent tool DAG orchestrator, topological step execution scheduler, and int	
+AlphaMao1/AlphaMao_Skills	0	None		False	None	阅读2	Ready-to-use AI agent skills for formal contract review, creator tracking, structured thinking, multi-week lea	skills/stanford-vibe-coding-course/SKILL.md
+AlterLab-IEU/AlterLab-Academic-Skills	0	None		False	None	科研2	241 evaluated academic Claude/agent skills across 18 research domains — bioinformatics, cheminformatics, data 	skills/core/alterlab-deep-research/SKILL.md;skills/core/alterlab-research-pipeline/SKILL.md
+AmmarMSalim/Guided-Tutor	0	0	2026-12-18	False	MIT	命名2	A Claude skill that tutors you one question at a time until you can explain and apply an idea on your own. 39 	
+AndySparks/management-craft-skill	0	0	2026-05-20	False	MIT	科研2	The Craftsman — Management Craft's cited-research advisor, installable as a Claude Code skill	
+AnonymousNomad/covert-coder	0	None		False	None	命名2	Covert Coder — a local-first sovereign AI development environment for governed models, workflows, execution, e	skills/packs/aide-academy-phase-a2-socratic-tutor/SKILL.md
+AppleCG/academic-research-workflow	0	None		False	None	科研2	可成长的社科人文研究认知外挂 · 思考脚手架，非论文生产线	SKILL.md
+AragornZJF/skill-tools	0	None		False	None	阅读2	一套面向 AI 协作的技能（Skill）集合，覆盖思维学习、内容创作、可视化、视频处理、文档管理等场景	skills/thinking-learning/feynman-tech/SKILL.md;skills/thinking-learning/knowledge-deconstructor/SKILL.md
+BearThreat/argument-mapper-skill	0	0	2026-09-01	False	MIT	科研2	Source-grounded, multi-resolution argument mapping skill for AI agents	
+Bhala-Srinivash/agent-tutor-skill	0	None		False	None	阅读2	Cognitive science AI tutor skill for Claude Code — teaching loop, FSRS spaced repetition, zero-hint quizzes, c	SKILL.md
+Blotato-Inc/blotato-skills	0	None		False	None	命名2	Free Blotato Claude skills — plugin marketplace. Install: /plugin marketplace add Blotato-Inc/blotato-skills	blotato/skills/viral-hooks/SKILL.md
+Blurware/acl-skills	0	None		False	None	命名2	General-purpose agent skills from The AI Creative Lab	skills/app-to-reels/SKILL.md
+BoltzmannEntropy/QuantumNovelty	0	None		False	None	科研2	Audit-and-falsify agent framework for quantum-computing research — 13 skills, paper-audit chain, quantum-CS fa	skills/deep_research/SKILL.md
+Boom5426/Nature-Paper-Skills	0	None		False	None	科研2	An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nat	skills/core/scientific-writing/SKILL.md
+Bytevardas/learning-partner-skill	0	0	2026-09-09	False	None	学习科学2	Claude Code skill: a tutor that makes you produce, not read — retrieval practice, spacing, calibration, blind 	
+CFZWzsc/bohr-p4-challenge-041f89c5	0	None		False	None	科研2	Runtime contract - Bohrium Playground P4 skill	SKILL.md
+CaioWF/keel	0	None		False	None	阅读2	Zero-dependency spec-driven development scaffolder for AI coding agents.	core/claude/skills/learn-session/SKILL.md
+ChenZiyanJane/academic-writing-skill	0	0	2026-10-29	False	MIT	科研2	A process-based academic writing skill for thesis and research paper guidance, covering topic selection, liter	
+CloudCrane-Software/skill-pack	0	None		False	None	科研2	验证经验的对外打包与外发（消融验证 + 准入记录后出库）。Packaging & outbound for verified agent experience.	packs/doubao-harvest/doubao-research-proposal/SKILL.md
+CodefyUI/CodefyUI	0	None		False	None	命名2	A visual, node-based deep learning pipeline builder for education. Design CNN, RNN, Transformer, and RL archit	skills/tutor/SKILL.md
+Daniel-Boll/agora	0	0	2026-12-16	False	None	命名2	Local-first Epistemic Brain and Maieutic Socratic Tutor with FSRS-5, interactive Agorá Stage simulations, MCP 	
+Daveyuwang/YU-skills	0	None		False	None	科研2		skills/research-ideas/SKILL.md
+DavidWise01/swarm-os	0	0	2026-11-03	False	None	命名2	100-agent swarm intelligence system — ternary FNV encoding, SQLite persistence, recall/create/socratic modes, 	
+DeepJH/doubao-skill-and-info	0	None		False	None	科研2	大豆提取物。豆包工作任务 Turbo 模式中提取的 skill 和信息	skills/doubao-research-proposal/SKILL.md
+DevVyawahare/python-ai-tutor	0	0	2025-09-14	False	None	命名2	An AI-powered debugging assistant for Python students that provides Socratic hints instead of direct solutions	
+DigitalArchivst/Open-Genealogy	0	None		False	None	命名2	Genealogical Research Assistant and AI tools for family historians. Compare records, evaluate evidence, and pl	plugins/gpt-0b7ff7f30b0d3897d2b319d972a06b7d/skills/instructions/SKILL.md;skills/tutor-tool/SKILL.md
+Dubaoxu/distillation-skills	0	None		False	None	阅读2	Claude Code 学术研究技能合集 — 深度调研 · 论文写作 · 同行评审 · 人物思维蒸馏	nuwa-skill/examples/feynman-perspective/SKILL.md
+DuskyElf/teach-me	0	None		False	None	命名2	A personal learning environment that helps you find your unknown unknowns by grilling you against the consensu	skills/teach-me/SKILL.md
+ECNU-ICALK/AutoSkill	0	None		False	None	命名2	AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution	SkillBank/ConvSkill/english_gpt4_8/socratic_dialogue_learning_science_ai/SKILL.md
+EduCloud-Ecosystem/belay-classroom	0	0	2026-12-02	False	AGPL-3.0	命名2	AI-native classroom demonstration derived from Belay, with hints-only tutoring and private formative remediati	
+Edward-H26/OnePromptClaudeCode	0	None		False	None	科研2		.claude/skills/deep-research/SKILL.md
+El-SayedMohammed/Adaptive-Programming-Tutor	0	0	2026-09-27	False	None	命名2	A fine-tuned LLM that acts as a Socratic programming instructor — analyzes buggy code and gives conceptual hin	
+EtherealMingo/university-teacher-skills	0	None		False	None	科研2	高校教师 AI 提效技能包：22 个子技能覆盖教学·科研·指导·行政事务·考核，含自建中文 office 产出层（Word 原生批注 / 课件 / 成绩分析）。适用于 Claude Code、Codex、DSH 等支持 	SKILL.md
+FOSSforlife/aoc2026	0	None		False	None	命名2	Advent of Code 2026 solutions (Template: lambduhh/clojure-template-aoc)	ai/skills/setup-clojure/SKILL.md
+Flash0529/vespr	0	None		False	None	命名2	VESPR: a smart development environment (SDE) where people and AI agents code in the same file. Open core, AGPL	agents/src/starter-skills/tutor-mode/SKILL.md
+Flash0529/vespr-pay	0	None		False	None	命名2	VESPR: a smart development environment (SDE) where people and AI agents work in the same files. PayPal entry: 	agents/src/starter-skills/tutor-mode/SKILL.md
+Frankie18581/hermes-socratic-tutor	0	0	2026-06-10	False	None	命名2	苏格拉底诘问式教学 — Hermes Agent skill for Socratic tutoring mode	
+FridrichMethod/awesome-skills	0	None		False	None	科研2	Searchable research skills for Codex and Claude Code. Choose a topic or install the library with a small autom	skills/deep-research-imbad-academic/SKILL.md
+Fun10165/agile-learning-example	0	None		False	None	命名2	敏捷学习示例：agent 规则 + guided-concept-learning skill + POSIX 权限系统迭代笔记	socratic-tutor/SKILL.md
+GACLove/feishu-aily-skills	0	None		False	None	科研2	飞书aily智能体自带SKILLS， 供参考学习	skills/scientific-problem-selection/SKILL.md
+GPTtang/skill-atlas	0	None		False	None	科研2	A structured, open-source collection of Claude Skills — 100+ ready-to-use Skills covering AI agents, dev, writ	skills/research/deep-research/SKILL.md
+GRCEngClub/claude-grc-engineering	0	None		False	None	科研2	Open-source GRC toolkit from the GRC Engineering Club. Claude Code plugins for evidence collection, SCF crossw	plugins/workflows/academic-research-companion/skills/academic-research-companion/SKILL.md;plugins/workflows/academic-research-companion/skills/research/SKILL.md
+GarethManning/education-agent-skills	0	None		False	None	阅读2	Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Goog	skills/self-regulated-learning/study-strategy-selector/SKILL.md
+GildShen/Cangjing	0	None		False	None	科研2	藏經 Cangjing — An open-source research document manager with PDF and EPUB reading, folders, highlights, source-	research-skills/imrad-reading/SKILL.md
+HHU3637kr/skills	0	None		False	None	阅读2	自用的一些skills	nuwa-skill/examples/feynman-perspective/SKILL.md
+HKUDS/DeepTutor	0	None		False	None	命名2,阅读2	DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info	eduhub/skills/registry.official.deeptutor/clawhub-khan-tutor/SKILL.md;eduhub/skills/registry.official.deeptutor/clawhub-study/SKILL.md;eduhub/skills/registry.official.deeptutor/socratic-tutor/SKILL.md
+HaonanAlex/MGMT-Paper-Skills	0	None		False	None	科研2	Management research paper skills and MCP workflows for Codex and Claude	mgmt-paper-diagrams/SKILL.md
+Harmit3/AlgoMentor	0	2	2026-05-07	False	None	命名2	A Socratic AI tutor for DSA and LeetCode-style problems that guides students with step-by-step hints instead o	
+Hayden-C-Reynolds/StudiQ	0	0	2026-04-06	False	MIT	命名2	AI-powered study companion that tutors students through hints instead of answers — built with React, FastAPI, 	
+Hoanghuy070401/pedagogy-skill	0	0	2026-09-22	False	None	命名2	An open-source agent skill that helps AI create pedagogically sound lessons using structured teaching principl	
+HossamBalaha/SkillStack	0	None		False	None	科研2	A composable skill library with a maestro orchestrator that routes any task to the correct skill.	writing-citation/imrad-thesis-writer/SKILL.md
+Hum1Tab/universal-article-writer	0	0	2026-10-28	False	MIT	科研2	Evidence-first, logic-first article and paper writing skill for any AI: source ledger, argument map, inference	
+Hytam-Tech/orca-scribe	0	None		False	None	科研2	Academic research & writing skills for any Agent Skills CLI. Plan, write, paraphrase, verify citations, audit,	integrations/codex/academic-research-suite/SKILL.md
+Imbad0202/academic-research-skills	0	None		False	None	科研2	Academic Research Skills for Claude Code: research → write → review → revise → finalize	academic-paper/SKILL.md;academic-pipeline/SKILL.md;deep-research/SKILL.md
+Imbad0202/academic-research-skills-codex	0	None		False	None	科研2	Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows	plugins/ars-codex/skills/academic-research-suite/SKILL.md;skills/academic-research-suite/SKILL.md
+IniSen/research-design	0	0	2026-10-24	False	MIT	科研2	A Claude Code skill that guides research topic selection and method design (in Chinese)	SKILL.md
+JasonxzWen/ai-daily-cn	0	None		False	None	阅读2	Automated Chinese AI daily publisher that turns structured agent-generated reports into searchable, archived G	.agents/skills/quick-learn/SKILL.md
+JasperPWang/lab-codex-skills	0	None		False	None	科研2	Lab Codex skills bundle for shared research workflows	scientific-problem-discovery/SKILL.md
+JiachengWu591/jiacheng-agent-docs-navigator	0	None		False	None	阅读2		.claude/skills/learn-this-project-absorb/SKILL.md
+JiamanJemma/ask-right-skill	0	None		False	None	阅读2	问对了：帮普通人跨越和 AI 沟通的鸿沟。不教 prompt 技巧，用"问诊式对话"诊断需求、匹配思维框架、重组问题。Claude Code Skill.	SKILL.md
+JinyangWang427/reserch-skills	0	None		False	None	科研2	A collection of AI agent skills for scientific research	skills/research-skills/research-idea-crafting/SKILL.md
+Jonathanvwersch/open-academy	0	None		False	None	命名2		skills/tutor/SKILL.md
+KARTHIKAKRISHNA123/claude-knowledge-base	0	None		False	None	命名2	My Private Repo containing reference material related to claude ai, cowork and code	career-os/interview-prep-engine/SKILL.md
+KKEERB/ai-apf	0	None		False	None	科研2	Clean staging for AI-APF release and cross-platform verification	skills/ai-apf/SKILL.md
+KaedenMonroe/pkm-agent-os	0	None		False	None	阅读2		AgentOS/longform-practice/engram/skills/learn/SKILL.md
+Klimabevaegelsen/landbruget.dk	0	None		False	None	科研2	Et projekt for at formidle data om dansk landbrug	.claude/skills/deep-research/SKILL.md
+Koooomakimi/claude-learningEnv	0	None		False	None	命名2	Docker recipe to build image from for claude learning environment.	profile/Skills/code-review/SKILL.md;profile/Skills/codebase-review/SKILL.md
+KuramaSyu/WerSu-Frontend	0	None		False	None	命名2		.github/skills/senior-guided-explanations/SKILL.md
+L1ttleBad/academic-research-skills-cursor	0	None		False	None	科研2	A modified version of academic-research-skills (https://github.com/Imbad0202/academic-research-skills). For us	.cursor/skills/academic-research-suite/SKILL.md
+LIAUNAL/papersmith-ai	0	None		False	None	命名2	Papersmith: agent tutors and workspace orchestration for researcher-led scientific paper production, from refe	skills/math-tutor/SKILL.md
+LLaammTTeerr/claude-personality	0	None		False	None	命名2	Communication-style skills for Claude Code: change how Claude writes, not what it does.	plugins/personality/skills/socratic/SKILL.md
+LU90210/learning-coach-skill	0	0	2026-06-10	False	MIT	阅读2	Interactive reading coach skill for AI agents (Claude Code, Codex, Cursor). Decomposes learning materials into	
+LUNARTECH-X/superpowers	0	None		False	None	科研2	A curated collection of Skills for Antigravity and other AI coding agents. Skills extend agent capabilities wi	skills/academy-skills/academic-research-skills/deep-research/SKILL.md
+LeoYeAI/agent-master-skills	0	None		False	None	阅读2	🧠 Curated collection of 2700+ best agent skills — AI, coding, marketing, design, finance and more. Harness-agn	skills/ai-learning-journal/SKILL.md
+Li-Evan/BloomTutor	0	None		False	None	阅读2	Open-source AI tutor for personalized learning: Socratic, adaptive lessons to learn anything. Claude Code skil	skills/learn-feynman/SKILL.md
+Light0305/Light-Science	0	None		False	None	科研2	A research workflow skill pack connecting literature, experiments, figures, writing, memory and project coordi	light-leader/SKILL.md
+LigphiDonk/Oh-my--paper	0	None		False	None	科研2	A Claude Code plugin that turns your terminal into an autonomous research lab — literature survey, experiment 	skills/scientific-writing/SKILL.md
+Lord1Egypt/awesome-skill-forge	0	None		False	None	阅读2	90,000+ universal AI agent skills — Claude Code, OpenAI Agents, Hermes, AutoGen, LangChain, any LLM	community/clawhub/s/study-plan/SKILL.md
+Luyu2026/Skill-Bible	0	None		False	None	阅读2	好用的skill都在宝典	feynman-perspective/SKILL.md
+Lylll9436/Paper-Polish-Workflow-skill	0	None		False	None	科研2	Paper Polish Workflow skill	skills/ppw-repo-to-paper/SKILL.md
+M-24rjgc/research-workbench	0	None		False	None	科研2	AI-assisted 13-stage academic research workbench for Codex: 40 bundled skills, research ledger, novelty audit,	.codex/skills/academic-research-suite/SKILL.md
+MarceloClaro/OpenCode_Ecosystem	0	None		False	None	科研2	O OpenCode Ecosystem é um sistema operacional cognitivo de código aberto — uma plataforma orquestrada de engen	criador-artigo/SKILL.md
+Masqiller/ARG-RESEARCHER-V4.1	0	None		False	None	科研2		deep-research/SKILL.md
+MonsieurNikko/Adaptation-Teaching	0	None		False	None	命名2	An adaptive tutoring agent skill: assess knowledge and vocabulary, learn step by step, track evidence-based pr	SKILL.md
+Morrie0729/qoder-content-skills	0	0	2026-03-22	False	None	科研2	Qoder skills for content creators — trending topic hunting, topic selection advisory, and deep web research	
+NaveedTechLab/skills-library	0	None		False	None	命名2		skills/socratic-tutor/SKILL.md
+Norman-bury/research-writing-skill	0	None		False	None	科研2	科研写作助手 (Research Writing Assistant)	SKILL.md;skills/brainstorming-research/SKILL.md
+OrangeCold/thinking-models-marketplace	0	None		False	None	阅读2	120 个思维模型 skill	plugins/learning/feynman/skills/feynman/SKILL.md
+PedroJVDV/antigravity-ai-video-studio	0	None		False	None	命名2	100% local AI video editing, multi-agent orchestration with AI, motion graphics & video reverse-engineering st	.agents/skills/video-script/SKILL.md
+Playfloor/Maieutics	0	0	2021-09-18	False	MIT	命名2	Maieutics	
+PranitMohnot/repo-learner-suite	0	None		False	None	命名2	Agent skills for learning unfamiliar codebases — analysis, curriculum, Jupyter exercises, Socratic tutoring, a	code-tutor/SKILL.md
+ProfesseurHaipeng/plato-myth-symbolism-skill	0	0	2026-07-12	False	MIT	科研2	Source-aware Plato Agent Skill for myths, dialogue context, and philosophical argument maps	
+Qadri-uk/claude-skills	0	None		False	None	命名2		plugins/qadri-build/skills/copywriting-skill/SKILL.md
+Queezo1/claude-skills	0	0	2026-12-17	False	None	命名2	Two Claude Code plugins I wrote: one-reader (outward-facing writing with style and structure checkers) and ler	
+QuentinEschmann/dumb-question-roaster-skill	0	None		False	None	命名2	make your agent roast you if your question is too "dumb"	SKILL.md
+SiamAlSobari/ForgeSkills	0	None		False	None	命名2		skills/ai-audit/SKILL.md
+SimonsTang/feifei-companion	0	None		False	None	阅读2	飞飞学伴 v4.0 - AI陪你飞，学习不费力！三位一体K12智能教育陪伴系统 | FeiFei Companion - Trinity K12 AI Education System	SKILL.md
+SiriusFzh/NovaForge	0	None		False	None	科研2	锻造你的知识体系 | 考研·考公·专业课·科研·项目·竞赛通用笔记模板。LaTeX+Typst+Markdown三版本，7步模块化结构，6种场景模板，一键换色，开箱即用。	skills/novaforge/SKILL.md
+Siyou-Li/research-frog-skill	0	None		False	None	科研2	Research Frog is a coordinated suite of Claude Code skills that takes a research project from a vague question	skills/deep-research/SKILL.md
+StaticB1/ai-tutor	0	0	2026-12-21	False	MIT	命名2	A hint-only AI tutor for any school subject, on NVIDIA Nemotron via Nebius Token Factory. Built by Statotech S	
+SulthanZahran1/canonical-ai-curriculum	0	None		False	None	命名2	Five pillars. Five labs. One Socratic tutor. A free, primary-source path through production AI systems.	tutor/SKILL.md
+Sushey01/Socratic-Model-Fine-Tune	0	0	2026-09-27	False	None	命名2		
+THU-MAIC/OpenMAIC	0	None		False	None	阅读2	Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click	skills/agent-runtime/feynman-learning/SKILL.md
+TJCmimo/easy-prompt	0	None		False	None	阅读2		SKILL.md
+TRIcoders-rgb/exegesis-ai-tutor	0	0	2026-10-10	False	None	命名2	Socratic AI Tutor - Learn with progressive hints instead of answers	
+Tharunnagabramhagna/axiomarc	0	1	2026-12-20	False	None	命名2	An AI-assisted Socratic tutor that identifies the first incorrect step, verifies mistakes mathematically, and 	
+ThinkEx-OSS/thinkex	0	None		False	None	命名2	Study and research, grounded in your sources	src/features/workspaces/ai/skills/socratic-tutor/SKILL.md
+ThisIsLittleSky/WaterPaper	0	None		False	None	科研2	水论文skill一句话出论文：多角度选题、真实文献采集、大纲写作、降低AIGC率、降低重复率、绘制图表、DOCX交付	SKILL.md
+TigBay/code-tutor	0	0	2026-10-12	False	MIT	命名2	Claude Code plugin that turns Claude into a coding tutor: hints instead of finished code, explanations without	
+TsanaPhysics/skill-mcp-academic-hub	0	None		False	None	科研2	SKILL & MCP Academic Hub (RBRU 2027) — Curated Writing Skills (21), 3D Simulator & Virtual Lab Skills (13), Ac	skills/writing/socratic-research-workflow/SKILL.md
+UderMoreiraDeAssis/socrates	0	0	2026-07-09	False	GPL-3.0	学习科学2	Evidence-based Socratic tutoring skill & agent for Claude. Turns any topic, code review, or design decision in	
+Unity-oss/interview_practice_app	0	1	2026-02-08	False	None	命名2	An AI-powered interview prep platform built with Streamlit. Supports multiple LLMs (OpenAI, Gemini, Claude, Ol	
+VarnoxL/tutor-mode	0	0	2026-09-18	False	MIT	命名2	Toggleable Claude Code skill: Claude gives hints instead of answers so you learn it.	
+VasiniDevi/conscious-practices	0	0	2026-10-27	False	NOASSERTION	命名2	7 conscious-LLM-use practices as agent-first skills and prompts: Socratic reappraisal, anti-sycophancy, journa	
+Verzol/verzol-knowledge-base	0	None		False	None	阅读2		.agents/skills/learn/SKILL.md;.claude/skills/learn/SKILL.md
+Vidensan/qbook-tool	0	0	2026-07-03	False	None	命名2	CLI tool to encrypt/decrypt .qbook files used by the Socratopia application.	
+WCSHHH/daily-english-reading-coach	0	0	2026-12-15	False	MIT	阅读2	每天精读一篇英文长文。根据阅读历史轮换来源与题材，拆解长难句和论证，生成带练习、可搜索的 HTML 报告。An Agent Skill for advanced English reading.	
+WakishiDeer/system-design-coach	0	None		False	None	阅读2		.claude/skills/build-to-learn-lab/SKILL.md
+WhatWEat/PaperTaste	0	None		False	None	科研2		skills/paper-taste/SKILL.md
+XXL20060320/top-conference-sota-narrative-skill	0	0	2026-12-21	False	NOASSERTION	科研2	Agent skill for top-venue research: SOTA + narrative, benchmark-first topic selection, advanced A+B, explanato	
+YintaTriss/Agent-superthinking	0	None		False	None	科研2		experts/experts/science/curie-perspective/SKILL.md;experts/science/curie-perspective/SKILL.md
+Youn-17/academic-paper	0	1	2026-06-20	False	None	科研2	13-agent academic paper writing pipeline for Claude Code. 11 modes: full, plan, outline, revision, revision-co	
+Yrzsh/paper-workbench	0	None		False	None	科研2	Paper Workbench — 论文写作审查全流程工作台 / End-to-end academic writing & review workbench	skills/scientific-writing/SKILL.md
+Yu-Yang-Li/StarWhisper	0	None		False	None	科研2	Astronomy LLMs, StarWhisper Telescope, Virtual Sitian, and astronomy research skills	skills/academic-writing/SKILL.md
+Zaoqu-Liu/ScienceClaw	0	None		False	None	科研2	Your AI Research Lab That Never Sleeps. 9 agents, 275 skills, 77 databases — from literature to publication, e	skills/writing/SKILL.md
+Zeppeli777/feynman-learning	0	None		False	None	阅读2	ZCode 技能：费曼学习法对话教练——你讲，模型只挑错和追问，直到真讲通	SKILL.md
+Zhenyu-Zane/paper-argument-map	0	0	2026-10-15	False	NOASSERTION	科研2	Source-grounded argument maps for reading research papers: a Codex skill and an offline interactive reader.	
+ZhouYinLong-lab/Dog-Skills	0	None		False	None	阅读2	🐕 116 Claude Code skills covering dev workflow, design, writing, thinking, learning, health, finance & fun — w	feynman-learning/SKILL.md
+Zoey-lovereading/topic-search	0	None		False	None	科研2		SKILL.md
+aAAaqwq/AGI-Super-Team	0	None		False	None	阅读2	An organized, installable team of Agents + Skills for 22 local AI coding clients: 14 top-level roles, 92 speci	skills/thinking-feynman/SKILL.md
+abossard/andre-agents	0	None		False	None	命名2	Learning-first: a teaching-focused skill plugin for Claude Code and GitHub Copilot CLI — teaches before implem	skills/writing-learning-skills/SKILL.md
+adityak74/learn-anything-24h	0	None		False	None	阅读2	A Claude Code / Codex skill that turns any complex topic into a 24-hour active-learning sprint.	.codex/skills/learn-anything-24h/SKILL.md;skills/claude/learn-anything-24h/SKILL.md;skills/codex/learn-anything-24h/SKILL.md
+adrianad/learn	0	None		False	None	阅读2		.claude/engram/skills/learn/SKILL.md
+agent-skills-hub/agent-skills-hub	0	None		False	None	科研2	Agent Skills Hub is a global library of AI agent skills that work across OpenClaw, Claude Code, Gemini, Cursor	skills/scientific-writing/SKILL.md
+ahang1598/doubao-workbuddy-qwenwork-skills	0	None		False	None	科研2	豆包办公模式、腾讯workbuddy、千问办公、ChatGPT agent内置的skills、专家团、连接器	doubao/skills/doubao-research-proposal/SKILL.md
+aicodedecode/awesome-muse-skills	0	None		False	None	阅读2	A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and f	skills-imported/codecall/SKILL.md
+aiyinyuedejustin/ai-learning-playbook	0	None		False	None	命名2,阅读2		sources/raw/web/02-tutor/github-mordor-forge-study-skill.md;sources/raw/web/04-cards/github-guepardlover77-learn-skill.md
+akillness/jeo-skills	0	None		False	None	科研2	skills.md for codex, code, antigravity (model by gemini)	.agent-skills/academic-research/SKILL.md
+aktanazat/scaffold	0	0	2026-09-27	False	None	命名2	Socratic AI coding tutor a CS teacher deploys per assignment in 60s — gives hints, refuses to write the soluti	
+albitor-ltd/albitor-plugins	0	None		False	None	命名2	Albitor's Claude Code plugin marketplace catalogue	plugins/docs/skills/diataxis/SKILL.md
+alchaincyf/feynman-skill	0	None		False	None	阅读2	费曼.skill — 理查德·费曼的认知操作系统。由女娲.skill生成。	SKILL.md
+alchaincyf/huashu-report	0	None		False	None	科研2	机构级研究报告 Agent Skill · 规范从 2026 年顶级机构报告实物反向提炼，42 份采集／41 份进量化基线（Stanford/McKinsey/BCG/OpenAI/PwC/World Bank 等）· 	SKILL.md
+alchaincyf/nuwa-skill	0	None		False	None	阅读2	你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.	examples/feynman-perspective/SKILL.md
+alex-kashkarov/skills	0	None		False	None	科研2	Open-source AI agent skills and playbooks for Codex, Claude, Cursor, and LLM workflows	Skills/deep-research/SKILL.md
+alexyc9381/mentor-skill	0	None		False	None	命名2	Makes you learn while Claude writes the code: answer scope, edge cases and design in your own words before Cla	skills/mentor/SKILL.md
+alivirgo/Major-AI-Skills	0	None		False	None	命名2	412 installable AI agent skills for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity. Workflows for CAD	skills/act-as-a-personal-tutor/SKILL.md
+alphonse-terrier/flaneur	0	None		False	None	命名2	🚶 Flâneur — MCP server & agent skill that plans real-time public-transit journeys in Île-de-France (IDFM/PRIM)	skills/itinerary/SKILL.MD
+alpibrusl/prompt-to-academy	0	None		False	None	命名2	Prompt to Judgement — teaching a generation to specify, to check, and to answer for work it did not build. A b	skills/tutor-mode/SKILL.md
+anbeime/skill	0	None		False	None	阅读2	收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数	skills/nuwa-skill/examples/feynman-perspective/SKILL.md
+anilgehlotn/veda-ai	0	0	2026-10-24	False	None	命名2	Turns test results into score improvement: finds weak topics, builds daily practice, fixes repeated mistakes, 	
+apissaj/humanizer-id	0	None		False	None	科研2	Editorial guide for Indonesian academic writing: reduce cliches, clarify structure, and preserve meaning	jurnal/SKILL.md
+arcsin1/oh-my-ppt	0	None		False	None	科研2	Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful HTML slides 	resources/styles/sage-academia/SKILL.md
+areeshabatool/socratic-tutor	0	0	2026-12-18	False	None	命名2	Local AI tutor that gives Socratic hints instead of answers. Flask + Ollama (llama3.2) with an answer-leak gua	
+avocadotech2018/research-topic-scout	0	0	2026-08-21	False	MIT	科研2	Evidence-based scientific research frontier scouting and topic selection skill for Codex.	
+awabuda/langgraphjs	0	None		False	None	命名2	langgraphjs学习记录	.agents/skills/source-code-learning/SKILL.md
+azalio/cpu-idle-operator	0	None		False	None	命名2		.claude/skills/map-understand/SKILL.md
+azalio/map-framework	0	None		False	None	命名2	Plan-then-build AI coding for Claude Code & Codex CLI — you approve the plan before the model writes a line of	.agents/skills/map-understand/SKILL.md;.claude/skills/map-understand/SKILL.md;src/mapify_cli/templates/skills/map-understand/SKILL.md
+beastboy241/AI_SocraticModel	0	0	2022-12-02	False	None	命名2		
+beita6969/ScienceClaw	0	None		False	None	科研2	Verifiable program-level self-evolution for AI-for-Science agents: Skills and typed Operators grow from replay	skills/paper-writing/SKILL.md;skills/scientific-summarization/SKILL.md;skills/writing/SKILL.md
+blotato/contentskills	0	None		False	None	命名2	Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, pos	skills/viral-hooks/SKILL.md
+bojieli/ai-agent-book	0	None		False	None	科研2	《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码	skills/agent-evolution/SKILL.md
+boshi-xixixi/TraeSkill	0	None		False	None	科研2	为 Trae IDE 打造的全流程标准化 AI 开发技能库，内置调度分发与多角色研发技能，一键导入规范 AI 编码工作流 🚀	.trae/Skills/06_Writing_Technical/SKILL.md
+bouclem/skills	0	None		False	None	科研2		SKILLS/RESEARCH/001-deep-research/SKILL.md
+brianjmeier/think-first	0	0	2026-11-27	False	MIT	命名2	An agent skill that pushes back on cognitive offloading: it pauses, asks, and teaches instead of taking over.	
+brycewang-stanford/Auto-Empirical-Research-Skills	0	None		False	None	科研2	🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collectio	skills/24-Imbad0202-academic-research-skills/academic-paper-reviewer/SKILL.md;skills/24-Imbad0202-academic-research-skills/academic-paper/SKILL.md;skills/24-Imbad0202-academic-research-skills/deep-research/SKILL.md
+brycewang-stanford/Awesome-Journal-Skills	0	None		False	None	科研2	Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each j	Lancet-Skills/skills/lancet-writing/SKILL.md;NEJM-Skills/skills/nejm-workflow/SKILL.md;NEJM-Skills/skills/nejm-writing/SKILL.md
+bytesagain/ai-skills	0	None		False	None	阅读2	AI Agent Skills for Claude Code, Manus, OpenClaw & more	bytesagain-study-plan/SKILL.md;guided-learning-cn/SKILL.md;study-plan/SKILL.md
+c1b3rt00lk1t/studyTimeline	0	0	2023-12-10	False	None	命名2	Desktop and mobile PWA that allows to visualize a timeline with details and images. It also has a "study mode"	
+caidanw/skills	0	None		False	None	命名2	A collection of Agent Skills for AI coding agents	skills/socratic-tutor/SKILL.md
+caoronglin/Socratopia-agentscope	0	0	2026-11-30	False	MIT	命名2	本地优先、课程隔离的苏格拉底学习系统 · PI coding agent 提示词/课程状态架构（v4）	
+ccanunez/leer-paper	0	0	2026-11-03	False	MIT	命名2	Claude Code skill: study a scientific paper topic by topic — linear study guide + tutor mode	
+cerredz/Vidbyte-Skills	0	1	2026-12-18	False	MIT	学习科学2	Vidbyte learning skills: open-source skills that turn Claude Code, Codex, and other coding-agent sessions into	
+chandana-1212/LearnMate-AI	0	0	2026-12-20	False	None	命名2	AI Tutor Persona Builder for first-year programming courses that teaches with progressive hints instead of dir	
+cheng-chun-yuan/notebooklm-paper-skill	0	0	2026-04-05	False	None	科研2	AI research advisor — 11-phase pipeline from literature survey to paper submission. Acceptance scorecard, clai	
+chentao326/teacher-skill	0	None		False	None	阅读2	AI老师Skill — 给定资料后像老师一样教会你理解内容，支持学情诊断、分级教学、名师风格模仿	subjects/feynman-teacher-SKILL.md
+chndrox/Micro-Project	0	0	2026-08-13	False	MIT	命名2	AI-powered problem-solving tutor that guides students with personalized hints instead of revealing solutions.	
+claudiocebpaz/blotato-opencode	0	None		False	None	命名2	Multi-agent social media system built on Blotato's free pack. Runs in Claude Code AND opencode over one shared	.claude/skills/viral-hooks/SKILL.md
+clonetimer/Clonetimer-Skills	0	None		False	None	科研2	收集的skill	research-question-workshop/SKILL.md
+code-ranger-dev/industry-research-advisor	0	0	2026-12-15	False	MIT	科研2	出口市场情报 · 免费 Agent 技能包（SKILL.md）	
+conwelld/Rung	0	0	2026-10-02	False	MIT	命名2	AI mock coding interview tutor for Berea CS students that coaches with hints instead of giving answers	
+cooleava1-gif/Materials-Science-Skills	0	None		False	None	科研2	Full-cycle Codex skill bundle for materials science research — routing, figures, writing, polishing, reviewer 	plugins/materials-skills/skills/materials-research/SKILL.md
+costrict-plugins-repo/imbad0202-academic-research-skills-academic-research-skills	0	None		False	None	科研2	costrict-plugins mirror of imbad0202-academic-research-skills-academic-research-skills (auto-generated, do not	deep-research/SKILL.md
+crane-in-clear-sky/WorkWit-AI-Agent	0	None		False	None	阅读2	WorkWit: a self-hosted, open-source (MIT) enterprise AI Agent platform for office automation — built-in contra	workwit/backend/builtin_skills/science_writing_expert/SKILL.md
+crazymsn/academic-scholar-skills	0	None		False	None	科研2	深度云创科技，专注开发 AI 智能体、AI 应用辅助科研、工作、学习！	codex/academic-research-suite/SKILL.md;deep-research/SKILL.md
+curiositech/port-daddy	0	None		False	None	命名2	Authoritative port assignment service for development servers. Prevents port conflicts across multiple AI agen	docs/harbor-research/review-20261014/skills/exercises/SKILL.md
+cx18121/agent-skills	0	None		False	None	命名2	personal agent skills library	skills/teach-me/SKILL.md
+danielmiessler/LifeOS	0	None		False	None	阅读2	⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.	LifeOS/install/skills/Explain/SKILL.md
+daviddwlee84/LeetCode	0	None		False	None	命名2	My LeetCode practice source code and notes.	.agents/skills/socratic-tutor/SKILL.md
+dedalus-labs/basisdb	0	None		False	None	命名2	A strongly consistent database for local and global work.	.agents/skills/tutor/SKILL.md
+developerjeremylive/smart-summarize-etheroi	0	0	2026-05-08	False	None	学习科学2,科研2	Open-source AI agent skills for evidence-based summarization. 9 methods: Feynman, SQ3R, Cornell, Retrieval Pra	
+devpath56/learn-verify-kit	0	None		False	None	命名2,阅读2		.claude/skills/learn/SKILL.md;.claude/skills/start/SKILL.md;.claude/skills/understand/SKILL.md
+diegosouzapw/awesome-omni-skill	0	None		False	None	命名2	Repositorio Publico, agregador de skills	skills/tools/socratic-tutor/SKILL.md
+ditingdapeng/ThinkingLearning	0	None		False	None	阅读2	个人学习包	first-principles-skills/SKILL.md
+dnnyngyen/kimi-agent-internals	0	None		False	None	科研2	Extracted artifacts from Kimi OK-Computer (and other agents) system for AI studies in agentic architecture.	source-code/skills/pdf/SKILL.md
+duyunzhoudyz/dyz-med-paper-skills	0	None		False	None	科研2	面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英写作、选刊投稿与审稿修回，适用于 Claude Code、Codex。Medical writin	dyz-med-init/SKILL.md;dyz-med-writing-plan/SKILL.md
+echoleesong/claude-skills-plugin	0	None		False	None	科研2		skills/deep-research/SKILL.md
+eet464082-source/ielts-writing-coach	0	0	2026-12-21	False	None	科研2	WriteLab 雅思写作教练 · Academic IELTS Task 1 & 2 · 四项练习估分、逐句自改、ABC 论证诊断与改稿复核。提供 Agent Skill 和可复制的中文提示词。	
+eiainano/understanding-coach-SKILL	0	0	2026-10-19	False	MIT	阅读2	理解教练 / Understanding Coach — adaptive reading companion skill for AI agents. Diagnoses the earliest broken lin	
+entfdc/write-paper-skill	0	0	2026-06-30	False	None	科研2	An AI skill guiding researchers through the full academic paper writing pipeline — from topic selection and in	
+epicsagas/Velith	0	None		False	None	科研2	AI-native publishing system — build books like software. 6-phase pipeline from blank page to EPUB/PDF, with 16	skills/book-academic/SKILL.md
+ficocelliguy/spec-tacle	0	None		False	None	命名2	An interactive spec visualization, review, and refinement skill and toolset	other-skills/bitburner-review/SKILL.md
+fn-jakubkarp/learn-it	0	None		False	None	阅读2	AI-powered learning pipeline built for Claude Code. FSRS spaced repetition, local SQLite state, automated acti	.agents/skills/learn-it/SKILL.md
+freestylefly/learn-flow-skill	0	None		False	None	阅读2	Learn Flow Skill —— 高效学习智能助手，费曼学习法+三阶段学习计划	SKILL.md
+frypan05/philosopher-OKF	0	None		False	None	阅读2	Agent skill that turns any topic into one self-contained HTML study page: minimal, light focused, research-pap	SKILL.md
+gbencke/dotfiles	0	None		False	None	命名2	My DotFiles, just in case...	skills/utils/socratic-tutor/SKILL.md
+gnipbao/goal-learning-os	0	None		False	None	阅读2		SKILL.md
+haacked/dotfiles	0	None		False	None	命名2	My dotfiles and scripts I use on dev machines	ai/skills/socratic-tutor/SKILL.md
+haimrait/harmony-copywriter	0	None		False	None	命名2		SKILL.md
+hangege1993/-Mao-Zedong-Thought-Analysis-Framework	0	0	2026-07-24	False	None	科研2	The Mao Zedong Thought Analysis Framework is an OpenClaw Skill that transforms core methodological principles 	
+haomingz/kimi-skills	0	None		False	None	科研2	Local mirror of all official [Kimi](https://www.kimi.com/) AI skills.	skills/research-advisor/SKILL.md
+harvard-lil/lawskills-hub	0	None		False	None	命名2	A collection of AI agent skills for legal education	skills/student/socratic-tutor/SKILL.md
+hashgraph-online/awesome-codex-plugins	0	None		False	None	命名2	A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See	plugins/galyarderlabs/forge-anything/.agents/skills/socratic-tutor/SKILL.md;plugins/khasky/awesome-agent-skills/skills/awesome-copywriting/SKILL.md;plugins/vargHQ/skills/video-script/SKILL.md
+haxk1298/dsa-tutor	0	0	2026-09-29	False	None	命名2	An AI-powered Chrome extension that helps students solve DSA problems through progressive hints instead of dir	
+hermes-hq/hodios-dist	0	None		False	None	阅读2	Hodios — prompts by Hermes IDE: install tree for skills, plugins and marketplaces. Bot-built, do not PR here. 	native/codex/.agents/skills/learn-new-programming-language/SKILL.md;native/cursor/.cursor/skills/learn-new-programming-language/SKILL.md;skills/learn-new-programming-language/SKILL.md
+hippync/boussole	0	0	2026-12-21	False	AGPL-3.0	命名2	Learn to find the answer. An AI study tutor for engineering students: a pedagogical harness that unlocks hints	
+homeowmorphism/adaptive-teacher	0	None		False	None	命名2	Claude Code skill: adaptive teaching for any topic, with a persistent learner model and an evidence-pinned ans	SKILL.md
+hustleandflowstates/tutorial-mode	0	0	2026-05-03	False	MIT	命名2	Domain-agnostic tutoring skill for experiential, mentor-driven learning. Governed by the Oxbridge Supervision 	
+huytran1120/vie-agentic-skills	0	None		False	None	命名2	AI agent skills. Copy a prompt to install.	skills/socratic-tutor/SKILL.md
+hyl-ailab/scholar-forge	0	None		False	None	科研2	Academic writing Agent Skill — citation integrity, venue intelligence, bilingual CN/EN (GB/T 7714)	SKILL.md
+ifelse-codes/vajra	0	None		False	None	命名2	Provable governance for AI coding agents. Rust — fail-closed hook enforcement, sha256(prompt‖diff) attestation	reviewer/SKILL.md
+ifhm01/netguard-AI-tutor	0	0	2026-12-18	False	None	命名2	Full-stack AI cybersecurity tutor built with Next.js and Google Gemini API. Features 5 specialized study modes	
+imMamdouhaboammar/prepilot-for-marketing	0	None		False	None	命名2	The open 300-Skill neural routing graph for AI agents. Research, strategy, GTM, copy, content, social, paid me	skills/ai-copywriter/SKILL.md
+infometa/workbuddyskills	0	None		False	None	科研2,阅读2	WorkBuddy skills / connectors / experts archive for offline study	connectors/cnki-edu/skills/cnki-edu-topic-recommend/SKILL.md;experts/study-planner/skills/study-plan/SKILL.md;skills/study-planner/SKILL.md
+itgoyo/hermes-skills	0	None		False	None	阅读2	310+ Hermes Agent Skills — reusable AI agent workflows for coding, marketing, design, finance, MLOps and more	academic/academic-study-planner/SKILL.md
+jaccen/Awesome-Gaussian-Skills	0	None		False	None	科研2	1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native en	agent-router/SKILL.md
+janestreet/agent_skills	0	None		False	None	命名2	Agent skills	socratic-tutor/SKILL.md
+jemag/dotfiles	0	None		False	None	阅读2	Personal dotfiles	ai-agents/skills/learn/SKILL.md
+jerremy777/leetcode-timer	0	None		False	None	命名2		skills/check-leetcode-attempt/SKILL.md
+jfkisafk/nix	0	None		False	None	命名2	Nix Darwin configuration for my Mac machines	home/skills/lc/SKILL.md
+jiangjiax/counsel	0	None		False	None	阅读2	多智能体 AI 决策辅助系统，用 Agent 复刻私董会全流程	skills/feynman-perspective/SKILL.md
+jiayaoqijia/cryptoskill	0	None		False	None	科研2	Skills for Crypto	skills/dev-tools/rivardoad9-source-deep-research/SKILL.md
+jmleetpl/llm-omop-formative-evaluation	0	None		False	None	科研2	Synthetic OMOP-shaped benchmark and audit materials for LLM-generated cohort specifications and statistical co	prompts/skills/imrad-draft/SKILL.md
+judicael-s/Copywriting-skill	0	None		False	None	命名2	Free agent copywriting skill library with Eddie and Drayton principles, human voice rules, SEO/French/social/c	SKILL.md
+jyothikashetty/thinkcode-tutor	0	0	2026-12-06	False	None	命名2	Socratic AI debugging tutor built with Java, HTML, CSS, JavaScript, and the Groq API. Guides students to ident	
+kaikaixiaotian/deepseek-harness-learning-space	0	None		False	None	命名2		preset/skills/learning-loop/SKILL.md
+kcumby2-wq/hooks-os	0	None		False	None	命名2		skills/lead-capture-automation/SKILL.md
+kgraph57/paper-writer-skill	0	None		False	None	科研2	Claude Code skill for academic manuscript writing: IMRAD workflows, literature matrices, tables/figures, and t	SKILL.md
+khasky/agent-skills	0	None		False	None	命名2	Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code	skills/copy-write/SKILL.md
+kicrazom/scriptorium	0	None		False	None	科研2	Deterministic rigor for scientific work in Claude Code — offline peer-review, verifiable statistics, citation 	skills/manuscript-imrad/SKILL.md
+kikoycf666-coder/math-exam-review-skills	0	None		False	None	命名2	Source-grounded math exam review and optional lecture tutoring skills, with synthetic examples.	skills/lecture-tutor/SKILL.md
+kind-ui/agent-ui	0	None		False	None	命名2	Framework-agnostic, agent-operable AI interface components built on UI SDK.	.agents/skills/write-docs/SKILL.md
+komunite/kalfa	0	None		False	None	科研2	Claude Code için Türkçe profesyonel işletim sistemi — 10 uzman agent, 22 komut, 993 skill, 6 katmanlı hafıza	.claude/skills/deep-research/SKILL.md
+lamm-mit/scienceclaw	0	None		False	None	科研2		skills/scientific-writing/SKILL.md;skills/venue-templates/SKILL.md
+leemiracle/work4ai	0	None		False	None	阅读2		费曼学习法/skill/SKILL.md
+leostera/dotfiles	0	None		False	None	命名2	:floppy_disk: ~/.*	home/.agents/skills/adhd-socratic-tutor/SKILL.md
+lizkiefer/-Hiragana-Katakana-Sino-Japanese-Numbers-Quiz-	0	0	2026-07-06	False	None	命名2	Developed a command-line study application in Python to practice hiragana, katakana, and Sino-Japanese numbers	
+lizkiefer/Hiragana-Katakana-Sino-Japanese-Numbers-Quiz	0	0	2026-07-06	False	None	命名2	Developed a command-line study application in Python to practice hiragana, katakana, and sino-Japanese numbers	
+lum1nar/dotfiles	0	None		False	None	阅读2	All my configuration files	opencode/.config/opencode/skills/learn/SKILL.md
+luokehan/superclaw	0	None		False	None	科研2	Self-Evolving Multi-Agent System with 300+ Skills | 会自我进化的多 Agent 系统	skills/cross-disciplinary-tech-intelligence/SKILL.md
+luwill/research-skills	0	None		False	None	科研2	Some commonly used research experiences and processes are encapsulated into Agent skills.	research-paper/SKILL.md
+lyqma/doubao-jineng-heji	0	None		False	None	科研2	收集整理的豆包/AI助手技能合集，包含系统技能与用户自定义技能	系统技能/doubao-research-proposal/SKILL.md
+lza6/Armor-piercing-system-prompts	0	None		False	None	阅读2	这是一个系统破甲提示词，大家请按照自己的喜好来选择	04-安全渗透/feynman-learning/SKILL.md
+lzw27/lzw_skills	0	None		False	None	科研2		skills/research-nut/SKILL.md
+mPadovani74/java-dsa-lab	0	0	2026-11-05	False	MIT	命名2	48 progressive data structure exercises in Java with JUnit tests, theory notes and an AI tutor setup (CLAUDE.m	
+ma08/botfiles	0	None		False	None	命名2	Opinionated dotfiles like config files, hooks etc. for coding-agent workflows, designed to stay portable acros	claude/skills/socratic-tutor/SKILL.md;codex/skills/socratic-tutor/SKILL.md
+machinemade-mm/humanmade-antislop	0	None		False	None	科研2	Anti-AI slop scientific writing skill for Claude Code. Or: Scientific writing with a human voice.	SKILL.md
+majiayu000/claude-skill-registry-data	0	None		False	None	命名2,科研2,阅读2	Archived Claude Code skill files and metadata consumed by the Claude Skills Registry pipeline	data/socratic-tutor/SKILL.md;other/socratic-tutor/SKILL.md;personal-development/socratic-tutor/SKILL.md
+malkreide/socratic-method-skill	0	None		False	None	命名2	Die sokratische Methode als Claude Skill.md	SKILL.md
+mapthewild/promptcraft	0	0	2026-07-10	False	MIT	命名2	Write good prompts, or improve the ones you have — and learn why. A Claude Code / Cowork skill that teaches in	
+markvalderrama001-svg/alpha-school-coach	0	0	2026-10-26	False	MIT	命名2	A Claude coach and hint-only tutor for mastery-based learning at home.	
+martamakes/42-exam-rank-42	0	None		False	None	命名2		skills/estudio42/SKILL.md
+masudranam/dsa_problems	0	None		False	None	命名2		.claude/skills/dsa-add/SKILL.md
+matthewholliday/learn-to-build	0	None		False	None	阅读2	AI agent configurations for learning to code through guided practice.	claude/learn-to-build/skills/learn-status/SKILL.md;kiro/learn-to-build/skills/learn-next/SKILL.md;kiro/learn-to-build/skills/learn-status/SKILL.md
+maxim-ge/ergomap	0	0	2026-10-24	False	MIT	科研2	Article -> argument map. A skill extracts the reasoning, a one-file viewer renders it	
+mbjornson/feynman	0	None		False	None	命名2		SKILL.md
+mikiarlo3/ai-copywriter	0	None		False	None	命名2	An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone.	SKILL.md
+mingchen666/Reviva	0	None		False	None	命名2,阅读2	Local-first AI learning workspace — ask, note, review and create around your own materials. Wiki KB, Agents, S	electron/builtin-assets/skills/exam-simulator/SKILL.md;electron/builtin-assets/skills/mistake-analyzer/SKILL.md;electron/builtin-assets/skills/socratic-tutor/SKILL.md
+miraga-kivo/kivo-city-cinematics-skill	0	0	2026-11-21	False	MIT	科研2	Agent skill for original open-world city cinematics with Kivo Studio MCP: city + places + character → concept 	
+mohi-devhub/antivibe	0	None		False	None	阅读2	Learn what AI writes, not just accept it. A Claude Code skill that turns AI-generated code into educational de	SKILL.md
+monsterhxw/dotfiles	0	None		False	None	命名2	⚙ My configuration files.	claude/skills/tutor/SKILL.md.bak
+mordor-forge/study-skill	0	None		False	None	命名2	Claude Code skill for interactive learning with FSRS-6 spaced repetition, research agents, book catalog, ADHD-	SKILL.md
+msrenan/Aulas	0	None		False	None	命名2		Notas_de_aula/.trash/Claude Skill.md
+myang3108/StopLosingBraincellsToAI	0	None		False	None	阅读2		.claude/skills/learn/SKILL.md
+nagisanzenin/engram	0	None		False	None	阅读2	Evidence-based learning engine — first-principles curricula, free-recall verification with receipts, FSRS-sche	skills/learn/SKILL.md
+narayan-metaflow/metaflow-marketing-skills	0	None		False	None	命名2		skills/seo-aeo-content-brief/SKILL.md
+narsss242/research-paper-reading-skill	0	0	2026-10-30	False	None	阅读2	Research paper reading coach: terminology, original figures, methods and evidence in Chinese. 论文精读教练。Agent ski	
+narumiruna/skills	0	None		False	None	科研2		writing/skills/apply-imrad/SKILL.md
+newwangshaofeng/llm-study-mode-prompt	0	3	2025-09-07	False	GPL-3.0	命名2	A study mode prompt for large language models	
+nicknisi/claude-plugins	0	None		False	None	命名2	Nick's own marketplace of Claude Plugins	plugins/essentials/skills/socratic-tutor/SKILL.md
+nohairblingbling/paper-coach	0	0	2026-08-24	False	MIT	阅读2	Interactive Agent Skill for quick or deep evidence-grounded research-paper reading.	
+nullptr-DZF/dsh-academic-research-skills	0	None		False	None	科研2		skills/deep-research/SKILL.md
+nuwa-skills/feynman-skill	0	None		False	None	阅读2	费曼.skill — 第一性原理学习/化繁为简/科学直觉的思维操作系统	SKILL.md
+oap22/Prof-LLM	0	None		False	None	命名2		.claude/skills/capstone/SKILL.md
+oh-ashen-one/code-animated-marketing-shorts	0	None		False	None	命名2	Agent skill for code-rendered vertical marketing shorts. No AI video. Clip Farm is the worked example; adapt i	SKILL.md
+ovachiever/droid-tings	0	None		False	None	科研2	Comprehensive collection of 100+ custom Droids & 300+ Skills for FactoryAI Droid system	skills/scientific-writing/SKILL.md
+pawelgrzybek/dotfiles	0	None		False	None	命名2		skills/socratic-tutor/SKILL.md
+pedapudi/zicato	0	None		False	None	命名2	Meta-harness for multi-agent systems: rewrite the harness from runtime telemetry.	skills/zicato-design-boards/SKILL.md
+peiyuan-ran-huang/my-agent-tools	0	None		False	None	命名2	My personal AI agent tools (e.g., skills and slash commands), developed for day-to-day work - by 又菜又爱玩的 Ran [D	skills/know-unknowns/SKILL.md
+peterfei/forge-skill	0	None		False	None	阅读2	锻造任何领域的思维工具 — 不是角色扮演一个智者，而是锻造一把可执行的思维工具。基于 Agent Skills 开放协议，可在 Claude Code、Cursor 等 50+ runtime 中运行。	SKILL.md;methods/feynman-learning-skill/SKILL.md
+phdemotions/faculty-meeting	0	0	2026-10-02	False	MIT	科研2	Claude Code persona skills — top business school academics, intellectual traditions, and historical giants as 	
+pigweed-project/pigweed	0	None		False	None	命名2	Modern software development for embedded systems	.agents/skills/learn-pigweed/SKILL.md
+profeangel/math-teaching-agents	0	0	2026-10-26	False	MIT	命名2	Open-Source Multi-Agent Framework for Didactic Design, Authentic Assessment, and Mathematics Pedagogy	
+qizhitang/xiaozhi-skills	0	None		False	None	阅读2	小智伴学系列SKILL	student/general/xiaozhi-feynman-learning/SKILL.md;student/general/xiaozhi-skill-coordinator/SKILL.md
+qq3066896352-commits/codex-test-for-dissertation-proposal	0	0	2026-04-17	False	None	科研2	An integrated skill bundle for thesis and proposal projects, covering topic selection, paper reading, scientif	
+radarist/structured-analytic-skills	0	None		False	None	科研2	69 audited structured analytic agent skills with cited methods, evals, and 36 deterministic Python tools.	skills/write-imrad-report/SKILL.md
+rand/cc-polymath	0	None		False	None	科研2	Claude Code skills and workflows, optimized for context-efficiency and skill quality. Skills ranging from clou	skills/discover-research/SKILL.md
+reason-machines/trending-skills	0	None		False	None	阅读2	Trending Claude Code skills	skills/antivibe-code-learning/SKILL.md
+richard-kim-79/archora-skills	0	None		False	None	科研2	Academic research agent skills for Claude Code and other Agent Skills-compatible tools. Hypothesis generation,	skills/draft/SKILL.md
+robworks-code/notation	0	None		False	None	命名2	Capture Claude Code session learnings into the right memory tier - global CLAUDE.md, ~/.claude/notes/, per-pro	skills/notation-audit/SKILL.md
+rohithstarzz/stick	0	0	2026-08-11	False	None	学习科学2	A Claude Code skill that makes any concept stick, using retrieval practice, spacing, and interleaving from Mak	
+roiamiel1/Build-Deep-Learning-From-Scratch	0	None		False	None	命名2	A project-based curriculum that teaches PyTorch by rebuilding it from scratch. Start with scalar backpropagati	tutor_skill.md
+ruben-acevedo/teach-me-this-issue	0	0	2026-12-14	False	None	学习科学2	Claude Code skill for learning to fix real open source issues yourself: Pólya's method, retrieval practice, ve	
+rubenhassid1/howtoai-skills	0	None		False	None	命名2	Expert Claude skills rebuilt for the Claude 5 era by How to AI	plugins/howtoai-social/skills/thumbnails/SKILL.md
+rustanacexd/wondering-course-builder	0	0	2026-11-07	False	None	命名2	Claude Code skill: build Wondering courses from sources, with lessons that teach instead of citing	
+ryanchaiyakul/socratic_models	0	0	2025-03-31	False	None	命名2	A multi agent conversation framework	
+s-choung/Research-Skills	0	None		False	None	科研2	Claude Code skills, subagents, and slash commands for scientific research (paper writing, figures, document au	skills/paper/SKILL.md
+sShaAanGg/tom-code	0	None		False	None	命名2	My customized Claude Code plugin	skills/leetcode/SKILL.md
+sanyuan0704/sanyuan-skills	0	None		False	None	阅读2	Expert code review skill: SOLID, security, performance, error handling, boundary conditions	skills/sigma/SKILL.md
+saurabhgayali/ThinkFirst	0	None		False	None	命名2	An AI skill that helps people become less dependent on AI by teaching instead of automatically doing.	SKILL.md
+seges-plugin/Psychology-Plugin	0	None		False	None	命名2	Reflect on context you choose and plan a practical next step.	skills/psychology/SKILL.md
+shalomb/agent-skills	0	None		False	None	命名2	Pi agent skills for specialized workflows and automation	skills/socratic-tutor/SKILL.md
+shipitdev/personal-codex-toolkit	0	None		False	None	命名2	A personal learning companion and Agent Skills toolkit for OpenAI Codex CLI	.codex/skills/retrieve/SKILL.md
+sillyDaibo/reasflow-dev	0	None		False	None	科研2	Codex agents and skills for ReasFlow	skills/reasflow/shared/deep-research/SKILL.md
+sipki-tech/academic-research-skills-antigravity	0	None		False	None	科研2	Agent-first port of Academic Research Skills (ARS) for Google Antigravity: 38-agent academic research → write 	skills/deep-research/SKILL.md
+sivaprasadreddy/learning-skill	0	None		False	None	阅读2	Agent Skill to prepare learning schedule for any technical topic.	skills/tech-learning-guide/SKILL.md
+sokolmarek/researcher	0	None		False	None	科研2		skills/research-convergence/SKILL.md
+soumics/adaptive-ai-tutor	0	0	2026-09-27	False	MIT	命名2	Curriculum-grounded adaptive tutor for any subject: cited explanations, Socratic mode, adaptive diagnostic, ch	
+stanfish06/skillquarium	0	None		False	None	科研2	A curated ecosystem of installable agent skills	skills/deep-research/SKILL.md
+stealthrun/threshold	0	0	2026-06-21	False	MIT	阅读2	I train solo. This is a llm powered coach reading over my shoulder, telling me what each session actually mean	
+sulfierry/mcp	0	None		False	None	科研2	Model Context Protocol	agents/deep-research/SKILL.md
+sun-niming/Socratopia	0	0	2026-12-08	False	None	命名2	Socratopia（苏格拉底式教学桌面应用）Windows 分支的工程记录：无源码条件下的打包产物补丁、LLM 调用成本与 Prompt 缓存优化、22 个 BUG 的取证台账，以及 General Agent 评测任	
+tal7aouy/PHP-Code-Audit-Skill	0	None		False	None	命名2	🤖 PHP Code Audit Skill	php-audit-pipeline/SKILL.md
+taljeon/plzdo	0	None		False	None	科研2	Tell your AI coding agent: plz do it, then prove it	skills/academic-research-router/SKILL.md
+taxueseek/taxueskills	0	None		False	None	阅读2	踏雪决策系统：13 个互相搭配的技能，可接入你的个人知识库 / The taxue Decision System: 13 mutually-routed skills	skills/taxue-learn/SKILL.md
+tdyin/learner-kit	0	None		False	None	阅读2		skills/lk-learn/SKILL.md
+theheavenlyd3mon/hermes-profiles	0	None		False	None	科研2	Collection of Hermes Agent profiles — persona-driven AI agent configurations for orchestration, coding, and re	profiles/educate/skills/research/research-pipeline/SKILL.md;profiles/research/skills/research/research-pipeline/SKILL.md
+theneoai/awesome-skills	0	None		False	None	命名2	🌟1000+ Expert AI Skills | CEO, Doctor, Engineer, Scientist & more | Transform AI into any professional | Power	skills/persona/enterprise/khan-academy/SKILL.md
+tia-forge/plc-programming-ai-tutor	0	0	2026-11-08	False	None	命名2	PLC programming AI coach for Siemens TIA Portal — one checkpoint at a time, pass/fail by evidence, hints inste	
+timpara/opencode-academic-research	0	None		False	None	科研2	OpenCode port of academic-research-skills: 4 skills, 13 slash commands, 38-agent pipeline for academic researc	skills/deep-research/SKILL.md
+tkpsy/concept-map	0	0	2026-09-10	False	MIT	科研2	AIが作ったプロジェクトの理解負債を解消するAgent Skill。全体像・仕様・論点を辿れる概念マップを作る。Codex / Claude Code対応。	
+tools-only/X-Skills	0	None		False	None	科研2		research/060-imrad_f68094c7/skill.md
+travisjneuman/.claude	0	None		False	None	阅读2	The Ultimate Claude Code Toolkit: 183 skills, 10 agents, 29 commands, 7 hooks, and 86 marketplace repos (11,30	skills/learning-gap-analyzer/SKILL.md
+tstanmay13/debrief	0	None		False	None	命名2	An end-of-session learning ritual that turns finished work into durable understanding — make yourself recall a	skills/debrief/SKILL.md
+ubuntupunk/as-truth-cards	0	None		False	None	阅读2	antisemitism card deck	.opencode/skills/learn/SKILL.md
+ui-iids/claude-skills	0	None		False	None	命名2	RCDS useful clause skills	codex/skills/mentor/SKILL.md;skills/mentor/SKILL.md
+um1chc5/aner-skills	0	0	2026-11-27	False	None	科研2	Agent skills: critical-thinking-viz turns a claim into an argument map, Venn diagrams and a shareable infograp	
+valfrio/profesor-claudio	0	0	2026-05-05	False	None	学习科学2	Claude Code skill for technical learning based on cognitive science meta-analyses. Implements Retrieval Practi	
+valuedge-app/investing-skills	0	None		False	None	命名2	16 standalone investing skills for Claude by ValuEdge. Test a stock thesis, reverse a DCF, trace cash, review 	skills/investing-practice/SKILL.md
+valuedge-app/investment-research-desk	0	None		False	None	命名2	Screen stocks, check ETF overlap and test what a stock price assumes about growth. Build a one-page ValuEdge i	skills/investing-practice/SKILL.md
+vargHQ/skills	0	None		False	None	命名2	Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product vide	video-script/SKILL.md
+videa-edtech/careerone-chatbot	0	None		False	None	科研2		.agents/skills/imrad-academic/SKILL.md;.claude/skills/imrad-academic/SKILL.md
+virologist/research-orchestration-team	0	None		False	None	科研2	Six-agent cross-disciplinary research orchestration team with ACP protocol & L1-L5 conflict arbitration. v2.0 	skills/research-orchestration-workflow/SKILL.md
+voyager67/JaneStreet-Agentic-Skills	0	None		False	None	命名2	Agent skills that works with all agents,ai for quantitative trading, market microstructure, HFT research and e	skills/socratic-tutor/SKILL.md
+wanganan-git/REDskills	0	None		False	None	阅读2		five-learning-methods/SKILL.md
+watermelontip/feynman-skill	0	None		False	None	阅读2		SKILL.md
+waterwoods-ai/auto-academic	0	None		False	None	科研2	Claude Code plugin: fully autonomous academic research pipeline — research, experiments, paper writing, peer r	skills/deep-research/SKILL.md
+wentorai/Research-Claw	0	None		False	None	科研2	In the AI era, why can't everyone be a Principal Investigator?	skills/writing-sop/SKILL.md
+william8250/embodied-ai-frontier-research-advisor	0	0	2026-08-23	False	None	科研2	agent research skill	
+windyvictor/research-copilot	0	None		False	None	科研2	Rigorous research collaboration for proofs, methods, experiments, novelty, and reproducibility.	SKILL.md
+winlem2024/workbuddy-skills	0	None		False	None	阅读2	workbuddy-skills	skills/705-learning-feynman/SKILL.md
+wmeenw/learning-mode	0	0	2026-11-18	False	MIT	命名2	A Claude Code skill that turns Claude into a tutor who teaches instead of doing your homework / Навык для Clau	
+wysking/postgrad-study-engine	0	None		False	None	命名2	Long-term memory engine for AI tutors and adaptive learning: Git ledger, forgetting curve, optional FSRS, erro	skills/study-tutor/SKILL.md
+xdelin/OpenClaw-Education-Skills	0	None		False	None	阅读2		skills/guided-learning-cn/SKILL.md
+xiaowen-pm/feynman-learning-skill	0	None		False	None	阅读2	Feynman Learning Method — Claude Code skill. 4 prompts, 20 min, knowledge that sticks.	.claude/skills/feynman-learning/SKILL.md
+xiewende424/roundtable-kg	0	0	2026-09-04	False	MIT	科研2	A self-contained WorkBuddy skill for hosting AI roundtable debates and rendering the argument map as an intera	
+xjarifx/agent-skills	0	None		False	None	命名2		project-interview/SKILL.md
+xmg2024/nvwa-skill	0	None		False	None	阅读2	collection of skills	examples/feynman-perspective/SKILL.md
+xu-watermelon/vocab-reading-coach	0	0	2026-09-15	False	MIT	阅读2	单词短文陪练助手 · 跨平台 AI skill：上传词书 PDF 自动转词库，用单词定位进度，生成嵌入目标词的英文短文助记。 Works with Claude / opencode / other SKILL.md a	
+yan315598-design/mathmodel-studio	0	None		False	None	科研2	数学建模竞赛 AI Skill：审题、数据分析、模型与算法研究、实验验证、科研绘图及论文整理，支持 Codex、Claude Code 和 ZCode。	SKILL.md
+yobryon/methodical-cc	0	None		False	None	命名2	A Multi-Agent project management methodology for claude code	plugins/plumb/skills/establish/SKILL.md
+yrui-cmd/Cell	0	None		False	None	科研2	Cell 科研工作 Skill 集合：选题、计划、综述、投稿、科研绘图与 PowerPoint 编辑。	skills/cell-brainstorm/SKILL.md;skills/cell-review/SKILL.md;skills/cell/SKILL.md
+z3tt/dataviz-skills	0	None		False	None	命名2	Reusable AI skill files for data visualization, distilled from the ggplot2 [un]charted course and years of pub	ggplot2-uncharted-drafter/SKILL.md
+zantanobre/research-advisor	0	0	2026-08-20	False	MIT	科研2	An open-source AI skill that acts as an academic virtual co-advisor, guiding researchers, postgraduates, and g	
+zenodea/dotfiles	0	None		False	None	阅读2	Dotfiles utilising a dynamic template system (nix-less)	skills/vibecode-learn/SKILL.md
+zentesimal/faceless-youtube-video-creator-skill	0	None		False	None	命名2	Claude Code skill that makes whole faceless YouTube videos locally: topic, script, AI voiceover, animated slid	skills/faceless-youtube-video-creator/SKILL.md
+zeuikli/claude-code-workspace	0	None		False	None	科研2		.claude/skills/retro/SKILL.md
+zh794390558/GESP	0	None		False	None	科研2		.trae/skills/arxiv-paper-retrieval/SKILL.md
+zhaoy2020/Skills	0	None		False	None	科研2	A collection of SKILLs	skills/scholar-skill/SKILL.md
+zhubowen-bot/Guncat-Work-for-android	0	None		False	None	科研2	Guncat-Work 安卓版本，手机 Agent Harness 客户端。模块化 Agent Loop 内核 + 三协议流式对话 + 42 个本地工具 + 32个深度定制skill + 文件沙箱工作区，端侧直出精美 P	resources/skills/academic-publishing/research-proposal/SKILL.md
+zhubowen-bot/Guncat-Work-for-hmos	0	None		False	None	科研2	鸿蒙原生 AI 工作台｜不止电脑，鸿蒙手机也能用：鸿蒙原生 shell 容器（命令是 HarmonyOS .so，不经虚拟机）+ 鸿蒙原生编译 CPython 3.12（numpy/pandas/scipy/matplo	entry/src/main/resources/rawfile/skills/academic-publishing/research-proposal/SKILL.md
+zi-yue-1129/research-lab-skills	0	None		False	None	科研2	Stateful research workflow infrastructure for AI agents: preserves experiments, failures, decisions, and evide	skills/deep-research/SKILL.md
+zk-yue/paper-research-agent	0	None		False	None	科研2	A local-first research assistant for paper discovery, evidence-based screening, and literature reviews. Powere	.agents/skills/topic-selection/SKILL.md
+zxy19960316/engineering-research-copilot	0	None		False	None	科研2		skills/research-direction-evidence/SKILL.md
+zykkkl/feynman-study	0	None		False	None	阅读2	利用费曼学习法学习知识	SKILL.md

@@ -1,0 +1,1240 @@
+jaywcjlove/awesome-mac	121465	11622	2026-12-22	False	CC0-1.0	H 只搜README	 This project is dedicated to collecting high-quality macOS software and organizing them systematically by di	
+openai/whisper	115296	13990	2026-08-31	False	MIT	C 听写与字幕	Robust Speech Recognition via Large-Scale Weak Supervision	
+heygen-com/hyperframes	111646	10481	2026-12-22	False	Apache-2.0	A 剪辑器	Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFr	
+OpenCut-app/OpenCut	100832	10139	2026-09-24	False	MIT	A 剪辑器	The open-source CapCut alternative	
+OpenMontageInc/OpenMontage	90270	12363	2026-12-18	False	AGPL-3.0	A 剪辑器	Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-	
+fighting41love/funNLP	85180	15292	2024-05-10	False	None	C 听写与字幕	中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词	
+jamiepine/voicebox	63417	8071	2026-12-16	False	MIT	C 听写与字幕	The open-source AI voice studio. Clone, dictate, create.	
+1c7/chinese-independent-developer	62879	5769	2026-12-22	False	None	H 只搜README	👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么	
+rust-unofficial/awesome-rust	61757	4000	2026-12-21	False	CC0-1.0	H 只搜README	A curated list of Rust code and resources.	
+ggml-org/whisper.cpp	56336	6436	2026-12-11	False	MIT	C 听写与字幕	Port of OpenAI's Whisper model in C/C++	
+serhii-londar/open-source-mac-os-apps	52463	3877	2026-12-21	False	CC0-1.0	H 只搜README	🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps 	
+webadderallorg/Recordly	38698	3231	2026-12-20	False	AGPL-3.0	A 剪辑器	Create polished demo videos without editing skills. Mac/Windows/Linux	
+TencentARC/GFPGAN	37734	6284	2024-07-26	False	NOASSERTION	E 画面	GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration.	
+Zackriya-Solutions/meetily	33623	3731	2026-12-17	False	MIT	C 听写与字幕	Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/P	
+browser-use/video-use	32634	3745	2026-10-08	False	MIT	A 剪辑器	Edit videos with coding agents	
+jub0t/Concat	29018	3534	2026-12-21	False	AGPL-3.0	A 剪辑器,H 只搜README	The open-source CapCut alternative (with MCP).	
+Vincentwei1021/video-shotcraft	28307	2567	2026-12-21	False	Apache-2.0	A 剪辑器	AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe car	
+Anjok07/ultimatevocalremovergui	28222	2181	2026-12-18	False	NOASSERTION	B 音频	GUI for a Vocal Remover that uses Deep Neural Networks.	
+SYSTRAN/faster-whisper	27688	2436	2026-12-21	False	MIT	C 听写与字幕	Faster Whisper transcription with CTranslate2	
+Dujltqzv/Some-Many-Books	27607	2549	2026-06-18	False	None	B 音频,E 画面,F 节拍与同步,G 中文与场景	个人收藏书籍列表 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵齶陛飙驨庤憗诡熇荝蹿巾鴡饌斄碀遯遠傪囷詊偍澐匁庾曾戢悒猄迵徬摵宬甂孺郳糣螨吮覘綔氊豀纴嫤惗跚銸莻箤惉輘芴蛣謙蘲脐冇穖	
+m-bain/whisperX	27035	2809	2026-11-21	False	BSD-2-Clause	C 听写与字幕	WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)	
+zhouxiaoka/autoclip	24801	3053	2026-12-22	False	MIT	C 听写与字幕,G 中文与场景	AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接	
+serengil/deepface	23820	3239	2026-12-20	False	MIT	D 找画面	A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Pytho	
+chidiwilliams/buzz	23583	1770	2026-12-21	False	MIT	C 听写与字幕	Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.	
+k4yt3x/video2x	23205	2037	2026-03-07	False	AGPL-3.0	E 画面	A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 20	
+nexu-io/openmotion	20583	2072	2026-12-22	False	Apache-2.0	A 剪辑器	The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with 	
+storytold/filmcraft	20201	7938	2026-12-22	False	Apache-2.0	A 剪辑器,H 只搜README	FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust	
+jianchang512/pyvideotrans	20174	2546	2026-12-21	False	GPL-3.0	C 听写与字幕	Translate the video from one language to another and embed dubbing & subtitles.	
+Huanshere/VideoLingo	19756	2190	2026-12-17	False	Apache-2.0	C 听写与字幕	Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video 	
+kajisho5/ffmpeg-skill	18431	1387	2026-12-22	False	MIT	A 剪辑器,C 听写与字幕,D 找画面,H 只搜README	Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for 	
+sczhou/CodeFormer	18297	3733	2025-11-18	False	NOASSERTION	E 画面	[NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer	
+AaronFeng753/Waifu2x-Extension-GUI	17393	1066	2026-12-13	False	NOASSERTION	E 画面	Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x, R	
+WEIFENG2333/VideoCaptioner	16842	1466	2026-09-12	False	GPL-3.0	C 听写与字幕	🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient vi	
+k2-fsa/sherpa-onnx	16778	2046	2026-12-22	False	Apache-2.0	B 音频	Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next	
+mltframework/shotcut	16019	1634	2026-12-22	False	GPL-3.0	A 剪辑器	cross-platform (Qt), open-source (GPLv3) video editor	
+krillinai/OpenCreator	15161	1740	2026-12-22	False	Apache-2.0	A 剪辑器,C 听写与字幕	Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creator	
+palmier-io/palmier-pro	14881	1174	2026-12-17	False	GPL-3.0	A 剪辑器,H 只搜README	macOS video editor built for AI	
+YaoFANGUK/video-subtitle-remover	14200	1753	2026-12-04	False	Apache-2.0	C 听写与字幕	基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles	
+instaloader/instaloader	14185	1711	2026-12-01	False	MIT	D 找画面	Download pictures (or videos) along with their captions and other metadata from Instagram.	
+OpenWhispr/openwhispr	13913	1848	2026-12-21	False	MIT	C 听写与字幕	Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and av	
+abus-aikorea/voice-pro	13569	1932	2026-12-10	False	GPL-3.0	C 听写与字幕	Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2	
+pytube/pytube	13207	2467	2026-12-21	False	Unlicense	D 找画面	Lightweight, dependency-free Python library and CLI for downloading YouTube videos, playlists, and captions.	
+doorlessai/stickman-video-director	13066	2157	2026-12-21	False	MIT	D 找画面,H 只搜README	AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube	
+Vaibhavs10/insanely-fast-whisper	13052	950	2025-10-25	False	Apache-2.0	C 听写与字幕		
+PaddlePaddle/PaddleSpeech	12704	1950	2026-08-12	False	Apache-2.0	C 听写与字幕	Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Stre	
+fastrepl/anarlog	12699	980	2026-12-22	False	MIT	C 听写与字幕	Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alte	
+QuentinFuxa/WhisperLiveKit	11481	1185	2026-12-21	False	Apache-2.0	C 听写与字幕	Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-comp	
+anomalyco/hex	11425	908	2026-12-22	False	MIT	C 听写与字幕	Local voice dictation for mac, windows and linux	
+nexmoe/VidBee	11357	883	2026-12-16	False	MIT	C 听写与字幕	Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, o	
+openfilm/openfilm	11056	1145	2026-12-21	False	MIT	A 剪辑器	The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it 	
+niedev/RTranslator	10834	987	2026-12-17	False	Apache-2.0	C 听写与字幕	Open source real-time translation app for Android that runs locally	
+sashabaranov/go-openai	10813	1725	2026-11-23	False	Apache-2.0	C 听写与字幕	OpenAI, GPT 6.1, GPT-Image-2, Whisper API clients for Go. Zero-dependency.	
+Const-me/Whisper	10720	982	2026-09-22	False	MPL-2.0	C 听写与字幕	High-performance GPGPU inference of OpenAI's Whisper automatic speech recognition (ASR) model	
+anbeime/skill	10654	944	2026-12-22	False	NOASSERTION	H 只搜README	收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数	
+QwenAudio/SenseVoice	9975	868	2026-12-21	False	MIT	D 找画面	Open-source SenseVoiceSmall model for Mandarin, Cantonese, English, Japanese, and Korean ASR, language ID, emo	
+remotion-dev/skills	9959	1142	2026-12-21	False	None	H 只搜README	Agent Skills	
+gyroflow/gyroflow	9879	563	2026-12-14	False	GPL-3.0	E 画面	Video stabilization using gyroscope data	
+YaoFANGUK/video-subtitle-extractor	9826	1000	2026-12-04	False	Apache-2.0	C 听写与字幕	视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subti	
+ai-boost/awesome-prompts	9516	945	2026-12-21	False	GPL-3.0	H 只搜README	Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, cont	
+ai-collection/ai-collection	9321	1053	2026-12-21	False	MIT	H 只搜README	The Generative AI Landscape - A Collection of Awesome Generative AI Applications	
+olive-editor/olive	9173	625	2024-12-05	False	GPL-3.0	A 剪辑器	Free open-source non-linear video editor	
+mwaterfall/MWPhotoBrowser	8686	2632	2024-06-27	False	MIT	D 找画面	A simple iOS photo and video browser with grid view, captions and selections.	
+XPixelGroup/BasicSR	8438	1411	2024-07-21	False	Apache-2.0	E 画面	Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, Deblurring, etc. Currently, it 	
+baowenbo/DAIN	8305	822	2023-02-13	False	MIT	E 画面,H 只搜README	Depth-Aware Video Frame Interpolation (CVPR 2019)	
+PopostAI/popost	8194	544	2026-12-20	False	NOASSERTION	A 剪辑器	Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram	
+smacke/ffsubsync	8001	330	2026-07-24	False	MIT	F 节拍与同步	Automagically synchronize subtitles with video.	
+trungdq88/Awesome-Black-Friday-Cyber-Monday	7715	2254	2026-12-04	False	None	H 只搜README	Awesome apps, software, and SaaS deals on Black Friday.	
+Devin-AXIS/iPolloWork	7517	1074	2026-12-10	False	NOASSERTION	A 剪辑器	An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harne	
+ddean2009/MoneyPrinterPlus	7468	1270	2025-03-07	False	GPL-3.0	C 听写与字幕	AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azur	
+vladmandic/sdnext	7406	589	2026-12-21	False	Apache-2.0	D 找画面	SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing	
+Likely7/Veyra-NRVideo	7313	537	2026-12-20	False	GPL-3.0	E 画面	Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring 	
+gaomingqi/Track-Anything	7009	509	2025-12-13	False	MIT	E 画面	Track-Anything is a flexible and interactive tool for video object tracking and segmentation, based on Segment	
+piotrkulpinski/open-source-alternatives	6990	351	2026-12-21	False	CC0-1.0	H 只搜README	Curated list of open source alternatives to proprietary software.	
+OpenShot/openshot-qt	6962	882	2026-12-12	False	NOASSERTION	A 剪辑器	OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and i	
+Anil-matcha/AI-Youtube-Shorts-Generator	6856	1278	2026-12-18	False	MIT	D 找画面	Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16	
+Augani/openreel-video	6842	1054	2026-12-21	False	MIT	A 剪辑器,H 只搜README	OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, 	
+YILS-LIN/short-video-factory	6523	887	2026-12-18	False	AGPL-3.0	G 中文与场景	一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 One click generation of product marketing and general content short video	
+aymericdamien/TopDeepLearning	6477	1271	2026-07-15	False	MIT	H 只搜README	A list of popular github projects related to deep learning	
+ikaijua/Awesome-AITools	6458	1376	2026-12-22	False	CC-BY-4.0	H 只搜README	This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!	
+buxuku/SmartSub	6394	524	2026-12-19	False	MIT	C 听写与字幕	视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS 	
+KDE/kdenlive	6369	627	2026-12-22	False	GPL-3.0	A 剪辑器	Free and open source video editor, based on MLT Framework and KDE Frameworks	
+AhmadHassan-BTed/Jantt	6218	35	2026-12-16	False	MIT	A 剪辑器	Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, de	
+zenstory-ai/drama-skills	6096	957	2026-12-21	False	MIT	A 剪辑器,G 中文与场景	AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas 	
+liuzhao1225/YouDub-Desktop	6026	650	2026-12-19	False	Apache-2.0	C 听写与字幕	Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, 	
+hzwer/ECCV2022-RIFE	5805	592	2025-09-10	False	MIT	E 画面	ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation	
+darkzOGx/youtube-automation-agent	5760	1829	2026-12-21	False	MIT	D 找画面	Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated vide	
+lyuwenyu/RT-DETR	5739	684	2026-12-04	False	Apache-2.0	F 节拍与同步	[CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Rea	
+fqscfqj/Y2A-Auto	5642	953	2026-12-06	False	GPL-3.0	C 听写与字幕	YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控	
+cirosantilli/x86-bare-metal-examples	5495	434	2022-07-18	False	NOASSERTION	B 音频,F 节拍与同步	Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 	
+GuanYixuan/pyJianYingDraft	5340	767	2026-10-14	False	Apache-2.0	G 中文与场景	轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发	
+tonyzedginidze/awesome-opensource-ai	5134	887	2026-12-21	False	CC0-1.0	H 只搜README	Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.	
+doorlessai/explainer-video	5130	818	2026-12-20	False	MIT	H 只搜README	Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &	
+wxbool/video-srt-windows	5036	609	2023-03-10	False	GPL-2.0	C 听写与字幕	这是一个可以识别视频语音自动生成字幕SRT文件的开源 Windows-GUI 软件工具。	
+samuelgursky/davinci-resolve-mcp	4924	572	2026-12-21	False	MIT	A 剪辑器	MCP server integration for DaVinci Resolve Studio	
+umlx5h/LLPlayer	4909	319	2026-11-05	False	GPL-3.0	C 听写与字幕	The media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation, an	
+modelscope/ClearerVoice-Studio	4735	396	2025-08-14	False	Apache-2.0	B 音频	An AI-Powered Speech Processing Toolkit and Open Source SOTA Pretrained Models, Supporting Speech Enhancement,	
+ssrajadh/sentrysearch	4619	444	2026-11-22	False	Apache-2.0	D 找画面	Semantic search over videos using Gemini Embedding 2 or Qwen3-VL.	
+skyhook-io/radar	4514	300	2026-12-21	False	Apache-2.0	A 剪辑器	The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and wh	
+kanasimi/work_crawler	4451	367	2026-10-12	False	None	F 节拍与同步	Download comics novels 小说漫画下载工具 小説漫画のダウンローダ 小說漫畫下載:腾讯漫画 大角虫漫画 有妖气 咪咕 SF漫画 哦漫画 看漫画 漫画柜 汗汗酷漫 動漫伊甸園 快看漫画 微博动漫 733	
+abewley/sort	4401	1130	2023-11-28	False	GPL-3.0	E 画面	Simple, online, and realtime tracking of multiple objects in a video sequence.	
+Hypostasis-Cat/HypoMux	4389	181	2026-12-21	False	AGPL-3.0	F 节拍与同步	CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine E	
+killop/anything_about_game	4311	576	2026-12-15	False	Apache-2.0	H 只搜README	A wonderful list of Game Development resources.	
+zhuyansen/awesome-claude-video-skills	4124	406	2026-12-21	False	NOASSERTION	H 只搜README	Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by t	
+huggingface/distil-whisper	4115	358	2025-01-08	False	MIT	C 听写与字幕	Distilled variant of Whisper for speech recognition. 6x faster, 50% smaller, within 1% word error rate.	
+mtvpls/MoonTVPlus	4042	3812	2026-12-02	False	NOASSERTION	E 画面	MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。	
+open-mmlab/mmtracking	3919	621	2023-09-19	False	Apache-2.0	E 画面	OpenMMLab Video Perception Toolbox. It supports Video Object Detection (VID), Multiple Object Tracking (MOT), 	
+FireRedTeam/FireRed-OpenStoryline	3847	455	2026-07-31	False	Apache-2.0	A 剪辑器	FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven direct	
+speaches-ai/speaches	3828	478	2026-12-22	False	MIT	C 听写与字幕		
+mustbeperfect/definitive-opensource	3760	169	2026-12-21	False	MIT	H 只搜README	The definitive list of the best of (consumer facing) open source.	
+ai-boost/awesome-image-video-prompts	3738	272	2026-12-15	False	GPL-3.0	A 剪辑器	Copy-ready prompts for the leading AI video and image models, each with its real output and source. Plus agent	
+iamajmeena/neonclipping	3728	273	2026-12-06	False	AGPL-3.0	C 听写与字幕,D 找画面	Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTu	
+nateherkai/herk-edit-kit	3724	816	2026-10-14	False	NOASSERTION	A 剪辑器	Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, trans	
+0xsline/OpenChatCut	3723	579	2026-12-21	False	AGPL-3.0	A 剪辑器	Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills	
+diffusionstudio/editor	3693	344	2026-12-21	False	MPL-2.0	A 剪辑器	The VS Code of video editing, built for agents.	
+Justin62628/Squirrel-RIFE	3529	182	2023-05-28	False	GPL-3.0	E 画面	效果更好的补帧软件，显存占用更小，是DAIN速度的10-25倍，包含抽帧处理，去除动漫卡顿感	
+codefuse-ai/Awesome-Code-LLM	3461	242	2026-05-20	False	None	H 只搜README	[TMLR] A curated list of language modeling researches for code (and other software engineering activities), pl	
+vladmandic/human	3430	463	2025-12-13	False	MIT	D 找画面	Human: AI-powered 3D Face Detection & Rotation Tracking, Face Description & Recognition, Body Pose Tracking, 3	
+AIEraDev/Clypra	3418	355	2026-12-21	False	MIT	A 剪辑器	A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native	
+cirosantilli/china-dictatorship	3417	294	2026-02-05	False	CC-BY-SA-4.0	B 音频,C 听写与字幕,E 画面,F 节拍与同步,G 中文与场景	反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造	
+Agentchengfeng/chengfeng-videocut-skills	3341	414	2026-10-10	False	Apache-2.0	A 剪辑器,G 中文与场景	用 Claude Code Skills 做的视频剪辑 Agent	
+Purfview/whisper-standalone-win	3282	171	2025-11-07	False	None	C 听写与字幕	Whisper & Faster-Whisper standalone executables for those who don't want to bother with Python.	
+google-research/frame-interpolation	3156	333	2024-08-10	True	Apache-2.0	E 画面,H 只搜README	FILM: Frame Interpolation for Large Motion, In ECCV 2022.	
+z-x-yang/Segment-and-Track-Anything	3147	351	2026-07-03	False	AGPL-3.0	E 画面	An open-source project dedicated to tracking and segmenting any objects in videos, either automatically or int	
+chenyme/Chenyme-AAVT	3142	255	2025-04-07	True	MIT	C 听写与字幕	这是一个全自动（音频）视频翻译项目。利用Whisper识别声音，AI大模型翻译字幕，最后合并字幕视频，生成翻译后的视频。	
+pluja/anysub	3122	188	2026-12-21	False	AGPL-3.0	C 听写与字幕	Turn audio and video into subtitles with an easy-to-use web UI. Everything runs on your own machine. Formerly 	
+jackwener/twitter-cli	3112	311	2026-12-20	False	Apache-2.0	A 剪辑器	A CLI for Twitter/X — feed, bookmarks, and user timeline in terminal	
+CheshireCC/faster-whisper-GUI	3003	178	2026-08-25	False	AGPL-3.0	C 听写与字幕	faster_whisper GUI with PySide6	
+rohitg00/awesome-claude-code-toolkit	2927	1361	2026-12-21	False	Apache-2.0	H 只搜README	A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 4	
+subeeshvasu/Awesome-Deblurring	2922	370	2025-06-29	False	None	H 只搜README	A curated list of resources for Image and Video Deblurring	
+Geniusay/ChopperBot	2885	480	2025-08-04	False	Apache-2.0	G 中文与场景	虎牙，斗鱼，抖音，BiliBili，TikTok，Twitch🔥热门🔥智能直播视频剪辑发布AI机器人，自动化🤖，全智能化⚙（智能生成切片，标题，封面，简介），可视化👓，平台热门监控🌡，丰富插件随意扩展🕹，快速部署⚡，视频	
+louisfb01/best_AI_papers_2021	2885	235	2023-10-18	False	MIT	H 只搜README	A curated list of the latest breakthroughs in AI (in 2021) by release date with a clear video explanation, lin	
+readbeyond/aeneas	2883	278	2026-11-16	False	AGPL-3.0	C 听写与字幕	aeneas is a Python/C library and a set of tools to automagically synchronize audio and text (aka forced alignm	
+TMElyralab/MuseV	2867	310	2024-06-28	False	NOASSERTION	E 画面	MuseV: Infinite-length and High Fidelity Virtual Human Video Generation with Visual Conditioned Parallel Denoi	
+SCUTlihaoyu/open-chat-video-editor	2802	357	2023-06-20	False	None	A 剪辑器	Open source short video automatic generation tool	
+TransWithAI/Faster-Whisper-TransWithAI-ChickenRice	2729	132	2026-07-05	False	MIT	C 听写与字幕		
+CutWire-Studios/Drift	2655	239	2026-12-22	False	GPL-3.0	A 剪辑器	Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.	
+meizhong986/WhisperJAV	2595	215	2026-12-14	False	MIT	C 听写与字幕	ASR/STT subtitle generator. Uses Qwen3-ASR, local LLM, Whisper, TEN-VAD. Noise-robust for JAV	
+resemble-ai/resemble-enhance	2538	303	2024-12-03	False	MIT	B 音频	AI powered speech denoising and enhancement	
+TNTwise/REAL-Video-Enhancer	2524	178	2026-11-17	False	AGPL-3.0	E 画面	Interpolate, Upscale, Decompress, and Denoise videos easily on Linux/Windows/MacOS.	
+KartikLabhshetwar/better-shot	2499	154	2026-10-24	False	NOASSERTION	A 剪辑器	Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizab	
+Nezreka/SoulSync	2471	171	2026-12-22	False	MIT	H 只搜README	Intelligent Music & Video Automation Platform	
+andyhuo520/digital-human-koubo	2450	540	2026-10-31	False	MIT	A 剪辑器,I 代码	AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-gr	skills/digital-human-koubo/SKILL.md
+mRs-/Black-Friday-Deals	2371	1181	2026-12-02	False	MIT	H 只搜README	Black Friday Deals for macOS / iOS Software & Books	
+haziqahmedqasmi/PeakCut	2370	705	2026-12-17	False	MIT	D 找画面	AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted w	
+stephengpope/no-code-architects-toolkit	2361	959	2026-01-02	False	GPL-2.0	D 找画面	The NCA Toolkit API eliminates monthly subscription fees by consolidating common API functionalities into a si	
+neuregex/freefield	2328	465	2026-12-21	False	MIT	H 只搜README	Open-source Higgsfield on ComfyUI: 120 image, video, VFX and audio apps, every model open weights; runs on Mod	
+m1guelpf/auto-subtitle	2303	371	2024-07-12	False	MIT	C 听写与字幕	Automatically generate and overlay subtitles for any video.	
+kaixxx/noScribe	2302	383	2026-12-21	False	GPL-3.0	C 听写与字幕	Cutting edge AI technology for automated audio transcription. A nice GUI for OpenAIs Whisper and pyannote (spe	
+jianfch/stable-ts	2293	255	2026-05-30	True	MIT	C 听写与字幕	Transcription, forced alignment, and audio indexing with OpenAI's Whisper	
+HKUDS/VideoAgent	2259	278	2026-12-21	False	MIT	A 剪辑器	[EMNLP2026] "VideoAgent: All-in-One Agentic Framework for Video Understanding and Editing, and Remaking"	
+Merserk/dlss5-visual-enhancer	2239	172	2026-12-21	False	NOASSERTION	E 画面	DLSS 5 Neural Rendering for Images & Video with Frame Generation, RTX Video Super Resolution, HDR, and Color G	
+mvanhorn/printing-press-library	2204	659	2026-12-21	False	Apache-2.0	H 只搜README	Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-contributed.	
+gege-circle/.github	2171	153	2025-10-04	False	None	B 音频,C 听写与字幕,E 画面,F 节拍与同步,G 中文与场景	这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community p	
+ai4s-research/awesome-ai-for-science	2162	332	2026-12-20	False	MIT	H 只搜README	A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific dis	
+Forward-Future/scarlet	2152	247	2026-12-22	False	MIT	A 剪辑器,H 只搜README	Scarlet is an AI video editor for macOS and Windows.	
+REBOOTERS/AndroidAnimationExercise	2125	363	2026-09-10	False	Apache-2.0	E 画面	Android 动画各种实现，包括帧动画、补间动画和属性动画的总结分享	
+zk00006/OpenTLD	2098	1249	2022-05-18	False	GPL-3.0	E 画面	OpenTLD is an open source library for real-time 2D tracking of a single object in video. This repository is no	
+OpenImagingLab/FlashVSR	2011	168	2026-10-16	False	Apache-2.0	E 画面	[CVPR 2026] Towards Real-Time Diffusion-Based Streaming Video Super-Resolution — An efficient one-step diffusi	
+chn-lee-yumi/MaterialSearch	2011	219	2026-09-21	False	GPL-3.0	D 找画面	Semantic search. Search local photos and videos through natural language. AI语义搜索本地素材。以图搜图、查找本地素材、根据文字描述匹配画面、视频	
+JimLiu/baocut	2010	215	2026-12-21	False	NOASSERTION	A 剪辑器,C 听写与字幕	BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.	
+Zz-ww/SadTalker-Video-Lip-Sync	2008	343	2023-06-04	False	None	E 画面	本项目基于SadTalkers实现视频唇形合成的Wav2lip。通过以视频文件方式进行语音驱动生成唇形，设置面部区域可配置的增强方式进行合成唇形（人脸）区域画面增强，提高生成唇形的清晰度。使用DAIN 插帧的DL算法对生	
+jianchang512/vocal-separate	1980	224	2024-11-26	True	GPL-3.0	B 音频	an extremely simple tool for separating vocals and background music, completely localized for web operation, u	
+krzemienski/awesome-video	1971	362	2026-10-25	False	CC0-1.0	H 只搜README	A curated list of awesome streaming video tools, frameworks, libraries, and learning resources.	
+MontrealCorpusTools/Montreal-Forced-Aligner	1933	297	2026-12-10	False	MIT	C 听写与字幕	Command line utility for forced alignment using Kaldi	
+haidrrrry/claude-remotion-skill	1926	252	2026-12-08	False	MIT	A 剪辑器,D 找画面	Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit profess	
+piemonte/PBJVision	1918	312	2021-03-03	True	MIT	E 画面	📸 iOS Media Capture – features touch-to-record video, slow motion, and photography	
+facebookresearch/denoiser	1891	319	2023-03-14	True	NOASSERTION	B 音频	Real Time Speech Enhancement in the Waveform Domain (Interspeech 2020)We provide a PyTorch implementation of t	
+IliasHad/orcah-studio	1889	125	2026-11-18	False	AGPL-3.0	D 找画面	Local-first Video Knowledge Base. Index your video library with multi-modal analysis (YOLO, DeepFace, Whisper)	
+veedstudio/open-edit	1888	125	2026-12-14	False	Apache-2.0	A 剪辑器	Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.	
+zhihongz/awesome-low-light-image-enhancement	1862	238	2026-11-02	False	None	E 画面	This is a resouce list for low light image enhancement	
+tsurumeso/vocal-remover	1762	257	2026-09-10	False	MIT	B 音频	Vocal Remover using Deep Neural Networks	
+ThioJoe/Auto-Synced-Translated-Dubs	1756	169	2026-05-11	False	AGPL-3.0	C 听写与字幕,F 节拍与同步	Automatically translates the text of a video based on a subtitle file, and then uses AI voice services to crea	
+ZFTurbo/Music-Source-Separation-Training	1706	243	2026-12-19	False	MIT	B 音频	Repository for training models for music source separation.	
+Ayanaminn/N46Whisper	1702	145	2025-02-23	False	MIT	C 听写与字幕	Whisper based Japanese subtitle generator	
+LoSealL/VideoSuperResolution	1687	292	2020-09-11	False	MIT	E 画面	A collection of state-of-the-art video or single-image super-resolution architectures, reimplemented in tensor	
+C0nw0nk/Nginx-Lua-Anti-DDoS	1681	314	2026-12-14	False	MIT	D 找画面	A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle i	
+absadiki/subsai	1680	135	2026-04-20	False	GPL-3.0	C 听写与字幕	🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️	
+AIFengheshu/Plug-play-modules	1676	127	2025-05-24	False	None	E 画面	2025年全网最全即插即用模块，免费分享！CVPR2025，AAAI2025，ICLR2025，TNNLS2025，arXiv2025......包含人工智能全领域（机器学习、深度学习等），适用于图像分类、目标检测、实例	
+JayWebtech/autoshorts	1613	289	2026-12-19	False	None	D 找画面	AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impa	
+pireel/pireel	1605	144	2026-12-18	False	AGPL-3.0	A 剪辑器,D 找画面	Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agen	
+milkdrop2077/MilkDrop3	1602	115	2026-09-27	False	None	F 节拍与同步	MilkDrop 3.0, supports any audio source, double-preset (.milk2), loading presets based on beat detection and m	
+import-ai/omnibox	1600	177	2026-12-16	False	Apache-2.0	A 剪辑器	OmniBox — Open-Source AI Knowledge Base. Collect web pages, videos, PDFs, and notes in one place. Summarize, c	
+rzru/nightingale	1600	141	2026-12-19	False	GPL-3.0	C 听写与字幕	Machine learning powered Karaoke app (with scores!)	
+caiyuanhao1998/Retinexformer	1594	120	2026-12-21	False	MIT	E 画面	"Retinexformer: One-stage Retinex-based Transformer for Low-light Image Enhancement" (ICCV 2023 Top-10 Cited 🏆	
+nomadkaraoke/python-audio-separator	1585	227	2026-12-14	False	MIT	B 音频	Easy to use stem (e.g. instrumental/vocals) separation from CLI or as a python package, using a variety of ama	
+tin2tin/Pallaidium	1574	164	2026-12-18	False	GPL-3.0	A 剪辑器	PALLAIDIUM — a generative AI movie studio, seamlessly integrated into the Blender Video Editor (VSE), enabling	
+McCloudS/subgen	1567	127	2026-12-22	False	MIT	C 听写与字幕	Autogenerate subtitles using OpenAI Whisper Model via Jellyfin, Plex, Emby, Tautulli, or Bazarr	
+JingyunLiang/VRT	1562	138	2026-09-08	False	NOASSERTION	E 画面	VRT: A Video Restoration Transformer (official repository)	
+declare-lab/conv-emotion	1538	341	2024-03-10	False	MIT	D 找画面	This repo contains implementation of different architectures for emotion recognition in conversations.	
+sigsep/open-unmix-pytorch	1529	206	2024-06-17	False	MIT	B 音频	Open-Unmix - Music Source Separation for PyTorch	
+NVlabs/describe-anything	1528	97	2025-06-26	False	Apache-2.0	D 找画面	[ICCV 2025] Implementation for Describe Anything: Detailed Localized Image and Video Captioning	
+NJU-PCALab/STAR	1512	87	2025-07-02	False	None	E 画面	[ICCV 2025] STAR: Spatial-Temporal Augmentation with Text-to-Video Models for Real-World Video Super-Resolutio	
+liyupi/sql-father-frontend-public	1494	550	2026-11-23	False	None	G 中文与场景	SQL Father（SQL 之父）模拟数据与建表 SQL 生成平台的开源 React 前端项目，由程序员鱼皮打造，面向前后端开发、测试与数据分析人员提供可视化建表、智能导入、SQL 与 Excel 导入、多样化模拟数据	
+zackees/transcribe-anything	1493	145	2026-10-26	False	MIT	C 听写与字幕	Multi-backend whisper app. Blazing fast. Mac-arm optimized. Easy install. Input a local file or url and this s	
+sczhou/Upscale-A-Video	1484	81	2024-09-27	False	NOASSERTION	E 画面	[CVPR 2024] Upscale-A-Video: Temporal-Consistent Diffusion Model for Real-World Video Super-Resolution	
+kurbaitaev/ghost-editor	1483	264	2026-12-21	False	MIT	A 剪辑器	ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with	
+bjc5233/autojs	1476	477	2019-05-22	False	None	F 节拍与同步	android autojs签到脚本【百度地图签到、大众点评签到、叮咚买菜签到、飞猪签到里程、京东签到京豆、京东金融签到钢镚、联想签到延保、拼多多签到、上海移动和你签到、什么值得买签到、苏宁易购签到、淘宝签到淘金币、腾讯	
+Hao0321/Editkin	1474	204	2026-12-21	False	GPL-3.0	A 剪辑器	Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands	
+lettier/gifcurry	1459	60	2021-08-13	False	BSD-3-Clause	A 剪辑器	😎 The open-source, Haskell-built video editor for GIF makers.	
+R3gm/SoniTranslate	1440	360	2026-12-22	False	Apache-2.0	C 听写与字幕	Synchronized Translation for Videos. Video dubbing	
+m1guelpf/yt-whisper	1440	144	2024-01-16	False	MIT	C 听写与字幕	Using OpenAI's Whisper to automatically generate YouTube subtitles	
+wd210010/only_for_happly	1419	154	2026-08-18	False	None	F 节拍与同步	manus自动写脚本 注册链接 https://manus.im/invitation/V9OIRPDYST3RAF8 KIMI 注册链接http://s.b6v.cn/iUIez 百度贴吧签到★小米运动刷步数★恩山签到	
+motiontemplates/all	1415	147	2026-11-28	False	None	H 只搜README	MotionGit 模板合集 · 技术资料、素材要求、GitHub 地址与完整 Demo 视频。	
+museaigen/awesome-muse-prompts	1399	192	2026-12-18	False	MIT	H 只搜README	Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-cli	
+zanllp/infinite-image-browsing	1395	190	2026-12-18	False	MIT	D 找画面	A full-featured image/video management app with AI-powered organization and semantic search. Supports metadata	
+dthpham/sminterpolate	1385	92	2020-06-18	True	MIT	E 画面	Make motion interpolated and fluid slow motion videos from the command line.	
+bytedance/music_source_separation	1381	201	2024-04-18	True	NOASSERTION	B 音频		
+jianjieyiban/JJYB_AI_VideoAutoCut	1363	226	2026-11-29	False	NOASSERTION	G 中文与场景	JJYB_AI 智剪 - 智能视频自动剪辑与AI解说工具（离线TTS、原创解说、混剪、AI配音）	
+Borewit/music-metadata	1350	127	2026-12-21	False	MIT	F 节拍与同步	Audio and video metadata parser and editor for Node.js and browsers. Read, write, and edit tags, artwork, and 	
+zhouxiaoka/autoclip_mvp	1330	219	2025-09-15	False	MIT	G 中文与场景	AutoClip: AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具	
+Renovamen/Speech-Emotion-Recognition	1311	231	2023-03-25	False	MIT	D 找画面	Speech emotion recognition implemented in Keras (LSTM, CNN, SVM, MLP) | 语音情感识别	
+kubeai-project/kubeai	1298	155	2026-12-15	False	Apache-2.0	C 听写与字幕	AI Inference Operator for Kubernetes. The easiest way to serve ML models in production. Supports VLMs, LLMs, e	
+tharunbirla/LibreCuts	1294	151	2026-12-19	False	MIT	A 剪辑器	LibreCuts is a free, open-source video editor for Android that prioritizes simplicity and efficiency.	
+adunext/adu-motion-video	1287	148	2026-11-14	False	MIT	A 剪辑器	阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作。下载：https://motiongit.com/adunext ｜精选阿杜与 Opus 5.	
+SUC-DriverOld/MSST-WebUI	1282	92	2026-09-16	True	AGPL-3.0	B 音频	A WebUI app for Music-Source-Separation-Training and we packed UVR together!	
+b-editor/beutl	1260	66	2026-12-22	False	MIT	A 剪辑器	Motion graphics & video compositing software where humans and AI agents edit the same timeline.	
+WenzheLiu-Speech/awesome-speech-enhancement	1255	227	2023-11-14	False	GPL-2.0	B 音频	speech enhancement\speech seperation\sound source localization	
+otaha178/Emotion-recognition	1240	368	2024-08-30	False	MIT	D 找画面	Real time emotion recognition	
+YaoFANGUK/video-subtitle-generator	1217	210	2024-02-01	False	Apache-2.0	C 听写与字幕	视频音频生成字幕，生成srt文件。无需申请第三方API，本地实现音频转文本。基于Transformer的视频字幕生成框架。A GUI tool for generating subtitle from videos an	
+ChatCut-Inc/agent-plugin	1214	106	2026-12-21	False	Apache-2.0	A 剪辑器,D 找画面	AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemin	
+DachunKai/EvTexture	1210	76	2026-06-11	False	Apache-2.0	E 画面	[ICML 2024 & TPAMI 2026] EvTexture & EvTexture++: Event-Driven Texture Enhancement for Video Super-Resolution	
+suifengqjn/videoWater	1203	221	2024-11-19	False	Apache-2.0	G 中文与场景	视频批量处理, 码率设置, 格式转换, 添加字幕, 添加水印, 文字跑马灯, 去除水印, 修改分辨率, 视频剪裁, 倍速播放, 视频分段, 视频合成, 视频镜像, 背景音乐, 插入背景图片, 视频高斯模糊, 模糊拓边, 	
+wladradchenko/wunjo.wladradchenko.ru	1194	118	2026-12-22	False	GPL-3.0	F 节拍与同步	Wunjo Make: Face Swap, Lip Sync, Control Remove Objects & Text & Background, Restyling, Audio Separator, Clone	
+kingcharleslzy-ai/DSH-Spicy	1189	188	2026-11-13	False	Apache-2.0	G 中文与场景	完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜	
+noahcao/OC_SORT	1170	157	2026-04-21	False	MIT	E 画面	[CVPR2023] The official repo for OC-SORT: Observation-Centric SORT on video Multi-Object Tracking. OC-SORT is 	
+FoundationVision/GLEE	1168	75	2024-10-21	False	MIT	E 画面	[CVPR2024 Highlight]GLEE: General Object Foundation Model for Images and Videos at Scale	
+18601949127/DiDiCallCar	1166	383	2019-10-31	False	None	F 节拍与同步	这是我自己做的一个类似滴滴打车的Android出行项目，主要针对滴滴等出行平台一直饱受质疑的“人车不符”问题，以及当前越发火热的或计划和出海战略，给出行项目增加了下面几个功能： 1. RFID识别验证功能：在司机证件或者	
+SyMind/awesome-bilibili	1165	72	2024-08-06	False	CC0-1.0	H 只搜README	b 站的宝藏 up 主名单，他们教技术。关于 Web 开发、计算机科学、机器学习、游戏开发、网络安全等 😎	
+wassgha/rescript	1165	156	2026-12-21	False	NOASSERTION	A 剪辑器	🎬 Open source, transcript-based video/audio editor that lives in the browser.	
+ChenyangQiQi/FateZero	1164	108	2023-08-14	False	MIT	A 剪辑器	[ICCV 2023 Oral] "FateZero: Fusing Attentions for Zero-shot Text-based Video Editing"	
+DrizzleTime/Foxel	1164	109	2026-11-29	False	MIT	D 找画面	A highly extensible private cloud storage solution for individuals and teams, featuring AI-powered semantic se	
+nihui/rife-ncnn-vulkan	1162	101	2024-01-02	False	MIT	E 画面	RIFE, Real-Time Intermediate Flow Estimation for Video Frame Interpolation implemented with ncnn library	
+jipraks/yt-short-clipper	1145	323	2026-11-26	False	MIT	D 找画面	Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, f	
+FutureUniant/Tailor	1141	127	2025-06-03	False	Apache-2.0	G 中文与场景	Tailor是一款视频智能裁剪、视频生成和视频优化的视频剪辑工具。目前的目标是通过人工智能技术减少视频剪辑的繁琐操作，让普通人也能简单实现专业剪辑人的水准！长远目标是让视频剪辑实现真正的AIGC！	
+ckkelvinchan/RealBasicVSR	1135	153	2023-06-05	False	Apache-2.0	E 画面	Official repository of "Investigating Tradeoffs in Real-World Video Super-Resolution"	
+BigShow1949/BigShow1949	1125	329	2021-05-23	False	None	F 节拍与同步	iOS教学/各类知识点总结:运行时/贝塞尔曲线/水纹/粒子发射器/核心动画/渐变色/网络请求/按钮/标签/视图布局/视图效果/文字视图/表情键盘/旋转动画/2048/网易/微信/猿题库/阿里巴巴/设计模式/数据持久化/多	
+pageauc/speed-camera	1117	175	2026-09-23	False	Apache-2.0	E 画面	A Unix, Windows, Raspberry Pi Object Speed Camera using python3, opencv, video streaming, motion tracking. Inc	
+Fannovel16/ComfyUI-Frame-Interpolation	1109	148	2026-12-11	False	MIT	E 画面	A custom node set for Video Frame Interpolation in ComfyUI.	
+declare-lab/MELD	1108	236	2026-05-17	False	GPL-3.0	D 找画面	MELD: A Multimodal Multi-Party Dataset for Emotion Recognition in Conversation	
+savbell/whisper-writer	1106	198	2024-08-24	False	GPL-3.0	C 听写与字幕	💬📝 A small dictation app using OpenAI's Whisper speech recognition model.	
+hetpatel-11/Adobe_Premiere_Pro_MCP	1102	188	2026-12-19	False	MIT	A 剪辑器	Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.	
+ShareGPT4Omni/ShareGPT4Video	1099	45	2024-10-09	False	None	D 找画面	[NeurIPS 2024] An official implementation of "ShareGPT4Video: Improving Video Understanding and Generation wit	
+shang-zhu/violin	1099	159	2026-09-04	False	MIT	C 听写与字幕	Open-source Video Translation Skill	
+maelfabien/Multimodal-Emotion-Recognition	1096	320	2021-04-29	False	Apache-2.0	D 找画面	A real time Multimodal Emotion Recognition web app for text, sound and video inputs	
+sb-ai-lab/EmotiEffLib	1092	156	2026-11-26	False	Apache-2.0	D 找画面	Efficient face emotion recognition in photos and videos	
+MartinDelophy/ai-video-editor	1083	154	2026-12-22	False	MIT	A 剪辑器,H 只搜README	Open-source, local-first video editor where creators and AI agents edit the same real timeline.	
+aiyaapp/AiyaEffectsAndroid	1081	273	2025-07-13	False	None	G 中文与场景	宝宝特效Demo通过短视频SDK、直播SDK轻松实现特效与视频剪辑，为用户提供特效相机，拍摄辅助，自动美颜相机，抖音滤镜、直播礼物、直播贴纸等，超低占用空间，十秒大型场景仅100KB+， 精准人脸识别、人脸跟踪，支持3D	
+vladmandic/face-api	1080	210	2025-02-05	True	MIT	D 找画面	FaceAPI: AI-powered Face Detection & Rotation Tracking, Face Description & Recognition, Age & Gender & Emotion	
+lucidrains/BS-RoFormer	1072	51	2026-11-29	False	MIT	B 音频	Implementation of Band Split Roformer, SOTA Attention network for music source separation out of ByteDance AI 	
+BurguerJohn/Dain-App	1055	106	2021-03-23	False	MIT	H 只搜README	Source code for Dain-App	
+JIA-Lab-research/SNR-Aware-Low-Light-Enhance	1046	108	2022-11-21	False	None	E 画面	This is the official implementation for the paper "SNR-aware low-light image enhancement" in CVPR2022	
+abdullahtarek/football_analysis	1040	346	2024-04-23	False	None	E 画面	This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for 	
+nota-daw/nota	1039	91	2026-12-22	False	AGPL-3.0	F 节拍与同步	A free, open-source digital audio workstation for macOS, Windows and Linux. Record a band, build beats, perfor	
+xuliang2024/video-watermark-remover	1039	128	2026-11-30	False	Apache-2.0	C 听写与字幕	开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtit	
+ArrowLuo/CLIP4Clip	1035	137	2024-04-12	False	MIT	D 找画面	An official implementation for "CLIP4Clip: An Empirical Study of CLIP for End to End Video Clip Retrieval"	
+GVCLab/CutClaw	1033	116	2026-04-17	False	None	A 剪辑器	Agentic Hours-Long Video Editing via Music Synchronization	
+DrEAmSs59/CS2-insight-agent	1027	60	2026-12-21	False	NOASSERTION	G 中文与场景	CS2 一站式创作套件：Demo 库与分析（高光/下饭/仿实战POV/2D 回放/热力图/饰品换肤），OBS 自动录制成片，合辑工作台 + LiteCut 多轨精剪，可选 LLM 毒舌锐评。0 注入、0 Hook、0 逆	
+artokun/comfyui-mcp	1025	167	2026-12-22	False	MIT	A 剪辑器	Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video 	
+sniklaus/sepconv-slomo	1018	165	2026-11-29	False	None	E 画面	an implementation of Video Frame Interpolation via Adaptive Separable Convolution using PyTorch	
+georgmartius/vid.stab	1002	127	2026-08-14	False	NOASSERTION	E 画面	Video stabilization library	
+blotato/contentskills	1000	250	2026-12-22	False	MIT	A 剪辑器	Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, pos	
+HA6Bots/TikTok-Compilation-Video-Generator	974	140	2024-08-04	False	MIT	D 找画面	A system of bots that collects clips automatically via custom made filters, lets you easily browse these clips	
+YehLi/xmodaler	972	104	2023-02-27	False	NOASSERTION	D 找画面	X-modaler is a versatile and high-performance codebase for cross-modal analytics(e.g., image captioning, video	
+ShmuelRonen/ComfyUI-LatentSyncWrapper	967	95	2025-09-04	False	None	F 节拍与同步	This node provides lip-sync capabilities in ComfyUI using ByteDance's LatentSync model. It allows you to synch	
+thoughtworksarts/EmoPy	967	265	2022-05-26	False	AGPL-3.0	D 找画面	A deep neural net toolkit for emotion analysis via Facial Expression Recognition (FER)	
+mustafaaljadery/lightning-whisper-mlx	958	62	2024-05-08	False	None	C 听写与字幕	An extremely fast implementation of whisper optimized for Apple Silicon using MLX.	
+Thmen/EGVSR	957	109	2026-08-27	False	MIT	E 画面	Efficient & Generic Video Super-Resolution	
+transcriptionstream/transcriptionstream	950	53	2026-01-18	False	GPL-3.0	C 听写与字幕	turnkey self-hosted offline transcription and diarization service with llm summary	
+pettarin/forced-alignment-tools	944	86	2026-11-04	False	NOASSERTION	C 听写与字幕	A collection of links and notes on forced alignment tools.	
+csxmli2016/DFDNet	942	208	2022-12-05	False	None	E 画面	Blind Face Restoration via Deep Multi-scale Component Dictionaries (ECCV 2020)	
+AgriciDaniel/claude-shorts	935	172	2026-07-11	False	MIT	D 找画面	Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, 	
+Mukosame/Zooming-Slow-Mo-CVPR-2020	931	162	2021-09-05	False	GPL-3.0	E 画面,H 只搜README	Fast and Accurate One-Stage Space-Time Video Super-Resolution (accepted in CVPR 2020)	
+haltakov/natural-language-youtube-search	931	68	2021-10-15	False	MIT	D 找画面	Search inside YouTube videos using natural language	
+neavo/KeywordGacha	930	38	2026-09-22	False	None	C 听写与字幕	使用 AI 能力一键分析 小说、游戏、字幕 等文本内容并生成术语表的次世代翻译辅助工具	
+gausian-AI/Gausian_native_editor	929	28	2026-07-01	False	NOASSERTION	A 剪辑器	Gausian - Rust-based local video editor for AI video production	
+msgbyte/cutia	919	156	2026-12-13	False	MIT	A 剪辑器	An open-source, in-browser alternative to CapCut.	
+tangshimin/typing-learner	915	64	2023-02-21	True	GPL-3.0	C 听写与字幕	使用电影、美剧、字幕或文档生成词库（单词本），让每个单词都有具体的语境。然后通过语境记忆单词。	
+ColinGPT9/clips-studio	913	193	2026-12-22	False	Apache-2.0	A 剪辑器,D 找画面	Clips Kitty: Free open-source AI video clipper & editor (based on Concat, HyperFrames effects). Local Opus Cli	
+liyue-aigc/female-outfit-director	912	143	2026-09-07	False	MIT	F 节拍与同步	女性多套穿搭拼贴首帧与卡点换装视频导演 Skill	
+LuoGen-AI/LuoGen-agent	909	138	2025-10-03	False	GPL-3.0	C 听写与字幕	一键产出爆款视频：1.自动提取对标文案 2.自动进行文案仿写 3.自动根据文案声音克隆 4.自动生成数字人口播 5.自动添加字幕 6.自动添加背景音乐 7.自动添加视频标题 8.自动生成视频封面 9.自动将视频发布到各平	
+CrispStrobe/CrispASR	892	150	2026-12-21	False	MIT	C 听写与字幕	C++ ggml runtime hub for multilingual ASR and TTS models: Cohere Transcribe, Parakeet TDT, Voxtral, Canary 1B 	
+Blue-B/Cueaxis	882	71	2026-12-20	False	GPL-3.0	C 听写与字幕	A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimit	
+buxuku/VideoSubtitleGenerator	881	64	2025-06-07	False	MIT	C 听写与字幕	批量为本地视频生成字幕文件，并可将字幕文件翻译成其它语言， 跨平台支持 window, mac 系统	
+aschmelyun/subvert	868	59	2026-05-15	False	MIT	C 听写与字幕	Generate subtitles, summaries, and chapters from videos in seconds	
+santi-pdp/segan	864	278	2023-03-24	False	MIT	B 音频	Speech Enhancement Generative Adversarial Network in TensorFlow	
+ronak-create/FableCut	861	125	2026-12-20	False	MIT	A 剪辑器	Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI	
+Fediory/HVI-CIDNet	860	89	2026-12-01	False	MIT	E 画面	[CVPR2025 && NTIRE2025] HVI: A New Color Space for Low-light Image Enhancement (Official Implementation)	
+pymss-project/pymss-studio	860	54	2026-12-22	False	AGPL-3.0	B 音频	Cross-platform desktop GUI for music source separation	
+megvii-research/video_analyst	855	176	2023-08-03	False	MIT	E 画面	A series of basic algorithms that are useful for video understanding, including Single Object Tracking (SOT), 	
+corvo007/MioSub	853	58	2026-12-09	False	AGPL-3.0	C 听写与字幕	一站式全自动字幕生成软件，下载、转录、翻译、压制全流程覆盖，无需人工介入 / One-stop automated subtitle generator. Handles downloading, transcripti	
+the-database/mpv-AnimeJaNai	850	24	2026-12-19	False	NOASSERTION	E 画面	Real-time anime upscaling to 4K in mpv with lightweight super-resolution models	
+Eddycrack864/UVR5-UI	847	76	2026-12-02	False	MIT	B 音频	Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models	
+myccarl/ai-shortVideo-pipeline	847	181	2026-12-22	False	MIT	D 找画面	End-to-end AI short-video production pipeline. FastAPI orchestration + Spring Boot gateway with multi-model fa	
+isseu/emotion-recognition-neural-networks	846	304	2022-11-22	False	MIT	D 找画面	Emotion recognition using DNN with tensorflow	
+cartesiancs/cartcut	845	79	2026-12-09	False	MIT	A 剪辑器	Video Editor for AI agents, built on the belief that open source can beat commercial tools	
+ckkelvinchan/BasicVSR_PlusPlus	844	84	2023-12-27	False	Apache-2.0	E 画面	Official repository of "BasicVSR++: Improving Video Super-Resolution with Enhanced Propagation and Alignment"	
+nanahou/Awesome-Speech-Enhancement	844	151	2020-12-01	False	MIT	B 音频	A tutorial for Speech Enhancement researchers and practitioners. The purpose of this repo is to organize the w	
+CHERWING/CHERWIN_SCRIPTS	823	191	2024-07-25	False	None	F 节拍与同步	永辉生活脚本 | 顺丰速运脚本 | 朴朴超市脚本 | 统一茄皇脚本 | 海底捞小程序脚本 | 口味王会员中心小程序脚本 | 霸王茶姬小程序脚本 | 奈雪点单小程序脚本 | 卡夫亨氏新厨艺公众号脚本 | 韵达快递小程序脚本	
+WeftCut/WeftCut	818	108	2026-12-21	False	MIT	A 剪辑器	Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client.	
+mafiosnik777/enhancr	815	48	2024-01-15	False	GPL-3.0	E 画面	Video Frame Interpolation & Super Resolution using NVIDIA's TensorRT & Tencent's NCNN inference, beautifully c	
+saddam213/AmuseAI	814	123	2026-12-19	False	Apache-2.0	H 只搜README	Create images, video, music, speech and text with AI, entirely on your own Windows PC.	
+eerimoq/moblin	811	153	2026-12-22	False	MIT	H 只搜README	Moblin, a free iOS app for IRL streaming.	
+lihaoyun6/ComfyUI-FlashVSR_Ultra_Fast	811	38	2025-11-20	False	GPL-3.0	E 画面	Real-Time Diffusion-Based Streaming Video Super-Resolution / 基于Diffusion架构的实时视频流超分模型	
+mayeaux/generate-subtitles	803	109	2023-03-16	False	None	C 听写与字幕	Generate transcripts for audio and video content with a user friendly UI, powered by Open AI's Whisper with au	
+andabi/music-source-separation	797	146	2019-03-18	False	None	B 音频	Deep neural networks for separating singing voice from music written in TensorFlow	
+sp-uhh/sgmse	782	111	2026-05-12	False	MIT	B 音频	Score-based Generative Models (Diffusion Models) for Speech Enhancement and Dereverberation	
+AdamSpannbauer/python_video_stab	779	124	2023-07-19	False	MIT	E 画面	A Python package to stabilize videos using OpenCV	
+bearcraft-studios/capcraft-android	778	103	2026-11-04	False	AGPL-3.0	A 剪辑器	An open-source mobile video editor in Rust while using Kotlin as the UI framework.	
+suyash-singh101/fast-dpdfnet	767	62	2026-12-10	False	Apache-2.0	B 音频	Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech e	
+haofanwang/inswapper	766	109	2024-04-16	False	None	E 画面	One-click Face Swapper and Restoration powered by insightface 🔥	
+vbelz/Speech-enhancement	766	131	2023-10-15	False	MIT	B 音频	Deep learning for audio denoising	
+Ewenwan/Mathematics	759	265	2020-09-12	False	None	F 节拍与同步	数学知识点滴积累 矩阵 数值优化 神经网络反向传播 图优化 概率论 随机过程 卡尔曼滤波 粒子滤波 数学函数拟合	
+zhongmiao0706/NumberOne-MM	754	419	2017-08-02	False	None	G 中文与场景	Java SSM 商户管理系统 客户管理 库存管理 销售报表 项目源码 本商品卖的是源码，合适的地方直接拿来使用，不合适的根据自己的需求二次开发 系统介绍： 1.系统采用主流的 SSM 框架 jsp JSTL boots	
+KiWi233333/JiwuChat	753	139	2026-10-09	False	AGPL-3.0	F 节拍与同步	JiwuChat 🍂 - A lightweight cross-platform instant messaging app with integrated AI assistants (DeepSeek/Gemini	
+taco-group/SparkVSR	753	68	2026-08-03	False	Apache-2.0	E 画面	[ECCV 2026] SparkVSR: Interactive Video Super-Resolution via Sparse Keyframe Propagation	
+breizhn/DTLN	750	176	2023-07-28	False	MIT	B 音频	Tensorflow 2.x implementation of the DTLN real time speech denoising model. With TF-lite, ONNX and real-time a	
+jeszhou/overlay-studio	747	124	2026-12-15	False	NOASSERTION	G 中文与场景	给口播视频加动效层的编辑工作台:AI 读你的字幕稿自动编排,做出来的每个元素你都能自己改,导出透明动效层直接进剪映——原片一帧不压。	
+Avarok-Cybersecurity/atlas	742	107	2026-12-21	False	AGPL-3.0	H 只搜README	Pure Rust Inference Engine	
+KoljaB/LocalAIVoiceChat	741	77	2025-06-17	False	NOASSERTION	C 听写与字幕	Local AI talk with a custom voice based on Zephyr 7B model. Uses RealtimeSTT with faster_whisper for transcrip	
+saltudelft/ml4se	736	91	2025-11-06	False	None	H 只搜README	A curated list of papers, theses, datasets, and tools related to the application of Machine Learning for Softw	
+louisedesadeleer/clipify	735	83	2026-12-04	False	MIT	D 找画面,E 画面	Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 wit	
+Orkas-AI/Orkas-VideoStudio	729	48	2026-12-13	False	MIT	A 剪辑器	AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, add	
+aqm857886159/Nomi	715	157	2026-12-22	False	AGPL-3.0	A 剪辑器	Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Na	
+isYangs/jianying-editor-skill	715	80	2026-10-15	False	MIT	A 剪辑器,G 中文与场景,I 代码	剪映 (JianYing) AI 自动化剪辑 Skill。通过自然语言告诉 AI 你想做什么视频，它帮你完成从写文案、配音、加字幕、选音乐、上特效到最终导出的整套流程。	SKILL.md
+zsyOAOA/DifFace	708	54	2025-01-25	False	NOASSERTION	E 画面	DifFace: Blind Face Restoration with Diffused Error Contraction (TPAMI, 2024)	
+christian-byrne/audio-separation-nodes-comfyui	697	65	2026-08-17	False	MIT	B 音频	Separate stems (vocals, bass, drums, other) from audio. Recombine, tempo match, slice/crop audio	
+m-tassano/fastdvdnet	696	135	2024-03-02	False	MIT	E 画面	FastDVDnet: A Very Fast Deep Video Denoising algorithm	
+x4nth055/emotion-recognition-using-speech	688	249	2023-11-03	False	MIT	D 找画面	Building and training Speech Emotion Recognizer that predicts human emotions using Python, Sci-kit learn and K	
+zh-plus/openlrc	687	52	2026-08-10	False	MIT	C 听写与字幕	Transcribe and translate voice into LRC file using Whisper and LLMs (GPT, Claude, et,al). 使用whisper和LLM(GPT，Cl	
+artbyjazi/autoclip	686	241	2026-08-01	False	MIT	D 找画面	Open-source, local-first AI video clipper. Long video in, caption-burned speaker-tracked 9:16 clips out. Fully	
+xionghc/Facial-Expression-Recognition	684	195	2020-11-30	False	GPL-3.0	D 找画面	Facial-Expression-Recognition in TensorFlow. Detecting faces in video and recognize the expression(emotion).	
+chrisguttandin/web-audio-beat-detector	682	27	2026-08-30	False	MIT	F 节拍与同步	A beat detection utility which is using the Web Audio API.	
+leancoderkavy/premiere-pro-mcp	679	110	2026-12-21	False	MIT	A 剪辑器	Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cu	
+Jaycheng1103/chatgpt-video-editing-skills	664	111	2026-11-24	False	MIT	A 剪辑器	用 ChatGPT／Codex 安裝 AI 剪輯環境，並依八大步驟完成可驗證的短影音剪輯。	
+lukaszliniewicz/Pandrator	663	52	2026-12-22	False	MIT	C 听写与字幕	Turn PDFs and EPUBs into audiobooks; subtitles or videos into dubbed videos (including translation), and more.	
+NaufalRizqullah/opensource-clipping	662	247	2026-12-21	False	MIT	C 听写与字幕,D 找画面	🎬 Ultimate AI Auto-Clipper - Transform long-form videos & podcasts into viral shorts! Features smart face-trac	
+jaisurya-dev-art/rigby2d	655	80	2026-12-21	False	Apache-2.0	A 剪辑器,F 节拍与同步	Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and	
+pandaligx/RTX-FG-Manager	648	21	2026-12-22	False	MIT	E 画面	按游戏管理帧生成补丁和 DLSS/XeSS 运行库 | Manage frame generation mods and DLSS/XeSS runtimes per game. NVIDIA GeForce RTX 2	
+wildminder/awesome-minimax-H3	646	44	2026-12-20	False	None	H 只搜README	Awesome MiniMax-H3	
+ysharma3501/LavaSR	643	57	2026-06-19	False	Apache-2.0	B 音频	🌋LavaSR: Fast Speech restoration and enhancement	
+z-bingo/awesome-image-denoising-state-of-the-art	643	106	2023-04-26	False	None	E 画面	awesome image and video denoising, state of the art networks	
+QmiAI/Qmedia	642	74	2026-04-09	False	MIT	D 找画面	An open-source AI content search engine designed specifically for content creators. Supports extraction of tex	
+free-dam-man/agent-deploy-memory-muse	641	136	2026-11-05	False	MIT	F 节拍与同步	全球破甲记忆 · muse 版：免卡部署加密节点方法论（无密钥）	
+minghe36/haoone-app	641	9	2026-12-21	False	None	G 中文与场景	新一代 AI 专业字幕软件，剪映字幕、elevenlabs 语音转文本的最佳本地版平替之一，也是加强版。中英转录识别准确率超过 97%，词语音频对齐率 98%，说话人分割与识别准确率 96%，带有最先进的 ASR 开源模	
+kongpf8848/Animation	639	95	2026-02-06	False	Apache-2.0	E 画面	Android各种动画效果合集，项目包含了丰富的动画实例(逐帧动画，补间动画，Lottie动画，GIF动画，SVGA动画)，体验动画之美，让Android动起来😊😄😎	
+juntaosun/ComeCut	636	81	2026-11-29	False	AGPL-3.0	A 剪辑器	「来剪」轻量级视频编辑器。网页版、桌面版等均可免费使用，功能灵感源自 CapCut 等编辑器~(支持 MCP)。A Lightweight Video Editor. Free for the web, desktop,	
+ZebangCheng/Emotion-LLaMA	635	78	2026-09-23	False	BSD-3-Clause	D 找画面	Emotion-LLaMA: Multimodal Emotion Recognition and Reasoning with Instruction Tuning	
+facebookresearch/DeFormer	635	54	2026-12-21	False	NOASSERTION	B 音频	Music Source Separation	
+princepainter/ComfyUI-PainterI2V	633	26	2026-08-01	False	None	E 画面	An enhanced Wan2.2 Image-to-Video node specifically designed to fix the slow-motion issue in 4-step LoRAs (lik	
+yoeven/ai-video-search-engine	631	58	2025-03-03	False	None	D 找画面	AI Video Search Engine (RAG)	
+ElvinC/gyroflow	629	87	2022-08-21	True	GPL-3.0	E 画面	[INACTIVE LEGACY VERSION, FIND THE PROJECT HERE: https://github.com/gyroflow/gyroflow] Video stabilization usi	
+uzh-rpg/rpg_timelens	628	94	2023-05-12	False	None	E 画面	Repository relating to the CVPR21 paper TimeLens: Event-based Video Frame Interpolation	
+PennyJoly/linktre-tools	624	60	2026-12-22	False	NOASSERTION	H 只搜README	工具得心应手，出海说走就走！ 本仓库为 节点导航站 站点仓库,主要围绕独立开发者技术工具、AI产品、跨境电商、自媒体人办公辅助工具进行收录，持续整理中...... 欢迎提交 pr 和 issues 进行更新，每日持续关注	
+FerroxLabs/wayland	622	112	2026-12-11	False	AGPL-3.0	H 只搜README	Wayland - The AI Agent That Perceives. Reasons. Acts. Evolves.	
+Audio-WestlakeU/FullSubNet	620	156	2023-08-19	False	MIT	B 音频	PyTorch implementation of "FullSubNet: A Full-Band and Sub-Band Fusion Model for Real-Time Single-Channel Spee	
+YeJe-cpu/SeeCut	620	99	2026-10-30	False	NOASSERTION	A 剪辑器	An AI editor that watches its own cut: talking-head / AI-avatar video → auto-edited short video. 网感口播精剪：数字人/真人	
+randyrossi/bmc64	620	72	2026-12-19	False	GPL-3.0	F 节拍与同步	A bare metal Commodore 64 emulator for the Raspberry Pi 0/2/3/4/5 with true 50hz/60hz smooth scrolling, low in	
+aiyaapp/AiyaEffectsIOS	614	138	2021-02-02	False	None	G 中文与场景	宝宝特效Demo通过短视频SDK、直播SDK轻松实现特效与视频剪辑，为用户提供特效相机，拍摄辅助，自动美颜相机，抖音滤镜、直播礼物、直播贴纸等，超低占用空间，十秒大型场景仅100KB+， 精准人脸识别、人脸跟踪，支持3D	
+elliotttate/Wind-Waker-Recomp	612	31	2026-10-05	False	GPL-3.0	H 只搜README	Personal source fork of BlueWake for The Wind Waker on iPhone and iPad	
+reriiasu/speech-to-text	611	100	2024-07-23	False	MIT	C 听写与字幕	Real-time transcription using faster-whisper	
+wassim249/YT-Navigator	610	78	2025-03-27	False	MIT	D 找画面	YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI a	
+xixihhhh/hotclip	603	99	2026-12-21	False	AGPL-3.0	G 中文与场景,H 只搜README	免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Fr	
+yulunzhang/video-enhancement	602	76	2020-12-22	False	None	E 画面	A list of resources for video enhancement, including video super-resolutio, interpolation, denoising, compress	
+alex04072000/FuSta	601	85	2023-12-23	False	None	E 画面	Hybrid Neural Fusion for Full-frame Video Stabilization	
+sakuraoxo-clio/weiyu-vibevideo-skills	597	82	2026-12-05	False	NOASSERTION	A 剪辑器	喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0	
+kepengxu/PGTFormer	595	26	2025-03-21	False	NOASSERTION	E 画面	[IJCAI'24] Beyond Alignment: Blind Video Face Restoration via Parsing-Guided Temporal-Coherent Transformer	
+pxvr-official/1	592	31	2021-03-15	False	None	B 音频,F 节拍与同步,G 中文与场景	無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃	
+MahmoudAshraf97/ctc-forced-aligner	591	102	2026-12-13	False	BSD-2-Clause	C 听写与字幕	Text to speech alignment using CTC forced alignment	
+cuiziteng/Illumination-Adaptive-Transformer	590	57	2024-02-27	False	Apache-2.0	E 画面	🌕 [BMVC 2022] You Only Need 90K Parameters to Adapt Light: A Light Weight Transformer for Image Enhancement an	
+fgnt/nara_wpe	579	169	2025-03-19	False	MIT	B 音频	Different implementations of "Weighted Prediction Error" for speech dereverberation	
+pvnieo/Low-light-Image-Enhancement	577	69	2022-08-18	False	MIT	E 画面	Python implementation of two low-light image enhancement techniques via illumination map estimation	
+leftthomas/ESPCN	573	122	2019-11-04	False	None	E 画面	A PyTorch implementation of ESPCN based on CVPR 2016 paper "Real-Time Single Image and Video Super-Resolution 	
+akFace/mpv.config	569	15	2026-12-12	False	LGPL-2.1	E 画面	The configuration file of the mpv player supports Windows, macOS, Linux & Multiple shaders, Anime4K/FSRCNNX/Cu	
+VelornLabs/velorn	565	76	2026-12-08	False	GPL-3.0	A 剪辑器	AI-native video editing built around real creative timelines, generative workflows, and local agent control.	
+talsiach/take-one	564	80	2026-12-12	False	MIT	A 剪辑器	Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, 	
+JimmySadek/video-fetcher-to-markdown	562	50	2026-12-07	False	MIT	C 听写与字幕	Portable AI-agent skill: turn YouTube, Instagram, TikTok, X and other video links into Obsidian-ready Markdown	
+appariciojunior/video-editor-skills	560	75	2026-10-23	False	NOASSERTION	F 节拍与同步	Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcript cuts, vlog pacing	
+yaochih/awesome-video-stabilization	560	65	2025-07-09	False	None	E 画面	A curated list of video stabilization methods	
+Aseiel/VideoHighlighter	558	80	2026-12-21	False	AGPL-3.0	D 找画面	Open-source local AI video analyzer powered by Ollama. Visual search, automatic highlights, scene/action/objec	
+bhuvnesh123/FFmpeg-Video-Editor-Android	556	165	2023-08-02	False	None	E 画面	Sample android project using ffmpeg for cutting and compressing video,reversing video,extracting image frames 	
+liyupi/ai-promo-video-maker	556	81	2026-10-09	False	MIT	A 剪辑器,F 节拍与同步,G 中文与场景	一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI	
+lcybuzz/Low-Level-Vision-Paper-Record	555	50	2025-03-06	False	None	E 画面	记录近期的 1) 图像/视频的超分增强等low level vision任务; 2) 图像生成 等任务相关论文, 主要为18年以后的DL based方法.	
+dsymbol/decipher	546	63	2024-11-13	False	MIT	C 听写与字幕	Effortlessly add AI-generated transcription subtitles to your videos	
+liuluhaixiu/DaVinci-AutoEdit-Agent	546	63	2026-06-12	False	MIT	A 剪辑器,G 中文与场景	AI自动剪辑的“第一次接触”，一款基于davinci mcp的全自动自媒体视频剪辑skill	
+mjhydri/BeatNet	546	83	2026-04-13	False	CC-BY-4.0	F 节拍与同步	BeatNet is state-of-the-art (Real-Time) and Offline joint music beat, downbeat, tempo, and meter tracking syst	
+HerRei/local-upscale	545	29	2026-12-22	False	AGPL-3.0	E 画面	Free, open-source desktop app for offline AI image and video upscaling, denoising and restoration. Runs entire	
+nihui/dain-ncnn-vulkan	541	42	2023-10-29	False	MIT	E 画面	DAIN, Depth-Aware Video Frame Interpolation implemented with ncnn library	
+CPJKU/beat_this	536	88	2026-05-28	False	MIT	F 节拍与同步	Accurate and general beat tracker	
+niyongsheng/AudioScript	535	87	2026-12-21	False	MIT	B 音频	[讯飞同传]免费平替——离线实时翻译转写与双语悬浮字幕：监听麦克风、应用、系统音频，国际会议、外语播客、游戏语音、生肉影视实时字幕；转写支持离线人声分离、声纹与术语字典。Offline real-time transcr	
+joker-fu/EasyPhotos	530	82	2023-03-21	False	Apache-2.0	G 中文与场景	兼容android 10，自定义相机拍照。android图片选择、裁剪、压缩，自定义相机仿微信拍照，相册选择(单选/多选)，文件夹图片选择(单选/多选)，各界面根据状态栏颜色智能适配状态栏字体颜色变色为深色或浅色，根据使	
+JunweiLiang/Object_Detection_Tracking	527	133	2022-12-16	True	MIT	E 画面	Out-of-the-box code and models for CMU's object detection and tracking system for multi-camera surveillance vi	
+baidut/OpenCE	527	149	2018-06-28	False	MIT	E 画面	Contrast Enhancement Techniques for low-light images	
+anicolson/DeepXi	525	126	2022-02-17	False	MPL-2.0	B 音频	Deep Xi: A deep learning approach to a priori SNR estimation implemented in TensorFlow 2/Keras. For speech enh	
+DmitryRyumin/ICASSP-2023-24-Papers	524	23	2025-05-05	False	MIT	B 音频	ICASSP 2023-2024 Papers: A complete collection of influential and exciting research papers from the ICASSP 202	
+zjk2017/ArcadiaScriptPublic	522	70	2024-12-26	False	None	F 节拍与同步	青龙脚本库& Issues接投稿 天瑞地安|移动云盘|爱奇艺|奇瑞|金山小程序打卡|雪花|节卡|厚工坊|屈臣氏|掌上瓯海积分|上啥班|永辉|丽影云街|杜蕾斯会员中心|一点万象|所有女生|途虎|沪碳行签到|钉钉ai签到领算	
+tarun005/FLAVR	518	76	2024-05-07	False	Apache-2.0	E 画面,H 只搜README	Code for FLAVR: A fast and efficient frame interpolation technique.	
+jaiobs/OptiVideoEditor-for-android	517	130	2022-09-07	False	None	E 画面	Native Video editor : Video trim, Audio, Video merge, Slow and fast motion, Text and image, etc...	
+yxlu-0102/MP-SENet	517	79	2025-05-19	False	MIT	B 音频	Explicit Estimation of Magnitude and Phase Spectra in Parallel for High-Quality Speech Enhancement	
+baxtree/subaligner	511	24	2026-11-02	False	MIT	C 听写与字幕	Automatically synchronize and translate subtitles, or create new ones by transcribing, using pre-trained DNNs,	
+SensorsINI/v2e	509	81	2026-12-14	False	MIT	H 只搜README	V2E: From video frames to DVS events	
+oneTaken/Awesome-Denoise	506	53	2024-04-08	False	MIT	E 画面	One-paper-one-short-contribution-summary of all latest image/burst/video Denoising papers with code & citation	
+zrt-ai-lab/ViNote	505	69	2026-12-07	False	MIT	C 听写与字幕	ViNote 2.0 · Video to Everything｜开源、本地优先的视频知识库：B 站 / YouTube / 抖音视频转带时间轴原文，边转录边出 AI 总结，自动生成知识卡片与思维导图；BM25 + 向量	
+allanpichardo/Unity-Beat-Detection	504	91	2017-02-21	False	None	F 节拍与同步	Musical beat detection and audio spectrum analysis for use with the Unity game engine.	
+jnjaby/KEEP	504	31	2025-05-14	False	NOASSERTION	E 画面	[ECCV'24] Kalman-Inspired Feature Propagation for Video Face Super-Resolution	
+notandreaferri/Tensorflow_Object_Tracking_Video	503	195	2020-01-21	False	MIT	E 画面	Object Tracking in Tensorflow ( Localization Detection Classification ) developed to partecipate to ImageNET V	
+26hzhang/OptimizedImageEnhance	499	186	2019-05-15	False	MIT	E 画面	Several image/video enhancement methods, implemented by Java, to tackle common tasks, like dehazing, denoising	
+Tenney95/AI-Canvas-tauri	497	97	2026-12-21	False	NOASSERTION	G 中文与场景	AI画布、AI短剧创作工具：免费、轻量的无限画布，支持短剧剧本、角色管理、分镜、图像/视频生成和短剧剪辑，集成 ComfyUI、Agent、MCP。Free AI canvas and short drama maker	
+InsiderX-Pro/video-translator	493	2	2026-11-06	False	MIT	C 听写与字幕	Real time video translation / dubbing skill	
+shu223/SlowMotionVideoRecorder	492	101	2020-03-28	False	MIT	E 画面	120/240 fps SLO-MO video recorder using AVFoundation. Including convenient wrapper class.	
+johanmodin/clifs	484	51	2022-03-15	False	Apache-2.0	D 找画面	Contrastive Language-Image Forensic Search allows free text searching through videos using OpenAI's machine le	
+JuneYaooo/awesome-ai-media-cn	482	78	2026-12-16	False	None	C 听写与字幕	AI 视频制作与自媒体运营工具精选合集 — 涵盖一键生成、文生视频、多平台分发、字幕翻译等 150+ 开源项目，每周更新。	
+LiberSonora/LiberSonora	477	40	2025-07-30	False	MIT	C 听写与字幕	LiberSonora，寓意“自由的声音”，是一个 AI 赋能的、强大的、开源有声书工具集，包含智能字幕提取、AI标题生成、多语言翻译等功能，支持 GPU 加速、批量离线处理。LiberSonora, meaning "	
+cfotache/pytorch_objectdetecttrack	476	245	2020-11-16	False	None	E 画面	Object detection in images, and tracking across video frames	
+bayson/autojs	475	124	2023-01-07	False	None	F 节拍与同步	android autojs 注册登陆签到脚本，实现只需要修改JSON配置文件，就能自定义操作流程。已实现微博自动注册，远程获取内容，自动发微博等功能！新增加网易163邮箱注册，抖音注册、点赞！正在实现【百度地图签到、大	
+Greenysmac/awesome-davinci-resolve	472	34	2026-11-29	False	NOASSERTION	H 只搜README	A curated list of awesome DaVinci Resolve plugins, tools, and resources. Community-curated by /r/colorists and	
+JingyunLiang/RVRT	470	40	2022-10-10	False	NOASSERTION	E 画面	Recurrent Video Restoration Transformer with Guided Deformable Attention (NeurlPS2022, official repository)	
+TaoWangzj/Awesome-Face-Restoration	468	39	2026-03-20	False	None	E 画面	A comprehensive list of recources (papers, repositories etc.) about face restoration methods.	
+A-cat-with-carrots/OnlyShot	467	52	2026-11-12	False	MIT	A 剪辑器	OnlyShot · 神仙鱼 AI 短剧工业流水线 Claude Skill — 一句话 → 剧本/分镜/分镜图/视频/剪辑 五步 → 可发红果抖音的完整短剧。集成即梦/Seedance，17 失败模式沉淀。	
+Pikurrot/whisper-gui	467	44	2025-07-18	False	MIT	C 听写与字幕	A simple GUI to use Whisper.	
+fudan-generative-vision/DicFace	467	77	2025-07-25	False	None	E 画面	[ICCV2025 Highlight] DicFace: Dirichlet-Constrained Variational Codebook Learning for Temporally Coherent Vide	
+fushengqian/fuintCatering	466	107	2026-12-22	False	None	F 节拍与同步	fuint餐饮点餐营销系统，基于java的小程序扫码点餐/点菜/点单/POS收银和会员营销管理系统，支持多租户SaaS模式。已对接扫码枪、云打印小票、标签打印，提供包括小程序扫码点餐、收银系统、餐食配餐、厨房kds、食材	
+RayFernando1337/MLX-Auto-Subtitled-Video-Generator	465	45	2025-04-26	False	MIT	C 听写与字幕	Generate accurate transcripts using Apple's MLX framework	
+jim60105/docker-whisperX	462	46	2026-11-22	False	MIT	C 听写与字幕	Dockerfile for WhisperX: Automatic Speech Recognition with Word-Level Timestamps and Speaker Diarization (Dock	
+schmiph2/pysepm	462	92	2025-02-15	False	GPL-3.0	B 音频	Python implementation of performance metrics in Loizou's Speech Enhancement book	
+jingh-ai/ultralytics-YOLO-DeepSort-ByteTrack-PyQt-GUI	461	77	2026-09-30	False	MIT	E 画面	a GUI application, which uses YOLOs (YOLOv8, YOLO11, YOLOv13) for Object Detection/Tracking, Human Pose Estima	
+echogarden-project/echogarden	458	45	2026-09-08	False	None	C 听写与字幕	Cross-platform speech toolset, used from the command-line or as a Node.js library. Includes a variety of engin	
+OpenNewsLabs/autoEdit_2	456	56	2024-03-03	False	MIT	A 剪辑器	Fast text based video editing, node Electron Os X desktop app, with Backbone front end.	
+ZSeven-W/craft-flow	454	38	2026-12-21	False	NOASSERTION	A 剪辑器	AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos w	
+ptnghia-j/ChordMiniApp	453	69	2026-12-21	False	MIT	C 听写与字幕,F 节拍与同步	Music Analysis, Chord Recognition, Beat Tracking, Guitar Diagrams, Piano Visualizer, Lyrics Transcription Appl	
+mirage-hq/Tesseract	451	39	2026-12-08	False	NOASSERTION	A 剪辑器	Tesseract by Mirage — CLI releases and agent skills for creating and editing videos.	
+Mingrui-Yu/RaspberryCar	450	111	2020-05-24	False	MIT	E 画面	An intellligent car based on Raspberry Pi: obstacle avoidance, video transimission, object detection, tennis t	
+Demfier/multimodal-speech-emotion-recognition	447	91	2023-12-21	False	MIT	D 找画面	Lightweight and Interpretable ML Model for Speech Emotion Recognition and Ambiguity Resolution (trained on IEM	
+notepower2k1/CapCap	438	261	2026-12-20	False	Apache-2.0	C 听写与字幕	CapCap is a Windows desktop app for short-form video localization and dubbing. It brings transcription, transl	
+netease-kit/NIM_Web_Demo	436	264	2023-06-27	False	None	F 节拍与同步	网易云信Web Demo发布仓库。#推荐客户得京东卡#首次推荐成单得3000元京东卡,连续推荐4500元/单,上不封顶。点击参与https://yunxin.163.com/promotion/recommend	
+ruizhecao96/CMGAN	435	70	2024-05-03	False	MIT	B 音频	Conformer-based Metric GAN for speech enhancement	
+zhulinyv/Semi-Auto-NovelAI-to-Pixiv	434	42	2026-07-22	True	AGPL-3.0	E 画面	带有 WebUI 的 NovelAI 量产工具, 实现了批量文生图; 批量图生图; 视频转绘; 分块重绘; 批量 Vibe; 批量局部重绘; 批量超分降噪; 批量自动打码; 批量添加水印; 批量上传 Pixiv; 图片筛	
+adamstark/BTrack	433	82	2026-02-26	False	GPL-3.0	F 节拍与同步	A Real-Time Beat Tracker	
+funcwj/setk	433	91	2023-07-06	False	Apache-2.0	B 音频	Tools for Speech Enhancement integrated with Kaldi	
+SuperKogito/SER-datasets	428	49	2024-09-30	False	MIT	D 找画面	A collection of datasets for the purpose of emotion recognition/detection in speech.	
+OmniCustom-project/OmniCustom	420	6	2026-09-21	False	None	F 节拍与同步	Official Implementation of 'OmniCustom: Sync Audio-Video Customization Via Joint Audio-Video Generation Model'	
+v3ucn/Modelscope_Faster_Whisper_Multi_Subtitle	419	53	2026-11-12	False	MIT	C 听写与字幕	基于Faster-whisper和modelscope一键生成双语字幕，双语字幕生成器,基于离线大模型,Generate bilingual subtitles with one click based on Faste	
+inikolax/remiqora	417	58	2026-12-19	False	MIT	B 音频	Free, open-source local AI music studio: ACE-Step 1.5 and YuE2-3B text-to-music, stem separation, an AI arrang	
+Meridiona/meridian	416	28	2026-12-01	False	NOASSERTION	A 剪辑器	Stop letting your work go unnoticed. Meridian keeps an automatic work journal of what you worked on and what y	
+barckley75/resolve-claude-mcp	412	54	2026-05-14	False	MIT	A 剪辑器	Connect DaVinci Resolve Studio to Claude AI through the Model Context Protocol (MCP)	
+xuanjihe/speech-emotion-recognition	411	141	2019-07-08	False	None	D 找画面	speech emotion recognition using a convolutional recurrent networks based on IEMOCAP	
+santi-pdp/segan_pytorch	409	109	2023-08-16	False	MIT	B 音频	Speech Enhancement Generative Adversarial Network in PyTorch	
+GSeanCDAT/GIMM-VFI	407	22	2025-06-05	False	NOASSERTION	E 画面	[NeurIPS 2024] Generalizable Implicit Motion Modeling for Video Frame Interpolation	
+open-ribbi/velocut	407	2	2026-10-13	False	MIT	A 剪辑器	AI-native, local-first video editor by Ribbi — runs entirely in the browser. Rust/WASM engine, WebGPU composit	
+BeatAPI/BeatDesign	403	61	2026-11-04	False	Apache-2.0	A 剪辑器	Local-first AI canvas and timeline. Any MCP agent. Open-source alternative to Higgsfield.	
+cirosantilli/china-dictatroship-7	402	41	2026-02-05	False	CC-BY-SA-4.0	B 音频,C 听写与字幕,E 画面,F 节拍与同步,G 中文与场景	反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中	
+fabiogra/moseca	401	58	2026-02-28	False	MIT	B 音频	A Streamilt web app for music source separation & karaoke	
+mutonby/shortcast	400	56	2026-06-04	False	Apache-2.0	E 画面	Native macOS app: drop a long video → auto-cut viral shorts, captioned for TikTok/Reels/YouTube, reframed to v	
+bobbybell93/cyberlink-director-suite-365	399	0	2026-12-17	False	NOASSERTION	H 只搜README	Cyberlink Director Suite 365 is an all-in-one video and photo editing suite for Windows. Includes PowerDirecto	
+ksenia1993/beatsource-dj	398	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Beatsource DJ gives working DJs a streaming library and catalog browsing in one app, installed on Windows for 	
+sdkbranchteam/algoriddim-djay-pro-ai-windows	398	0	2026-12-17	False	NOASSERTION	B 音频	Algoriddim djay Pro AI is a DJ mixing application for Windows. Includes neural mix stem separation, multi-deck	
+acasoq-web/BananaV	396	45	2026-11-26	False	GPL-3.0	A 剪辑器	A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at	
+ceva-ip/DPDFNet	396	37	2026-12-03	False	Apache-2.0	B 音频	Clean up noisy speech in real time with DPDFNet - open-source streaming speech enhancement for research, audio	
+whiteidesnow2110/avid-media-composer-first	395	0	2026-12-17	False	NOASSERTION	A 剪辑器	For video editors new to nonlinear editing, Avid Media Composer First is the Windows application that imports 	
+Chetanm51/prodad-mercalli-v6	394	0	2026-12-17	False	NOASSERTION	E 画面	Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6	
+Colinio4424/acdsee-luxea-video-editor-7	393	0	2026-12-17	False	NOASSERTION	H 只搜README	ACDSee Luxea Video Editor 7 is video editing software for Windows that lets you cut, trim, and assemble clips 	
+Open-git45/image-line-fl-studio-21-producer-edition	393	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Sequences beats, arranges tracks and mixes audio with piano roll and step sequencer in the Windows build of Im	
+Ucheaslan2008/virtualdj-2024-pro	393	0	2026-12-17	False	NOASSERTION	B 音频	VirtualDJ 2024 Pro; DJ mixing and performance software for Windows desktop; four-deck mixing, stems separation	
+AnjaliPerez56/magix-photostory-deluxe-2026	392	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Magix Photostory Deluxe 2026 is a slideshow and photo presentation editor for Windows. Includes timeline editi	
+High-repo-hub/movavi-slideshow-maker-2025	391	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Movavi Slideshow Maker 2025 builds on the company's slideshow editor for Windows, with an expanded transitions	
+hrogers1989/aura-video-editor	391	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Aura Video Editor is a video editing tool for Windows. Supports 4K export, timeline multilayer compositing, GP	
+yilmazokan7/native-instruments-traktor-dj-2	391	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Traktor DJ 2 is a free DJ mixing application for Windows desktop and iPad. Supports beat-synced mixing, track 	
+DosukaSOL/PushFPS	390	49	2026-12-08	False	GPL-3.0	H 只搜README	PushFPS: push 30 FPS console games to 60 or 120 FPS. Real-time AI frame generation for any capture card on Win	
+xuem1ller/topaz-video-enhance-ai-4	390	0	2026-12-17	False	NOASSERTION	E 画面	Topaz Video Enhance Ai 4; AI video upscaling and restoration for Windows desktop; source-aware resizing to 4K 	
+NelsonRaymond285/reloop-djay-pro	389	0	2026-12-17	False	NOASSERTION	B 音频	Reloop Djay Pro provides the manufacturer's DJ performance suite on the Windows desktop, pairing a four-deck m	
+huseyinzaytsev/serato-studio-2	389	0	2026-12-17	False	NOASSERTION	B 音频	Serato Studio 2 is a beat making and music production app for Windows. Includes drum machine sequencing, audio	
+Clipwing/skills	388	42	2026-12-16	False	None	A 剪辑器	Claude Skills for video editing	
+kunchenguid/reav	387	36	2026-12-17	False	MIT	A 剪辑器	Agent skill that reverse engineers any video - its hook, pacing, edit, camera, look, text and sound - with tim	
+source-separation/tutorial	386	38	2024-06-02	False	NOASSERTION	B 音频	Tutorial covering Open Source tools for Source Separation.	
+chaofengc/PSFRGAN	381	70	2024-07-10	False	NOASSERTION	E 画面	PyTorch codes for "Progressive Semantic-Aware Style Transformation for Blind Face Restoration", CVPR2021	
+sudheerachary/Mesh-Flow-Video-Stabilization	381	75	2021-10-08	False	None	E 画面	Online video stabilization using a novel MeshFlow motion model	
+zszszszsz/.config	380	96	2023-10-05	False	MIT	D 找画面,F 节拍与同步	# # Automatically generated file; DO NOT EDIT. # OpenWrt Configuration # CONFIG_MODULES=y CONFIG_HAVE_DOT_CONF	
+time-to-move/TTM	377	38	2026-05-12	False	Apache-2.0	E 画面	Official Pytorch Implementation for "Time-to-Move: Training-Free Motion Controlled Video Generation via Dual-C	
+n1m21n/Infinite	369	25	2026-12-21	False	NOASSERTION	A 剪辑器	Free, open-source node-based audiovisual workstation: real-time GPU visuals, 3D, modular synths, VST3/AU hosti	
+Open-Debin/Emotion-FAN	367	75	2023-10-03	False	MIT	D 找画面	[ICIP 2019]: Frame Attention Networks for Facial Expression Recognition in Videos	
+wzhouxiff/RestoreFormer	367	39	2024-06-10	False	Apache-2.0	E 画面	[CVPR 2022] RestoreFormer: High-Quality Blind Face Restoration from Undegraded Key-Value Pairs	
+tucktuckg00se/INTERSECT	366	18	2026-12-21	False	GPL-3.0	B 音频	Free, open-source sample slicer plugin (VST3, AU, standalone) with stem separation built in: split any sample 	
+EveningStudy/asmr-dubber	365	18	2026-12-15	False	MIT	B 音频	日语／英语／中文音视频 → 中文/英文配音与字幕。支持音色克隆、双语混音、RTF 空间处理、人声分离、批量处理和仅字幕导出。JA/EN/ZH media → Chinese/English dubbing & subti	
+hanxiao/omni-macos	365	31	2026-12-22	False	Apache-2.0	D 找画面	Native macOS semantic search over your local files - text, images, audio, video in one vector space, on-device	
+wyf0912/LLFlow	364	42	2024-04-21	False	NOASSERTION	E 画面	[AAAI 2022] The code release of paper "AAAI Low-Light Image Enhancement with Normalizing Flow"	
+HenestrosaDev/audiotext	360	34	2026-12-01	False	MIT	C 听写与字幕	A desktop app to transcribe audio and video from files, URLs, YouTube videos, or your mic, then edit, translat	
+timoncool/dub-studio	359	60	2026-12-21	False	NOASSERTION	C 听写与字幕	Free offline AI video dubbing studio for Windows — voice cloning, translation, subtitles & on-screen-text loca	
+tankvn/awesome-ai-tools	358	314	2026-09-12	False	None	H 只搜README	A curated list of 7766 awesome AI tools	
+Zhongdao/UniTrack	357	36	2022-04-26	False	MIT	E 画面	[NeurIPS'21] Unified tracking framework with a single appearance model. It supports Single Object Tracking (SO	
+DonkeyCut/Donkey	355	46	2026-12-21	False	Apache-2.0	A 剪辑器	Open source CapCut alternative.	
+TencentARC/VQFR	355	43	2022-12-15	False	NOASSERTION	E 画面	ECCV 2022, Oral, VQFR: Blind Face Restoration with Vector-Quantized Dictionary and Parallel Decoder	
+Mr-Destroyer/ZimZilla	354	111	2026-12-12	False	None	H 只搜README	THE MOST POWERFUL OFFENSIVE AI AGENT FOR PENTESTING , OSINT , AND ETHICAL HACKING	
+myungsub/CAIN	353	43	2023-05-26	False	MIT	E 画面	Source code for AAAI 2020 paper "Channel Attention Is All You Need for Video Frame Interpolation"	
+Rishit-dagli/MIRNet-TFJS	351	40	2023-03-05	False	Apache-2.0	E 画面	low-light💡 image enhancement	
+prosodylab/Prosodylab-Aligner	351	78	2020-06-28	False	MIT	C 听写与字幕	Python interface for forced audio alignment using HTK and SoX	
+ltkong218/IFRNet	349	33	2024-02-19	False	MIT	E 画面,H 只搜README	IFRNet: Intermediate Feature Refine Network for Efficient Frame Interpolation (CVPR 2022)	
+zeroQiaoba/MERTools	349	35	2026-06-05	False	None	D 找画面	Toolkits for Multimodal Emotion Recognition	
+zhangyhuaee/KinD	348	63	2024-07-23	False	None	E 画面	Kindling the Darkness: a Practical Low-light Image Enhancer	
+xlollx/Trackhop	347	13	2026-12-22	False	AGPL-3.0	H 只搜README	Free, open-source playlist sync for Android, Windows, macOS, Linux and Docker. Keeps playlists identical acros	
+cirosantilli/cirosantilli	342	34	2026-09-22	False	None	B 音频	小粉红小朋友们，新issue 在这儿开： https://github.com/cirosantilli/china-dictatorship/issues # 21世纪新政宣言（2020年4月5曰笫四次修改稿)（202	
+fancyboi999/Loomic	339	68	2026-09-30	False	MIT	A 剪辑器	Open-source AI canvas design agent — alternative to Lovart / CapCut Video Studio / Canva AI. Chat-driven image	
+zcf0508/autocut-client	338	28	2024-10-23	False	MIT	D 找画面	AutoCut Client	
+Melvynx/video-agent-skills	337	73	2026-12-13	False	MIT	A 剪辑器	Free Claude Code skills to script, edit and publish your videos: Shorts, Reels, TikTok and YouTube. Own render	
+cjcliffe/beatdetektor	336	55	2022-11-27	False	None	F 节拍与同步	BeatDetektor BPM detection / visualization library	
+stevezau/media_preview_generator	335	43	2026-12-21	False	MIT	C 听写与字幕	GPU previews and Skip Intro and Credits for Plex, Emby and Jellyfin, plus volume levelling and subtitle sync f	
+chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020	331	96	2024-04-12	False	None	D 找画面,E 画面	NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are	
+escape9th/x-post-reader	330	40	2026-10-18	False	MIT	A 剪辑器	Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and sea	
+mattypark/Motion-graphics-skill	330	72	2026-10-08	False	None	A 剪辑器	Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption a	
+ter-9001/WannaCut	319	70	2026-12-19	False	GPL-3.0	A 剪辑器	The open-source CapCut alternative for Linux and Windows	
+JianghaiSCU/Diffusion-Low-Light	317	39	2024-07-08	False	MIT	E 画面	Official pytorch implementation for "Low-light Image Enhancement with Wavelet-based Diffusion Models"	
+JihyongOh/XVFI	317	38	2022-09-21	False	None	H 只搜README	[ICCV 2021, Oral 3%] Official repository of XVFI	
+heyncth/youtube-auto-dub	310	56	2026-10-20	False	MIT	C 听写与字幕	AI-powered YouTube video dubbing pipeline. Automatically transcribes (Whisper), translates (Google), and gener	
+victorca25/traiNNer	309	39	2022-12-25	False	Apache-2.0	E 画面	traiNNer: Deep learning framework for image and video super-resolution, restoration and image-to-image transla	
+AlLHHH/ALH-Pro	308	15	2026-12-19	False	GPL-3.0	E 画面	本地运行的开源 AI 图片/视频/音频增强工具:图片超分、AI 抠图、视频超分、视频补帧、去除重复帧、音频分离与增强(全部在本机完成)。官网与下载:https://alhpro.cn	
+G-U-N/Gen-L-Video	308	33	2025-10-19	False	Apache-2.0	E 画面	The official implementation for "Gen-L-Video: Multi-Text to Long Video Generation via Temporal Co-Denoising".	
+jkwang28/OSDFace	308	17	2026-10-14	False	NOASSERTION	E 画面	Official Repo for CVPR 2025 paper "OSDFace: One-Step Diffusion Model for Face Restoration"	
+huawei-bayerlab/GaVS	304	18	2025-07-08	False	MIT	E 画面	[SIGGRAPH 2025] Official Repo for Paper - GaVS: 3D-Grounded Video Stabilization via Temporally-Consistent Loca	
+Lee-JaeWon/2024-Arxiv-Paper-List-Gaussian-Splatting	303	15	2025-01-01	False	None	H 只搜README	2024 Gaussian Splatting Paper List(Arxiv)	
+facebookresearch/hot3d	302	38	2026-12-17	False	Apache-2.0	E 画面	HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos, CVPR 2025	
+riponcm/nextgenUp	300	32	2026-11-28	False	MIT	E 画面,H 只搜README	Free open-source AI image & video upscaler. Upscale photos to 8K and videos to 4K locally with Real-ESRGAN + G	
+dhvanikotak/Emotion-Detection-in-Videos	299	111	2020-09-02	False	None	E 画面	The aim of this work is to recognize the six emotions (happiness, sadness, disgust, surprise, fear and anger) 	
+DavidGillsjo/VideoIMUCapture-Android	297	57	2023-07-28	False	GPL-3.0	E 画面	Android application for capture of Video, IMU data and Camera data useful in SLAM and Structure from Motion re	
+ZHINFINITY/Mpv-infinity	296	24	2026-12-22	False	NOASSERTION	E 画面	Ad-free Android video and music player with MPV and Media3 engines, smooth-motion frame interpolation up to 12	
+zzh-tech/InterpAny-Clearer	296	18	2026-06-02	False	MIT	H 只搜README	[TPAMI][ECCV2024 Oral] Clearer anytime frame interpolation & Manipulated interpolation of anything	
+Segergren/Segra	295	38	2026-12-15	False	GPL-2.0	D 找画面	Record and clip your games. Open-source, built on OBS. Replay buffer, clip editor and auto highlights for CS2,	
+lucianodato/speech-denoiser	294	27	2021-10-03	False	LGPL-3.0	B 音频	A speech denoise lv2 plugin based on RNNoise library	
+molyswu/hand_detection	291	85	2022-01-11	False	None	E 画面	using Neural Networks (SSD) on Tensorflow. This repo documents steps and scripts used to train a hand detector	
+Sfedfcv/redesigned-pancake	290	0	2021-05-16	False	None	A 剪辑器,E 画面	Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Security Insights	
+kvoltmer/Audionaut	288	15	2026-12-20	False	NOASSERTION	H 只搜README	Audionaut professional audio editing, recording and mixing	
+deepnovacore/NovaPersonalAgent	287	48	2026-12-20	False	GPL-3.0	A 剪辑器	A muse-style personal agent that runs everything on your phone/pc. It's privacy-first and you can 100% control	
+Annbless/DUTCode	286	37	2025-01-09	False	MIT	E 画面	Pytorch implementation of DUT: Learning Video Stabilization by Simply Watching Unstable Videos	
+CryptoYuyyy02/stickman-video-director	286	49	2026-11-28	False	NOASSERTION	A 剪辑器	火柴人视频导演 Skill for Muse — stickman story video production skill (scene generation, voiceover, BGM, editing)	
+Djdefrag/FluidFrames	284	24	2026-09-27	False	MIT	E 画面	FluidFrames | video AI frame-generation app	
+DataAnts-AI/CutScript	283	52	2026-03-06	False	MIT	A 剪辑器	Open-source AI-powered text-based video editor. Edit video by editing text.	
+line/lighthouse	282	22	2026-11-01	False	Apache-2.0	D 找画面	[EMNLP2024 Demo], [ICASSP 2025], [ICASSP 2026] A user-friendly library for reproducible video moment retrieval	
+azxcvn/xiaomiao-player	280	4	2026-12-16	False	GPL-3.0	E 画面	一款Android平台本地视频播放器。核心是本地播放集成Anime4K实时超分，并围绕本地播放打造了完善的配套功能，同时接入网络存储与哔哩哔哩生态等在线播放。详情请见README。 An Android local vi	
+JianghaiSCU/LightenDiffusion	279	21	2026-05-19	False	None	E 画面	Official pytorch implementation for "LightenDiffusion: Unsupervised Low-Light Image Enhancement with Latent-Re	
+baidut/BIMEF	278	82	2019-03-16	False	None	E 画面	Code and data for the research paper "A Bio-Inspired Multi-Exposure Fusion Framework for Low-light Image Enhan	
+aasharma90/RetinexNet_PyTorch	277	33	2020-04-27	False	None	E 画面	Unofficial PyTorch code for the paper - Deep Retinex Decomposition for Low-Light Enhancement, BMVC'18	
+regrevia/Envoy	277	24	2026-12-18	False	Apache-2.0	A 剪辑器	蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI	
+MCG-NKU/AMT	276	28	2023-04-26	False	NOASSERTION	E 画面	Official code for "AMT: All-Pairs Multi-Field Transforms for Efficient Frame Interpolation" (CVPR2023)	
+kaitranntt/CLIProxyAPIPlus	276	85	2026-12-19	False	MIT	D 找画面	CCS-maintained fork of CLIProxyAPIPlus (MIT snapshot, Apr 2026) with daily auto-sync from router-for-me/CLIPro	
+BioHapHazard/Freedify	273	158	2026-12-18	False	MIT	H 只搜README	Stream music and podcasts from anywhere. Search songs, albums, artists, podcasts, or paste URLs from Spotify, 	
+ManojKumarPatnaik/Major-project-list	271	52	2025-07-29	False	MIT	D 找画面,E 画面,F 节拍与同步	A list of practical projects that anyone can solve in any programming language (See solutions). These projects	
+kijai/ComfyUI-MelBandRoFormer	270	30	2026-01-30	False	None	B 音频	Mel-Band RoFormer for Music Source Separation	
+MONZikWasTaken/Framegen	269	24	2026-12-19	False	MIT	E 画面	Real-time neural frame interpolation in the browser: hand-written WGSL runtime on raw WebGPU, 2.9 MB model, 2x	
+sczhou/LEDNet	269	29	2025-10-29	False	NOASSERTION	E 画面	[ECCV 2022] LEDNet: Joint Low-light Enhancement and Deblurring in the Dark	
+RameshAditya/scoper	266	17	2022-12-08	False	NOASSERTION	D 找画面	Fuzzy and semantic search for captioned YouTube videos.	
+tools-collection/apis-collection	266	111	2026-05-23	False	MIT	H 只搜README	Community maintained, human, machine and AI readable list of Public APIs 📝	
+yawenzeng/Awesome-Cross-Modal-Video-Moment-Retrieval	266	30	2023-08-26	False	None	D 找画面	前沿论文持续更新--视频时刻定位 or 时域语言定位 or 视频片段检索。	
+Ysz2022/NeRCo	265	16	2024-03-18	False	None	E 画面	[ICCV 2023] Implicit Neural Representation for Cooperative Low-light Image Enhancement	
+Lvfeifan/MBLLEN	264	55	2021-12-01	False	Apache-2.0	E 画面	Code for “MBLLEN: Low-light Image/Video Enhancement Using CNNs”, BMVC 2018.	
+Kianzzz/book-sales-video	263	53	2026-08-10	False	MIT	A 剪辑器,G 中文与场景	中文图书带货视频 Agent Skill：飞书取稿、书籍核验、配音、配图、双语字幕与 OpenChatCut 自动剪辑	
+John201-del/phrasesplice	262	34	2026-11-17	False	GPL-3.0	A 剪辑器	PhraseSplice · 用语言，把素材剪成作品。Open-source AI video editor with editable timelines, local media tools, cloud video	
+chenmozhijin/NijiLucid	262	17	2026-09-10	False	NOASSERTION	E 画面	基于 WebGPU 的浏览器扩展，支持多种超分模型，实时提升动漫视频画质 | A WebGPU browser extension with multiple super-resolution models for re	
+Ivan-Ayub97/Warlock-Studio	260	21	2026-03-17	False	MIT	E 画面	Suite for Windows with Real-ESRGAN, RealESRNet, RealESRAnime, BSRGAN , IRCNN, GFPGAN & RIFE. Upscaling, face r	
+xiaogang00/SMG-LLIE	259	30	2023-06-21	False	None	E 画面	This is the source code for CVPR paper "Low-Light Image Enhancement via Structure Modeling and Guidance"	
+OpenMOSS/MOSS-Music	256	20	2026-12-03	False	None	C 听写与字幕	An open-source model for music captioning, lyrics transcription, structural analysis, and musical question ans	
+atharvamhaske/gofunc	256	12	2026-12-21	False	MIT	A 剪辑器	Go runtime lab and execution trace viewer: goroutine timelines, the G-M-P scheduler, heap and GC, pprof flame 	
+Jakeschincariol/master-skills	255	52	2026-10-04	False	MIT	A 剪辑器	Three Claude master skills: edit your videos, make them go viral, and build anything. Free, MIT.	
+wjun0830/QD-DETR	254	19	2025-08-12	False	NOASSERTION	D 找画面	Official pytorch repository for "QD-DETR : Query-Dependent Video Representation for Moment Retrieval and Highl	
+Pablituuu/react-video-editor	253	60	2025-01-31	False	None	A 剪辑器	Online video editor alternative to canva and capcut. React video editor.	
+clausmichele/ViDeNN	253	35	2023-03-24	True	MIT	E 画面	ViDeNN - Deep Blind Video Denoising	
+idwts/Crayotter	253	12	2026-10-31	False	NOASSERTION	G 中文与场景	🦦 Crayotter: A Multimodal AI-Agent for Video-Editing, Video-Composing, and Video Production. Powered by Multim	
+harshalbenake/hbworkspace2-100	252	171	2022-09-03	False	None	F 节拍与同步	(1) Name :- ActionBarSearchView Description :- Action bar search view. (2) Name :- Adsfree Description :- Admo	
+jaxxchen003/muse-use-cases	251	30	2026-12-21	False	Apache-2.0	H 只搜README	Meta 个人 AI 智能体 Muse 的真实高价值玩法合集。 收录标准：只收录 X（Twitter）上的真实用户分享，优先收录结果明确、有数字、可复制的案例。	
+ALBEDO-TABAI/video-expert-analyzer	249	17	2026-12-20	False	NOASSERTION	A 剪辑器	AI-powered video analysis skill based on Walter Murch's Six Rules | 基于 Walter Murch 剪辑六法则的 AI 视频分析工具	
+zbanks/radiance	249	30	2026-04-23	False	NOASSERTION	F 节拍与同步	Radiance is video art software for VJs. It supports beat detection, animated GIFs, YouTube video, OpenGL shade	
+KlingAIResearch/X-Dub	248	7	2026-08-03	False	Apache-2.0	F 节拍与同步	[ICML 2026] Try X-Dub to sync any character in a video with any audio you like | Official repository for "From	
+MachHongHai/HaizFlow	247	98	2026-12-21	False	NOASSERTION	C 听写与字幕	Free Windows desktop app for AI video translation, subtitles and dubbing, with local CPU/GPU models, voice clo	
+openclaw-easy/ViralMint	246	59	2026-12-20	False	AGPL-3.0	A 剪辑器	Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Cl	
+hugocornellier/agelapse	245	18	2026-12-22	False	GPL-3.0	E 画面	AgeLapse automatically aligns face pictures and creates stabilized aging time-lapses, i.e. "photo-a-day" video	
+MobileRoboticsSkoltech/OpenCamera-Sensors	244	33	2022-08-22	True	GPL-3.0	E 画面	Android app for synchronized recording of video and IMU data with advanced camera options, useful for 3D recon	
+banbanzhige/DLSS5Tool	242	10	2026-11-30	False	GPL-3.0	E 画面	支持视频、图片任意输入，借助 DLSS5 算法提升图像与视频渲超分染真实质感；兼容 RTX30/40/50 系列 NVIDIA 显卡，支持 HDR、队列批量处理，提供实时渲染预览与参数调节。可保留原始格式、分辨率及容器编	
+biantsh/mesa	242	15	2026-11-29	False	MIT	D 找画面	Local semantic file search. Find documents, images, audio and videos by meaning.	
+danderfer/Comp_Sci_Sem_2	241	45	2023-04-03	False	None	F 节拍与同步	According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are too s	
+sherlock-dev-ai/Clipify-AI-Video-Clipper-FREE	241	23	2026-12-21	False	NOASSERTION	D 找画面	🎬 Free & Open-Source AI Video Clipper, AI Narration Video with background, Video Editing , Clip Farming, Auto 	
+nganlinh4/oneclick-subtitles-generator	240	77	2026-10-24	False	None	C 听写与字幕	🎬 Auto-subtitle videos with AI transcription, translation, voice cloning, professional rendering, background i	
+TencentARC/UMT	239	21	2024-04-15	False	NOASSERTION	D 找画面	UMT is a unified and flexible framework which can handle different input modality combinations, and output vid	
+langmanbusi/Semantic-Aware-Low-Light-Image-Enhancement	239	10	2024-10-14	False	MIT	E 画面	Semantic-Aware LLIE. CVPR 2023 TPAMI 2024	
+mozilla/DSAlign	239	31	2020-12-12	False	MPL-2.0	C 听写与字幕	DeepSpeech based forced alignment tool	
+Zihan-Su/Self_Gradient_Forcing_Plus	238	10	2026-12-03	False	Apache-2.0	E 画面	Autoregressive video generation with decoupled context-writing and denoising parameters, enabling up to 24-hou	
+alex-golts/Video-Stabilization	238	117	2011-11-23	False	GPL-3.0	E 画面	Digital Video Stabilization and Rolling Shutter Correction using Gyroscopes	
+eddieoz/reels-clips-automator	238	46	2023-09-23	False	MIT	D 找画面	Reelsfy is an advanced, AI-powered tool that automates the process of creating Instagram Reels from longer vid	
+erduo1998-cell/ip-strategist	237	37	2026-10-23	False	NOASSERTION	A 剪辑器,G 中文与场景	让任何 AI agent 变身个人 IP 打造策略师的开源 skill · 耳总个人实战经验沉淀 · 诊契行盘闭环 · 不碰剪辑	
+Aaronstanley78/FFmpeg-Forge-Desktop	236	19	2026-12-14	False	GPL-3.0	B 音频,E 画面	Free Windows video, audio and image converter powered by FFmpeg, with AI upscaling, denoising and GPU accelera	
+tbright17/kaldi-dnn-ali-gop	236	84	2019-04-03	False	NOASSERTION	C 听写与字幕	Forced alignment and Goodness of Pronunciation (GOP) with DNN support. Bases on Kaldi.	
+cao-cong/RViDeNet	234	31	2024-05-30	False	None	E 画面	Supervised Raw Video Denoising with a Benchmark Dataset on Dynamic Scenes. CVPR 2020	
+Comett1225/AbsentMotion	233	68	2026-12-21	False	Apache-2.0	A 剪辑器	The free and Open-source Alight Motion and Capcut Alternative!	
+Lakshya-Kejriwal/Real-Time-Video-Stabilization	230	61	2019-08-08	False	MIT	E 画面	real time video stabilization using Kalman Filter	
+francesclluis/source-separation-wavenet	227	33	2020-01-31	False	MIT	B 音频	A neural network for end-to-end music source separation	
+maxazure/video-editing-skill	226	23	2026-10-18	False	None	D 找画面,I 代码	OpenClaw/Codex Skill: Auto video editing for talk/vlog videos — speech recognition, sentence splitting, subtit	SKILL.md
+mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8	225	24	2026-02-05	False	CC-BY-SA-4.0	B 音频,E 画面,F 节拍与同步,G 中文与场景	反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中	
+chipswithketchup777/ultimate-vocal-remover	224	0	2026-12-15	False	None	B 音频	Ultimate Vocal Remover separates vocals and instrumental — compare model stems before rendering.	
+panbinibn/OpenPacketFix_	219	20	2022-08-12	False	MIT	B 音频,E 画面,F 节拍与同步,G 中文与场景	大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪	
+ap-atul/Audio-Denoising	213	25	2023-04-30	False	MIT	B 音频	Noise removal/ reducer from the audio file in python. De-noising is done using Wavelets and thresholding is do	
+madhavmk/Noise2Noise-audio_denoising_without_clean_training_data	212	42	2023-09-01	False	MIT	B 音频	Source code for the paper titled "Speech Denoising without Clean Training Data: a Noise2Noise Approach". Paper	
+DubbieHQ/dubbie	211	24	2024-11-05	False	AGPL-3.0	C 听写与字幕	Open-source AI video dubbing studio that costs $0.1/min(~20x cheaper than alternatives like Elevenlabs, Rask o	
+divyaprakash0426/autoshorts	211	23	2026-11-05	False	Apache-2.0	D 找画面	Automatically generate viral-ready vertical short clips from long-form gameplay footage using AI-powered scene	
+Cassette-Editor/oh-my-cassette	209	13	2026-12-17	False	MIT	A 剪辑器,G 中文与场景	你的随身 AI 剪辑搭档 | Pocket AI co-editor for video montage — AI video editing plugin & MCP server for Claude Code, C	
+Xiangyu-CAS/ReaCut	209	56	2026-12-01	False	MIT	A 剪辑器	Open-source AI video editor, a CapCut alternative, built with REA	
+cacity/VideoHub	208	30	2026-12-04	False	MIT	G 中文与场景	VideoHub 是一款本地化多平台视频处理与智能剪辑工具，支持 YouTube、抖音/TikTok、Instagram、Bilibili 和 Twitter/X，提供视频下载、Whisper 转写、字幕翻译与润色、多模	
+crlandsc/Music-Demixing-with-Band-Split-RNN	206	19	2023-06-19	False	None	B 音频	An unofficial PyTorch implementation of Music Source Separation with Band-split RNN for MDX-23 ("Label Noise" 	
+OmniSaleGmbH/lalalai	204	25	2026-12-03	False	None	B 音频	Official examples for LALAL.AI API: stem separation, voice cleaning, voice cloning, noise removal & audio proc	
+juyongjiang/CodeLLMSurvey	203	13	2025-07-13	False	None	H 只搜README	[TOSEM'25] The official GitHub page for the survey paper "A Survey on Large Language Models for Code Generatio	
+princepainter/ComfyUI-PainterNodes	201	10	2026-11-27	False	MIT	F 节拍与同步	A comprehensive ComfyUI toolkit for video generation, image editing, and audio-driven lip‑sync, featuring Flux	
+snailma0229/MS-DETR	198	1	2025-09-26	False	None	D 找画面	【Accepted by ACM MM'25 🎉🎉】MS-DETR: Towards Effective Video Moment Retrieval and Highlight Detection by Joint M	
+nomadkaraoke/karaoke-gen	197	60	2026-12-22	False	MIT	C 听写与字幕	Generate karaoke videos, by downloading audio and lyrics, separating instrumentals, synchronising lyrics using	
+allisonnicoledeal/VideoSync	195	34	2020-03-26	False	None	G 中文与场景	Automatically synchronize crowd-sourced concert videos	
+amanteur/BandSplitRNN-PyTorch	195	25	2024-06-10	False	None	B 音频	Unofficial PyTorch implementation of Music Source Separation with Band-split RNN	
+itsjwill/vanta	195	36	2026-07-26	False	NOASSERTION	A 剪辑器,F 节拍与同步	Open source AI video engine built on Remotion. Voice cloning, AI avatars, animated captions, text-to-video (Wa	
+naufaljct48/youtube-heatmap-clipper	193	60	2026-12-16	False	MIT	D 找画面	Find the most replayed moments of a YouTube or local video, auto-frame speakers to portrait, burn in Whisper c	
+AnIntellectualBeing/GTA-Auto-Clipper	192	65	2026-11-26	False	MIT	D 找画面	MIT-licensed local highlight clipping workflow for authorized GTA gameplay streams	
+DareDev256/fcp-mcp-server	192	34	2026-12-20	False	MIT	A 剪辑器	Final Cut Pro MCP server: connect Claude to Final Cut Pro to read, edit and generate real timelines (FCPXML). 	
+Crowsinc/LiveVisionKit	191	35	2024-01-21	True	GPL-3.0	E 画面	LiveVisionKit brings the powers of computer vision and image processing to OBS Studio; implementing state of t	
+hiteshK03/davinci-resolve-mcp	191	21	2026-03-28	False	MIT	A 剪辑器	Control DaVinci Resolve from AI assistants (Cursor, Claude) via MCP. Full read + write bridge with 44 tools an	
+KilicThanh/redgiant-pluraleyes-4	189	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Redgiant Pluraleyes 4 is sync software that aligns audio and video clips from multiple cameras and recorders i	
+pavelzbornik/whisperX-FastAPI	189	61	2026-10-14	True	MIT	C 听写与字幕	[Archived, unmaintained] FastAPI service on top of WhisperX	
+rifflelin/ktake	189	14	2026-12-22	False	NOASSERTION	H 只搜README	KTake · 全平台k歌软件	
+xuliang2024/cutcli-cookbook	189	12	2026-05-26	False	MIT	A 剪辑器	Cookbook, JSON templates, AI prompts and docs for cutcli — the CapCut / Jianying (剪映) draft CLI. Generate edit	
+zeusftk/FTK_Comfyui_Agent	189	10	2026-02-10	False	None	G 中文与场景	FTK Canvas Agent 是强大的多媒体处理自动化工具集，主打音视频处理与智能剪辑。集成多种先进 AI 技术，覆盖全流程，核心功能含 AI 剪辑、AI 特效、智能配音，自带横竖屏分类、场景切片等实用功能，支持零配	
+ChemistryGull/SomeDL	188	9	2026-10-17	False	GPL-3.0	H 只搜README	A command line utility to download songs from youtube with metadata from different APIs without the need for A	
+CorentinJ/librispeech-alignments	186	24	2019-03-25	False	None	C 听写与字幕	Word alignments generated by the Montreal Forced Aligner for the Librispeech dataset	
+Fangx-AI/fangxin-cut-skill	186	17	2026-12-17	False	NOASSERTION	A 剪辑器	Fangxin Cut Skill · 方鑫的口播与录屏剪辑工具。Split recordings, choose takes, edit screen demos and compare covers with Cod	
+gyroflow/flowshutter	185	14	2022-10-10	False	NOASSERTION	E 画面	Firmware for FC based gyro logger device	
+JollyToday/GhostCut-auto_video_translation	184	37	2026-11-30	False	None	C 听写与字幕	auto video translation-video translator can auto translate video hard subtitles, auto video translation and du	
+dbklim/RNNoise_Wrapper	184	39	2024-05-22	False	Apache-2.0	B 音频	A simple Python wrapper for audio noise reduction RNNoise. Simplifies work with it, adds new trained models an	
+omnimux-ai/omnimux-client	184	9	2026-12-22	False	AGPL-3.0	G 中文与场景	Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/	
+harveyzhang/jianying-editor-skill	183	599	2026-12-03	False	NOASSERTION	A 剪辑器	剪映 / CapCut AI 自动化剪辑 Skill — 社区延续版（原始作者 luoluoluo22，MIT License），适配 Claude Code / Codex / Antigravity / Cursor	
+Frikallo/MISST	182	19	2024-06-17	False	GPL-3.0	B 音频	A local GUI music source separation tool built on Tkinter and demucs serving as a free and open source Stem Pl	
+alfadur7/llm-wiki-newsroom	180	26	2026-12-21	False	MIT	H 只搜README	Harness engineering applied to knowledge production: a self-evolving multi-agent newsroom that turns your docu	
+jettbrains/-L-	180	48	2021-08-18	False	GPL-3.0	E 画面	W3C Strategic Highlights September 2019 This report was prepared for the September 2019 W3C Advisory Committee	
+tencent-ailab/SongPrep	180	21	2025-12-08	False	NOASSERTION	C 听写与字幕	The official code repository for SongPrep: A Preprocessing Framework and End-to-end Model for Full-song Struct	
+michaelkrzyzaniak/Beat-and-Tempo-Tracking	176	19	2024-08-03	False	MIT	F 节拍与同步	Audio Beat and Tempo Tracking	
+speech-industry/bournemouth-forced-aligner	175	18	2026-12-18	False	GPL-3.0	C 听写与字幕	Extract phoneme-level timestamps from speeh audio.	
+Upload-Post/skill-autoshorts	174	30	2026-05-02	False	None	D 找画面	Daily viral-clip pipeline: Whisper + Gemini 3 Flash + Upload-Post. Picks one long video per day, cuts the best	
+joyfoxai/LTX2-ICEdit-Insight	171	12	2026-06-01	False	None	E 画面	基于LTX2.3的向高清修复、视频去水印等编辑任务，提出统一的时空扩散技术路线：在 LTX-2.3 框架下以任务感知型适配器（Task-Aware Adapters）替代单一 LoRA 增量，通过轻量 Control-T	
+ShmuelRonen/ComfyUI_wav2lip	170	30	2024-09-18	False	None	F 节拍与同步	A custom node for ComfyUI that allows you to perform lip-syncing on videos using the Wav2Lip model. It takes a	
+ishit/L1Stabilizer	170	32	2019-05-23	False	None	E 画面	:movie_camera: Video stabilization using L1-norm optimal camera paths.	
+seanghay/uvr	170	36	2025-02-05	False	None	B 音频	Ultimate Vocal Remover CLI	
+eddieoz/youtube-clips-automator	169	28	2023-02-02	False	MIT	D 找画面	MARCELO: an AI powered bot to automate the editing and thumbnail creation for your Youtube clips channel	
+yossato/virtualGimbal	169	29	2022-12-29	False	None	E 画面	virtualGimbal is an electronic stabilize device for videos that were taken by hand held camera. (I.e. DSLR)	
+appergb/OpenTake	168	36	2026-09-07	False	GPL-3.0	A 剪辑器	Cross-platform, open-source AI video editor — a GPL-3.0 community fork of Palmier Pro. Rust core + Tauri 2 + R	
+csxmli2016/DMDNet	168	17	2022-11-28	False	None	E 画面	Learning Dual Memory Dictionaries for Blind Face Restoration	
+Manavarya09/public-apis-live	167	19	2026-12-21	False	MIT	H 只搜README	Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm +	
+SysAdminDoc/ClearCut	167	32	2026-11-19	False	MIT	H 只搜README	Full-featured Android video editor. Kotlin + Jetpack Compose + Media3. Open alternative to PowerDirector.	
+jayleicn/TVRetrieval	165	24	2024-05-28	False	MIT	D 找画面	[ECCV 2020] PyTorch code for XML on TVRetrieval dataset - TVR: A Large-Scale Dataset for Video-Subtitle Moment	
+pq-yang/PGDiff	165	14	2024-02-14	False	NOASSERTION	E 画面	[NeurIPS 2023] PGDiff: Guiding Diffusion Models for Versatile Face Restoration via Partial Guidance	
+TianDongL/VideoSyncMaster	164	16	2026-05-05	False	None	C 听写与字幕	🎬 VideoSync - 一键式 AI 视频多语言配音工具。集成 WhisperX (ASR)、Qwen (翻译)、Inde-tts2 (语音克隆) 和 FFmpeg，为 Windows 用户提供开箱即用的本地化视频配	
+ashvardanian/SwiftSemanticSearch	163	12	2024-12-20	False	None	D 找画面	Real-time on-device text-to-image and image-to-image Semantic Search with video stream camera capture using US	
+francozanardi/tscaps	163	25	2026-12-10	False	AGPL-3.0	A 剪辑器	Open-source video editor, in your browser. Focused on animated captions and short-form content. Free alternati	
+video-creator/ffmpeg-mcp	163	30	2026-05-20	False	MIT	D 找画面	Using ffmpeg command line to achieve an mcp server, can be very convenient, through the dialogue to achieve th	
+gyroflow/gyroflow-plugins	162	30	2026-11-27	False	GPL-3.0	E 画面	Gyroflow OpenFX, Adobe and frei0r plugins	
+mosheman5/DNP	162	28	2020-10-12	True	None	B 音频	Audio Denoising with Deep Network Priors	
+davidscmx/radar-target-generation-and-detection	161	33	2024-09-12	False	None	F 节拍与同步	Configures the FMCW waveform based on the system requirements. Then defines the range and velocity of a target	
+sczhou/Awesome-Face-Restoration	161	22	2023-09-16	False	None	E 画面	A curated list of face restoration & enhancement papers and resources	
+ayushozha/AdobePremiereProMCP	159	31	2026-10-05	False	MIT	A 剪辑器	An open-source bridge between AI assistants and Adobe Premiere Pro, for supported editing workflows. Go, Rust,	
+AARG-FAN/Yolo_for_Wukong	158	36	2024-09-11	False	AGPL-3.0	F 节拍与同步	a simple project to beat boss in Blackmyth Wukong, using yolo8 to detect boss movement and a script to react t	
+RoverEva/eva-video-style	158	27	2026-11-27	False	MIT	A 剪辑器	Open-source AI video editing skill for talking-head videos. Features ready-to-use templates, cinematic effects	
+staffsang/-live-	158	16	2026-12-18	False	None	H 只搜README	用来更新偶像大师live的字幕文件（有其他需求可自行下载修改）	
+xixihhhh/ai-short-drama-skill	157	19	2026-12-07	False	MIT	A 剪辑器	Dramake：面向 Codex、Claude Code、WorkBuddy 的文字转 AI 短剧 Skill；串起剧本、分镜、Wan 3/Seedance/MiniMax H3、配音、剪辑与质检，适配抖音、红果短剧和横	
+xuanandsix/GFPGAN-onnxruntime-demo	155	22	2022-10-17	False	None	E 画面	This is the onnxruntime inference code for GFP-GAN: Towards Real-World Blind Face Restoration with Generative 	
+GML-MMGroup/ClipTalk	154	12	2026-10-10	False	NOASSERTION	G 中文与场景	ClipTalk —— 通过对话完成视频剪辑的 AI Agent。说句话，片子就剪好了。ClipTalk — An AI agent that edits videos through conversation. Jus	
+MortenHannemose/pytorch-vfi-cft	153	16	2019-11-13	False	GPL-3.0	E 画面	Generate slow-motion videos by interpolating more frames	
+notivn/AIEVv2	153	71	2026-12-16	False	MIT	C 听写与字幕	Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline as	
+Sac-Y/match-cut	152	19	2026-10-29	False	MIT	G 中文与场景	让 Agent 做卡点转场剪辑，一键制作高级产品宣传片	
+yylgoodlucky/HDTR-Net	152	18	2023-09-18	False	None	E 画面	A Real-Time High-Definition Teeth Restoration Network for ArbitraryTalking Face Generation Methods	
+hahaha8899/freebooks	151	27	2026-08-04	False	None	G 中文与场景	分享免费编程类电子书资源，高清PDF版本资源，目前收录的电子书分类有：有C语言，C++，Java，C#，Python，人工智能，Web前端相关，数据库相关（SQLServer、MySQL、Oracle、SQLite、Po	
+jianshuo/claude-skills	151	25	2026-12-21	False	MIT	C 听写与字幕	13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + W	
+jesse-scam/algorithmic-beat-mapping-unity	150	33	2018-02-27	False	MIT	F 节拍与同步	Real-time and Preprocessed Audio Analysis for Onset Detection (Beat Mapping) Using Spectral Flux	
+mehbul/chopify	148	50	2026-11-21	False	MIT	D 找画面	Free local AI video clipper for Shorts, Reels and TikTok. Browser dashboard and CLI with resumable batch proje	
+vijishmadhavan/Chehara-GAN	148	11	2023-02-23	False	Apache-2.0	E 画面	Simple चेहरा(face) restoration	
+DakeQQ/Audio-Denoiser-ONNX	147	21	2026-11-27	False	Apache-2.0	B 音频	Utilizes ONNX Runtime for audio denoising.	
+NextAudioGen/ultimatevocalremover_api	147	25	2024-07-01	False	MIT	B 音频	API for a Vocal Remover that uses Deep Neural Networks.	
+6v17/VideoSeek	145	28	2026-12-18	False	AGPL-3.0	D 找画面	Offline video material retrieval platform for semantic search, subtitle search, Agent API, and AI-assisted edi	
+shootthesound/ComfyUI-Angelo	144	14	2026-08-08	False	MIT	H 只搜README	Click-to-refine + smart inpaint sampler node for ComfyUI (FLUX 2 Klein). One node: generate, then click / pain	
+zpc1314521/PCL2	144	5	2022-08-12	False	MIT	B 音频,E 画面,F 节拍与同步,G 中文与场景	[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划	
+Nachtalb/reverse_image_search_bot	142	25	2026-09-06	True	GPL-3.0	D 找画面	Image Reverse Search Bot🕵️‍♂️🔍: A handy Telegram bot for reverse image searches on images, videos, and GIFs, s	
+gaoxing64/MPV-lazy-full	140	2	2026-03-31	False	None	E 画面	MPV-Lazy-full（MPV-Lazy的暴力整合包）: 一个功能丰富的 MPV 播放器预配置集合。 🎬主要集成了多种高质量视频增强滤镜和着色器，包括 MEMC 补帧、超分辨率和降噪，提供强大的视频处理能力 - 即装	
+zmskill/zmcutskill	139	18	2026-11-30	False	NOASSERTION	A 剪辑器	不用学剪辑和 AE：给产品做电影感宣传片（zm-promo-freedom）+ 口播逐句自动配画面（zm-talk-visual）——逐梦的 AI 剪辑 Skill 合集	
+coderyi/YiVideoEditor	138	16	2021-10-06	False	MIT	F 节拍与同步	YiVideoEditor is a library for rotating, cropping, adding layers (watermark) and as well as adding audio (musi	
+phr00t/AutoStepper	138	25	2022-11-13	False	None	F 节拍与同步	Java tool to automate StepMania SM generation. Complete generation with banner & background art, all difficult	
+BatuhanYilmaz26/Auto-Subtitled-Video-Generator	137	29	2024-08-24	False	MIT	C 听写与字幕	Input a YouTube video link or upload a video file and get a video with subtitles.	
+pfnet-research/meta-tasnet	137	17	2024-07-25	False	MIT	B 音频	A PyTorch implementation of Meta-TasNet from "Meta-learning Extractors for Music Source Separation	
+princepainter/ComfyUI-PainterLongVideo	137	9	2025-11-18	False	None	E 画面	A powerful node for generating long-form videos with consistent motion, global scene coherence, and slow-motio	
+Dhriti03/Noise-Reduction	136	23	2022-06-16	False	None	B 音频	The Real time Noise cancellation from Audio data signal . Like the construction noise with the denoising the s	
+MakeMyClip/editor	135	38	2026-12-22	False	MIT	A 剪辑器	Open-source AI video editor for Claude Code and any MCP client. Removes silence and repeated takes, edits by t	
+SnailDev/douyin-hot-hub	134	19	2026-11-15	False	MIT	H 只搜README	记录抖音热榜、明星榜、直播榜、音乐榜和品牌榜，每小时更新，按天归档。	
+jinchenma94/jinchenma-ai-video-editing	134	13	2026-12-17	False	MIT	A 剪辑器,G 中文与场景	金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill	
+kangarooking/promo-creator-skills	134	19	2026-05-12	False	MIT	A 剪辑器,G 中文与场景,I 代码	产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流	SKILL.md
+mrbuslov/capcut-ai-editor	133	30	2026-10-27	False	MIT	A 剪辑器	AI Capcut MCP server for automated "talking head" video processing. Removes pauses, detects duplicate takes, a	
+qingningLime/Cliptolution	132	20	2025-08-27	False	MIT	G 中文与场景	Cliptolution剪辑进化，面向视频编辑和创意制作的ai agent	
+fletcherjiang/LLMEPET	131	12	2024-08-23	False	BSD-3-Clause	D 找画面	[MM'24 Oral] Prior Knowledge Integration via LLM Encoding and Pseudo Event Regulation for Video Moment Retriev	
+medhachim/CapRocket	131	21	2026-12-14	False	None	F 节拍与同步	Free, open-source desktop video editor in the style of CapCut: timeline editing, offline auto captions (Whispe	
+zhaojw1998/Beat-Transformer	130	26	2024-04-07	False	MIT	F 节拍与同步	Codes for ISMIR 2022 paper: Beat Transformer: Demixed Beat and Downbeat Tracking with Dilated Self-Attention	
+seanghay/uvr-mdx-infer	128	11	2026-02-27	False	Apache-2.0	B 音频	Ultimate Vocal Remover Inference CLI	
+DayadaUP/claude-code-auto-video-edit	127	16	2026-04-06	False	MIT	A 剪辑器,G 中文与场景	A Claude Code slash command that automates A-roll rough cuts | 达芬奇自动口播视频粗剪：Whisper 转写 → 智能分析剪辑点 → 生成达芬奇时间线 + S	
+shunfu/python-beat-detector	127	26	2015-03-09	False	None	F 节拍与同步	Real-time detection of beats for audio, calculates BPM and flashes LED strip in time with music.	
+csteinmetz1/wavebeat	126	15	2021-11-10	False	GPL-3.0	F 节拍与同步	End-to-end beat and downbeat tracking in the time domain.	
+snehitvaddi/Deepfake-using-Wave2Lip	125	34	2023-03-06	False	MIT	F 节拍与同步	A deep learning model to lip-sync a given video with any given audio. It uses GAN architecture to orchestrate 	
+jstriblet/open-whispersync	124	12	2026-11-28	False	NOASSERTION	C 听写与字幕	Self-hosted Whispersync: sync your exact spot between Kobo ebooks (Calibre-Web) and Audiobookshelf audiobooks 	
+Atx-Guy/capcut-mcp-server	123	35	2026-01-13	False	None	A 剪辑器		
+DanielSYN/SAFEAI	123	1	2026-12-10	False	MIT	H 只搜README	AI agent that audits your own web apps and APIs from an external attacker's perspective: recon, vuln discovery	
+flarkflarkflark/STEMwerk-reaper	121	7	2026-12-22	False	MIT	B 音频	STEM separation for Reaper	
+yuyun2000/SpeechDenoiser	121	20	2024-08-16	False	None	B 音频	SpeechDenoiser: Real-Time Speech Denoising with ONNX Welcome to SpeechDenoiser, a simple and effective solutio	
+haoheliu/2021-ISMIR-MSS-Challenge-CWS-PResUNet	119	19	2022-10-16	False	None	B 音频	Music Source Separation; Train & Eval & Inference piplines and pretrained models we used for 2021 ISMIR MDX Ch	
+EasonXiao-888/UVCOM	118	8	2024-07-17	False	MIT	D 找画面	[CVPR 2024] Bridging the Gap: A Unified Video Comprehension Framework for Moment Retrieval and Highlight Detec	
+Slydite/lore-engine	117	6	2025-10-11	False	MPL-2.0	D 找画面	Multimodal(PDF + Video) LLM pipeline that transforms educational content—PDFs, videos (with transcripts), hand	
+gyroflow/gyroflow-ofx	117	7	2025-01-23	False	GPL-3.0	E 画面		
+junyuchen-cjy/DTTNet-Pytorch	117	15	2024-03-19	False	Apache-2.0	B 音频	An official implementation of the ICASSP 2024 paper: Dual-Path TFC-TDF UNet for Music Source Separation	
+murtaza-nasir/whisperx-asr-service	116	32	2026-12-11	False	NOASSERTION	C 听写与字幕		
+cfeng16/audio-visual-forensics	115	8	2024-05-12	False	MIT	D 找画面	[CVPR 2023 (Highlight)] Self-Supervised Video Forensics by Audio-Visual Anomaly Detection	
+kwatcharasupat/query-bandit	115	11	2025-07-29	False	MIT	B 音频	Banquet: A Stem-Agnostic Single-Decoder System for Music Source Separation Beyond Four Stems	
+shamsharoon/CutOS	114	11	2026-01-29	False	None	D 找画面	video editor with semantic search & ai transitions	
+BeRo1985/pasllm	113	21	2026-12-20	False	AGPL-3.0	F 节拍与同步	A self-contained, cross-platform, native multimodal AI inference framework for language, vision, image, video,	
+Serkali-sudo/auto-subtitle-generator	113	24	2026-07-10	False	None	C 听写与字幕	An Android app that automatically generates subtitles for videos locally using whisper or vosk	
+tl2012tl/TE-Speed-VOSR2	113	7	2026-09-24	False	None	E 画面	极快的ComfyUI内VOSR2图片/视频超分放大节点.	
+1mrnewton/cutlass	112	23	2026-12-21	False	Apache-2.0	A 剪辑器	A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in A	
+Frank-ZY-Dou/awesome-ai-3d-modeling-robotics	111	22	2026-12-22	False	None	H 只搜README	Source-linked examples of AI models used for 3D modeling, industrial design and CAD, and robot control, with a	
+cpuimage/SimpleAudioDenoise	111	61	2020-08-11	False	MIT	B 音频	A Simple and Efficient Implementation Of Fast Fourier Transform For Audio Denoise	
+NVIDIA-Omniverse-blueprints/cosmos-dataset-search	110	27	2026-12-15	False	Apache-2.0	D 找画面	NVIDIA Cosmos Dataset Search (CDS) is a comprehensive platform for semantic search across video datasets using	
+Ubaida-M-Yusuf/Makimus-AI	110	10	2026-07-07	False	NOASSERTION	D 找画面	AI-powered media search — find images and videos using natural language or visual queries	
+j-min/HiREST	110	12	2025-01-23	False	MIT	D 找画面	Hierarchical Video-Moment Retrieval and Step-Captioning (CVPR 2023)	
+sabber-slt/youtube-subtitle-generator	109	12	2023-06-21	False	None	C 听写与字幕	Express.js rest api that generates Persian subtitles for YouTube videos.	
+princepainter/ComfyUI-PainterI2VforKJ	108	6	2026-02-26	False	None	E 画面	KJ wan2.2-i2v workflow dedicated：An enhanced Wan2.2 Image-to-Video node specifically designed to fix the slow-	
+Automate-Animation/synctoon	107	25	2026-09-15	False	GPL-3.0	F 节拍与同步	Python-based automated 2D animation tool that generates videos from text scripts and audio files. Uses AI for 	
+gyroflow/lens_profiles	107	38	2026-11-13	False	CC0-1.0	E 画面	Lens profile database for Gyroflow	
+rakesh0x/OpenCardboard	107	29	2026-10-04	False	MIT	A 剪辑器	OpenCardboard — local-first chat-to-edit AI video editor. Your footage never leaves your machine.	
+thoughtworks/HeartBeat	106	45	2025-10-20	False	MIT	F 节拍与同步	HeartBeat is a tool for tracking project delivery metrics that can help you get a better understanding of deli	
+fabox-os/Picasso-Suite	105	11	2026-12-03	False	GPL-3.0	A 剪辑器	Non-linear video editor written in Rust (egui) with a DaVinci Resolve-style interface: Cut, Edit and Deliver p	
+howa003/complete-elvish-lotr-subtitles	103	15	2026-09-13	False	NOASSERTION	C 听写与字幕	Complete subtitles for the Lord of the Rings movie with transcription and translation of all foreign (Elvish, 	
+zhuduowang/Change3D	103	8	2025-07-24	False	None	D 找画面	[CVPR 2025 Highlight] Change3D: Revisiting Change Detection and Captioning from A Video Modeling Perspective.	
+Aryia-Behroziuan/neurons	102	24	2023-11-15	False	None	D 找画面	An ANN is a model based on a collection of connected units or nodes called "artificial neurons", which loosely	
+lingjzhu/clap-ipa	102	8	2026-06-15	False	MIT	C 听写与字幕	Keyword spotting and forced alignment in any language	
+SCZwangxiao/Temporal-Language-Grounding-in-videos	101	14	2022-01-23	False	None	D 找画面	Temporal Moment(Action) Localization via Language / Temporal Language Grounding / Video Moment Retrieval	
+NaJeongMo/Colaboratory-Notebook-for-Ultimate-Vocal-Remover	100	29	2026-01-16	False	None	B 音频	Colaboratory Notebook for Ultimate Vocal Remover	
+ZhendongWang6/AltFreezing	99	15	2024-09-25	False	MIT	D 找画面	[CVPR 2023 Highlight] Official implementation of the paper: "AltFreezing for More General Video Face Forgery D	
+empenoso/offline-audio-transcriber	99	23	2026-04-15	False	MIT	C 听写与字幕	Локальное и бесплатное распознавание речи с помощью OpenAI Whisper. Автоматизируйте расшифровку лекций и совещ	
+Merserk/BeatSync-Engine	98	17	2026-11-13	False	GPL-3.0	F 节拍与同步	BeatSync Engine is a portable AI video editor that automatically creates beat-synced AMV, GMV, and music video	
+chenzhaohua11/CapCutAPI-Complete	98	16	2025-09-02	False	None	A 剪辑器	完整的CapCutAPI视频编辑API项目，包含HTTP API和MCP协议支持，支持视频、音频、图像、文本、特效等多种媒体处理功能	
+moluyao/ai-talking-head-edit	98	24	2026-11-21	False	NOASSERTION	A 剪辑器	AI 口播剪辑工作流 Claude Code skill · 整理自「大师的AI小灶」原创教程（已署名）	
+benjojo/bpm	97	3	2022-08-07	False	GPL-2.0	F 节拍与同步	Library and tool for dealing with beats per second detection	
+kurianbenoy/Indic-Subtitler	97	16	2026-10-25	False	MIT	C 听写与字幕	Open source subtitling platform 💻 for transcribing and translating videos/audios in Indic languages.	
+wassermanproductions/stem-studio	97	16	2026-07-20	False	Apache-2.0	B 音频	Split any married mix into Dialogue, Music & SFX — local AI stem separation for filmmakers. macOS & Linux.ugge	
+Nyralei/whisperx-api-server	96	27	2026-11-12	False	GPL-3.0	C 听写与字幕	FastAPI server for WhisperX transcription library	
+build-with-groq/groq-subtitle-generator	96	8	2025-12-17	False	MIT	C 听写与字幕	Create subtitles in various languages in mere minutes using Whisper and Qwen3-32b via Groq's lightning-fast in	
+fancyboi999/capcut-mcp	95	28	2025-08-21	True	None	A 剪辑器	快速剪辑，供LLM使用剪映到MCP服务器	
+maxrmorrison/pyfoal	95	6	2024-04-12	False	MIT	C 听写与字幕	Python forced alignment	
+mutonby/vibetube	95	15	2026-09-15	False	MIT	F 节拍与同步	Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits t	
+openreelio/openreelio	95	16	2026-11-09	False	MIT	A 剪辑器	Prompt-driven AI video editor for Shorts and long-form. (0.0.0 <= v < 0.5.0: [Pre-Alpha])	
+AMVerge-team/AMVerge	94	11	2026-12-22	False	GPL-3.0	A 剪辑器,D 找画面	Desktop app for scene splitting, semantic scene search, clip organization, and video export for editors	
+nomadkaraoke/python-lyrics-transcriber	93	18	2026-01-19	True	MIT	C 听写与字幕	Automatically create synchronised lyrics files in ASS and LRC with word-level timestamps, using Whisper and ly	
+avinashpaliwal/Deep-SloMo	92	10	2020-06-04	False	MIT	E 画面	Official PyTorch implementation of "Deep Slow Motion Video Reconstruction with Hybrid Imaging System" (TPAMI)	
+zhaotoday/awesome-ai-video	92	70	2026-12-20	False	None	G 中文与场景	AI 视频生产资源索引。收录短剧 / 漫剧产线、一键短视频、高光切片与混剪、时间线剪辑器、ComfyUI × MiniMax H3、Agent 框架与 Skills、画布工作台，以及云厂商智剪 / 高光 API 与相关产	
+kayvane1/brave-api	91	24	2026-05-17	False	Apache-2.0	D 找画面	Search for words, documents, images, videos, news and maps using the Brave search engine. Downloading files an	
+hclivess/whisperer	90	10	2026-08-25	False	MIT	C 听写与字幕	Batch subtitle generator GUI for video/audio — Whisper via faster-whisper or whisper.cpp (PySide6)	
+nestyme/Subtitles-generator	90	24	2023-07-06	False	None	C 听写与字幕	generates transcript for video from link	
+Eddycrack864/UVR5-NO-UI	89	16	2026-11-10	False	MIT	B 音频	Ultimate Vocal Remover CLI type for Google Colab	
+zaohmeing/21-	89	31	2021-03-07	False	None	B 音频	召赫名推荐：“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得而又解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和	
+dsmatilla/just-tit	87	17	2022-12-09	True	GPL-3.0	D 找画面	Adult video search engine	
+ikuinen/CMIN_moment_retrieval	87	18	2020-11-22	False	None	D 找画面	Cross-Modal Interaction Networks for Query-Based Moment Retrieval in Videos	
+manyeyes/ManySpeech	87	13	2026-10-20	False	Apache-2.0	B 音频	AI Speech Solutions for Tasks such as ASR, Vocal Extraction, Accompaniment Extraction, Audio Denoising, and En	
+fralapo/clippyme	86	41	2026-10-14	False	MIT	E 画面	✂️ Open-source, self-hosted Opus Clip alternative. Turn long YouTube videos or uploads into viral 9:16 vertica	
+vulture-s/arkiv	86	9	2026-12-21	False	NOASSERTION	D 找画面	Local-first media asset manager with AI semantic search — reads pro-camera metadata (Sony XAVC sidecar, FX-ser	
+AISEO-VirtualabDigital/mcp-video-editor	85	23	2026-12-19	False	AGPL-3.0	A 剪辑器	MCP server for CapCut + OpenCut + Blender — 59 tools: timeline editing, effects, voiceover (BYOK), Remotion/ff	
+Cohenjikan/MusicMaster	85	12	2026-10-17	False	Apache-2.0	B 音频	声音坊是一个完全本地的一体化音乐处理工具。它整合多个一线开源模型，支持人声分离、音频自动记谱、简谱与五线谱双向互译，以及修音、换音色等处理	
+LYM-mg/MGDS_Swift	85	26	2022-07-31	False	MIT	B 音频	Swift项目之逗视: 声明这是Swift项目，github自动识别错误。 在这一个高速运转的社会中,大家真的太忙了,没有了欢笑,没有了生活！ 但是我们生活中不能缺少欢乐，搞笑！那么，逗视来了！！ 你可以在逗视中看到海量	
+scheb/sound-to-light-osc	85	16	2026-11-29	False	MIT	F 节拍与同步	Real-time detection of beats from audio, sending out OSC signals for sound-to-light control 🎵💡	
+GrepCut/OpenClipper	84	10	2026-12-06	False	MIT	E 画面	Open-source, local-first Opus Clip alternative for desktop. Turn long videos and podcasts into editable Shorts	
+flamexnreal/davinci-resolve-ai-bridge-mcp	84	9	2026-12-17	False	MIT	A 剪辑器	DaVinci Resolve (Free Version and Studio) MCP server for Claude, Cursor, Codex, and Antigravity. Full timeline	
+generic-beat-detector/GBD	84	11	2020-05-05	True	MIT	F 节拍与同步	IoT Framework for Generic and Realtime Music Beat Detection	
+ymybxx/SoloMCN	84	16	2026-10-16	False	MIT	H 只搜README	把 Claude Code 变成你的短视频团队：不搭工作流，直接让 Claude 干活，从国内热榜、推特热帖到抖音、小红书、B站、YouTube、推特发布。Turn Claude Code into your short	
+KingBridgeSS/sakugacut	82	1	2026-09-06	False	None	G 中文与场景	SakugaCut 是一个 LLM Agent 驱动的短视频自动剪辑系统：上传用户素材和可选的参考视频，系统学习参考视频的叙事结构、段落功能与包装节奏，再只使用用户素材生成成片。	
+beneaze/ClubCraft	82	7	2026-12-04	False	Apache-2.0	B 音频	Open-source DJ studio + live performance app in Rust: studio-grade stem separation (HTDemucs + Mel-Band RoForm	
+Aryia-Behroziuan/References	81	12	2022-09-02	False	None	D 找画面,F 节拍与同步	Poole, Mackworth & Goebel 1998, p. 1. Russell & Norvig 2003, p. 55. Definition of AI as the study of intellige	
+ChrisAllenMing/Cross_Category_Video_Highlight	81	8	2021-08-27	False	None	D 找画面	Implementation of Cross-category Video Highlight Detection via Set-based Learning (ICCV 2021).	
+apvlv/davinci-resolve-mcp	81	5	2026-10-22	False	MIT	A 剪辑器	A Model Context Protocol (MCP) server for interacting with DaVinci Resolve and Fusion	
+bjfrbjx/stream-wav2lip	81	20	2024-12-16	False	Apache-2.0	E 画面	优化wav2lip的执行步骤，将头脸分离、嘴型替换、回补背景三个步骤分离，添加gfpgan强化面部功能，实现提前解帧，流式循环处理，对接obs	
+grayhatdevelopers/vidxp	81	21	2026-12-07	False	MIT	D 找画面	VidXP (Video eXPlain) - Video Indexing Engine. Search in videos in natural language. 👀 Connect your Hermes / C	
+IMCCretrieval/MomentDiff	79	0	2023-11-02	False	NOASSERTION	D 找画面	MomentDiff: Generative Video Moment Retrieval from Random to Real--NeurIPS 2023	
+cclank/lanshu-infinite-stream-koubo	79	32	2026-11-01	False	MIT	G 中文与场景	一套母片，持续出片。Agent 驱动的无限流数字人口播 Skill：素材复用、多风格剪辑、可见片段口型与音轨锁定。	
+thuhcsi/NeuFA	78	8	2026-11-30	False	None	C 听写与字幕	Neural network-based forced alignment with bidirectional attention mechanism	
+x1ao4/edition-manager-for-plex	78	11	2025-12-04	False	MIT	H 只搜README	Plex 电影版本（Edition）管理工具 - Movie Edition Management Tool for Plex	
+bakrianoo/cohereX	77	5	2026-08-04	False	None	C 听写与字幕	Cohere Transcribe + VAD, forced alignment, and diarization for accurate, timestamped, speaker-labeled transcri	
+frankShan001/CutVoke	77	10	2026-12-21	False	MIT	A 剪辑器	Open-source AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client edits the	
+lincollincol/AudioTool	77	20	2021-03-26	False	Apache-2.0	B 音频	Android library that provides audio manipulation functions like increase/decrease speed, pitch, volume, bass, 	
+rav4nn/youtube-rag-scraper	77	19	2026-04-23	False	None	D 找画面	Scrape YouTube videos, extract transcripts, and build a semantic search AI knowledge base using RAG and FAISS.	
+sam3u7858/ave-mujica-generator	77	2	2026-04-26	False	MIT	C 听写与字幕	A minimalist Latin subtitle image generator powered by Vue 3 + Nuxt 3. Users can input Chinese text and conver	
+1Step621/zerium	76	2	2026-12-18	False	GPL-3.0	A 剪辑器	A video editor with zero limits.	
+Steppschuh/Micro-Beat-Detection	76	10	2026-11-13	False	MIT	F 节拍与同步	Beat detection using microphone input on microcontrollers	
+johakovi/Continuum-Explorer-Memories	76	3	2026-12-20	False	GPL-3.0	F 节拍与同步	A desktop-class multimedia file manager for Android optimized for DeX, tablets, phones and mouse/keyboard prod	
+Hannstcott/SunshineTr	75	33	2024-10-04	False	None	F 节拍与同步	#EXTM3U url-tvg="http://onetv.click/schedule/epg.xml" #EXTINF:-1 tvg-id="kcinehd" group-title="🍭| K+" tvg-logo	
+dbstjswo505/SQuiDNet	74	9	2022-11-23	False	MIT	D 找画面	[ECCV'22] SQuiDNet: Selective Query-guided Debiasing Network for Video Corpus Moment Retrieval	
+imbingox/BeatGAN	74	16	2021-08-31	False	MIT	F 节拍与同步	BeatGAN: Anomalous Rhythm Detection using Adversarially Generated Time Series	
+liqingchunnnn/Only-Noisy-Training	74	18	2023-02-27	False	None	B 音频	A self-supervised speech denoising strategy named Only-Noisy Training (ONT), which solves the speech denoising	
+tl2012tl/TE-Speed-FlashVSR	74	5	2026-08-31	False	None	E 画面	极快的ComfyUI内FlashVSR视频超分放大节点.	
+AkshatSh/VideoSearchEngine	72	22	2018-09-26	False	MIT	D 找画面	Semantically be able to search through a database of videos (using generated summaries)	
+BillLucky/echocut	72	17	2026-06-23	False	Apache-2.0	C 听写与字幕	Turn raw footage into brand-ready, platform-optimized video with one command. Local-first: FFmpeg + WhisperX/M	
+DIGIRGCLOUD/DIGIRGCLIPPINGFREE	72	5	2026-11-21	False	MIT	D 找画面	⚡ Free & Open-Source AI Video Clip Engine. Automatically turn long videos into viral 9:16 vertical clips with 	
+calderbuild/agentcut	72	8	2026-12-14	False	MIT	C 听写与字幕	Six-agent AI video generator and FFmpeg video pipeline turning one text prompt into a narrated, subtitled MP4 	
+kadirb4rut/voxadub	71	13	2026-11-25	False	MIT	C 听写与字幕	VoxaDub — Local-first AI video and live broadcast dubbing with Hy-MT2 translation and speaker-aware VoxCPM2 vo	
+088uiop/mpv.lite_config	70	1	2026-11-05	False	MIT	E 画面	个人自用的mpv播放器配置，集成视频超分补帧、弹幕支持与现代化UI。旨在提供更流畅、清晰的本地视频播放体验。	
+fzzfbyx/Audio-FIR-denoising-filter-MATLAB_GUI	69	5	2021-09-13	False	MIT	B 音频	利用MATLAB GUI设计平台，用窗函数法设计FIR数字滤波器，对所给出的含有噪声的声音信号进行数字滤波处理，得到降噪的声音信号，进行时域频域分析，同时分析不同窗函数的效果。	
+kctess5/Processing-Beat-Detection	68	24	2013-10-05	False	None	F 节拍与同步	This sketch combines uses a long term average, a short term average and the summation of the delta between tho	
+phip1611/beat-detector	68	9	2026-12-01	False	MIT	F 节拍与同步	Audio beat detection library that supports different audio input devices as source. You can pass a callback fo	
+r-cui/ViGA	67	5	2022-06-27	False	MIT	D 找画面	"Video Moment Retrieval from Text Queries via Single Frame Annotation" in SIGIR 2022	
+zak-45/WLEDAudioSync-Chataigne-Module	67	6	2025-01-18	False	MIT	F 节拍与同步	Stream music/audio to WLED Sound Reactive. Real time audio data analysis: volume, FFT, pitch detection etc.Inc	
+Replexo/Blick	66	3	2026-12-15	False	GPL-3.0	A 剪辑器	Fast image viewer, video player and photo and video editor for Linux. Mark up, crop, adjust colours, trim vide	
+choteVLM/shiKai	66	3	2025-11-01	False	NOASSERTION	D 找画面	flexible search engine for video data	
+rerender2021/heard	66	8	2023-04-22	False	MIT	C 听写与字幕	A simple subtitle generator powered by whisper & avernakis react.	
+vakovalskii/whisperx-fronted-docker-compose	66	17	2025-07-12	False	MIT	C 听写与字幕	whisperx-fronted-docker-compose	
+xndien2004/LLM_Powered_Video_Search	66	1	2025-08-16	False	None	D 找画面	[SOICT 2024] LLM-Powered Video Search: A Comprehensive Multimedia Retrieval System	
+AIFSH/ComfyUI-WhisperX	65	22	2025-04-01	False	NOASSERTION	C 听写与字幕	a comfyui cuatom node for audio subtitling based on whisperX and translators	
+dbstjswo505/WMRN	65	11	2021-12-13	False	MIT	D 找画面	Weakly-Supervised Moment Retrieval Network for Video Corpus Moment Retrieval	
+zachshallbetter/adobe-mcp	65	13	2026-12-19	False	MIT	A 剪辑器	Local MCP servers for Adobe InDesign, Illustrator, Photoshop, After Effects and Premiere Pro: 1,198 tools for 	
+FonograF/Inkue	64	7	2026-12-05	False	GPL-3.0	G 中文与场景	Professional, cross-platform show-control app — cue lists for theatre, concerts and live events. Tauri + Rust 	
+kevinrss01/framedeck	64	17	2026-05-25	False	None	A 剪辑器	AI-powered video editor for natural-language timeline editing, captions, footage analysis, and cloud rendering	
+loujine/musicbrainz-scripts	64	21	2024-11-26	False	MIT	H 只搜README	Collection of greasemonkey scripts for MusicBrainz	
+WhiteTowerAI/cut-as-code	63	9	2026-11-05	False	MIT	A 剪辑器	Open-source agentic video editing skills — an AI-powered alternative to Opus Clip and CapCut	
+wakapippi/VocalRemoverWebExtension	63	4	2026-07-23	False	MIT	B 音频		
+Doctorstra/Video-Editor-Bot-V22	62	141	2026-12-02	False	Apache-2.0	C 听写与字幕	🤓 A Powerful Telegram Video Editor Bot.🛠️Advance Features like Video Merging, Video Trimming, Video Hevc/Fast 	
+Eddycrack864/Ultimate-Vocal-Remover-5.6-for-Google-Colab	62	16	2024-10-20	False	MIT	B 音频	Ultimate Vocal Remover for Google Colab	
+ennisaaaaaaaa-stack/ocean-listen	62	8	2026-10-20	False	MIT	C 听写与字幕	Ears for AI. Convert audio into structured note data + lyrics. Forked from migratorywhale/whale-listen with fa	
+nihaina/SubtitleEditforAndroid	62	6	2026-12-20	False	GPL-3.0	B 音频	TsumugiSub是一个在手机上使用的功能齐全的轻量字幕编辑软件，集成了离线的语音转字幕、人声分离、格式转换、文稿匹配等功能 TsumugiSub is a fully functional lightweight s	
+nyaundid/EC2-AWS-AND-SHELL	62	23	2023-08-30	False	None	A 剪辑器	SEIS 665 Assignment 2: Linux & Git Overview This week we will focus on becoming familiar with launching a Linu	
+Milomilo777/whisper-transcriber-suite	61	5	2026-12-22	False	BSD-3-Clause	C 听写与字幕	Free offline Whisper GUI and speech-to-text desktop app for Windows, macOS and Linux. Local transcription of a	
+EMUNES/Auto-Subtitle-File-Generation	60	15	2022-08-10	True	Apache-2.0	C 听写与字幕	Generate subtitle files with timelines in an automatic way.	
+NanKeRen2020/UVR5_Linux	60	6	2023-03-20	False	MIT	B 音频	ultimate vocal remover application run on linux ubuntu1604	
+guoweiyu/Logic-in-Frames	60	2	2025-11-17	False	None	D 找画面	Logic-in-frames: Dynamic keyframe search via visual semantic-logical verification for long video understanding	
+sorsama/wabcut	60	5	2026-11-07	False	GPL-3.0	A 剪辑器	Free, open-source video editor for gaming videos, video essays and documentaries. Premiere Pro shortcuts and e	
+tritant/ComfyUI_NVIDIA_RTX_VSR_Long_Video	60	11	2026-10-12	False	Apache-2.0	B 音频	NVIDIA RTX Video Super Resolution for ComfyUI, optimized for long videos with disk-backed processing and low R	
+georgid/AlignmentDuration	59	6	2020-03-09	False	AGPL-3.0	C 听写与字幕	Lyrics-to-audio-alignement system. Based on Machine Learning Algorithms: Hidden Markov Models with Viterbi for	
+jeromykovatana/opengate-studio	59	0	2026-12-11	False	GPL-3.0	E 画面	Unlock 3:2 Open Gate (3840x2560), native MP4 + Gyroflow metadata, 3:2 HDMI & All-Intra on Sony FX3, a7S III & 	
+syntensa/libre-panel	59	10	2026-12-22	False	GPL-3.0	A 剪辑器	Free, open-source app for the small USB system-monitor screens in a PC case (TURZX, Turing Smart Screen, WeAct	
+26hzhang/ReLoCLNet	58	7	2021-08-31	False	MIT	D 找画面	Video Corpus Moment Retrieval with Contrastive Learning (SIGIR 2021)	
+GhostPeony/clip-finder	58	6	2026-07-02	False	MIT	D 找画面	AI-powered YouTube search. Index any channel, playlist, or video and search through transcripts with natural l	
+zhuole1025/LyricWhiz	58	4	2023-11-20	False	MIT	C 听写与字幕	[ISMIR 2023] LyricWhiz: Robust Multilingual Zero-shot Lyrics Transcription by Whispering to ChatGPT	
+actondev/wavelet-denoiser	57	10	2025-03-29	True	MIT	B 音频	A wavelet audio denoiser done in python	
+aipauloshimas/kinetic-multicam	57	8	2026-10-02	False	MIT	F 节拍与同步	Claude Code skill: turn one talking-head take into a kinetic supers + camera whips prompt for Seedance 2.0 Fas	
+dbstjswo505/SCANet	57	8	2025-04-14	False	Apache-2.0	D 找画面	SCANet: Scene Complexity Aware Network for Weakly-Supervised Video Moment Retrieval (ICCV'2023), [STARLAB] Thi	
+antipaster/Adobe-Premiere-Pro-MCP	56	19	2026-10-29	False	MIT	A 剪辑器	Control Adobe Premiere Pro from Claude/Codex with 170+ editing tools via Model Context Protocol	
+nyrahealth/nyra-forced-aligner	56	7	2026-12-14	False	NOASSERTION	C 听写与字幕	Multilingual Word and phoneme level speech timing for spontanoues speech. Fast, accurate and robust.	
+MegEngine/GyroFlow	55	4	2023-07-29	False	NOASSERTION	E 画面	The official MegEngine implementation of the ICCV 2021 paper: GyroFlow: Gyroscope-Guided Unsupervised Optical 	
+chenmozhijin/BSRoformer.cpp	55	14	2026-06-16	False	MIT	B 音频	GGML-based C++ inference for BS Roformer/Mel-Band-Roformer vocal separation | 纯 C++ 实现的基于 GGML 的 BS Roformer/M	
+dourgey/BandBuddy	54	6	2026-12-14	False	Apache-2.0	B 音频	A local-first Windows practice workstation with six-stem separation, A-B looping, tempo control, and metronome	
+jose-solorzano/audio-denoiser	54	2	2024-06-22	False	MIT	B 音频	Uses machine learning to denoise audio containing speech	
+qijiezhao/Video-Highlight-Detection	54	13	2018-01-06	False	MIT	D 找画面	video highlight detection with deep networks	
+sweetspotsoundsystem/stemgen-rt	54	3	2026-12-20	False	MIT	B 音频	Streaming stem-separation plugin for Apple Silicon at 44.1 kHz. AU/VST3; Windows experimental.	
+youyuge34/sepconv_video	54	9	2018-08-15	False	None	E 画面	基于SpeConv深度学习的视频补帧 插帧	
+1Step621/iva	53	1	2025-04-08	False	MIT	A 剪辑器	The video editor alternative to AviUtl.	
+Denkocut/denkocut	53	2	2026-12-21	False	AGPL-3.0	A 剪辑器	AI-native video editor for human-led content. Agents edit directly in the editor or via a CLI/MCP while people	
+ssmall256/demucs-mlx	53	7	2026-10-05	False	MIT	B 音频	Split any song into stems — vocals, drums, bass, and more. Fast music source separation for Apple Silicon, pow	
+openvideodev/video-editor	52	16	2026-06-30	False	NOASSERTION	A 剪辑器	React video editor, capcut, canva alternative. Browser side rendering.	
+XianrenYty/OldVideoRepair_PaddleGAN	51	10	2021-04-19	False	Apache-2.0	E 画面	OldVedioRepair, 使用插帧(DAIN), 上色(DeOldify), 超分(EDVR)这三个模型对该视频进行修复。	
+milanofthe/katana	51	7	2026-09-24	False	MIT	A 剪辑器	A fast, minimalist, open source video editor. Multitrack compositing, lossless export, snappy UI. A lightweigh	
+Tangkfan/Awesome-Temporal-Video-Grounding	49	3	2026-11-13	False	None	D 找画面	paper list on Video Moment Retrieval (VMR), or Temporal Video Grounding (TVG), Video Grounding (VG), or Tempor	
+kitcut-hq/kitcut	49	6	2026-12-10	False	None	F 节拍与同步	Ask Claude Code to edit your video. Multicam sync, captions, vertical shorts, dubbing, PII blurring, upload. L	
+monteslu/loukai	49	12	2026-12-20	False	NOASSERTION	B 音频	Free, open-source karaoke software: play and create stem-based karaoke files from your own music, with AI stem	
+AgathaZhang/Drone-swarm-avoidance-cooperative-target	48	0	2025-08-20	False	None	E 画面	这个算法用于无人机群避障一个加入机群的无人机，算法分为两种思路：(1)加入者的路径规划主动机动规避编队机群、(2)编队微调避让加入者。目前只做了第一种思路。唯一已知信息是原机群的运动轨迹F(x，y，z，t)|each p	
+Chillwinner/Cinevec	48	8	2026-12-21	False	MIT	D 找画面	Self-hosted multimodal home media search engine with WebGL 3D Cinema UI, frame-accurate video jump, local face	
+lets-mica/mica-voice	48	10	2026-11-30	False	Apache-2.0	B 音频	Java 离线语音识别(ASR)、语音合成(TTS)、声纹识别、VAD、说话人分离、降噪、KWS 关键词唤醒 SDK。基于 sherpa-onnx，Spring Boot / Solon 自动装配，JDK 8+ 兼容。	
+Avik-creator/markdown_video	47	7	2026-12-08	False	MIT	F 节拍与同步	Write markdown, render real MP4 videos — scenes, code, terminals, music, captions, 20+ locales. Browser editor	
+CixiSVesper/dsh-soundtry	47	2	2026-11-08	False	MIT	C 听写与字幕	Local audio understanding for DeepSeek Harness: transcription (whisper medium), rhythm, melody, chords, struct	
+kldhsh123/FluxScale	47	0	2026-12-21	False	GPL-3.0	E 画面	A Windows tool for real-time frame generation and spatial upscaling across any app, game, or video | 在 Windows	
+nuzkyapp/nuzky	47	5	2026-12-21	False	GPL-3.0	A 剪辑器	Free, open source video editor for Reels, TikTok and Shorts. A CapCut alternative for Mac, Windows and Linux w	
+navidshad/frameflow	46	7	2026-12-01	False	NOASSERTION	F 节拍与同步	AI video editor for desktop. Edit by chat on a real timeline: cut filler, sync multicam, add motion graphics, 	
+willturner-maker/resolve-ai-workflow	46	4	2026-12-19	False	MIT	A 剪辑器	DaVinci Resolve Studio + local AI workstation: installer, start/stop launchers, three MCP servers, headless Bl	
+zhaohmng-outlook-com/21-	46	0	2019-08-23	False	None	B 音频	“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考： 21世纪	
+agrahn/ABLoopPlayer	45	11	2026-05-08	False	GPL-3.0	E 画面	YouTube and media (audio/video) file player with A-B loop (AB repeat), slow/fast motion and bookmarking functi	
+emircbngl/davinci-resolve-mcp-free	45	12	2026-12-14	False	MIT	A 剪辑器	Claude MCP server that runs inside DaVinci Resolve Free — the no-cost edition that doesn't have the Studio Pyt	
+audioshake/alt-eval	44	1	2024-08-29	False	MIT	C 听写与字幕	Readability-aware automatic lyrics transcription (ALT) evaluation toolkit	
+travelonium/arcadeia	44	2	2026-12-15	False	AGPL-3.0	D 找画面	Arcadeia is an open-source, self-hosted photo and video library. Find clips with animated previews, search nam	
+germancutraro/youtube-search-reactjs	43	23	2023-03-01	False	None	D 找画面	▶️ A search engine and YouTube video player, made with React.js 🎥	
+houzhijian/CONQUER	43	7	2021-09-23	False	None	D 找画面	[2021 MultiMedia] CONQUER: Contextual Query-aware Ranking for Video Corpus Moment Retrieval	
+izhx/TC-YoukuVSRE	43	7	2019-07-05	False	MIT	E 画面	天池2019阿里巴巴优酷视频增强和超分辨率挑战赛自用代码，EDVR、WDSR、ESRGAN三个模型。	
+niluthpol/weak_supervised_video_moment	43	8	2020-07-20	False	None	D 找画面	Weakly Supervised Video Moment Retrieval from Text Queries	
+ForeverPs/IncrementalVHD_GPE	42	4	2024-01-09	False	None	D 找画面	official code for paper: Exploring Domain Incremental Video Highlights Detection with the LiveFood Benchmark	
+Maxugoski/AltraEditor	42	0	2026-11-30	False	None	A 剪辑器	AltraStudio is an open-source, 100% client-side web video editor built as a privacy-first alternative to CapCu	
+NotVinay/karaokey	42	5	2023-07-06	False	GPL-3.0	B 音频	Karaokey is a vocal remover that automatically separates the vocals and instruments. A deep learning model bas	
+jrmehle/songkickr	42	28	2026-10-25	True	MIT	H 只搜README	[Retired] A Ruby wrapper around the Songkick API. No longer maintained.	
+thecrateapp/crate	42	2	2026-12-20	False	AGPL-3.0	H 只搜README	A complete open source self-hosted music stack	
+mosandlt/Bosch-Smart-Home-Camera-Tool-HomeAssistant	40	3	2026-12-15	False	MIT	H 只搜README	Bosch Smart Home Camera — Home Assistant custom integration (HACS)	
+wassermanproductions/unofficial-davinci-mcp	40	7	2026-07-20	False	Apache-2.0	A 剪辑器	Let any AI agent run DaVinci Resolve — MCP server with live Studio control, free-edition FCPXML/LUT workflows,	
+fjchange/Awesome_Video_Summarization	37	0	2021-07-16	False	None	D 找画面	Papers, codes collection of video summarization / video highlight detection / video key frame selection	
+jastfan/MoneyPrinterTurboFast	37	10	2026-12-10	False	MIT	E 画面	⚡ 100% Local, Autonomous AI Shorts & Reels Studio (MoneyPrinter Turbo Fast): Auto-track competitors, Gemini vi	
+Agoengwew/wew	36	0	2020-02-08	False	None	G 中文与场景	#EXTM3U ########################################### INDONESIA CHANNEL ########################################	
+Furinaaa-Cancan/mygo-mujica-archive	36	0	2026-05-10	False	NOASSERTION	H 只搜README	MyGO!!!!! / Ave Mujica 同人素材整理库（fan archive）— 立牌、KV、Logo、卡面、MV 缩略图、动画截图、アクスタ、字体、配色，分类清晰、命名规范、md5 去重。仅限非商业同人用途。	
+tl2012tl/TE-Speed-SeedVR2	36	0	2026-10-13	False	None	E 画面	An extremely fast SeedVR2 video super-resolution upscaling ComfyUI node.极快的ComfyUI内SeedVR2视频超分放大节点.	
+JGRFW/comfyui-AICG3D-VOSR2	35	10	2026-11-30	False	Apache-2.0	E 画面	VOSR2 图像/视频超分辨率放大的 ComfyUI 加速节点（AICG3D 整理版，含分块推理/显存调度/SageAttention） | ⚠️ 2026-11-30 无授权第三方 .pyd 已下架，插件暂不可用，详见	
+JmsLdrn/capcut-mcp	35	29	2026-08-07	False	MIT	A 剪辑器	MCP server that lets Claude read and edit CapCut desktop drafts — add/move/trim/split clips, text, audio; vali	
+latenitefilms/GyroflowToolbox	35	7	2026-11-13	False	MIT	E 画面	Allows you to import Gyroflow Projects into Apple's Final Cut Pro	
+xDarkzx/GigChain-Keys	35	1	2026-12-14	False	GPL-3.0	H 只搜README	Free MainStage alternative for Windows, Mac & Linux: a live rig for keyboard players. Your VST3/VST2 plugins, 	
+sb2702/longpipe	34	7	2026-12-10	False	MIT	E 画面	Open-source video effects SDK for the browser — virtual backgrounds, beauty filters, auto-reframe & noise remo	
+emirdemirel/ALTA	33	6	2021-11-30	False	NOASSERTION	C 听写与字幕	A complete training recipe for kaldi-based Automatic Lyrics Transcription.	
+jensenli-cn/Ultimate-Vocal-Removergui-	33	2	2023-08-09	False	None	B 音频	Ultimate Vocal Removergui汉化版	
+KazKozDev/auto-vertical-reframe	32	8	2026-10-04	False	MIT	E 画面	Auto-reframe CLI for vertical 9:16 video — keeps the subject in frame with YOLO tracking	
+akirakai/awesome-veo3-videos	32	2	2025-06-17	False	None	H 只搜README	Awesome curated collection of images and prompts generated by Gemini Veo3.	
+Nutlope/yt-search-engine	31	6	2021-05-21	False	MIT	D 找画面	Search Engine for YouTuber Ali Abdaal's videos	
+badbread/crumbvms	31	4	2026-11-17	False	AGPL-3.0	H 只搜README	A self-hosted, operator-grade NVR for your own security cameras: recording, motion, license-plate reading (ALP	
+ltyridium/LumaFlow	31	8	2026-12-19	False	MIT	H 只搜README	A timeline-based visual editor for choreographing, calibrating, and synchronizing light stick illumination wit	
+ChanningPing/VideoHighlightDetection	30	4	2017-09-08	False	None	D 找画面	cleaned project	
+deangelacgn/TEDFinder	30	24	2022-06-21	False	None	D 找画面	A TED videos search engine	
+lordhoell/davinci-resolve-mcp	30	6	2026-04-03	False	MIT	A 剪辑器	MCP server + Claude Code skill exposing the complete DaVinci Resolve scripting API (440+ tools) for AI-assiste	
+conqueror62821/Image-Reverse-Search-TelegramBot	29	1	2023-06-27	False	LGPL-3.0	D 找画面	Image Reverse Search Bot🕵️‍♂️🔍: A handy Telegram bot for reverse image searches on images, videos, and GIFs, s	
+thoser666/Vivid	29	4	2026-12-21	False	MIT	H 只搜README	Android version of the open-source Moblin IRL streaming app. Vivid lets you broadcast high-quality live video 	
+Aloereed/ultimatevocalremovergui-directml	28	2	2023-10-22	True	None	B 音频	With DirectML (GPU on Intel Arc and AMD) GUI for a Vocal Remover that uses Deep Neural Networks.	
+GuyARoss/CLIP-video-search	28	6	2024-08-07	False	None	D 找画面	demo natural language video db using CLIP	
+blindpassasjer/gigboy	28	9	2026-12-21	False	Apache-2.0	H 只搜README	Self-hosted songbook and gig-prep app for bands — ChordPro songs, setlists, press kits, and rehearsal tools. O	
+clipseeklab/clipseek	28	2	2026-12-11	False	Apache-2.0	D 找画面	Local photo and short video search powered by EmbeddingGemma 2. Open source desktop app for macOS and Windows.	
+hdi200/aria	28	8	2026-12-21	False	NOASSERTION	H 只搜README		
+N30nHaCkZ/linux	27	11	2021-07-14	False	None	A 剪辑器	Linux kernel release 3.x <http://kernel.org/> These are the release notes for Linux version 3. Read them caref	
+hoyt-harness/davinci-mcp-professional	27	7	2026-11-14	False	GPL-3.0	A 剪辑器	Token-efficient MCP server for DaVinci Resolve Studio — kernel + domain architecture keeps context cost propor	
+lhaippp/GyroFlow-PyTorch	27	2	2023-08-27	False	MIT	E 画面	[ICCV2021]: GyroFlow: Gyroscope-Guided Unsupervised Optical Flow Learning	
+samolubukun/NovaClip	27	9	2026-09-01	False	MIT	H 只搜README	Open Source AI video suite: viral clip clipping, faceless videos, AI Shorts ads, agentic editing, repurposing 	
+shotit/shotit	27	4	2026-09-06	False	Apache-2.0	D 找画面	Shotit is a screenshot-to-video search engine tailored for TV & Film, blazing-fast and compute-efficient.	
+techie-ray/automatic-video-montage-editor	27	3	2021-01-01	False	None	F 节拍与同步	This program can automatically create a music video montage by extracting and combining randomly selected vide	
+audioshake/audioshake-python	26	0	2026-12-09	False	MIT	C 听写与字幕	Python client and CLI for the AudioShake API: stem separation, dialogue isolation, transcription and alignment	
+iyansr/gaming-clip	26	7	2026-11-23	False	AGPL-3.0	D 找画面	Turn long YouTube gaming videos into vertical shorts, locally: whisper.cpp transcripts, AI highlight picking, 	
+legionsound/open-fusion-mcp	26	6	2026-10-02	False	MIT	A 剪辑器	MCP server and agent skills for motion design in DaVinci Resolve Fusion: 179 checked operations, a one-call sc	
+lhaippp/GyroFlowPlus	26	0	2025-02-25	False	Apache-2.0	E 画面	[IJCV 2024]: GyroFlow+: Gyroscope-Guided Unsupervised Deep Homography and Optical Flow Learning	
+michalfapso/kdenlive_slideshow_editor	26	3	2025-05-19	False	MIT	F 节拍与同步	Simplify creation of photo/video slideshows in Kdenlive with Ken-Burns effect (pan & zoom) and automatic synch	
+silicium14/peertube_index	26	0	2021-01-17	True	MIT	D 找画面	A centralized search engine for PeerTube videos	
+CoffeeMethod/KokoroGUI	25	5	2026-12-06	False	Apache-2.0	A 剪辑器	An all in one text based audio editing software, built for audiobooks, podcasts, videos, and more.	
+dayanggo/ASoulAutoClip	25	2	2026-11-08	False	None	H 只搜README		
+openSUSE/video-search-engine	25	6	2026-11-12	False	Apache-2.0	D 找画面	GSoC 2025 project	
+xiaoyou-bilibili/video_tool	25	3	2023-01-15	False	None	E 画面	视频小工具，批量字幕内嵌、视频转码、音频提取、视频混流、视频超分辨率、视频字幕生成、带GUI	
+Nishant-Wadhwani/Intelligent-Infotainment-System-for-Automobiles	24	8	2022-01-16	False	None	D 找画面	# Intellifotainment assist” – Smart HMI for passenger cars To run the program, download all files and save the	
+ReSerendipity/SeedVR2-Turbo	24	6	2026-12-22	False	Apache-2.0	E 画面	基于 SeedVR2 的本地视频与图像超分工具，提供 Web 界面和桌面交互，无需 ComfyUI。 | A local video and image super-resolution tool based on Se	
+serptail/CapScript-Youtube-Subtitle-Search-Tool	24	3	2026-09-02	False	NOASSERTION	D 找画面	(NO API KEY) A desktop app for searching YouTube captions across channels or videos, viewing transcripts synce	
+taruma/ScriptFlow	24	5	2026-12-19	False	MIT	H 只搜README	Auteur Script Editor & Scene Blueprint	
+xinput/tunelore	24	0	2026-12-15	False	GPL-3.0	H 只搜README	Self-hosted Spotify companion: full listening history, new-release radar, concert tracking. Fork of your_spoti	
+YoucanBaby/MH-DETR	23	0	2024-07-30	False	None	D 找画面	[IJCNN 2024] MH-DETR: Video Moment and Highlight Detection with Cross-modal Transformer	
+funkytaco/AI-Vocal-Remover	23	12	2023-04-30	False	None	B 音频	Android app (Kotlin) that uses artificial intelligence to isolate vocals and instrumentals from any song to pr	
+kaledhoshme123/Early-Detection-of-Collective-or-Individual-Theft-Attempts-Us-ing-Long-term-Recurrent-Convolutional-	23	3	2024-05-05	False	MIT	D 找画面	I designed an intelligent system capable of analyzing movement within the videos and detecting suspicious move	
+mhowerton91/history	23	11	2024-07-26	False	None	D 找画面	<!DOCTYPE html> <!-- Copyright 2016 Google Inc. All Rights Reserved. Licensed under the Apache License, Versio	
+Kibo4aa/Wavy-Flo-Releases	22	0	2026-11-11	False	GPL-3.0	F 节拍与同步	Wavy-Flo, a Windows editor for motion graphics and music videos: downloads and source code (GPL-3.0-or-later).	
+Tooflex/davinci-resolve-mcp	22	3	2026-07-25	False	None	A 剪辑器		
+hendasheng/HenDaShengWeekly	22	1	2026-12-20	False	None	H 只搜README	「很大声周刊」记录每周工作、生活所见。	
+jackyxia918918/dramacraft	22	31	2025-07-10	False	MIT	A 剪辑器	DramaCraft 是一个专业的短剧视频编辑 MCP (Model Context Protocol) 服务，集成国产中文大模型 API，实现剪映的智能自动化编辑功能。项目已完成从视频分析到草稿生成的完整解决方案	
+nodemode-dev/formcut	22	3	2026-12-21	False	Apache-2.0	A 剪辑器	FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one render	
+ras0k/auto-lyrics	22	3	2026-01-30	False	GPL-3.0	C 听写与字幕	Auto-Lyrics: Lyrics transcription & alignment using Whisper and yt-dlp	
+preston176/openscript	21	1	2026-11-16	False	MIT	A 剪辑器	Local-first, open-source video editor with text-based editing. Edit videos by editing the transcript.	
+sujinleeme/vocal-remover-app	21	6	2018-08-14	False	MIT	B 音频	🎤 Vocal Remover for Karaoke (on-going..)	
+umeshlakhani7170/ffmpeg-video-editor-android	21	13	2020-09-09	False	None	E 画面	Sample android project using FFmpeg(Support android API 29 (Q)) for cutting and compressing video, reversing v	
+AJSMonty/adobe-mcp	20	1	2026-12-17	False	MIT	A 剪辑器	MCP server for Adobe Creative Cloud (AE, Photoshop, Illustrator, Premiere, Character Animator) with cross-app 	
+Capricornus-joe/jianying-local-mcp	20	1	2026-09-18	False	MIT	A 剪辑器	AI 用剪映自动剪片。Mac 本地 MCP，支持镜头编排、关键帧动画、SRT 字幕和批量编辑，附川剧短片案例。AI video editing with Jianying.	
+tin2tin/Music_Stems_Separator	20	1	2024-08-13	False	None	F 节拍与同步	A music stems separator for the Blender Video Sequence Editor.	
+vaibhav06891/SlowMotion	20	2	2022-04-11	False	None	E 画面	Converts a regular video into Slow Motion video using concepts of Motion Compensated Frame Interpolation. ( C+	
+Koldim2001/YouTube_frame_searcher	19	4	2024-05-20	False	None	D 找画面	Youtube video moment searcher by text or photo	
+OrangeCoke1/UVR6-Chinese	19	1	2026-12-13	False	None	B 音频	Ultimate Vocal Remover 6 简体中文语言包，附一键安装、卸载脚本及翻译源码。	
+TheAwaken1/PulseForge	19	8	2026-10-25	False	None	F 节拍与同步	A fully local, cross-platform audio visualizer editor. Create reactive music videos with layered graphics, AI-	
+di37/video-rag-bot	19	1	2025-07-21	False	None	D 找画面	Multi-modal video search engine using CLIP embeddings and vector database.	
+guycochran/resolve-mcp-server	19	3	2026-09-16	False	MIT	A 剪辑器	DaVinci Resolve MCP Server — 53 tools for AI-powered remote video editing via Claude	
+maxim-zhao/vgmtool	19	1	2026-12-09	False	None	F 节拍与同步	Video Game Music file viewer/editor/optimiser/trimmer	
+navi0105/LyricAlignment	19	1	2023-12-14	False	None	C 听写与字幕	Source code of paper "Adapting pretrained speech model for Mandarin lyrics transcription and alignment"	
+ncasias/fb	19	5	2021-03-18	False	None	D 找画面	<html lang="en" id="facebook" class="no_svg no_js"> <head><meta charset="utf-8" /><meta name="referrer" conten	
+EmberLightVFX/Gyroflow-to-CSV	18	5	2023-01-05	False	MIT	E 画面	Convert your GyroFlow stabilization to a CSV file	
+Mal-Suen/JianYing-AutoEdit-MCP	18	1	2026-10-30	False	GPL-3.0	A 剪辑器	剪映自动化剪辑 | JianYing draft automation via MCP	
+Simbastack-hq/resolve-edit-kit	18	0	2026-10-08	False	MIT	A 剪辑器	Runbook and tools for letting an AI agent edit videos in DaVinci Resolve Studio 21.1+: paper edit, tightening,	
+iAmrMohamed/AMSloMoRangeSlider	18	3	2016-08-19	False	MIT	E 画面	iOS Slow Motion Video Range Slider in Swift	
+saadk408/davinci-resolve-lua-mcp	18	5	2026-12-10	False	MIT	A 剪辑器	Control the free edition of DaVinci Resolve 21.1 from Claude through a Lua script that runs inside Resolve.	
+ser666/D435i_multicam_hardware_sync	18	3	2024-04-19	False	None	F 节拍与同步	For D435i multicam hardware synchronization，get sensor data include color,depth,left,right,IMU.	
+ssrajadh/sentryblur	18	3	2026-05-14	False	Apache-2.0	H 只搜README	Local object redaction for video, one command, no cloud upload	
+vrgamegirl19/StemSyncVideoEditor	18	4	2026-01-16	False	MIT	F 节拍与同步	Stem-Sync Video Editor is an automated, beat-locked music video editor for multi-camera and multi-stem workflo	
+Jaguarhl/Fallout--The-X-Project	17	3	2017-06-07	False	Unlicense	A 剪辑器	An old fan-game project, text-based role playing game "Fallout: The X-Project". MSVS 6.0, C++, DirectX. It's b	
+SArsalanK/AllYouTubeDownloader	17	3	2018-11-22	False	GPL-3.0	D 找画面	YTD YouTube Videos Downloader video downloader 2018 allows you to download videos and social media clips from 	
+chenjiandongx/hupu-referee-report	17	4	2018-11-19	False	MIT	H 只搜README	🏀 虎扑步行街裁判报告	
+mhadifilms/dvr	17	1	2026-10-21	False	MIT	A 剪辑器	DaVinci Resolve CLI, Python library, and MCP server. Automate editing, color, and rendering with LLM-friendly 	
+pablovela5620/multicam-ego-sync	17	1	2025-05-06	False	Apache-2.0	F 节拍与同步	App to synchronize multicam angles from final cut cam/pro with egocentric video	
+pacehutt/Music-Remover	17	4	2025-04-09	False	MIT	B 音频	This is a music splitter 🛠️ application that separates the vocals from any song uploaded to the API and return	
+AndrewLiang9998/PlayFuns	16	0	2026-12-18	False	None	H 只搜README	PlayFuns — 九号智能彩屏动态座舱与无感投屏 iOS 客户端	
+Hommy-master/capcut-mate-mcp	16	3	2025-08-17	False	None	A 剪辑器	剪映小助手-提供MCP插件	
+chese79/Vidarr	16	0	2026-11-20	False	AGPL-3.0	G 中文与场景	Music video organizer/manager for usenet and torret music video, concerts, and non-tv series music series	
+goldfirere/video-resources	16	4	2022-08-12	False	None	G 中文与场景	Resources to look at in concert with my Haskell videos	
+grazzolini/tuneforge	16	1	2026-12-18	False	MIT	C 听写与字幕	Local-first desktop app for musicians learning songs: stem separation, chord/key/tempo and lyrics transcriptio	
+jhuang448/MultilingualALT	16	0	2024-06-28	False	MIT	C 听写与字幕	Repo of the paper "Towards Building an End-to-End Multilingual Automatic Lyrics Transcription Model""	
+leodavincs/kurgu	16	4	2026-11-10	False	MIT	A 剪辑器	Your coding agent writes the video. You direct it. A local, open-source Premiere-style editor for Claude Code 	
+yubraaj11/ffmpeg-mcp	16	1	2026-12-15	False	MIT	F 节拍与同步	AI video editor MCP server powered by FFmpeg: auto captions, Instagram Reels / YouTube Shorts / TikTok formatt	
+Creative-Coders-Consortium-C3/youtube-video-to-shorts-generator	15	3	2024-09-09	False	None	E 画面	An automated tool to generate short vertical videos from YouTube content, focusing on the most replayed sectio	
+MichaelStetson/Regas-26	15	0	2026-12-14	False	GPL-3.0	A 剪辑器	A free, native Rust nonlinear video editor for Windows, Linux, and macOS	
+MigueDuque/capcut-mcp-server-extended	15	10	2026-03-17	False	MIT	A 剪辑器	CapCut MCP server for Claude Code with extended tools, presets and parametrized workflows for automated video 	
+brajendrak00068/agentic-ai-video-production	15	1	2026-12-21	False	MIT	E 画面	Levea OpenClaw AI Video Editor & MCP Server: autonomous natural-language video editing for viral clips, TikTok	
+canbmaj7/openstand	15	5	2026-12-21	False	AGPL-3.0	H 只搜README	Open-source play-along band in your browser. Import iReal Pro links and practice over generated bass, piano an	
+imweb-project/ImWeb	15	1	2026-11-29	False	AGPL-3.0	H 只搜README	Real-time video synthesis instrument in the browser — a reimagining of Steina Vasulka & Tom Demeyer's Image/in	
+matheusbgodoi/sony-a6700-open-suite	15	0	2026-11-27	False	GPL-3.0	E 画面	Zero-Flash RAM-Only Customization (Open Gate 3:2, Anti-Dust Shutter, Cine EI, Film Sims), 4-Layer Read-Only NA	
+stewberticus/adobe-mcp	15	20	2025-07-08	False	MIT	A 剪辑器	Unified MCP server for Adobe Creative Suite applications - Control Photoshop, Premiere Pro, Illustrator, and I	
+tomjaspers/beets-setlister	15	3	2022-10-30	False	None	H 只搜README	Plugin for beets (http://beets.radbox.org) to generate playlists from the setlists of a given artist using htt	
+whp199/JungleKit	15	1	2026-12-14	False	AGPL-3.0	H 只搜README	An endless, self-composing set of atmospheric jungle and drum & bass for your terminal, with procedural 3D ASC	
+MayaGans/phishr	14	6	2026-08-23	False	NOASSERTION	H 只搜README	An R API Wrapper for phish.net	
+MrFadiAi/kino-seedance-studio	14	2	2026-08-24	False	MIT	A 剪辑器	Open-source AI film studio: director agent + Seedance 2.5 (Atlas Cloud MCP / MuAPI) + CapCut-style timeline ed	
+Okhr/postflight	14	1	2026-08-30	False	Apache-2.0	E 画面	From the SD card to a stabilized, graded clip. A self-hosted web pipeline for DJI FPV footage: lossless joinin	
+iaunn/awesome-thai-ai-projects	14	2	2026-08-23	False	MIT	H 只搜README	A curated list of 200+ real products, apps, bots, and tools that Thai developers built with AI — Claude, Codex	
+jalencodes/SS-App	14	0	2024-06-20	False	None	H 只搜README		
+jordanl61/premiere-pro-mcp-server	14	3	2025-07-08	False	MIT	A 剪辑器	premiere-pro-mcp-server	
+XiaomingX/arxiv-daily	13	0	2026-06-29	False	Apache-2.0	H 只搜README	🎓Automatically Update CV Papers Daily using Github Actions	
+gabrielxcom/ELYSY	13	2	2026-09-09	False	MIT	C 听写与字幕	AI-powered, free & open-source (MIT) tool that creates word-by-word synced LRC and SRT files from any song + i	
+jafshare/GithubTrending	13	1	2026-12-21	False	MIT	H 只搜README		
+kwakseongjae/dawn-cut	13	4	2026-07-20	False	MIT	A 剪辑器,E 画面	Open-source, 100% local AI video editor — text-based editing, Korean auto-subtitles, auto silence removal, col	
+emirdemirel/DALI-TestSet4ALT	12	0	2021-11-30	False	CC0-1.0	C 听写与字幕	This is a subset of the DALI set consisting of 240 polyphonic recordings that is used to benchmark lyrics tran	
+mrc1234/Liri-Bot2019	12	3	2019-02-15	False	None	G 中文与场景	# LIRI Bot ### Overview In this assignment, you will make LIRI. LIRI is like iPhone's SIRI. However, while SIR	
+rodrigosclosa/fpvflow	12	2	2026-12-03	False	GPL-3.0	E 画面	Gyroflow fork for FPV pilots: gyro-based video stabilization with a DJI O4 Gyrogate fix, .cube LUT colour grad	
+CaptainEFFF/liri-node-app	11	2	2022-12-09	False	None	G 中文与场景	# LIRI Bot ### Overview In this assignment, you will make LIRI. LIRI is like iPhone's SIRI. However, while SIR	
+allwavemedia/resolve-ai-toolkit	11	0	2026-03-16	False	None	A 剪辑器	AI-powered MCP toolkit for DaVinci Resolve — 21 tools across Fusion/VFX, editing, audio, color grading, and or	
+danielesteban/vrconcert	11	1	2019-12-11	False	MIT	G 中文与场景	A tool to create VR music concerts/videos	
+geerlingguy/audio-from-slow-motion-video	11	0	2025-11-07	False	GPL-3.0	E 画面	Attempts at reproducing sound using video frames of hot dog plasma arcing.	
+multigcs/multicamsync	11	2	2018-10-12	False	GPL-3.0	F 节拍与同步	Multi-Camera Syncing-Tool	
+pablopramparo/ultrasongs	11	1	2026-10-18	False	GPL-3.0	C 听写与字幕	Generate Ultrastar Deluxe song files from any audio/video + lyrics. Fully local: vocal separation (Demucs), pi	
+zakezhang/tennis-video-private-coach	11	1	2026-11-02	False	MIT	E 画面	A skill that reviews your tennis practice video: annotated slow-motion clips of your best and worst shots, tec	
+zhaojunliing/awesome-stars	11	4	2026-12-21	False	CC0-1.0	H 只搜README		
+CaYatur/PremiereProMCP	10	0	2026-12-13	False	MIT	A 剪辑器	UXP-first MCP for Adobe Premiere Pro — AI timeline edits, audio & export via Claude/Cursor. Optional CEP bridg	
+Domica/CapRust	10	1	2026-12-21	False	MIT	E 画面	Fast free CapCut Windows alternative for short/long-form creators. Features: AI captions, auto-reframe, overla	
+NKYB/SlowMotionVideoFlow	10	2	2018-07-13	False	Apache-2.0	E 画面	High quality slow motion video generation using deep neural nets and optical flow.	
+obi19999/smart-video-reframe	10	0	2026-10-13	False	MIT	E 画面	🎥 Auto-reframe videos for mobile using AI to track faces and analyze scenes, ensuring optimal framing for plat	
+pingw220/sheetsage-pro	10	0	2026-12-05	False	MIT	C 听写与字幕	Bilingual lyric-aligned lead-sheet transcription from music audio, including melody, chords, structure, and ly	
+sylphiette269/premiere-mcp-editor-cn	10	2	2026-03-21	False	MIT	A 剪辑器	面向 Claude Code、Codex 和 OpenClaw 的 Premiere Pro MCP 剪辑助手，支持文档、参考视频、提示词和本地素材目录驱动的粗剪工作流。	
+CiprianSpiridon/davinci-resolve-mcp	9	1	2026-08-14	False	MIT	A 剪辑器	Full-coverage MCP server for DaVinci Resolve: 334 tools for editing, media, color, Fusion, Fairlight, AI, rend	
+Yasei-no-otoko/codex-skill-davinci-resolve-edit	9	1	2026-09-14	False	None	A 剪辑器	Codex skill for local video editing with DaVinci Resolve 21.1 MCP and UI workflows	
+YashasVM/OpenStream	9	3	2026-12-19	False	MIT	H 只搜README	Turn any Android phone into a wireless camera source for OBS Studio.	
+jollyxenon/Wotagei-Compare	9	4	2026-11-15	False	MIT	E 画面	面向 WOTA 艺练习者的本地双视频空间对齐、卡拍慢放与同台对比导出工具 | Offline dual-video alignment & slow-motion comparison tool for Wotagei 	
+liuzhenqi77/zhihu-stargazed	9	2	2020-10-02	False	CC-BY-SA-4.0	H 只搜README	my zhihu.com activity timeline	
+thinkvp/Syncitol	9	1	2026-12-06	False	NOASSERTION	F 节拍与同步	Syncitol: fast relief from manual multicam sync in Premiere Pro.	
+tkaptop/my-gempix2-prompts-assets	9	5	2025-12-26	False	None	H 只搜README	415+ AI Image Generation Prompts for Nano Banana 2, GPT-5, GPT-4o	
+Combineundersteal/movie-streaming-craft	8	1	2026-09-15	False	None	H 只搜README	Movie Streaming Craft	
+DredSkyeQuads/ds-gyro-doctor	8	0	2026-10-25	False	GPL-3.0	E 画面	Gyro Doctor is a software utility that repairs the data track of a DJI O4 video that exhibits incorrect motion	
+appstoy/muse-use-cases	8	0	2026-12-21	False	Apache-2.0	H 只搜README	Muse 实战案例库 · Meta 个人 AI 智能体 Muse 的真实高价值玩法合集（中英多语在线站）	
+dima-rdnv/claude-skills	8	0	2026-12-21	False	MIT	A 剪辑器	Production-tested Agent Skills for Claude in Houdini, Cinema 4D, Unreal Engine, After Effects, Premiere Pro an	
+jedliuai/jianying-mcp	8	1	2026-12-05	False	None	A 剪辑器	Windows 剪映本地 MCP 与 CLI：读取现有草稿、使用缓存内置音效、保留可编辑轨道。	
+jianshuo/multicam-skill	8	1	2026-05-09	False	None	F 节拍与同步	Sync and auto-edit multi-camera footage. Audio cross-correlation sync + director-style auto-edit.	
+redoskance/no-strobe	8	1	2026-11-07	False	WTFPL	G 中文与场景	Remove strobe lights from your concert videos in real time	
+CodeBuffalo0225/claude-ai-mcp-bridge	7	2	2026-12-21	False	None	A 剪辑器	Claude AI MCP Bridge for Adobe Premiere Pro — edit, color grade, and build sequences via AI through a CEP WebS	
+DicoRocha/JuniorRocha-MCP-for-Adobe-Creative-Cloud-Apps	7	0	2026-12-21	False	MIT	A 剪辑器	Local MCP server that lets Claude and ChatGPT operate Photoshop, Illustrator, InDesign, Lightroom Classic, Aft	
+ajonx/Ambyar-TV	7	1	2026-11-24	False	None	G 中文与场景	#EXTM3U #EXTINF:0,Arirang #EXTVLCOPT:network-caching=1000 https://liveanevia.mncnow.id/live/eds/Arirang/sa_hls	
+aws-samples/super-slow-motion-video-creation-using-generative-ai-on-aws	7	5	2026-02-05	False	MIT-0	E 画面		
+liangtovi-debug/CutCat	7	1	2026-12-19	False	NOASSERTION	A 剪辑器	CutCat 剪辑猫 Studio — 免费本地原生桌面视频剪辑软件：达芬奇风格工程管理与自由画幅规格、多组大色轮/蒙版/抠像、剪映式竖屏与双屏布局、监视器缩放/高清静止/画布拖拽贴纸字幕、Wink v3.1 五官美颜、	
+voxmedia/concert-vast	7	1	2025-01-27	False	NOASSERTION	G 中文与场景	A simple VAST Library	
+Brainferno/brainferno-mcp-bridge	6	0	2026-12-19	False	Apache-2.0	A 剪辑器	MCP server that lets an AI assistant drive Adobe Photoshop, After Effects, Premiere Pro, Illustrator, Audition	
+EastMG/dsh-jianying-mcp	6	1	2026-12-16	False	MIT	A 剪辑器	JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness	
+Moise-code/capstone1-concert-website	6	0	2022-10-21	False	None	G 中文与场景	This is the website for booking tickets to a concert and you can be able to view the videos of the past concer	
+OnurByte/EditsMaker	6	1	2026-11-23	False	MIT	A 剪辑器,I 代码	Turn any YouTube link, channel or topic into viral TikTok, Reels and Shorts edits. Alight Motion and Premiere 	packs/edits/SKILL.md
+Samchen2003/EditBoard	6	0	2025-10-30	False	MIT	A 剪辑器	Official Implementation of EditBoard, a comprehensive evaluation benchmark for text-based video editing models	
+concerto/concerto-remote-video	6	6	2023-01-20	False	NOASSERTION	G 中文与场景	Core Concerto plugin for remote video sources	
+nepfaff/premiere-pro-mcp	6	2	2026-02-10	False	None	A 剪辑器	MCP server for Adobe Premiere Pro — execute arbitrary JavaScript via the UXP API	
+pk17r/MultiCameraSynchronousImageCaptureSys	6	0	2018-08-05	False	None	F 节拍与同步	Multi Camera High Speed Synchronous Image Capture System	
+susomena/DeepSlowMotion	6	1	2019-07-31	False	MIT	E 画面	A deep convolutional neural network for multi-frame video interpolation.	
+BacalhauNaBrisa/sync_tracks_into_concert	5	0	2025-11-22	False	MIT	G 中文与场景	Sync existing individual high quality .wav tracks into a concert video, performing the correct allignment and 	
+computerlovetech/video-edit-cli	5	2	2026-07-19	False	MIT	F 节拍与同步	Video editing for AI agents — edit podcasts, make YouTube Shorts with burned-in subtitles, sync multicam, mast	
+gueipul/sigma-fp-l-opengate-cinemod	5	0	2026-12-08	False	GPL-3.0	E 画面	Less limitation. More possibilities. Cinema firmware mod for SIGMA fp L (fw 3.02): Wong Kar-wai style step-pri	
+gyroflow/gyroflow-docs	5	10	2023-02-22	True	None	E 画面	Documentation for Gyroflow and Related Projects	
+gyroflow/gyroflow-frei0r	5	2	2023-10-24	False	Apache-2.0	E 画面	Gyroflow frei0r plugin	
+rorymarsh89/ShotSynq	5	0	2026-12-18	False	MIT	F 节拍与同步	Free, open-source multicam and audio sync for Windows. Drop in footage and audio and ShotSynq lines them up an	
+Arthi-chaud/Blee	4	0	2025-06-26	True	GPL-3.0	G 中文与场景	Enjoy your Concert movies, Music Videos and DVD Extras, all in one place	
+Ilya-Muromets/DuoDepth	4	3	2024-03-14	False	MIT	F 节拍与同步	Official code repository for the work: "Duodepth: Static Gesture Recognition Via Dual Depth Sensors"	
+ZhangYukwiver/JianYingAPI	4	0	2026-10-23	False	None	A 剪辑器	面向 Windows 剪映的非官方本地 HTTP/MCP 接口：时间线编辑、草稿生成与原位修复、素材商店界面桥接，不含视频导出。	
+aipauloshimas/cine-multicam-capcut	4	1	2026-08-29	False	MIT	F 节拍与同步	Turn one talking-head take into a cinematic moving multi-camera edit for Seedance 2.5 in CapCut Video Studio —	
+apssouza22/video-text-edit	4	1	2025-04-15	False	MIT	A 剪辑器	ML-powered video editing text based directly in your browser	
+jojoww/fake-gyro-estimation-using-optical-flow-for-gyroflow-	4	1	2023-07-01	False	None	E 画面		
+knivesbatz/milan-pro	4	0	2026-12-19	False	MIT	A 剪辑器	Open-source nonlinear video editor in Rust, laid out like VEGAS Pro	
+rbrown101010/Open-Script-Editor	4	3	2026-10-06	False	MIT	A 剪辑器	Open-source, local, text-based video editor. Edit video by editing the transcript: local Whisper, strikethroug	
+7echkilla/live-concert-vfx	3	0	2026-02-11	False	MIT	G 中文与场景	Real-time FPGA video processor with FFT-based audio pitch detection controlling convolution filters on live ca	
+ChinesePrince07/concert-creator-ai	3	1	2026-08-11	False	None	G 中文与场景	Turns a solo-piano recording or MIDI file into a directed 3D virtual-pianist performance entirely in the brows	
+aihangar111/comfyui-smart-portrait-crop	3	3	2026-11-28	False	MIT	E 画面	ComfyUI node that reframes video with a smart virtual camera. Turn landscape clips into 9:16 Reels/Shorts (or 	
+chehlsee/liri-homework	3	1	2018-12-13	False	None	G 中文与场景	Overview In this assignment, you will make LIRI. LIRI is like iPhone's SIRI. However, while SIRI is a Speech I	
+dev-actioncheese/actioncheese-sync	3	0	2026-10-28	False	GPL-3.0	F 节拍与同步	Free multicam audio sync for Mac: line up cameras and recorders by their sound and get a Premiere Pro / DaVinc	
+jianshuo/polysync	3	2	2026-05-25	False	MIT	F 节拍与同步	Multicam audio sync + director-style auto-edit. Align N angles by audio cross-correlation, then cut/PiP into o	
+tellinghouse/autocut	3	0	2026-07-05	False	None	F 节拍与同步	AutoCut — automatic podcast & video editor by Tellinghouse Media. Syncs multicam footage, cuts to the active s	
+will-ks/gigx	3	0	2018-08-29	False	None	G 中文与场景	The Netflix of concert videos. Server rendered web app with a Node / Express backend	
+50hz0102/concert-video-organizer	2	0	2026-12-06	False	MIT	G 中文与场景	Local offline concert & music festival video organizer for macOS (Apple Silicon + whisper.cpp, zero AI API cos	
+Lunar0769/ClipForge	2	0	2026-11-13	False	MIT	E 画面	Turn any YouTube video into viral, ranked 9:16 Shorts with AI moment detection, animated kinetic subtitles (Ho	
+Sak-tiwari/Youtube_N8N_automation	2	0	2026-09-07	False	None	E 画面	An n8n automation workflow that turns long-form YouTube videos into vertical YouTube Shorts. It sends video li	
+alicezheng-ai/weibo-chronicle-script-skill	2	0	2026-11-14	False	NOASSERTION	A 剪辑器	A three-layer pipeline that turns a personal Weibo archive into an annotated chronicle, a timed script, and a 	
+antianqi/jianying-plugin	2	0	2026-10-24	False	Apache-2.0	A 剪辑器	MiniMax Code 插件：不点剪映 GUI —— 逐像素复刻的调色数学出 10bit 成片，剪映本机管道改草稿。8 个 MCP 动词 + 6 个 skill。	
+antoniocostalopes/video-Kit	2	0	2026-06-05	False	None	E 画面	Autonomous AI video editor as a Claude Code Skill. Whisper transcription, auto-cut, burned-in subtitles, motio	
+brianrossen/resolve-multicam-sync	2	0	2026-10-17	False	MIT	F 节拍与同步	Sync multi-camera footage and audio recorders by sound and build a DaVinci Resolve timeline - no timecode need	
+danielfebrianew/autoclipper-py	2	0	2026-06-12	False	None	E 画面	Tool buat auto-render highlight clips dari video panjang ke format vertical 9:16 (TikTok/Reels/Shorts). Input 	
+debnathsuman04/aloava	2	0	2026-12-22	False	None	E 画面	AloAva (আলো-আভা) — 100% offline, desktop-class Android video editor in C++ & OpenGL ES 3.0. 3D Planar Tracking	
+larszu/lz-multicam-sync	2	0	2026-12-17	False	NOASSERTION	F 节拍与同步	Multicam-/Audio-Sync für die Postproduktion – Uhrmodell je Gerät, Live-Timeline, FCPXML rein/raus	
+marcojoe94/filmcraft	2	0	2026-10-12	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+msnodderly/vcut	2	0	2026-09-24	False	MIT	A 剪辑器	Text-based video editor — edit video by editing a transcript	
+vitaly-zdanevich/shotcut-multicam-sync	2	0	2026-07-13	False	MIT	F 节拍与同步	Generate a Shotcut (MLT) multicam project with clips auto-synced to a master audio recording via waveform cros	
+zhangtt08/local-video-editor	2	0	2026-11-06	False	None	A 剪辑器	🎬 人与 AI 共用的开源本地视频剪辑神器 (AgentCut)：剪映般流畅多轨可视化时间线 + 原生 MCP/HTTP 接口让 Claude/Cursor 自动剪片、加关键帧与 EBU R128 音频闪避，纯本地无损渲	
+HectorPulido/UberEditor	1	2	2026-07-13	False	None	A 剪辑器	Cross-platform desktop video editor built for content creators, with AI superpowers: text-based editing, silen	
+Luissalet/LumieresHoard	1	0	2026-10-20	False	MIT	A 剪辑器	Local video editor: multitrack timeline with speed curves, masks, nesting and multicam, text-based editing wit	
+Ppppan9/jianying-mcp	1	0	2026-10-21	False	MIT	A 剪辑器	Generate JianYing Pro (剪映) draft projects programmatically — zero-dependency MCP server + MiniMax Code Plugin.	
+SiLeDeAnSha/jianying-auto	1	0	2026-12-14	False	MIT	A 剪辑器	macOS 剪映专业版 AI 三层自动化剪辑工具集与 Agent Skill（pyJianYingDraft 离线草稿 + Flue 式零 Token 本地 UI 桥接 CLI + cua-driver MCP 兜底）	
+TokkatheDj/paper-edit	1	0	2026-10-25	False	MIT	A 剪辑器	A local, text-based video editor - edit long-form video and podcasts by editing the transcript. Runs entirely 	
+arcturus-labs/video-editing	1	1	2026-11-26	False	None	A 剪辑器	Text-based video editing pipeline — transcribe, analyze silences/fillers, export EDL/FCPXML rough cuts	
+daaimengermengzhu/jianying-assets-handsfree	1	0	2026-10-21	False	MIT	A 剪辑器	剪映官方素材库 + 剪映配音（含会员音色），交给 AI 在后台调用，全程不接管电脑。MCP + skill for JianYing Pro on Windows.	
+drAshcroft/Manamanator	1	0	2024-07-05	False	MIT	A 剪辑器	Nonlinear video editor with easy filter creation	
+edzzn/autovideo	1	0	2026-07-21	False	None	A 剪辑器	Text-based video editor for macOS - Cut videos by editing transcript	
+infusion-zero-edit/InFusion	1	0	2023-07-21	False	None	A 剪辑器	InFusion: Inject and Attention Fusion for Multi Concept Zero Shot Text based Video Editing	
+julianbenjamin/Opus-Pro-Clone-AI-Video-Clipper-SaaS	1	4	2026-01-04	False	NOASSERTION	E 画面	Production-ready AI Video SaaS Starter Kit (Opus Pro Clone). Features: Auto-reframing (9:16), AI Clipping (Gem	
+leonardo101101078-beep/ai-video-editing-lab	1	0	2026-11-05	False	None	A 剪辑器	AI 自動剪輯研究成果（剪映 MCP／Higgsfield／HyperFrames）持續更新	
+nguyennhat2002/CutCraft	1	0	2026-12-01	False	Apache-2.0	A 剪辑器	CutCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+rahulzmiah/filmcraft	1	0	2026-10-16	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+wieslawsoltes/VideoSpace	1	0	2026-09-29	False	MIT	A 剪辑器	Local-first nonlinear video editor: multitrack timeline, transitions, nested sequences, effects and audio mixi	
+0xFANGO/voce-over-skills	0	None		False	None	I 代码		剪辑/SKILL.md
+0xSero/youtube-translate-skill	0	None		False	None	I 代码		SKILL.md
+10291124jcjc-dotcom/cleopatra-modern-life	0	None		False	None	I 代码	Cleopatra's Modern Life: the full workflow for an AI 'ancient person, modern life' short — gags, Seedance prom	SKILL.md
+6missedcalls/video-editing-skill	0	None		False	None	I 代码	Video editing skill for OpenClaw, Claude Code, and Codex — trim, jump cut, caption (Hormozi/standard/minimal),	SKILL.md
+AI-KSK/aiksk-minimax-h3-local-prompt	0	None		False	None	I 代码	MiniMax H3 全域提示词工程 Skill v1.8.1｜AIMixer Director 导演台生产规则 + 武打/兵器/枪斗编排｜T2VA / I2VA / FL2VA / L2VA / Ref2VA｜Subj	SKILL.md
+AlizayAyesha/grok-video-editing-skill	0	None		False	None	I 代码		SKILL.md
+ArielleTolome/overlay-text-video-editor	0	None		False	None	I 代码	Automated TikTok-style vertical video caption overlay generator using HyperFrames, FFmpeg, and Puppeteer with 	SKILL.md
+Backtthefuture/videocut-skills	0	None		False	None	I 代码	Codex/Claude skill for transcript-guided talking-head video cutting	剪口播/SKILL.md
+BlaronOfficial/video-editing-skill	0	None		False	None	I 代码		SKILL.md
+Bomx/OpenVideo	0	None		False	None	I 代码	AI video production skill for agents: HeyGen avatars, Seedance b-roll, OpenAI images, Remotion, HyperFrames, s	SKILL.md
+CK42BB/vox-explainer-skill	0	None		False	None	I 代码	A Claude Code skill that turns one topic prompt into a finished Vox-style explainer video. Script, keyframes, 	SKILL.md
+CartBlanche/game-trailer-recorder	0	None		False	None	I 代码	A skill to help indie developers create game or app trailers	SKILL.md
+CutbackVideo/automate-video-editing-distribution	0	None		False	None	I 代码	Agent skill for reviewed Selects video editing, Shorts rendering, and YouTube distribution	SKILL.md
+DenisSergeevitch/youtube-poop-video-maker	0	None		False	None	I 代码	Poop	SKILL.md
+Diegovalent/filmcraft	0	0	2026-10-15	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+EverythingAI-Pro/ai-video-editor	0	None		False	None	I 代码	🎬 The open-source AI video editor — auto-cut filler, auto-place B-roll, auto-caption, and turn one long video 	SKILL.md
+FAI8h/filmcraft	0	0	2026-10-13	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+Finderchangchang/brewreel	0	None		False	None	I 代码	精酿 BrewReel：让 DeepSeek 这类便宜模型也能做出好看的竖版宣传片。写一份产品简报，AI 挑镜头、写文案，一条命令出片。3 种配方、6 个行业、广告法校验，开源可商用。	SKILL.md
+G-GGbond/jianying-edit-mcp	0	0	2026-11-25	False	MIT	A 剪辑器	让 AI 生成可二次修改的剪映工程并出片。MCP server，支持豆包/Claude/Trae/Cursor。	
+HITsz-TMG/VideoClaw	0	None		False	None	I 代码	🚀 AI 全自动化视频生成员工 | Your First AIGC Coworker. Chat an Idea. Get a Film. 🦞	video-claw/SKILL.md
+Hanzinner/claude-code-methodology	0	None		False	None	I 代码		skills/edit/SKILL.md
+Hela-Ecosystem/designer-mcp	0	None		False	None	I 代码	MCP server for production-grade UI and brand design — 37 tools: anti-slop quality gates, OKLCH tokens with aut	skills/video/SKILL.md
+IPedrax/OmniSkill	0	None		False	None	I 代码	Your Claude workforce: 53 specialist skills across 7 departments (developers, design, marketing, social, finan	skills/video/SKILL.md
+ITemperor/douyin-ecom-ops-team	0	None		False	None	I 代码	电商运营专家团 · 抖音电商 10 岗运营团队 Skill 包：运营总监/抖店运营/视频策划/千川优化师/视频剪辑/广告优化师/主播/客服/会计/设计，含职能定义、协作工作流与合规红线。	SKILL.md
+ItsssssJack/claude-video-2	0	None		False	None	I 代码	Claude Video 2.0: make studio-quality motion graphics with Claude Code. Free skill with a gallery of 21 looks.	SKILL.md
+Jane-xiaoer/paper-collage-ad-codex	0	None		False	None	I 代码	Codex skill for complete paper-cut collage ad production, local IndexTTS-2 voice cloning, animation, audio and	SKILL.md
+Jayden-X-L/forkprobe	0	None		False	None	I 代码	Compare multiple skills on the same task and pick the winner.	SKILL.md
+JiaYang-BUAA/codex-minimax-h3-video-skill	0	None		False	None	I 代码	Codex × MiniMax H3 自动成片与验收 Skill	SKILL.md
+L-Trunks/ai-film-skills	0	None		False	None	I 代码	本地 AI 短片生产线 skill 套件 —— 一张 12GB 显卡跑通 LTX / Wan / MiniMax H3，含 1600+ 行踩坑经验与防同质化机制	skills/rhythm-density/SKILL.md
+LeiteZ/fluxo-de-edicao	0	None		False	None	I 代码	Skill para o Claude Code que te guia a montar o seu fluxo de edição de vídeo	SKILL.md
+LuZhong-Li/vibe-knowledge-video-skill	0	None		False	None	I 代码	复刻 Vibe 知识大赏风格无旁白科普短视频的全流程 Skill，包含文案、分镜、动画、HTML 渲染、音效、后期发布全套规范与工程模板。	SKILL.md
+LuminaBench/lumina-sfx	0	None		False	None	I 代码	An offline sound studio for coding agents. Shape a single keypress or layer a coastal storm from 2,882 editabl	SKILL.md
+MersivMedia/tribe-v2-skill	0	None		False	None	I 代码	Clawdbot skill for TRIBE v2 brain response prediction (Meta's neuroscience AI model)	SKILL.md
+MingStudentSE/videocut-skills	0	None		False	None	I 代码	用 Claude Code Skills 做的视频剪辑 Agent	SKILL.md
+Moessif/code-video-showcase	0	None		False	None	I 代码	A pure-code beat-synced showcase-video Agent Skill: HTML/Canvas/SVG/Three.js frame-by-frame + Python numpy/sci	SKILL.md
+NINKCH/dsh-infinite_canvas	0	None		False	None	I 代码	Infinite Canvas — a node-based short-drama studio plugin for DeepSeek Harness: script, multi-shot storyboard, 	assets/canvas-director/SKILL.md
+NachaFromMars/upload-post	0	None		False	None	I 代码	Post to 10+ social platforms via Upload-Post API: TikTok, Instagram, YouTube, LinkedIn, Facebook, X/Twitter, T	SKILL.md
+Pluviobyte/rnskill	0	None		False	None	I 代码	雪踏乌云的 AI Agent Skills 集合	skills/ai-jian-koubo/SKILL.md
+PomeloR611/libtv-video-agent	0	None		False	None	I 代码	LibTV 视频制作 Agent：用 LibTV CLI(Seedance 2.0) 把分镜做成短片的跨工具通用 Agent — 九宫格→clean→image2video→ffmpeg 终剪全流程 + prompt 铁	SKILL.md
+Rylaispirit/rylai-codex-hermes-skills	0	None		False	None	I 代码	35 portable Agent Skills for Codex, Hermes, and Claude, maintained by Rylai with Vietnamese documentation and 	skills/video/SKILL.md
+Simon-del424/capcut-mate-mcp	0	0	2026-07-09	False	Apache-2.0	A 剪辑器	剪映相关	
+TanShilongMario/clipshot	0	None		False	None	I 代码	A Skill for creating clipshot	SKILL.md
+Tom-art-lab/jianying-editor-10x	0	None		False	None	I 代码	剪映 (JianYing) AI 自动化剪辑 Skill (JyWrapper) —— 含剪映 10.5 实测适配补丁、字幕参数标定与本机新增 GUI/贴纸工具	SKILL.md
+Unclecheng-li/AI_Animation	0	None		False	None	I 代码	本项目整理了用于生成[炫酷 HTML 动画网页]的 AI Prompts，涵盖动画效果、3D 可视化、PPT 风格演示、UI 美化等多个类别。	skills/opus-video-skills/SKILL.md
+V2Fun-Research/v2fun-ai-3d	0	None		False	None	I 代码	AI 3D modeling skill combining AI-generated meshes and procedural Three.js modeling. Image-to-3D, assembly, an	SKILL.md
+V413havai/vaibhav-video-editor	0	None		False	None	I 代码	Vaibhav AI Video Editor: a Claude Code skill that edits videos start to finish and makes animated reels with a	SKILL.md
+VSDC-Latest-Version/VSDC-Video-Editor	0	0	2026-11-12	False	None	A 剪辑器	VSDC Video Editor is a Windows application for nonlinear editing with video, images, text, and audio. Use the 	
+Vibha-Ramprakash/remotion-cinematic-skill	0	None		False	None	I 代码	Build premium kinetic product videos in Remotion. A Claude Code skill with 8 scene templates, 10 motion primit	SKILL.md
+WoYun520/gif-factory	0	None		False	None	I 代码	GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。	skills/compact-storybook/SKILL.md
+Yunwuxin-666/Wuxin-Film-Skill	0	None		False	None	I 代码	Wuxin Film Skill — unified film, animation, game-art, character, environment, VFX, camera, lighting, style, an	剪辑.skill/SKILL.md
+aAAaqwq/AGI-Super-Team	0	None		False	None	I 代码	An organized, installable team of Agents + Skills for 22 local AI coding clients: 14 top-level roles, 92 speci	skills/videocut-oral/SKILL.md
+aiagentwithdhruv/skills	0	None		False	None	I 代码	38 production AI agent skills — lead gen, email automation, browser automation, content creation & infrastruct	video-edit/SKILL.md
+aicontentskills/ai-video-storyboard-skill	0	None		False	None	I 代码	AI video storyboard skill for Claude Code, Cursor & Windsurf. Turn briefs into multi-shot production plans wit	SKILL.md
+akash30104/llbs-cuts	0	None		False	None	I 代码		skills/Vedit/SKILL.md
+alchaincyf/trump-skill	0	None		False	None	I 代码	特朗普的思维操作系统。不是模仿秀，是可运行的谈判与权力分析框架。Made with 女娲.skill	SKILL.md
+asdfgtcd/upload-post-skill	0	None		False	None	I 代码		SKILL.md
+audiojs/audio	0	None		False	None	I 代码	High-level audio manipulations: loading, playback, analysis, editing, processing. 140+ plugins.	skills/audio/SKILL.md
+ayan2424/skills	0	None		False	None	I 代码		kling-video/SKILL.md
+beimeibeile/jianying-editor	0	None		False	None	I 代码	?????????Skill - pyJianYingDraft API??,??????/????/??/??/??/??/????????	SKILL.md
+benjiyaya/LTX-2.5-Agent-Prompt-Skill	0	None		False	None	I 代码		SKILL.md
+brenoterrivel/filmcraft	0	0	2026-11-18	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust	
+bryllim/fun-sfx	0	None		False	None	I 代码	FUN SFX: an agent skill, searchable sound catalog, and editing guides. MIT code/docs; audio rights unverified.	SKILL.md
+coltonbatts/VCR	0	None		False	None	I 代码	Headless motion graphics renderer — declarative YAML scenes to ProRes 4444 with alpha. GPU-accelerated, expres	SKILL.md
+dacnay816y62-hub/fantasy-movie-poster-skill	0	None		False	None	I 代码	中文电影海报生成与设计指导 skill	SKILL.md
+digoal/blog	0	None		False	None	I 代码	AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog	skills/job-advisor/SKILL.md
+dingtom336-gif/viral-video-replicator	0	None		False	None	I 代码	爆款视频复刻 — 逆向分析参考视频 + 生成复刻Prompt + 4种素材替换 | Viral Video Replicator Skill for Claude Code	SKILL.md
+dj-kim-flora/clip-studio	0	None		False	None	I 代码	Turn any long video or web link into short, ready-to-post videos. A plain-language AI-assistant skill for clip	SKILL.md
+dkyazzentwatwa/vid-clipper	0	None		False	None	I 代码	Turns long videos including YT into viral short videos in minutes for free!	SKILL.md
+eddie-fqh/flow-py	0	None		False	None	I 代码	Unofficial Python API & CLI for Google Flow AI (labs.google/fx) — T2V, T2I, Extend, Upscale, Camera, Insert, R	SKILL.md
+getedgehq/skills	0	None		False	None	I 代码	Edge finds task-fit agent skills, shows available evidence, and loads pinned versions into AI agents.	vlog-edit/SKILL.md
+glebis/claude-skills	0	None		False	None	I 代码	Collection of Agent skills for enhanced AI workflows	kinetic-ad/SKILL.md;promo-reels/SKILL.md;raea-animate/SKILL.md
+hermes-pro/storytold-skills	0	None		False	None	I 代码	The Storytold (Adobe CC clone) open-source creative suite skill for Hermes Agent.	filmcraft/SKILL.md
+holy-templar/drama-song-ad	0	None		False	None	I 代码	Make a complete drama song ad: a long-form ad sung as a drama, from script to song to finished video. Original	SKILL.md
+iamjeeth/claude-edits-skill	0	None		False	None	I 代码	Edit Instagram Reels with AI: Claude Code skill that automates the Instagram Edits Mac app via its MCP automat	ig-edits/SKILL.md
+iliasabk/claude-skill-media-pipeline	0	None		False	None	I 代码	🎬 AI-powered Claude Code skill for faceless YouTube video production — images, voiceover, ffmpeg assembly, sho	SKILL.md
+jasonlee-breadcrumb/motion-os	0	None		False	None	I 代码	Ask Claude for a motion graphic, review it scene by scene in a local player, send changes back in one prompt.	SKILL.md
+jeurtr/seedance-skill	0	None		False	None	I 代码	Comprehensive Claude Code skill for ByteDance Seedance 2.0/2.5 AI video generation	SKILL.md
+josefbender/skills	0	None		False	None	I 代码		video-edit/SKILL.md
+kajisho5/video-editing-skill	0	None		False	None	I 代码	Agent skill that executes typed video-edit requests deterministically via ffmpeg-skill and validates the resul	SKILL.md
+keepongo/video-summarizer	0	None		False	None	I 代码	An AI agent skill that extracts subtitles/transcripts from video platforms and generates structured summary no	SKILL.md
+kennethabuchi2006-design/filmcraft	0	0	2026-10-14	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+krakenunbound/maelstrom-rust	0	0	2026-09-08	False	None	A 剪辑器	Maelstrom native Rust nonlinear video editor	
+kuaidaoqingyi/kuaidao-live-video-editing-skill	0	None		False	None	I 代码		SKILL.md
+kylin-feng/videosget-skill	0	None		False	None	I 代码	VideosGet 视频图片在线工具箱 AI Skill —— 视频去水印下载/剪辑压缩/图片转换，手机电脑平板全端可用	SKILL.md
+laolaoshiren/claude-code-skills-zh	0	None		False	None	I 代码	中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能	skills/ai-video-producer/SKILL.md
+lcbuaaliu/ai-jian-koubo	0	None		False	None	I 代码		SKILL.md
+lemon-46/ThunderSoft-Video-Editor-Repack	0	0	2025-12-25	False	None	A 剪辑器	thundersoft video editor help, nonlinear video editor windows, thundersoft video editor interface, thundersoft	
+lightworks-editing-software/lightworks-video-editor	0	0	2026-10-13	False	GPL-2.0	A 剪辑器	Lightworks Editing Software maintains resources for Lightworks Video Editor, a professional cross-platform non	
+linuxserverlabs-playground/docker-filmcraft	0	0	2026-11-02	False	None	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+liujh0729-jpg/aipdd-drama-agent	0	None		False	None	I 代码	aipdd开源的集成画布与agent，实现短剧制作	.hermes/skills/vectcut/SKILL.md
+lixiaoxiao9888-create/manju-laoli-skill	0	None		False	None	I 代码	🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLIM）｜1 总控 + 10 子技能 · 四层纵深：五道锁 + I 画风锁 → 剧本 → 资产 → 文武三轨分镜 → 七段式投喂 → C1~C41	sd-combat-engine/SKILL.md;sd-qc-engine/SKILL.md;short-drama-director/SKILL.md
+lj1270998580-crypto/JaygoCut	0	None		False	None	I 代码	一个AI精准口播剪辑应用，做自媒体最好用的口播剪辑助手！	SKILL.md
+lowdevco/Clip-Forge	0	None		False	None	I 代码	ClipForge is a skill for Claude. You give it a YouTube link or a video file. It finds the best moments, shows 	SKILL.md
+magomedmirza/filmcraft	0	0	2026-11-06	False	Apache-2.0	A 剪辑器	FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust	
+majiayu000/claude-skill-registry-data	0	None		False	None	I 代码	Archived Claude Code skill files and metadata consumed by the Claude Skills Registry pipeline	productivity/rea-video/SKILL.md
+memoryoffish/film-director-skill-plugin	0	None		False	None	I 代码	Agent as Director: cuts, Blender proxies and sound, from script to film. One skill and one plugin for coding a	skills/film-director/SKILL.md
+mikmidhun123/video-production-master	0	None		False	None	I 代码	Master Video Production & Motion Graphics Agent Skill for Google Antigravity - deterministic router for FFmpeg	SKILL.md
+mileson/chaojifeng-video-content-creator	0	None		False	None	I 代码	Agent Skill for Chinese-language video production: script, storyboard, spoken-audio cleanup, 148 HTML/GSAP eff	SKILL.md
+modbender/skill-library-mcp	0	None		False	None	I 代码	An MCP server that provides on-demand skill loading for AI coding assistants.	data/autoclip-pro/SKILL.md;data/vea/SKILL.md
+n0an/ffmpeg-skill	0	None		False	None	I 代码	FFmpeg agent skill: categorized recipes for video automation pipelines (convert, trim, mix, overlay, encode).	ffmpeg/SKILL.md
+netaart/neta-skills	0	None		False	None	I 代码	Neta - Agent-first Creative Kit	skills/zh_cn/neta-suggest/SKILL.md
+nikolasfaria/video-sharingan	0	None		False	None	I 代码	The eye that copies any camera move: reverse-engineer a reference video's camera language, cuts, focus and aud	SKILL.md
+onetwothird/Vedit	0	None		False	None	I 代码	Open-source AI video editor for creators: long videos in, ready-to-post Reels, Shorts and TikToks out. Desktop	SKILL.md
+op7418/guizang-social-card-skill	0	None		False	None	I 代码	🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss 	SKILL.md
+partyfly/wowclip	0	None		False	None	I 代码	Free local-first agent skill for video clipping, use open source models, offline subtitles, portrait reframing	SKILL.md
+peixl/ifq-design-skills	0	None		False	None	I 代码	Agent-native design skill: ordinary prompts -> verified HTML-first prototypes, decks, dashboards, motion demos	SKILL.md
+penposs/minimax-h3-video-prompt	0	None		False	None	I 代码	Generate and review MiniMax H3 video prompts from user goals and multimodal references.	SKILL.md
+ppppotato0321/dsh-jianying-workbench	0	0	2026-12-15	False	None	A 剪辑器	剪映工作台：把剪映专业版接进 DeepSeek Harness 的右侧栏与官方 MCP 连接器	
+prakhar2603/collage-skill	0	None		False	None	I 代码	Free Claude Code skill: turn any topic into a Vox-style paper-collage video (HyperFrames, no paid tools)	SKILL.md
+pyang5166/gbro-collage-broll	0	None		False	None	I 代码	半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill	SKILL.md
+robinebers/attentionmachine-skills	0	None		False	None	I 代码	Rob's skills to make you post every day without the hassle of editing. Turn raw recordings into finished Reels	SKILL.md
+ryanilano/ilano-skills	0	None		False	None	I 代码	Agent skills by Ryan Ilano, built on the open Agent Skills standard.	skills/ffmpeg/SKILL.md
+samirpatil2000/skills	0	None		False	None	I 代码	A collection of opinionated skills for Codex, Claude Code, and other AI agents	edits-mcp/SKILL.md
+scayver/marketing-skills	0	None		False	None	I 代码	Most AI agents know how to write code. Very few know how to market software, build a brand, or turn a landing 	skills/video/SKILL.md
+sdbds/Wan-2.7-Skill	0	None		False	None	I 代码		SKILL.md
+sengseng123/minimax-h3-prompt-standardizer	0	None		False	None	I 代码	Beginner-friendly Codex Skill for production-ready MiniMax H3 prompts.	SKILL.md
+shibit-net/xuanji-community	0	None		False	None	I 代码	"AI 桌面管家 · 多 Agent 协作编排 · 一句话调动团队完成复杂任务	output/skills/skill-videocut/SKILL.md
+soundside-ai/openclaw-skill	0	None		False	None	I 代码	Official OpenClaw skill for Soundside Media Studio	SKILL.md
+starboom/kbcut	0	None		False	None	I 代码	一个可以满足口播博主、vlog 博主 等自媒体博主的视频 AI 剪辑工具	kbcut/SKILL.md
+studioigor/studioigor-skill	0	None		False	None	I 代码		SKILL.md
+sunnyswag/videocut-skill	0	None		False	None	I 代码	一个帮助你剪辑口播视频的 skill | a skill that help you edit talking-head videos	SKILL.md
+sunyuzheng/lizheng-video-production	0	None		False	None	I 代码	立正视频后期生产工具：转录、校对、字幕、文章、高光与标题生成	skill/SKILL.md
+susan4731-wilfordf/ai-skills	0	None		False	None	I 代码	AI skills collection	nemovideo/SKILL.md
+taylorzhou16/video-gen-en	0	None		False	None	I 代码	AI video editing skill for Claude Code (English version)	SKILL.md
+teskor-hub/minimax-h3-skill	0	None		False	None	I 代码	A Claude Code skill for MiniMax H3 — the open-weight omni-modal video model. Prompt framework, ComfyUI model/q	SKILL.md
+thanhdongnguyen/Blender-Skill	0	None		False	None	I 代码	Blender Skill using Blender CLI. Integrate with Codex, Claude Code,....	blender-cli/SKILL.md
+theSamPadilla/montaj	0	None		False	None	I 代码	AI Video Editor 🎬	skills/SKILL.md
+tylerprogramming/claude-skills	0	None		False	None	I 代码		yt-edit/SKILL.md
+uiop0338/codex-seedance-skill	0	None		False	None	I 代码	Codex skill for AI video generation via ByteDance Seedance 2.0 (doubao-seedance) and Volcano Ark API	SKILL.md
+vargHQ/skills	0	None		False	None	I 代码	Video skills for Claude Code, Codex, Grok, Cursor and Gemini CLI: 83 AI video skills for UGC ads, product vide	title-design/SKILL.md
+vibegameengine/video-motion-craft	0	None		False	None	I 代码	Claude Code skill for making and editing video with cinematic motion — Remotion + FFmpeg. Assembled from four 	SKILL.md
+vsdc-editor/vsdc-video-editor	0	0	2026-10-13	False	GPL-2.0	A 剪辑器	VSDC Editor provides the VSDC Video Editor project for Windows users who need practical nonlinear editing for 	
+wanghao198822/jianying-mcp	0	0	2026-12-06	False	MPL-2.0	A 剪辑器	Unofficial zero-vision MCP server for Jianying Pro 11.8+ on Apple Silicon macOS（非官方零视觉剪映专业版 MCP 服务端）	
+wocha-xiaoli/video-shot-analysis-feishu	0	None		False	None	I 代码	视频拉片到飞书 Base：自动抽帧、逐镜头分析、倒推分镜与视频生成提示词的 Codex/OpenCode skill	SKILL.md
+wonseokjung/connect-ai-video-motion	0	None		False	None	I 代码	An AI content employee for commerce and knowledge content: motion graphics on top of your own video, never on 	skill/SKILL.md
+woodfantasy/Seedance-ShotDesign-Skills	0	None		False	None	I 代码	Seedance 2.5 Shot Design Skills	SKILL.md
+wyatt9000/agents	0	None		False	None	I 代码	AI agent artifacts, configs, skills, tools, and more	skills/ffmpeg/SKILL.md
+xiaotianfotos/OPC	0	None		False	None	I 代码	一人公司系列教程	opc-cli/SKILL.md;opc-cli/references/h3-guide/SKILL.md
+xyaz1313/xyskill	0	None		False	None	I 代码	风物执守 · XY Skill —— 装进 AI 里的商业与私域顾问 + 本体论/FDE方法论。46 Skills · 28,226 条知识原子 · 333 个概念节点。遍历世间风物，执守事物本源。	skills/xy-slow-lane/SKILL.md
+ychoi-kr/claude-ffmpeg-skill	0	None		False	None	I 代码		SKILL.md
+ye4wzp/seedance2.5-prompt-skill	0	None		False	None	I 代码	即梦 Seedance 2.5 提示词 Agent Skill。二次开发自 MapleShaw/seedance2.0-prompt-skill (MIT)，新增 2.5 版本路由与 30 秒单条直出决策树。上游方法论原	SKILL.md
+zarazhangrui/personalized-podcast	0	None		False	None	I 代码	Turn any content into a personalized AI podcast. NotebookLM-style, except you control the script, voices, and 	SKILL.md
+znyupup/ai-video-editing-skill	0	None		False	None	I 代码	AI Agent Skill for automated vlog editing. Feed raw footage, get a finished video. Powered by ffmpeg + Whisper	SKILL.md
+zrt-ai-lab/opencode-skills	0	None		False	None	I 代码	OpenCode/Claude Code 技能库 。特色技能：视频生成、图片生成、AI Agent 互联、智能问数等等各场景，持续开发更新中	video-creator/SKILL.md;videocut-clip-oral/SKILL.md;videocut-clip/SKILL.md
+zubair-trabzada/scroll-cinematic-claude	0	None		False	None	I 代码	Award-winning 3D scroll websites from ONE prompt — Claude Code + Higgsfield MCP. Generates cinematic hero shot	SKILL.md
+zyz254009-crypto/script-to-shootable-storyboard	0	None		False	None	I 代码	使用 Codex 开发的剧本转可拍分镜 Skill，在 Codex 中运行效果最佳，支持 Seedance、真人/混合制作与二次开发。	SKILL.md

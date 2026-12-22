@@ -1,0 +1,16 @@
+bytes 115834 | 正文取自 article | 段落 159 | 字数约 3462 | 主题词 81
+标题: 💻 The Forward-Deployed Engineer 🤖 Playbook 📖 - DEV Community
+描述: A practical, straight-to-the-point field manual for the role The New Stack calls "AI's hottest job"... Tagged with ai, webdev, programming, tutorial.
+站点: DEV Community | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-02-04 ~ 2026-12-21
+标题层级(35): h2:📑 Table of Contents | h2:⚡ TL;DR | h2:🧭 Part 1 — What an FDE Actually Is | h2:📈 Part 2 — Why the Role Exploded (2025 | h2:🛠️ Part 3 — The 5-Phase Deployment Met | h2:⏱️ Part 4 — How FDEs Spend Their Time | h2:🧰 Part 5 — The Skill Stack | h2:🚪 Part 6 — How to Break In (30/60/90) | h2:🎯 Part 7 — Interview Prep | h2:🏗️ Part 8 — For Founders: Building an  | h2:⚠️ Part 9 — The Honest Caveats | h2:✅ The One-Page Checklist | h2:📚 Companion Reads | h2:🔗 Sources | h3:The one-sentence definition | h3:What it is NOT | h3:The three-part mental model | h3:The root cause: the deployment gap | h3:Phase 1 — Insertion (First 72 hours) | h3:Phase 2 — Discovery & Extraction (Find | h3:Phase 3 — Relationship Formation (Wher | h3:Phase 4 — Unit Economics (The part nob | h3:Phase 5 — What You Leave Behind (Durab | h3:How OpenAI structures the customer-fac | h3:Internal-facing rhythm (so field intel | h3:Technical — foundations | h3:Technical — AI-specific (the different | h3:Non-technical — the actual differentia
+   A practical, straight-to-the-point field manual for the role The New Stack calls "AI's hottest job" and a16z calls "the hottest job in tech." 📑 Table of Contents ⚡ TL;DR 🧭 Part 1 — What an FDE Actually Is 📈 Part 2 — Why the Role E
+   The closest official job description, from Palantir: "FDE responsibilities look similar to those of a startup CTO: you'll work in small teams and own end-to-end execution of high-stakes projects."
+   Not a consultant. Consultants make one-off recommendations and leave a slide deck. FDEs ship a running production system and stay long-term. The deliverable is working software, not a 60-page PDF.
+   Not a pure Solutions Architect (SA). SAs advise, build MVPs/PoCs on anonymized/offline data, and rarely write code on customer infrastructure. FDEs write production code directly on customer infrastructure , in far more ambiguity.
+   Not a Sales Engineer. Most FDE roles are not quota-carrying (only ~8% mention OTE, 0% carry a quota), even though FDEs are central to closing and expanding deals.
+   Software engineer — writes production-grade code, debugs distributed systems, owns operational stability.
+   Domain/customer partner — sits with users, scopes ambiguous problems, builds trust, navigates org politics.
+   Platform engineer — feeds field lessons back into the core product (this part is de-emphasized where FDEs don't contribute to the product).
+   Every company has its own flavor. Some weight FDEs toward closing sales, some toward customer success, some toward core-product contribution. Read each job description carefully — the title is the same, the job varies.
+   The demand signal is not hype. A timeline of recent moves:

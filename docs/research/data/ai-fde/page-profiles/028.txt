@@ -1,0 +1,8 @@
+bytes 32523 | 正文取自 body | 段落 2 | 字数约 1277 | 主题词 3
+标题: Forward-deployed engineer, the new full-stack frontier
+描述: A grim but motivational piece on the new frontier of the 10x can-do-it-all developer and the overall AI wave.
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2025-11-06 ~ 2026-08-24
+标题层级(1): h2:Forward-deployed engineer, the new ful
+   Even though AI takes up two thirds of my first name, this post was written without it It’s November 2025 today, at the time I’m writing this. Software engineering has entirely changed over the last 3 years. But even the word entir
+   © 2026 Copyright Kai-Adrian Rollmann. All rights reserved.

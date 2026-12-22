@@ -1,0 +1,351 @@
+# 主笔读 README 时摘的关键行（2026-12-22；只读文本，未运行任何项目）。用 helpers/readme_digest.py lines 生成
+
+
+#### margrop/wrong-notebook
+  - 拍下孩子做错的题，核对后收进错题本；到复习时，把该做的题打印出来。支持 AI 识题讲解、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管。
+  - **⬇️ 下载安装**（备用） ｜ **🚀 打开演示** ｜ **🐳 Docker / NAS 部署**
+  - 介绍文章：别让错题本变成抄题本：我给孩子用的 AI 错题本开源了 · 不用先配 API Key：接上 MiniMax 免费账号
+  - | 浏览器本地语音（Web Speech） | 由设备自带的语音朗读，听起来比较生硬，音色因设备而异 | 免费 |
+  - - **🆓 免费账号就能用**：选择「MiniMax Code OAuth」渠道，用 MiniMax Code 账号网页登录即可使用，不需要购买 API Key，应用每天自动签到领取积分（见 MiniMax Code OAuth）；「硅基流动 SiliconFlow」国内站注册并实名认证后有免费文字模型，国际站新用户有 $1 赠金（见 硅基流动）；火山引擎新用户也有免费推理额度。
+  - - **📚 复习闭环**：举一反三变式题自动判题、基于作答历史的掌握度跟踪与一键标熟、艾宾浩斯间隔的今日复习、按错题组卷打印（支持紧凑排版）并拍照回填批改。
+  - - **🗂️ 共享真题库**：新增「真题库」页，可从 margrop/wrong-notebook-question-bank 下载小学、初中、高中多学科题库包；导入默认只进入真题库、不产生错题，也可勾选同时写入错题本。题库全站共享，由管理员导入和管理（重命名、删除题库或题目），所有账号共用同一份题库，题目可分别加入各自的错题本。举一反三可按知识点从真题库选题（不消耗 AI 额度），也可选「真题库变式」：先选出题库题目，再由 AI 以该题为原题生成变式题。
+  - - **📦 多平台安装**：Docker 镜像（amd64 / arm64）、npm、Windows、macOS、Linux、飞牛OS、群晖/威联通套件、安卓手机与平板（单机版或客户端），也可添加到手机主屏幕（PWA）。
+  - **错题管理**：在同一页面查看题目摘要、难度星级和知识点，按年级、学期、掌握情况及 A/B 卷筛选，也可通过题目 ID 定位、比较相似度，或在多选后直接「打印已选题目」（打印预览支持将答案与解析「逐题显示」或「文末集中显示」并从新页起印）。列表按需加载卡片数据，原图、答案和解析在详情或打印预览时读取，减少翻页时的数据传输。错题列表支持用地址参数预设掌握状态（`?mastery=new|reviewing|mastered`）和知识点标签（`?tag=标签名`）筛选。
+  - 「导入题库文件」支持 JSON（题目交换格式 v1）、Word（.docx）、Excel（.xlsx）、CSV 与 PDF 题库文件，解析后展示摘要（题数、错误原因、警告、暂未导入字段），选择目标错题本后按批次进入导入中心，可「按原样入库」不调用 AI；一次最多导入 2000 题。导入页可下载 Excel / CSV 模板。TXT / Markdown 文件仍在「手动输入」中经「从文件导入」填入文字框。PDF 必须带文字层；扫描版 PDF 可选择页码范围（单次最多 20 页）转为图片，整份 PDF 作为一个识别任务
+  - 下图为已有六边形染色题的动画讲解，展示区域关系与递推计数过程；播放器支持暂停、拖动进度、重播和全屏。点击喇叭开启语音讲解：浏览器本地语音免费但较生硬，云端 TTS 语音自然、与真人无异（需付费，建议购买 Token Plan 等套餐）。
+  - 复习反馈：回看变式题、作答历史和 AI 掌握概率
+  - 原题下汇总举一反三和试卷作答结果，展开记录可回看变式题与答案。AI 根据实际作答历史评估掌握概率，辅助安排后续复习。
+  - 组卷与打印：针对错题生成试卷，做完后按题回填结果
+  - 打印预览默认不包含答案页，可勾选「包含答案页」加入（勾选结果记在本机浏览器中），并设置每题下方的留白：按题型自动（填空按答案宽度扩展留白，选择、判断题少留，解答题按小问数多留），或固定为不留白、小、中、大，也可在单题下方手动调节留白高度（调整后自动保存，下次打印直接沿用）；逐行排列的选择题选项按长度自动横排为 4 列、2 列或 1 列，单独成行的作答横线上方留出书写空间；支持下载 HTML、打印或通过浏览器保存为 PDF。
+  - - **🤖 AI 识别与解答**：识别题目文字、答案、解析、学生的错误解答和错因，判断学科，并从知识点库中选择标签。默认开启「导入前人工确认」，AI 识别结果先在校对页核对修改再保存；可在「设置 → 通用」关闭后直接入库。含（1）（2）、①② 等多个小问的题目会按小问拆成独立记录，在详情页列出各问题干与答案并可人工修正边界与内容，整题题干、原图与来源保持不变。复习、练习与试卷录入可逐小问标记做对/做错、得分与错因，整题结果与得分由各小问汇总；识别与重新标注会为各小问分别选择核心/辅助知识点，薄弱知识点统计可切换「按
+
+
+#### cyberdaddyleo/workstation-teacher
+  - > 一个文件，双击就能打开。给当班主任、同时也教课的老师，不当班主任的任课老师也能用。6.0 新增「班级大屏」：投在教室大屏上的 16:9 展示页，分四类——班级荣誉（总成绩第一、各科第一、进步之星、光荣榜……）、成绩汇报（班级成绩、年级对比、分数段、达标情况，还能给每位同学做一张成绩寄语卡私发家长）、班级事务（今日课程表、作业、值日、期末倒计时、通知、放假返校）、工作汇报（月度总览、家校沟通、学生关怀、常规、安全、活动）。可以从成绩、课表、作业、值日表、谈话家访记录里一键生成；四种画风，也可以让 AI 画一张自己
+  - - **作为任课老师**：几个班的课表和调课、教学进度、作业登记、单科成绩和平行班对比、试卷分析；还要备课、出题、批改、讲评。
+  - - **备课、出题、批改连成一条线**：「备课」里排好一节课的时间、做好上课用的互动课件；「知识库」整理这门课的知识体系和概念、公式、方法、例题、易错点；「题库」按知识点攒题；组卷、拍照批改、错题统计一步接一步，哪个知识点没掌握一眼就能看出来。
+  - | 出作业、出试卷 | 「题库」攒题，「组题」挑题组卷，打印试卷和答题卡；正式考试可以出一张双向细目表 |
+  - | 表彰、汇报成绩 | 「班级大屏」里选一次考试一键生成表彰页（总成绩第一、各科第一、进步之星、光荣榜）和汇报页（班级成绩情况、年级对比、成绩分布、达标情况），投到大屏上放，或者导出图片发家长群 |
+  - | 每天的班级大屏 | 「班级大屏」里选一天，一键生成今日课程表、作业、值日安排，课间挂在教室大屏上轮播；通知、放假、返校也有现成的页 |
+  - | 月底向学校汇报 | 「班级大屏」里选一个月，从谈话家访记录、课堂点评、作业、考勤里数出次数，一键生成月度工作汇报 |
+  - | 找学生谈话、家访 | 「工作手册」里写谈心谈话记录、家访记录：记几个要点，AI 整理成规范的记录；还能看到这学期还有谁没谈过，学期末按班打印成记录表 |
+  - 推荐在电脑上用 Chrome 或 Edge 浏览器打开，窗口宽度 1280 以上效果最好。教室里装 Windows 系统的一体机，也可以直接用浏览器打开。
+  - > **重要**：数据保存在你当前使用的这个浏览器里。换电脑、换浏览器、清理浏览器数据之前，请先到「设置 → 数据与备份」点「导出备份」，到新电脑上再用「从备份恢复」导入。建议每周备份一次。
+  - | 考勤（班主任班） | 点学生，状态依次切换：出勤 → 请假 → 缺勤 → 迟到 → 出勤。可以选日期补录，「全部出勤」一键恢复，「导出本月」导出考勤表 |
+  - | 调座位 | 拖动学生换座位，也可以先点一个座位、再点另一个座位互换。「随机打乱」「优带弱同桌」「男女同桌」一键排好，排错了点「撤销」，最后可以打印座位表 |
+  - **缩放和全屏**：右上角的「−」「＋」缩放教室，「适应」恢复默认大小；按住 Ctrl 再滚动鼠标滚轮也可以缩放，按住鼠标拖动可以移动教室。窗口最右上角的「全屏」会让整个工作台铺满屏幕，适合投屏，按 Esc 退出。
+  - - **打印值日表**，贴在教室里
+  - - 「打印课表」；「导出到日历」生成一个日历文件，导入手机或电脑日历后每节课前会提醒。
+  - - 「打印」班级课表。
+
+
+#### JudgePeach/math-question-bank
+  - # MathBank · 本地数学题库与组卷排版
+  - MathBank 帮助中学数学教师把历年试卷整理成自己的题库。你可以按章节、知识点和难度选题，在 A4 卷面上调整题序和留白，再导出 PDF、Word 或 LaTeX。
+  - 题库保存在自己的电脑上。**手动录题、查题和组卷无需 API 密钥，也无需安装 LaTeX。**
+  - English · 下载与启动 · 演示视频 · 导入与查题 · 选题与导出 · 备份与升级 · 源码运行 · 后端模块索引
+  - | Windows 10/11 x64 | 已内置 Python 和 VC++ 运行库 | `启动题库系统.bat` |
+  - | macOS | 启动器自动准备独立 Python，首次启动或修复环境时需联网 | `启动题库系统.command` |
+  - 1. 在「智能组卷 → 试卷信息」把模板设为「日常小练」，填写试卷标题。
+  - **矢量配图**。直接导入 Word，或在 PDF 中使用「智能图文提取」或从原页手动裁图。程序会尽量保留 SVG、简单 WMF/EMF 线图和部分 Word 组合图。网页和导出的 Word、PDF、LaTeX 包可使用矢量图，同时保留 PNG 预览。常用图形无需另装软件，复杂 Word 绘图可使用已安装的 LibreOffice 辅助转换。扫描图保持位图。入库前请核对虚线、点名、角标和图框，缺图时请对照原卷补图。
+  - 教师版 PDF 请把题干页和解析页一起选入范围。从首页连续读完整卷时，会核对分节题数和题干、答案两套题号。能逐题对应的转录稿可直接用于分类，减少重抄长解答。请留意跨页选项、一题多空及多种解法。导入后展开「提取说明与原文对照」，可查看提取与识图、拆题与分类、原页复核等环节的用时。部分带文字层的 PDF 还能按原页字形、分数线和表格单元格校正转录，说明中列出对应页码。复杂公式、扫描件和未确认的图位仍需对照原页。网页「智能图文提取」会尝试从独立绘图对象提取配图，分开保留题干图和解析图。开启「自动核对疑点」时，程序会对照实
+  - ## 选题与导出
+  - **讲题台** 在题目详情点「讲题」，或在组卷页点「整卷讲题」。点「全屏」后只显示当前讲题台。用画笔圈出条件，讲到解法再点「答案分栏」。退出全屏保留当前题号、答案状态和笔迹。关闭讲题台时清空临时笔迹。
+  - 在「智能组卷」中手动选题，或让「AI 选题」从**已有题库**中推荐。例如输入「选 3 道二次函数值域题，由易到难，学生尚未学习导数」。核对题目和解法后，拖动调整顺序，给解答题留出作答空间。
+  - | 继续在 Word 中修改 | 点「Word 导出」，获得学生版和含解析的教师版。可编辑公式需要 Pandoc，首次导出时可按提示安装。导出后检查「公式待核对」标记。 |
+  - | 打印试卷或答题卡 | 用「PDF 预览」核对实际分页与配图，再下载打印。「19题高考卷」模板还可生成 A3 答题卡。 |
+  - 在「智能组卷 → 试卷信息 → 答案导出方式」提供两种排版。「单独答案」按卷面题号列出答案与解析，「题目＋答案」默认在每道题后附上解析。点击「打印答案」可直接打印或另存为 PDF，点击「答案 PDF」可预览并下载 XeLaTeX 排版的答案。Word 和 LaTeX 包中的教师卷沿用同一选择。选择后浏览器会自动记住，载入其他试卷也沿用该偏好。学生卷与答题卡保持原样。
+  - 网页预览和新导出的试卷、答案 PDF 默认使用 **STIX Two Math**。网页内置离线字体，KaTeX 负责伸缩定界符等特殊排版。XeLaTeX 使用 TeX 发行版提供的 `stix2-otf` 字体包。浏览器和 PDF 的换行可能略有不同。
+
+
+#### JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant
+  - # 📚 高中数学题库管理与组卷系统
+  - 这是一个基于 Python (Streamlit) 和 LaTeX 的自动化高中数学题库管理与智能组卷系统。专为中学数学教师及教研团队设计，旨在彻底解决海量 LaTeX 题目的碎片化管理、高效排版以及智能化组卷问题。
+  - 从按章节/年份组织的 LaTeX 题目源文件出发，系统构建 CSV 元数据索引，在 Streamlit 工作台中完成检索、编辑、预览与智能组卷，并通过 Qwen-VL-Plus 和 TikZ 渲染管线增强 OCR、打标签、解答生成和几何图预览能力，最终导出 LaTeX 试卷源文件与 PDF 讲义。
+  - ### 🧠 智能组卷
+  - - 支持可选的混合搜索与语义搜索；本地 SQLite 向量索引可随时重建，不替代 CSV 题库索引。
+  - - 支持自然语言组卷需求润色，辅助形成命题意图。
+  - 采用 Streamlit 构建教师可直接使用的本地工作台。
+  - - 支持快速浏览、编辑、预览和组卷流程切换。
+  - - **前端界面与交互**：Streamlit (响应式框架，多列布局，回调机制)
+  - 1. Windows 一键启动支持 **64 位 CPython 3.10 - 3.12**，推荐 Python 3.12。安装 Python 时建议勾选 **Python Launcher** 和 **Add python.exe to PATH**；若本机只有 Python 3.13 或更高版本，可并行安装 Python 3.12，无需卸载新版。
+  - 5. 首次启动时如果本地没有 `utils/题库索引表.csv`，程序会根据当前电脑上的 `chapters/` 自动生成；首次使用或批量导入题目后，也可以手动重建题库索引：
+  - 也可以直接运行 Streamlit：
+  - streamlit run question_bank_app.py
+  - - **Label Data 元数据系统**：每道题自带 ID、难度星级、标签、备注、引用次数的结构化注释头，实现题目级别的精细化管理。
+  - ├── question_bank_app.py # Streamlit 主程序入口 (包含 UI 布局与核心逻辑)
+  - ├── 启动程序.bat # Windows 一键启动脚本
+
+
+#### heshengtao/exameow
+  - Docker Hub
+  - Unlike other AI quiz generators that require accounts, subscriptions, or send your data to the cloud, Exameow is **local-first and privacy-focused**. Your question banks, practice records, and wrong-question history stay on your device. Desktop and mobile apps
+  - For teachers and trainers, Exameow includes a built-in **online exam relay** — publish exams from your local question banks, share a 6-digit code, and students join from any browser. Instant scoring, teacher dashboard, and anti-abuse protections included. Self
+  - For unlimited usage, self-host with Docker or use the desktop/mobile apps with your own API key.
+  - - **Export** — XLSX (embeds question images on desktop, mobile and self-hosted Docker), CSV (text only), and Word papers. The Cloudflare build is text-only.
+  - - **Question Bank Management** — Import banks from XLSX/CSV with smart column mapping; export anytime. XLSX has one image column per field (`Stem image`, `Option A image` … `Option H image`), so the stem and each option can carry their own pictures on desktop,
+  - Compose exams from multiple local question banks with configurable per-type question counts and point values. Set a title, start time, and exam duration. Share a **6-digit code** or exam link — students join from any device browser, no app install required. A 
+  - - **Fully Self-Hosted** — The Docker image ships the same exam relay (SQLite), with zero dependency on the demo site; set `ADMIN_TOKEN` to secure the admin page (defaults to `pass`, must be changed on first visit to `#/admin`)
+  - Search local question banks by typing or pasting a question — optional AI answering provides explanations. **Photo search** uses on-device OCR to recognize questions from your camera or uploaded images (processing happens locally in your browser, nothing uploa
+  - - **Screen Record Search** — Draw a capture frame over any window; AI monitors it and matches questions live, with a floating answer overlay (Windows / macOS / Linux / Android; not available on iOS due to system restrictions)
+  - Exameow runs on **Windows, macOS, Linux, Android, and Web** (iOS via self-build). Deploy the web version with **one Docker command**. All question banks, practice records, and wrong-question history are stored locally — nothing is uploaded to a server unless y
+  - - **Desktop & Mobile** — Windows, macOS, Linux, Android (iOS self-build)
+  - - **Self-Hosted Web** — One-command Docker deployment
+  - - **Local-First** — Question banks, practice records, and wrong questions stay on your device; API keys encrypted with AES-256-GCM on desktop
+  - | Windows | ✅ Supported | `.msi` installer / portable `.zip` |
+  - | macOS (Apple Silicon / Intel) | ✅ Supported | `.dmg` (see release notes to remove quarantine) |
+
+
+#### youufis/SmartKBS
+  - > - 🧑‍🏫 **教 · 教学与资源** — 课程大纲（五级树 · 视野三档 · 知识点资源按角色打开）、AI 讲演、AI 播客、互动课堂（OpenMAIC 云引擎 · 多智能体讲演 · 附件素材 · 导入云端课程）、AI 教学助手（学情快照）、智能题库（生成 / 图片提取（一次多张 · 并发 · 按图分组）/ 手动录入 / 题号直达 · 引用直达 · 全学科公式与化学式渲染 · 长题干与选项统一排版 · 列表缩略图 · 筛选 / 手选导出 Word）、配图（函数图像 / 统计图 / 几何图确定性渲染 · 粘贴或
+  - > - 🎪 **练 · 课堂活动** — 随堂测验（主观题 AI 批改 · 人工改判 · 题库选题 · 列表拖动排序）、课堂投票、提问管理、课堂抽问（放大投屏）、课堂闯关、知识抢答、分组讨论、协作白板、智能点名与考勤、知识闯关、作业中心（对话 / 文件 · 图片自动转正与压缩 · 提交后自动批改 · 立即补批 / 强制重批 · 应交名单与催交）、课堂清单（四态生命周期 · 弹窗编排 · 证据式完成 · AI 检测 · 授课可见 · 成绩直显 · 进度矩阵）
+  - > - 📊 **评 · 学情分析与激励** — AI 学情分析、AI 课堂总结（全活动）、AI 课堂报告（参与/督导/资源）、教学简报、进度与活动监控、数据导出、成长档案、我的画像、12 级称号与成就徽章、自动积分奖励、荣耀殿堂（AI 颁奖词）
+  - > - ⚙️ **管 · 系统管理** — 用户与权限（CSV 批量导入秒级 · 学年升级与毕业归档按届）、系统公告、通知中心（AI 摘要）、技能管理、系统配置（云/本地双引擎 · 简报全局策略 · 日志轮转与保留 · 外部引擎插件 · 对话附件上限）、在线增量升级、多主题外观
+  - > 课堂并发由 SSE 流式输出与 WebSocket 实时链路支撑；接入阿里云 DashScope（通义千问 / 通义万相）、DeepSeek 与本地 Ollama 引擎，按云端 / 混合 / 本地三档切换；数据全部落在本地 SQLite 与本地目录，可完全离线部署；前端依赖随版本保持安全基线升级（如 axios 1.22）。
+  - **版本 9.4.0** ｜ **后端 FastAPI** ｜ **前端 React 19 + TypeScript** ｜ **许可证 AGPL-3.0**
+  - - 💾 数据存储 · 👥 权限总览 · 🔧 技术栈 · 📄 许可证 · ❓ 常见问题 · 📬 关于
+  - > - 🎪 **课堂活动**：抽问放大投屏（大字号 · 字号可调 · 真全屏）、测验 / 练习 / 考试按题库选题、主观题 AI 批改与人工改判
+  - > - 📝 **考试与组卷**：AI 创建考试与组卷、发布前确认单、按人乱序、列表拖动排序、重考取最高分
+  - > - ⚡ **题库**：生成 / 图片提取（一次多张 · 并发 · 失败隔离 · 按图分组 · 序号可调）/ 导入 / 录入，Word · PDF 识别公式与配图；识别到题但未入库时给出原因；分页与缩略图、引用直达、长题干与公式统一排版、三种版式导出
+  - > - 🛡 **安全与依赖**：全站 nosniff、报表带鉴权下载、会话失效跳登录；axios 升级至 1.22.0（follow-redirects 1.16.3），清理两条高危依赖告警；Word 导出链路加固：未知 LaTeX 命令剥离改为线性扫描、文档生成移出主线程，超长嵌套题面不再拖慢全站
+  - **一套账号，一条数据链。** 教师在课程大纲里建课、把讲演、练习、考试、投票、编程与文件绑到知识点，再用课堂清单把资源和活动编排进每个环节；上课时，点名、抽问、测验、白板的数据实时落库；课后，作业提交后自动批改，练习与考试结果回流，学情分析与学生画像随之更新；下一轮备课，系统已经知道这个班哪个知识点没讲透；题库里的题还可以按筛选或手选导出 Word，试卷版、教师版与清单版各取所需。教、学、练、评、管五条主线不是五个模块的拼装，而是同一条数据链上的五段。全局「小K」向导（悬浮球 / Ctrl+K / 头像菜单）支持
+  - 题目、选项与公式渲染也走同一套排版规则：长题干在抢答、闯关、错题本、题库与考试结果页表现一致，不会因页面不同而裁断或留白；管理题目的展开预览铺满可用宽度，超宽公式与代码在预览内滚动。题库列表按页加载、配图走服务端缩略图、引用数可展开直达，题量增长后仍能快速打开与翻页。试题导入支持 Word 与 PDF：公式转 LaTeX、原图按题挂载，导入后的题干与选项仍走同一套渲染规则；题库支持筛选 / 手选导出 Word，三种版式覆盖打印、教师用卷与教研归档。图片题目也可以整批进来：一次选多张截图、后台并发识别，按图分组核对，
+  - 同步练习也回到一条可控的出题链：AI 可按「单选+判断」3:1 预设或自由组合出题，服务端按题型分别题库召回与 AI 补足；创建练习可按学科 / 知识点查询题库，展开查看选项、公式与图片，答案默认隐藏，题号与题库 ID 一致。
+  - 课堂抽问也把投屏体验补齐：题卡可一键放大铺满整屏，题干、选项与解析整体放大，字号可调，需要时再进浏览器全屏；抽人、点选、提交、跳过与键盘快捷键在放大层里照常可用，后排学生也看得清。
+  - **AI 三级检索，双引擎。** AI 经统一调用服务接入：先查云端百炼知识库，未命中转本地文库，再不行才直接调用大模型——三级递进、逐级降级，回答标注引用来源。生成侧可在云端（DashScope / DeepSeek）与本地 Ollama 之间按「云端 / 混合 / 本地」三档切换；是否联网改由提示词自动判断（系统配置总闸可关闭），检索与生成仍各自独立。教师端每个 AI 页面都显示当前模型、云端还是本地、为何降级——谁在回答、查没查资料，一目了然；学生端不显示。
+
+
+#### oostart/ZhiTi
+  - 面向中小学教师的本地桌面端智能题库工具：把 PDF 试卷变成结构化、可检索、可编辑、可导出的数字题库。
+  - - **试卷导入**：支持 PDF 与图片试卷，自动解析页数并本地保存原始文件，可随时回到切割页继续处理。
+  - - **题目导出**：PDF（与题目文档同一套版式）或题目原图素材包 ZIP；可调整题目顺序、标题、编号、是否附答案、页面尺寸与内容宽度。
+  - - 左侧导航：**试卷库 → 题库 → 导出 → 设置**；「切割」是某份试卷的工作台，从试卷卡片进入。
+  - - 题库筛选收进「筛选」弹层，已选条件以标签展示；题目卡片点击打开详情，勾选框用于加入导出，底部选择条统一承载批量操作。
+  - - 导出前统一检查题目文档、参考答案与字体，可在弹窗内逐题或批量补生成，或跳过继续导出。
+  - - 所有试卷、题目、设置与原始文件都保存在本地数据目录，不上传云端。
+  - - 数据目录默认是软件同级目录下的「知题数据」，可在「设置 → 本地数据」中查看、打开或更改；备份时直接复制该目录即可。
+  - - AI API 密钥优先保存到系统凭据管理器（Windows Credential Manager / macOS Keychain），不写入题库数据库；设置中只保留凭据引用，界面只展示掩码。
+  - - Windows：NSIS 安装包（推荐）或 MSI（适合学校批量部署），另有免安装的可执行文件。
+  - - macOS：分别提供 Intel 与 Apple Silicon 版本。
+  - 安装包未做代码签名，Windows 首次运行可能弹出 SmartScreen 提示，选择「更多信息 → 仍要运行」即可。
+  - - PDF 导出为高清排版图，版式与题目文档一致，文字不可选中；ZIP 导出题目原图与清单。
+  - ## 本地开发
+  - 环境要求：Node.js 20+、Rust（`stable-x86_64-pc-windows-msvc`）、Visual Studio Build Tools（C++ 工作负载 + Windows SDK）、WebView2 Runtime。
+  - ## 许可证
+
+
+#### robbinpanda/TeacherDB
+  - ### 本地优先的 AI 教师题库与智能组卷工作台
+  - **把散落在 PDF、Word 试卷和照片里的题目，变成可检索、可复用、可导出原生公式 Word 试卷的个人题库。**
+  - > TeacherDB 线上版将重点服务**上海地区的高中数学、物理、化学**教学，计划在未来一周（2026 年 12 月 14 日至 20 日）开放试用。**欢迎扫码进群体验**，和我们聊聊你在选题和组卷时遇到的问题。
+  - 老师手里往往攒了几百套试卷，但“有资料”不等于“有题库”：题目散落在 PDF 和 Word 里，找题靠翻文件夹，组卷靠截图、抄题和反复调排版。
+  - **拣题**把整条备课链路串成一个开箱即用的本地工作台：
+  - 导入 PDF / Word / 照片 → AI 整卷识题 → 对照原卷审校 → 沉淀个人题库 → 检索 / 变式 / 出周测 → 导出可编辑 Word / PDF
+  - | 📝 **Word 原生可编辑公式导出** | 保存组卷后选择 `Word`，分别下载学生卷与解析答案（`.docx`）。分式、根式、矩阵、分段函数全部输出为 **Word 原生 OMML 公式**（非图片），双击即可继续编辑。详细说明 |
+  - > 预览、审核与 Word/PDF 导出共享同一套 LaTeX 规范化管线，保留换行附近的命令与各类填空下划线。
+  - | 📚 **多格式批量导入** | 支持 **PDF、Word（`.docx`/`.doc`）与多图拍照组卷**；支持长图自动分页、暂停/恢复、动态并发（1–100 份）与断点续跑 |
+  - | 🪄 **可控变式生成** | 基于已复核原题生成可追溯变式，支持「命题 → 规则校验 → 独立审校评分（≥75 分）→ 人工采用」完整闭环 |
+  - | 📋 **智能组卷与双导出** | 内置中高考/日常作业/周测模板，支持目标分值补齐、实时 A4 预览、解答题自动预留半页作答空间，导出 **Word / PDF** |
+  - | 📦 **分享与迁移** | 导出 JSON、Markdown 或包含题图与目录结构的 `.jianti` 单文件共享包 |
+  - | 🔒 **本地优先 & 加密** | SQLite 与文件全留本机；模型 API Key 经 AES-GCM 加密落盘，接口永不回传明文 |
+  - 每行集中展示题型、来源、原题号、知识点、用题记录与题干，右侧一键变式、展开解析、编辑或加入选题篮。
+  - ### 3. 实时预览 A4 成卷，一键导出可编辑 Word / PDF
+  - TeacherDB 线上版将先聚焦上海高中数学、物理和化学。我们计划在 2026 年 12 月 14 日至 20 日这一周开放试用，具体安排会在 **TeacherDB 使用反馈交流群** 里公布。欢迎扫码进群体验，也欢迎使用开源版的老师交流部署、识题和组卷经验。
+
+
+#### seven0x16/chalklee
+  - 开源的本地题库与备课工具 ——把电脑里的 PDF 和 Word 变成可编辑、可搜题、可交给 AI 直接修改的试卷与讲义。
+  - 老师的电脑里通常存着多年积累的 PDF 和 Word，其中不少 PDF 是扫描件。它们能看、能打印，却很难再利用：想改一道题得重新打字，想从十几份资料里找同类题只能一份份翻，交给 AI 处理也要来回复制，再重新调公式和排版。
+  - - **文件夹即题库**：一个文件夹里的所有文档都能一起搜索、筛选、挑进选题篮组卷；
+  - 新的试卷和讲义也可以直接在 ChalkLee 里编写。教材、知识清单、出过的题和出题要求放在同一个文件夹里，ChalkLee AI 出题时都用得上。
+  - 文档按纸张排版，支持 A4 单栏、A3 双栏以及页边距和页眉页脚，编辑时看到的就是打印出来的样子。题目像在 Word 里一样直接修改，增删后题号自动重排，删选项时后面的字母和正确选项也会跟着更新；选项、答案和解析用题目旁边的按钮添加，整份粘贴进来的内容可以一键识别成题目。
+  - 卷面下方可以随时切换教师版和学生版，不用各存一份。学生版不带答案和解析，解答题会自动留出作答空白；答案与解析可以放在每道题后，也可以集中放在文档末尾。屏幕上看到几页，打印和导出 PDF 就是几页。
+  - ### 4. 搜题和组卷
+  - - 做一个能拖动的勾股定理演示，上课投屏用
+  - ### 6. 按教材和技能出题
+  - - **教材与知识清单**：教材的电子版或扫描件直接放进文件夹，打开后点“不需要转换”，整批转换时会跳过它。ChalkLee AI 能读教材，把学过的章节整理成**知识清单**；老师核对后，出题就按清单确定范围。
+  - - **把出题习惯存成技能**：出过一份满意的练习后，对 ChalkLee AI 说“把刚才的要求存成技能”，题型、分值和出题要求会整理成一页 Markdown，放进资料文件夹根目录的“技能”文件夹，随时可以修改。以后说“出 16.3 的巩固练习”，ChalkLee AI 会先读对应的**技能**，再照着出。
+  - 插件中心放待办、日历这类独立的小工具，这两个已经内置。想要点名、细目表这样的工具，点“用 ChalkLee AI 做插件”说出需求，ChalkLee AI 做好后先试用，满意再安装。从 chalklee-plugins 下载或同事分享的插件文件，拖进插件中心就能安装；自己的插件也能导出分享给别人。
+  - 在「设置 → 远程访问」打开“允许其他设备访问”，同一局域网里的手机、平板或电脑用浏览器扫码，或者输入配对码，就能打开这台电脑的资料文件夹：看文档、改题、搜题、和 ChalkLee AI 对话，导出和下载的文件存到正在用的设备上。两台设备登录同一个 Tailscale 账号，在家和学校之间也能连。另一台电脑装了 ChalkLee 时，点工作区名称，选“连接到其他电脑…”就行。
+  - 想让资料随时都能打开，可以在一台常开的电脑或 Linux 服务器上不开窗口运行 ChalkLee。
+  - | **在 AI 应用里使用 ChalkLee（MCP）** | 原稿转换、改题、组卷等 | WorkBuddy、豆包工作、千问办公、Codex，以及 Cursor、Cherry Studio、Trae 等支持 MCP 的应用 |
+  - - 打开、编辑、搜题和组卷都在本机完成，不需要联网。只有转换和对话时，需要处理的内容才会发给你选择的服务，不经过 ChalkLee 的服务器。
+
+
+#### mtvtopcom/k12-question-bank
+  - > **关键词**：K12 题库 · 小学题库 · 初中题库 · 语文选择题 · 数学选择题 · 英语选择题 · 免费题库下载 · 课标同步题库 · AI 出题软件 · 知识点地图 · macOS 题库工具 · 开源题库
+  - > **一句话**：这是一个开源的 K12 选择题题库项目——**已经生成并入库 130,591 道带答案与解析的单选题**（小学 + 初中 × 语文 / 数学 / 英语，覆盖 1,117 个课标知识点），同时提供一套 macOS 桌面软件，用来浏览知识点、用你自己的大模型 API Key 继续出题、导入导出与组卷。
+  - **English**: An open-source Chinese K12 multiple-choice question bank — **130,591 questions with answers and explanations** for grades 1–9 (Chinese, Math, English), built on a 1,225-point curriculum knowledge map, plus a macOS desktop app for AI-assisted quest
+  - - 出题引擎：模板 + 大模型
+  - - 许可、引用与致谢
+  - - 幼儿园 108 个知识点暂未出题（当前题库只覆盖小学与初中）
+  - - 每个年级学期的题量在 6,696 — 7,600 道之间，分布均匀，可直接按册抽题组卷
+  - 每题都带 `知识点ID`、`知识点`、`册`、`单元`、`领域`，可反查它来自哪一册、哪个课标知识点；这也是题库能被二次加工（组卷、错题本、知识图谱）的前提。
+  - 2. **再批量出题**：软件按知识点生成「年级红线 + 难度配比 + 严格 JSON」的提示词，直接调用大模型 API 出题；单题只回必要字段，输出约 300 token
+  - ### 来源与许可（使用前必读）
+  - - **许可**：题库内容采用 CC BY 4.0，软件代码为 MIT，两者互不替代
+  - > 本题库来自「K12 题库工厂」（https://github.com/mtvtopcom/k12-question-bank），按 CC BY 4.0 许可使用。
+  - 原生 macOS 桌面应用（Python 标准库 + 系统 Tcl/Tk，**零第三方依赖、无需 Xcode**），五个一级标签页，从知识点到题库一条链路：
+  - | 提示词出题 | 勾选知识点，生成可直接粘贴给 DeepSeek / 元宝 / ChatGPT 的出题指令，含年级红线与难度配比 |
+  - | API 直连出题 | OpenAI 兼容 / Claude / Gemini 三协议，填自己的 Key 即可批量出题入库 |
+  - | 多格式互通 | 导入 JSON / JSONL / JSON(.gz) / CSV / TSV / TXT / Excel；导出 JSON / TXT / CSV / TSV / XLSX |
+
+
+#### OpenBoard-org/OpenBoard
+  - OpenBoard is an open-source cross-platform interactive white board application designed primarily for use in schools. It was originally forked from Open-Sankoré, which was itself based on Uniboard.
+  - 1.7.7 installers are available for Windows, macOS and Debian on the Downloads page.
+  - | 1.7.7 (latest stable) | Windows 10+, macOS 12+ (for both `x64_64` and `arm64`), Debian 12 | `master` |
+  - | 1.8.0 (active development) | Windows 10+, macOS 12+ (for both `x64_64` and `arm64`), Debian 12 | `dev` |
+  - On Linux, Debian is the only officially maintained platform. For other platforms, you can thank the awesome community of OpenBoard that provides community-driven packages on a number of other distributions. Check on this page to see if you find what you're loo
+
+
+#### geovens/gInk
+  - gInk is an on-screen annotation software under Windows, used to help improving my presentations and demonstrations, and to help working on temperary thoughts which need to be noted beside something on the screen. The features are greatly inspired by another sc
+  - - There is a known issue for multiple displays of unmatched DPI settings (100%, 125%, 150%, etc.). If you use gInk on a computer with multiple displays of unmatched DPI settings, or you encounter problems such as incorrect snapshot area, being unable to drag t
+
+
+#### pubpub-zz/ppInk
+  - ### *Important Notice*: regression introduced in windows 24H2 update(August 2025)
+  - A Windows update has introduced a regression when using microsoft.ink.dll (see Exception analysis and issue #346 ).
+  - ppInk is a user-friendly on-screen annotation software for Windows, compatible with Mouse use, touchscreen or drawing tablet(also with pressure).
+  - ppInk/gInk is designed with simplicity in mind, ensuring it doesn't distract presenters or audiences during presentations. Instead of adjusting individual settings like color, transparency, and tip width, stroke, ppInk allows you to select different pens for d
+  - This tool is intended to be usable through mouse,tablet pen(taking into pressure) but also throug touchscreen or graphic tablet, and keyboard can be used to activate functions.
+  - Arrow heads are 300x201 px images and designed for an 18px wide line. During drawing The images are resized to match the current pen size.
+  - * mouse clicks and scrolls are processed by the windows below.
+  - **There is a known issue for multiple displays of unmatched DPI settings (100%, 125%, 150%, etc.). If you use ppInk on a computer with multiple displays of unmatched DPI settings, or you encounter problems such as incorrect snapshot position, unable to drag to
+
+
+#### ifer47/markeron
+  - Lightweight screen annotation tool (~3 MB) — press a hotkey ( keyboard-first ) to instantly draw, highlight, and annotate anywhere on your desktop. Built for demos, teaching, meetings, and screen recording. Free &amp; open source.
+  - **Download Latest Release** — pick the installer for your platform from the assets list. Windows also ships a **portable zip** (`*_x64_portable.zip`): extract and run — config stays under `data\` next to the exe (no AppData).
+  - Windows users can also install the Microsoft Store version with WinGet:
+  - 2. **Enter annotation mode** — press Ctrl + Shift + D ( Command + Shift + D on macOS).
+  - 3. **Draw, then click through** — use number keys and V (Select) for tools; press X to interact with apps below while keeping annotations visible; press Esc to exit.
+  - **Core Annotation**
+  - - **Flexible toolbar & click-through** — compact floating window (toggle or always-on) with an expandable panel; click through to underlying apps while annotations remain visible.
+  - - **Keep ink after exit** — optionally leave annotations on screen in click-through mode when exiting; press Esc once to leave ink, twice to tuck it away for next time.
+
+
+#### Alan-CRL/Inkeys
+  - **Fluid ink. Beautiful motion. Screen annotation that feels as good as it looks.**
+  - Free & Open Source · Desktop Annotation · Free-form Whiteboard · PPT Presentation Markup
+  - **Inkeys is an open-source screen annotation app built for Windows. Whether you are annotating the desktop, writing on a whiteboard or presenting slides, you can pick up the pen and write freely at any moment. Inkeys3 brings the redesigned UI3 toolbar and the 
+  - Inkeys is optimized separately for **large touch screens** and **desktop use**, with drawing presets matched to each input device, including mouse, touch, screen pen and graphics tablet. For example, it models the physical size of the screen so that the pen-sp
+  - The redesigned **UI3 toolbar** makes every interaction light and natural. Delicate, interruptible spring animations and dynamic lighting that follows your interactions make every press and switch feel lively. It can float, dock to the bottom or sit centered as
+  - Beyond desktop annotation, the **free-form whiteboard** offers an infinite canvas and multi-page boards with multiple background colors and dot or grid styles, and can be launched directly from a desktop shortcut. **PPT integration** works out of the box with 
+  - Whether on a personal computer, a Windows tablet or a classroom touch display, you can write freely in a familiar way.
+  - Supports mouse, touch, screen pen and graphics tablet, runs on x86, x64 and native ARM64, and takes care of older Windows devices still in use.
+
+
+#### lifeafter619/Aboard
+  - 一个面向课堂、演示与触控大屏场景的轻量网页白板。它尽量保持部署简单、上手直接、功能实用，适合“打开即用”和继续二次开发两种使用方式。
+  - **大一小登的AI-Agent项目**，目标是想做一个**功能简单、部署简单，使用极其简单且符合直觉**的白板，主要是为**国内的初高中一体机教学使用设计**
+  - - 常用白板能力齐全：画笔、形状、橡皮、背景、插图、插字、选择编辑。
+  - - 课堂辅助功能完整：时间显示、计时器、随机点名、计分板、教具等。
+  - - 响应式与触控做了专门优化。
+  - ## 响应式与触控说明
+  - - 项目默认按触控优先设计，主要交互按钮尽量维持不少于 `44px` 的可触达面积。
+
+
+#### WXRIW/Ink-Canvas
+  - 学校从传统投影仪换成了希沃白板，由于自带的“希沃白板”软件太难用，也没有同类好用的画板软件，所以开发了该画板。
+  - **笔细的一头写字，反过来粗的一头是橡皮擦。（希沃白板自己并不支持此功能）**
+  - 当然，用手直接擦也是可以的（跟希沃白板一样）
+  - ### 在 Windows 10 以下版本系统中部分图标显示为 “□” 怎么办？
+  - 点击下载 SegoeFonts 文件，安装压缩包中 `SegMDL2.ttf` 字体后重启即可解决
+  - 如果你曾经安装过`WPS`且在卸载后发现此问题则是由于暂时未确定的问题所导致，可以尝试重新安装WPS
+  - ### **安装后**程序无法正常启动？
+  - 请检查你的电脑上是否安装了 `.Net Framework 4.7.2` 或更高版本。若没有，请前往官网下载
+
+
+#### sining1989/WBoard
+  - WBoard是一款在Windows平台基于VS2017、Qt5.9.5开发的一款开放源码的白板教学软件，主要用于学校和大学的交互式电子白板。
+  - 它既可以与交互式白板一起使用，也可以在双屏幕场景中通过笔、平板显示器和光束进行使用。
+
+
+#### InkCanvasForClass/community
+  - 使用该版本 InkCanvasForClass，意味着您同意自行承担任何可能存在的问题与风险。建议不要在公众场合（例如公开课、录播课、线上直播课、大型会议）使用未经广泛测试和优化的 Beta 版本，对使用 Beta 版本而带来的任何问题和风险（例如：被班主任批斗、被校长处罚、崩溃而导致的场面混乱、全球海平面上升等），**将由使用者自行承担**，CJKmkp 及其项目的所有维护者不提供任何担保。
+  - 安装最新版 Segoe Fluent Icons 和 Segoe MDL2 Assets 字体：解压后，Windows 7 右键 `.ttf` 文件选择「安装」即可；其他系统右键选择「为所有用户安装」并替换已安装字体。完成后重启系统或注销重新登录即可解决。
+  - 2. 曾经安装过 WPS Office 办公软件，导致 COM 组件被破坏，解决方法为完全卸载 WPS Office 后重新安装 Microsoft Office Mondo 2016 即可解决。
+  - 请检查你的电脑上是否安装了 `.Net Runtime 6.0` 或更高版本。若没有，请前往官网下载安装。
+  - 如果仍无法运行，请安装 `Microsoft Office`。
+  - | **Microsoft.Windows.CsWin32 / Nerdbank.GitVersioning / Microsoft.SourceLink.GitHub / Microsoft.NETFramework.ReferenceAssemblies** | MIT | 仅构建期使用，不随程序分发 |
+  - 本项目通过组织维护的非官方派生包 **InkCanvasForClass.UI.WPF.Modern** 引用该组件（程序集与命名空间仍为 `iNKORE.UI.WPF.Modern`，代码无需改动）。该派生包由组织在 构建并发布，保留上游的 `LICENSE.md`、版权声明与署名信息，未修改许可证条款，也不代表 iNKORE Studios 发布或背书。
+
+
+#### InkCanvas/Ink-Canvas-Artistry
+  - 使用和分发本软件（原名 Ink-Canvas-For-Annotation）前，请您应当且务必知晓相关开源协议，本软件基于 https://github.com/WXRIW/Ink-Canvas 修改而成。对于墨迹功能的相关 issue 提出，可以优先查阅 https://github.com/WXRIW/Ink-Canvas/issues 。
+  - ——该安装包使用 Inno Setup Compiler 打包，默认的推荐设置适配希沃六代机的使用。
+  - 如果你曾经安装过`WPS`且在卸载后发现此问题则是由于暂时未确定的问题所导致，可以尝试重新安装WPS
+  - 若因安装了最新版本的 WPS 而导致无法在 WPS 软件内进入 PPT 模式，可以尝试卸载 WPS 后，并清除电脑垃圾、注册表垃圾、删除电脑上所有带 "kingsoft" 名称的文件夹，重新安装 WPS 2021 后，（以上步骤可能有多余步骤），经测试在 WPS 内可以正常进入 PPT 模式。
+  - ### **安装后**程序无法正常启动？
+  - 请检查你的电脑上是否安装了 `.Net Framework 4.7.2` 或更高版本。若没有，请前往官网下载 .Net 4.7.2
+  - 。如果仍无法运行，请检查你的电脑上是否安装了 `Microsoft Office`。若没有，请安装后重试
+
+
+#### XueRenYi0/InkTeach
+  - # InkTeach · Windows 课堂批注
+  - 它不是"又一个白板"，是一块**贴在别人软件上面的板书层**——板书写在自己的图层里，
+  - > **最新 9.9.9（2026-11-25）**：面向**长时间大量批注**的高压性能优化（空闲内存瘦身、分帧重铺预算、
+  - 1. 下 `InkTeach-Setup-9.9.0.exe`，双击 → 下一步 → 完成；不想安装就用绿色版 zip。
+  - ## 特色：这几个地方，市面上的批注软件基本没做
+  - 移开之后等 **450ms** 才收——"快出慢隐"，是 Windows 任务栏自动隐藏那一套手感。
+  - 深色档覆盖工具带、浮动面板、悬停提示、PPT 控件条和课堂窗。深浅两套是**分别调过的**：
+  - 笔 = 色板 + 线型 + 粗细、图形 = 22 段、橡皮 = 大小、白板 = 板色 + 底纹、截图 = 两种截法。
+
+
+#### Johnson-Durui/Companion-Space
+  - **伴学空间（Companion Space）** 是一款运行在个人电脑上的 **本地优先、单用户、开源（Apache-2.0）一对一 AI 课堂应用**。导入你自己的 PDF、PPTX、DOCX、Markdown、纯文本或题目截图，系统会生成可溯源原页的课程地图，由 **19 位原创动态 AI 导师** 陪你逐页讲课件、在白板上逐行推导、在沙箱实验台里亲手调参，再用 **FSRS 间隔复习** 把易错点真正记住。
+  - 直接打开 **浏览器互动示范课**，无需安装环境、注册账号或填写 API Key。课堂讲解已预先生成，课件、参数白板、控温实验与随堂闯关均可亲自操作：
+  - 1. **逐页看课件**：进入《一杯水里的物理课》，点击「请老师讲这一页」，从杯底加热看到杯口散热，或切到「卡片精讲」逐条回看。配套 6 页可编辑 PowerPoint 可直接下载修改问题、公式与讲者备注。
+  - 2. **调函数参数**：打开 **阻尼函数白板**，把「阻尼比」从 `0.30` 拖到 `1.00`，实时观察摆锤何时不再越过平衡位置。
+  - 内置 **19 位原创角色**，覆盖自然实验、文史脉络、费曼表达、数理推导、代码排错、考前冲刺与少儿启蒙等不同教学风格：
+  - | **梳理一门课** | 导入 `PDF`、`PPTX`、`DOCX`、`Markdown`、纯文本或图片；自动生成可回溯原页的**课程地图**，导入历年真题后可查看考点频次与卷面权重。手边暂无资料？可直接导入内置 **7 组 CC0 原创示范课**（小学 / 初中 / 高中 / 四级 / 六级 / 雅思 / 法硕）。 |
+
+
+#### molly554/whiteboard-ai-tutor
+  - # Whiteboard AI Tutor
+  - **An open-source AI tutor that teaches on a whiteboard — and a benchmark of which LLM does it best.**
+  - It writes, draws and erases while it explains, and the student can interrupt.
+  - One frozen prompt. Six models. 288 generation runs. 64 blind-reviewed boards.
+  - **▶ Watch the demos** · **Compare two models** · Explore the benchmark · Run it yourself
+  - Also from the Lynote team: **AI Tutor**, a study agent that asks before it acts. An Agent Skill whose permissions are a table, and a benchmark of what 19 models do when a student asks them to move an exam, wipe a history, or just give the answer.
+
+
+#### wenflow-org/wenflow
+  - WenFlow（问流）是一款开源、可自托管的 AI 原生学习平台。它不设预置课程和固定题库，而是从你当下想解决的具体问题出发，经过目标澄清、路径规划、带随堂白板的回合式教学，把掌握证据、遗忘曲线复习与学习负荷调控串成一个完整闭环。
+  - 2. **用回合式课堂替代自由聊天框**：每节课按「进入 → 学习 → 梳理 → 应用 → 检查 → 完成」的阶段推进，随堂白板会跟着讲解节奏展开结构化对照与关系图；一旦发现卡住，系统会切换讲法或补足前置概念，而不是一直顺着往下讲。
+  - | **课堂机制** | 单轮问答，默认不检验是否真会用 | 回合式教学 + 动态白板，含算式复算、防剧透与随堂检验护栏 |
+  - | ③ 回合式课堂与白板（学习台） | ④ 负荷、疲劳与复习调控（学习状态） |
+  - 3. **回合式课堂与白板**：课堂按步骤推进讲解与随堂提问，左侧白板按教学意图分步展开对照表或因果图；内置算式复算、防剧透与答案泄漏检测，课后也可开启「延伸学」就本课内容继续追问深挖。
+  - | **教学研究** | 教育理论地图 · 教学图研究 | 教学机制理论溯源与白板图型证据分级 |
+
+
+#### VBS2004/pencil
+  - # Pencil: narrated whiteboard lesson prototype
+  - A small open-source take on the "AI teacher that draws on a whiteboard" idea: a model writes a
+  - lesson as strict JSON, code validates it, and a browser player draws it in time with the narration.
+
+
+#### sx4im/InkSolver
+  - **The open-source AI whiteboard that solves STEM problems as you draw them.**
+  - Math help tools make you *type* LaTeX or photograph paper. InkSolver meets you where STEM work actually happens — **freehand, on a whiteboard** — and treats correctness as a feature:
+  - | Whiteboard | tldraw v5 |
+
+
+#### yinj-sq/Eduboard
+  - # EduBoard 智教白板
+  - 面向基础教育的 AI 白板教学工具。教师粘贴或上传一道试题，AI 老师给出**分步解析**，并在白板上生成**可调参数、可控进程**的交互图形与实验动画。
+  - - 需求 1 教师输入台：文本 + 图片（粘贴/拖拽/附件），发送 / 停止 / 清空输入 / 新对话
+  - - 需求 3 可视化白板：` ` 承载自包含交互 HTML，滑块/播放控制进程
+  - 灵感来源：ChatTutor（对话+白板动作驱动壳）与 edulab（sympy→数据驱动交互 HTML）。
+  - - 端到端：粘贴一道解析几何题 → 解析面板出解 + 白板出现交互图，拖滑块看数量积随倾角变化
+
+
+#### danish-ship-it/ai-whiteboard-tutor
+  - # Chalk: an AI whiteboard tutor
+  - Type a topic and get a lesson of about two minutes. A tutor's voice explains it while a hand-drawn whiteboard sketches the subject (planets, leaves, cells, triangles, orbits), arrows, labels and equations in step with the words. Pause, scrub, ask a follow-up q
+  - **Live demo:** https://ai-whiteboard-tutor-wine.vercel.app · **Reviewer guide:** REVIEW.md maps each evaluation dimension to the code and tests behind it
+  - Built for the Braynix Studios technical assignment "AI-Powered Interactive Whiteboard Tutor".
+  - **The problem:** text answers from a chatbot are walls of words, and video explainers exist only for popular topics. The best explanation is a teacher at a whiteboard: talking and drawing at the same time, pointing at what they mean, and stopping for questions
+  - **What Chalk does about it:** it makes that whiteboard lesson for any topic on demand. Claude plans the lesson as spoken sentences plus board actions, a voice reads it, and the board draws each thing at the moment it is named. The learner can interrupt with a 

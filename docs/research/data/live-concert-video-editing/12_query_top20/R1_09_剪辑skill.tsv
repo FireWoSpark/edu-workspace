@@ -1,0 +1,22 @@
+# 查询: 剪辑 skill	接口给的命中总数: 544	取回: 20	取回日期: 2026-12-22
+# 序号	星数	仓库	是否归档	许可证	描述
+1	6096	zenstory-ai/drama-skills	False	MIT	AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
+2	3341	Agentchengfeng/chengfeng-videocut-skills	False	Apache-2.0	用 Claude Code Skills 做的视频剪辑 Agent
+3	1287	adunext/adu-motion-video	False	MIT	阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作。下载：https://motiongit.com/adunext ｜精选阿杜与 Opus 5.5 制作的代码级动画模板，适合口播、知识讲解，支持多平台、多助手。
+4	715	isYangs/jianying-editor-skill	False	MIT	剪映 (JianYing) AI 自动化剪辑 Skill。通过自然语言告诉 AI 你想做什么视频，它帮你完成从写文案、配音、加字幕、选音乐、上特效到最终导出的整套流程。
+5	597	sakuraoxo-clio/weiyu-vibevideo-skills	False	NOASSERTION	喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
+6	556	liyupi/ai-promo-video-maker	False	MIT	一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI 旁白并逐句转写校验、自动审图，最后交付一支 4K 商业宣传视频和可在线播放的网页版。App、网站、SaaS、开源项目、课程、AI 模型都能做，你只需确认需求、试听配乐。不用学剪辑软件，也不用花钱找外包。基于 Remotion + ElevenLabs，可直接克隆使用，也能一键安装为 Agent Skill。
+7	546	liuluhaixiu/DaVinci-AutoEdit-Agent	False	MIT	AI自动剪辑的“第一次接触”，一款基于davinci mcp的全自动自媒体视频剪辑skill
+8	467	A-cat-with-carrots/OnlyShot	False	MIT	OnlyShot · 神仙鱼 AI 短剧工业流水线 Claude Skill — 一句话 → 剧本/分镜/分镜图/视频/剪辑 五步 → 可发红果抖音的完整短剧。集成即梦/Seedance，17 失败模式沉淀。
+9	263	Kianzzz/book-sales-video	False	MIT	中文图书带货视频 Agent Skill：飞书取稿、书籍核验、配音、配图、双语字幕与 OpenChatCut 自动剪辑
+10	249	ALBEDO-TABAI/video-expert-analyzer	False	NOASSERTION	AI-powered video analysis skill based on Walter Murch's Six Rules | 基于 Walter Murch 剪辑六法则的 AI 视频分析工具
+11	237	erduo1998-cell/ip-strategist	False	NOASSERTION	让任何 AI agent 变身个人 IP 打造策略师的开源 skill · 耳总个人实战经验沉淀 · 诊契行盘闭环 · 不碰剪辑
+12	186	Fangx-AI/fangxin-cut-skill	False	NOASSERTION	Fangxin Cut Skill · 方鑫的口播与录屏剪辑工具。Split recordings, choose takes, edit screen demos and compare covers with Codex or Claude Code.
+13	183	harveyzhang/jianying-editor-skill	False	NOASSERTION	剪映 / CapCut AI 自动化剪辑 Skill — 社区延续版（原始作者 luoluoluo22，MIT License），适配 Claude Code / Codex / Antigravity / Cursor / Trae / OpenCode
+14	158	RoverEva/eva-video-style	False	MIT	Open-source AI video editing skill for talking-head videos. Features ready-to-use templates, cinematic effects, motion graphics, and animated captions. Choose a style and let AI edit!  开源 AI 口播视频剪辑工具，内置多种模板、电影级特效、动态图形及动画字幕。选择风格，导入视频，让 AI 帮你高效完成剪辑！
+15	157	xixihhhh/ai-short-drama-skill	False	MIT	Dramake：面向 Codex、Claude Code、WorkBuddy 的文字转 AI 短剧 Skill；串起剧本、分镜、Wan 3/Seedance/MiniMax H3、配音、剪辑与质检，适配抖音、红果短剧和横竖屏。
+16	139	zmskill/zmcutskill	False	NOASSERTION	不用学剪辑和 AE：给产品做电影感宣传片（zm-promo-freedom）+ 口播逐句自动配画面（zm-talk-visual）——逐梦的 AI 剪辑 Skill 合集
+17	134	kangarooking/promo-creator-skills	False	MIT	产品宣传视频创作 Skills：从产品判断、分镜、素材、HyperFrames 剪辑到 BGM 设计的完整 Agent 工作流
+18	134	jinchenma94/jinchenma-ai-video-editing	False	MIT	金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill
+19	127	DayadaUP/claude-code-auto-video-edit	False	MIT	A Claude Code slash command that automates A-roll rough cuts | 达芬奇自动口播视频粗剪：Whisper 转写 → 智能分析剪辑点 → 生成达芬奇时间线 + SRT 字幕
+20	98	moluyao/ai-talking-head-edit	False	NOASSERTION	AI 口播剪辑工作流 Claude Code skill · 整理自「大师的AI小灶」原创教程（已署名）

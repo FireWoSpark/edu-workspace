@@ -1,0 +1,33 @@
+# 别人给的来源清单（2026-12-18 拿到的一段"三层收集策略"里引用的全部来源）
+# 每行一个 URL，或 "repo 所有者/仓库名"；# 后是注释。用 01_audit_sources.sh 核实。
+# 说明：原清单里的 "Artifact Hall of Fame"、"awesome-minimax-h3-skills" 没给可点的地址，按最接近的名字找仓库核实。
+
+# ---- Claude：作品画廊 ----
+https://madewithclaude.com/
+repo madewithclaude/awesome-claude-artifacts
+https://www.reddit.com/r/ClaudeAI/comments/1x3uiz0/i_built_a_gallery_for_the_best_claude_artifacts/
+https://claudeable.co/artifacts/awesome-claude-artifacts
+repo wong2/awesome-claude-artifacts
+repo tonyljx/awesome-claude-artifacts
+https://tools.simonwillison.net/
+
+# ---- Claude：官方与开源 prompt 库 ----
+https://code.claude.com/docs/en/prompt-library
+https://github.com/ai-boost/awesome-prompts/blob/main/prompts/claude_artifacts_prompt.md
+repo ai-boost/awesome-prompts
+repo hesreallyhim/awesome-claude-code
+repo EliFuzz/awesome-system-prompts
+
+# ---- MiniMax H3 / 海螺 3.0 ----
+https://evolink.ai/minimax-h3-prompts
+https://www.pixara.ai/blogs/hailuo-ai-prompts
+https://maxvideoai.com/examples/hailuo
+repo MiniMax-AI/MiniMax-H3
+repo BeatAPI/awesome-minimax-h3-prompts
+repo gordonlu/awesome-minimax-h3-skills
+
+# ---- GPT-6.3 Astra ----
+https://www.yixinkejilimited.com/cases/info-radar
+https://openai.com/index/introducing-gpt-6-3-astra
+https://developers.openai.com/api/docs/guides/latest-model
+repo flowith-ai/awesome-gpt-6.3-astra

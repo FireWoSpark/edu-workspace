@@ -1,0 +1,20 @@
+bytes 230976 | 正文取自 main | 段落 17 | 字数约 543 | 主题词 8
+标题: Amazon launches new $1 billion FDE org, following OpenAI and Anthropic | TechCrunch
+描述: Engineers on the new team will embed within companies to deploy purpose-built agents, focusing on fast deployments and customer self-sufficiency.
+站点: TechCrunch | 作者线索: Russell Brandom | 发布时间字段: 2026-06-30T15:00:00+00:00
+日期(最早~最新): 2025-01-28 ~ 2026-12-20
+标题层级(8): h2:Most Popular | h3:Thinking Machines launches its real-ti | h3:UC Berkeley professor launches platfor | h3:A new kind of cyberattack is targeting | h3:AI agents are running into a busywork  | h3:Oracle said it immediately sold Micros | h3:OpenAI’s Skydive offers high-speed voi | h3:This iPhone app re-creates the iPod — 
+   As companies struggle to integrate AI, they’re increasingly ready to bring in outside help — and service providers are launching new purpose-built groups to make sure they get it. On Tuesday, Amazon Web Services (AWS) launched a n
+   In a post announcing the new org, AWS VP of Frontier AI Francessca Vasquez emphasized that the org would do more than build and maintain requested systems. “Customers leave AWS FDE deployments with both new solutions and new engin
+   Amazon says $1 billion will be committed to the new org, although the figure represents internal Amazon resources rather than a joint venture or conventional investment.
+   Pioneered by Palantir, the forward-deployed engineer (FDE) model has become increasingly popular as a way to manage AI deployments. In a typical FDE system, an engineer from the contracting company (in this case, AWS) works for th
+   In the FDE model, much of the relevant technology can be reused between deployments, while still being tailored to the specifics of each company’s needs and workflows. It also gives the client company an influx of expertise and pu
+   Both OpenAI and Anthropic have launched their own FDE joint ventures in recent months, valued at $4 billion and $1.5 billion, respectively. In those two cases, the AI labs were paired with private equity firms, which provided both
+   Topics AI , Amazon , Amazon Web Services , TC
+   When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.
+   Russell Brandom has been covering the tech industry since 2012, with a focus on platform policy and emerging technologies. He previously worked at The Verge and Rest of World, and has written for Wired, The Awl and MIT’s Technolog
+   Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist
+   Thinking Machines launches its real-time AI model in limited preview Connie Loizos
+   UC Berkeley professor launches platform to help academics protect and publish their work in the AI age Julie Bort
+   A new kind of cyberattack is targeting coding agents Russell Brandom
+   AI agents are running into a busywork problem Russell Brandom

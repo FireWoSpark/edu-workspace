@@ -1,0 +1,12 @@
+bytes 16076 | 正文取自 main | 段落 6 | 字数约 1465 | 主题词 30
+标题: What is a forward deployed engineer (FDE)? | Cognizant
+描述: A forward deployed engineer (FDE) is a technical specialist embedded directly with a client to build and deploy AI solutions in production. Learn what the role is, where it came from, how it compares 
+站点:  | 作者线索: - | 发布时间字段: -
+日期(最早~最新): 2026-07-28 ~ 2026-08-03
+标题层级(1): h1:Forward deployed engineer (FDE)
+   Glossary title Glossary of digital terms | Cognizant
+   /fragments/us/en/site/contactus_widget_form/master
+   /content/experience-fragments/cognizant-dot-com/us/en/site/glossary/master/jcr:content/root/glossary.search.json
+   /content/cognizant-dot-com/us/en/glossary
+   <h5>What is a forward deployed engineer?</h5> <p>A forward deployed engineer or FDE, is a technical specialist who works on-site or embedded with a client—rather than back at their own company's headquarters—to build, customize an
+   <p><br> Back to <a href="/content/cognizant-dot-com/us/en/glossary.html" target="_self">glossary</a></p>

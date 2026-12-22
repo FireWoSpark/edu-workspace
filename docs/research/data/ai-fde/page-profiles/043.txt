@@ -1,0 +1,20 @@
+bytes 154732 | 正文取自 article | 段落 36 | 字数约 2317 | 主题词 70
+标题: Forward Deployed AI Engineer: The Job, the Work and Who Hires | Szymon Paluch
+描述: What a forward deployed AI engineer does on LLM and agent projects, how it relates to applied AI engineer, and who hires: OpenAI, Anthropic, Google.
+站点: Szymon Paluch | 作者线索: Szymon Paluch | 发布时间字段: 2026-10-03
+日期(最早~最新): 2026-05-11 ~ 2026-12-16
+标题层级(11): h2:Why AI companies are hiring forward de | h2:The work on an LLM project, in employe | h2:Applied AI engineer, forward deployed  | h2:India: what the FDE numbers count | h2:The skills AI employers ask for | h2:Frequently asked questions | h3:What is a forward deployed AI engineer | h3:Is an applied AI engineer the same as  | h3:What does FDE mean in Anthropic's Clau | h3:Do forward deployed AI engineers build | h3:SOURCES
+   We read these employers' job postings and announcements on 2 October 2026. Every quote below is their own wording, and every number names its source. Why AI companies are hiring forward deployed engineers now OpenAI and Anthropic 
+   Discovery sets the target. Cohere asks its FDEs to turn "ambiguous business problems into well-framed agentic workflows with clear success criteria and evaluation methodologies". You agree on what success means before you write th
+   The build happens inside the customer's systems. Anthropic's FDEs "work within customer systems to build production applications with Claude models". Much of the engineering is the connection: the agent reads the customer's data, 
+   Evals decide what ships. Cohere wants "robust evaluation frameworks, moving well beyond trial and error, to measure agent accuracy, safety, and latency". Without an eval set, nobody can measure what the last prompt change did to t
+   Adoption is the scorecard. OpenAI's Applied AI Engineer posting for India says success "is measured by production systems, sustained adoption, and meaningful customer impact". A pilot that impresses in a demo and then sits unused 
+   A company hiring for this work can start with a brief with acceptance criteria and a shared work sample . This makes candidates comparable on one task.
+   Security comes with the build. OpenAI hires a separate Forward Deployed Security Engineer for its deployments. Cohere wants every agent "reliable, observable, safe, and auditable from day one".
+   Field patterns go back into the product. Anthropic asks its FDEs to "Identify and codify repeatable deployment patterns". Google turns field work into "reusable modules or product feature requests". The tenth customer gets the bui
+   The work is consistent. The titles vary, and they decide which jobs your search finds.
+   Forward deployed engineer comes from Palantir, where these engineers are called "Deltas" and focus on "one customer, many capabilities". Palantir also hires under the title Forward Deployed AI Engineer today. The role reaches beyo
+   Applied AI engineer is the second title to search for. Anthropic lists far more Applied AI roles than FDE roles, and its FDE posting opens with "As a member of the Applied AI team at Anthropic, you will be a Forward Deployed Engin
+   Frontier Deployed Engineer is a training track. On 2 October 2026 Anthropic announced the Claude Frontier Academy, which "aims to train 10,000 Frontier Deployed Engineers (FDEs) by the end of 2027", backed by $100 million. Same ac
+   Infosys adds one more term, Frontier Engineers. It appears in the Indian numbers below.
+   Indian headlines about FDE hiring run ahead of their sources. Here is what each one says.

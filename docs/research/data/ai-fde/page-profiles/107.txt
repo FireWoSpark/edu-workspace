@@ -1,0 +1,16 @@
+bytes 390450 | 正文取自 main | 段落 234 | 字数约 9528 | 主题词 76
+标题: FDE Lab — Learn Forward Deployed Engineering
+描述: Learn forward deployed engineering through practical milestones, guided reading, customer projects, and simulation missions. Pick up where you left off.
+站点:  | 作者线索: Illia S. Hrybko | 发布时间字段: -
+日期(最早~最新): 2025-01-07 ~ 2026-09-14
+标题层级(64): h1:Manager desk | h1:Your FDE learning path | h2:Help improve FDE Lab? | h2:Deployment Run: the FDE learning game | h2:Write and debug a useful program | h2:Choose your starting experience | h2:Before you start | h2:Practice lab | h2:The Northstar case | h2:One customer problem. A complete deplo | h2:Read with a job to do. | h2:Two readings. One delivery practice. | h2:Understand forward deployed engineerin | h2:What work does this FDE posting actual | h2:Adjacent roles and overlapping respons | h2:Choose a field of practice | h2:Your skill map | h2:Prepare for the interview | h2:Three ways a working day can look | h2:A practical deployment playbook | h2:Entry routes and career choices | h2:Who hires forward deployed engineers | h2:Compensation: compare the role, locati | h2:How automation changes the work | h2:Your resource library | h2:Your saved progress | h2:Clear saved progress? | h2:Sources, evidence limits, and correcti
+   Return to your lesson Continue day → Review consequence Continue learning
+   Allow optional counts of pages, workspaces, mission opens and finished attempts, and interest-form opens. No practice text or saved work is included. Read what is sent .
+   Optional counts are off until you choose. Your choice lasts for this document.
+   Allow optional counts Keep counts off Withdraw permission
+   Deployment Run: the FDE learning game You’re the engineer. The customer needs it to work.
+   Your FDE learning path Learn one idea, apply it to your project, and show the evidence.
+   Your progress 0 % 0 of 29 milestones complete
+   Your practice project Support operations
+   Your next milestone Write and debug a useful program Start with a small tool you can run, test, and explain.
+   Choose your starting experience New to engineering Software engineer Data / ML background Customer-facing role

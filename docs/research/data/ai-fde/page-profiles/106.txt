@@ -1,0 +1,16 @@
+bytes 243475 | 正文取自 body | 段落 22 | 字数约 271 | 主题词 11
+标题: Archive - FDEOps
+描述: Full archive of all the posts from FDEOps.
+站点:  | 作者线索: Subash | 发布时间字段: -
+日期(最早~最新): 2026-09-12 ~ 2026-12-17
+标题层级(4): h1:FDEOps | h3:November 2026 | h3:October 2026 | h3:September 2026
+   Who to meet, what to test by day 10, and how to establish whether an engagement is heading in the right direction.
+   How to Scope and Price an FDE Engagement
+   What to commit to, how to price uncertainty, and when to walk away.
+   Using evaluations to decide what to build, what to fix and which improvements are worth shipping.
+   The Forward Deployed Engineering Playbook
+   From an ambiguous problem to a capability worth keeping.
+   What Forward Deployment Looks Like From the Other Side
+   An FDE can accelerate a project without necessarily making the organisation faster.
+   What Forward Deployed Engineers Don’t See
+   Getting closer to the customer doesn’t always mean getting closer to the real problem.

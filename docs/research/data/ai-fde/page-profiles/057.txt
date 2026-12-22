@@ -1,0 +1,19 @@
+bytes 810368 | 正文取自 body | 段落 13 | 字数约 699 | 主题词 13
+标题: AWS puts $1 billion into new AI unit to embed engineers with customers
+描述: AWS FDEs will look to leave behind self-sufficient teams with new AI solutions and capabilities in a matter of weeks, the company said.
+站点: CNBC | 作者线索: Ashley Capoot | 发布时间字段: 2026-06-30T15:00:01+0000
+日期(最早~最新): 2025-12-03 ~ 2026-12-21
+标题层级(1): h2:Read more CNBC tech news
+   AWS announced it is investing $1 billion in a new Forward Deployed Engineering unit that will help its customers build and deploy AI systems. The new unit will be seeded with "thousands" of FDEs, said Francessca Vasquez, AWS' vice
+   Follow your favorite stocks CREATE FREE ACCOUNT
+   Amazon Web Services CEO Matt Garman speaks at the AWS re:Invent conference in Las Vegas on Dec. 3, 2025.
+   Amazon Web Services on Tuesday announced it is investing $1 billion in a new Forward Deployed Engineering unit that will help its customers build and roll out artificial intelligence systems. A forward deployed engineer , or an FD
+   Leading model developers, including OpenAI and Anthropic , announced their own FDE companies earlier this year, in partnership with banks, private equity and consulting firms. Now, AWS is looking to carve out its own piece of the 
+   "We've had capabilities over the years, but structurally this is like getting everybody together in one business unit with a common rubric of deployment," Francessca Vasquez, AWS' vice president of frontier AI engineering and serv
+   Amazon, which is the top cloud provider by revenue, is the first hyperscaler to announce this kind of initiative.
+   Vasquez said AWS' new unit will be seeded with "thousands" of FDEs. An initial pod of roughly five or six engineers will be embedded within an AWS customer at a time, and those employees will also work alongside AI agents, which a
+   AWS said in a blog post that its FDE embeds will partner closely with customers' business, engineering and security staffers, and they'll look to leave behind self-sufficient teams with new solutions and capabilities in a matter o
+   "The currency that the customers are always talking about right now is speed," Vasquez said. "We do see FDE being a choice for customers who are looking for accelerated value back to their stakeholders, their customers, their exec
+   Read more CNBC tech news NYC Council passes delivery bill that targets Amazon's package network Micron offers year-end reassurance on AI buildout. But skepticism remains Nvidia is making AI cloud providers police their customers’ 
+   In May, Anthropic announced it had formed a new " AI services company " with Blackstone , Hellman & Friedman, and Goldman Sachs to help midsized businesses deploy its Claude AI models. Days later, Anthropic's chief rival, OpenAI, 
+   Amazon's fixing the 'plumbing' of AI for businesses, says AWS AI chief Matt Wood

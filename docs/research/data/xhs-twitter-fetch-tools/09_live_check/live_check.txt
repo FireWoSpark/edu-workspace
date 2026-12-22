@@ -1,0 +1,16 @@
+实测日 2026-12-22。都是 curl 不带 Cookie 的一次请求，只说明"当时从这台机器 anonymous 能拿到什么"，不代表成功率。
+
+1. 小红书（直连，不带代理，User-Agent 是桌面 Chrome）
+   GET https://www.xiaohongshu.com/explore
+     -> HTTP 302, location: https://www.xiaohongshu.com/login?redirectPath=...
+   GET https://www.xiaohongshu.com/user/profile/5eb416f4000000000100b3a4
+     -> HTTP 302, location: https://www.xiaohongshu.com/login?redirectPath=...
+   GET https://www.xiaohongshu.com/search_result?keyword=露营
+     -> HTTP 301 到 http://www.xiaohongshu.com/search_result/?keyword=...，跟随后 HTTP 200，63,231 字节
+        <title>露营 - 小红书搜索</title>；页面里的 window.__INITIAL_STATE__ 中 "feeds":[]、"noteIds":[]，没有 xsec_token；可见文字里没有任何笔记
+        原件：xhs_search_anonymous.html
+
+2. X（走本机代理 127.0.0.1:4780）
+   GET https://api.fxtwitter.com/status/2097151445883899913
+     -> HTTP 200，11,436 字节，3.6 秒；JSON 的 code=200，tweet 里有 author、text、raw_text、likes、replies、retweets、views、media、created_at 等字段
+        原件：fxtwitter_status_sample.json（一条公开推文的镜像返回，作者是 @yaohui12138，只作验证样本）

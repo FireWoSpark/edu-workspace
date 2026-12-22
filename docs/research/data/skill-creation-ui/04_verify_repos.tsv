@@ -1,0 +1,23 @@
+repo	stars	forks	license	created	pushed	archived	description
+xingkongliang/skills-manager	8176	683	MIT	2026-03-02	2026-12-20	-	A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code,
+qufei1993/skills-hub	1936	216	MIT	2026-01-25	2026-12-20	-	A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ gl
+jiweiyeah/Skills-Manager	1078	65	MIT	2026-02-06	2026-09-10	-	Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Clau
+Dimillian/CodexSkillManager	1376	73	MIT	2026-01-07	2026-01-18	-	macOS app to manage your Codex skills
+luongnv89/asm	980	84	MIT	2026-03-11	2026-12-18	-	The universal skill manager for AI coding agents.
+enulus/OpenPackage	620	33	Apache-2.0	2025-10-15	2026-05-29	-	The open, universal, coding agent skills, agents, rules, and commands organizer and package manager.
+MichengAI/dsh-skills-manager	690	48	Apache-2.0	2026-08-15	2026-12-19	-	DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills 
+liuxingqitd/skills-hub	83	21	MIT	2026-05-10	2026-08-31	-	A local dashboard to manage AI coding agent skills — sync, install, and organize skills across OpenClaw, Curso
+tddworks/SkillsManager	221	28	NONE	2026-01-08	2026-05-28	-	A macOS application for discovering, browsing, and installing skills for AI coding assistants. Manage skills f
+shenysun/skills-manager	225	6	MIT	2026-08-26	2026-11-04	-	CLI-first hub for agent skills: one npx install, manage in chat, distribute to 70+ agents
+refly-ai/refly	7604	738	NOASSERTION	2024-02-19	2026-11-02	-	The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex 
+NanmiCoder/cc-haha	15889	8612	NOASSERTION	2026-03-31	2026-12-19	-	本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H
+OpenCoworkAI/open-cowork	2315	333	MIT	2026-01-13	2026-10-20	-	Open-source AI agent desktop app for Windows & macOS. One-click install Claude Code, MCP tools, and Skills — w
+davila7/claude-code-templates	35136	4427	MIT	2025-07-04	2026-12-20	-	Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and m
+anthropics/skills	210048	24577	NONE	2025-09-22	2026-12-17	-	Public repository for Agent Skills
+tripleyak/SkillForge	922	91	MIT	2025-12-30	2026-07-29	-	A skill creator that proves its skills work. Evidence-driven skill creation for Claude Code and Codex: baselin
+alirezarezvani/claude-code-skill-factory	929	182	MIT	2025-10-21	2025-11-12	-	Claude Code Skill Factory — A powerful open-source toolkit for building and deploying production-ready Claude 
+YangYuHou/github-skill-forge	1088	155	NONE	2026-01-22	2026-01-22	-	一个"制造技能的技能"。这个工具自动化了将任意 GitHub 仓库转换为标准化技能的全过程，是扩展 AI Agent 能力的核心工具。
+antongulin/opencode-skill-creator	208	27	Apache-2.0	2026-04-09	2026-12-15	-	Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic's sk
+FrancyJGLisboa/agent-skills-platform	2421	266	MIT	2025-10-18	2026-09-15	-	Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, 
+vercel-labs/skills	44361	4010	MIT	2026-01-14	2026-12-17	-	The open agent skills tool - npx skills
+langfuse/langfuse	38847	4503	NOASSERTION	2023-05-18	2026-12-20	-	🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, bu

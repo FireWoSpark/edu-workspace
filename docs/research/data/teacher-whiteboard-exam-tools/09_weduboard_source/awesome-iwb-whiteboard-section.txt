@@ -1,0 +1,164 @@
+✏️ 屏幕批注与白板软件
+| 名称 | 开发者 |
+| 🥈 ~~[Ink Canvas](#ink-canvas)~~ | &nbsp; WXRIW |
+| 🥈 [Ink Canvas Plus](#ink-canvas-plus) | &nbsp; Clover Yan |
+| 🥇 [Ink Canvas Artistry](#ink-canvas-artistry) | &nbsp; WuChanging |
+| 🥈 [智绘教Inkeys](#智绘教inkeys) | &nbsp; Alan-CRL |
+| 🥈 [ICC-CE](#icc-ce) | &nbsp; CJKmkp |
+| 🔴 [InkCanvasForClass](#inkcanvasforclass) | &nbsp; segf4ultk1nger |
+| 🔴 [ICC-Re](#icc-re) | &nbsp; LiuYan-xwx |
+| [ppInk](#ppink) | &nbsp; pubpub-zz |
+| [Ink Canvas Better](#ink-canvas-better) | &nbsp; BaiYang2238 |
+| [ShowWrite视频展台](#showwrite视频展台) | &nbsp; wwcrdrvf6u |
+| 🔴 [LanStartWrite](#lanstartwrite) | &nbsp; wwiinnddyy |
+###
+
+### Ink Canvas
+!Hot!
+![stars](https://github.com/WXRIW/Ink-Canvas/stargazers)
+![forks](https://github.com/WXRIW/Ink-Canvas/forks)
+![Watchers](https://github.com/WXRIW/Ink-Canvas/watchers)
+![Downloads](https://github.com/WXRIW/Ink-Canvas/releases)
+![GitHub Issues](https://github.com/WXRIW/Ink-Canvas/issues)
+![GitHub Discussions](https://github.com/WXRIW/Ink-Canvas/discussions)
+![Created At](https://github.com/WXRIW/Ink-Canvas)
+![GitHub Last Commit](https://github.com/WXRIW/Ink-Canvas/commits/master)
+![GitHub Language Count](https://github.com/WXRIW/Ink-Canvas)
+![GitHub Top Language](https://github.com/WXRIW/Ink-Canvas)
+!GitHub License
+![交流群](https://jq.qq.com/?_wv=1027&k=NvlM1Rgg)
+
+### Ink Canvas Plus
+!Hot!
+![stars](https://github.com/clover-yan/Ink-Canvas-Plus/stargazers)
+![forks](https://github.com/clover-yan/Ink-Canvas-Plus/forks)
+![Watchers](https://github.com/clover-yan/Ink-Canvas-Plus/watchers)
+![Downloads](https://github.com/clover-yan/Ink-Canvas-Plus/releases)
+![GitHub Issues](https://github.com/clover-yan/Ink-Canvas-Plus/issues)
+![GitHub Discussions](https://github.com/clover-yan/Ink-Canvas-Plus/discussions)
+![创建d At](https://github.com/clover-yan/Ink-Canvas-Plus)
+![GitHub Last Commit](https://github.com/clover-yan/Ink-Canvas-Plus/commits/master)
+![GitHub Language Count](https://github.com/clover-yan/Ink-Canvas-Plus)
+![GitHub Top Language](https://github.com/clover-yan/Ink-Canvas-Plus)
+!GitHub License
+![交流群](https://qm.qq.com/q/sm7fH0QH6w)
+
+### Ink Canvas Artistry
+!banner
+!Hot!
+![stars](https://github.com/InkCanvas/Ink-Canvas-Artistry/stargazers)
+![forks](https://github.com/InkCanvas/Ink-Canvas-Artistry/forks)
+![Watchers](https://github.com/InkCanvas/Ink-Canvas-Artistry/watchers)
+![Downloads](https://github.com/InkCanvas/Ink-Canvas-Artistry/releases)
+![GitHub Issues](https://github.com/InkCanvas/Ink-Canvas-Artistry/issues)
+![GitHub Discussions](https://github.com/InkCanvas/Ink-Canvas-Artistry/discussions)
+![Created At](https://github.com/InkCanvas/Ink-Canvas-Artistry)
+![GitHub Last Commit](https://github.com/InkCanvas/Ink-Canvas-Artistry/commits/master)
+![GitHub Language Count](https://github.com/InkCanvas/Ink-Canvas-Artistry)
+![GitHub Top Language](https://github.com/InkCanvas/Ink-Canvas-Artistry)
+!GitHub License
+
+### 智绘教Inkeys
+!banner
+!banner
+!Hot!
+![stars](https://github.com/Alan-CRL/Inkeys/stargazers)
+![forks](https://github.com/Alan-CRL/Inkeys/forks)
+![Watchers](https://github.com/Alan-CRL/Inkeys/watchers)
+![Downloads](https://github.com/Alan-CRL/Inkeys/releases)
+![GitHub Issues](https://github.com/Alan-CRL/Inkeys/issues)
+![GitHub Discussions](https://github.com/Alan-CRL/Inkeys/discussions)
+![Created At](https://github.com/Alan-CRL/Inkeys)
+![GitHub Last Commit](https://github.com/Alan-CRL/Inkeys/commits/master)
+![GitHub Language Count](https://github.com/Alan-CRL/Inkeys)
+![GitHub Top Language](https://github.com/Alan-CRL/Inkeys)
+
+### ICC-CE
+!banner
+!New!
+![stars](https://github.com/InkCanvasForClass/community/stargazers)
+![forks](https://github.com/InkCanvasForClass/community/forks)
+![Watchers](https://github.com/InkCanvasForClass/community/watchers)
+![Downloads](https://github.com/InkCanvasForClass/community/releases)
+![GitHub Issues](https://github.com/InkCanvasForClass/community/issues)
+![GitHub Discussions](https://github.com/InkCanvasForClass/community/discussions)
+![创建d At](https://github.com/InkCanvasForClass/community)
+![GitHub Last Commit](https://github.com/InkCanvasForClass/community/commits/master)
+![GitHub Language Count](https://github.com/InkCanvasForClass/community)
+![GitHub Top Language](https://github.com/InkCanvasForClass/community)
+!GitHub License
+
+### ICC-Re
+![stars](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/stargazers)
+![forks](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/forks)
+![Watchers](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/watchers)
+![Downloads](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/releases)
+![GitHub Issues](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/issues)
+![GitHub Discussions](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/discussions)
+![Created At](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered)
+![GitHub Last Commit](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered/commits/master)
+![GitHub Language Count](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered)
+![GitHub Top Language](https://github.com/LiuYan-xwx/InkCanvasForClass-Remastered)
+!GitHub License
+InkCanvasForClass-Remastered是由开发者 LiuYan-xwx 发起的一个开源教学辅助工具。它主要基于 InkCanvasForClass (ICC) 进行重构和功能增强，旨在为教师、讲师或演示者提供一个更现代化、更高效的屏幕批注和教学演示工具。
+🏷 **关键词**：
+
+### ppInk
+!banner
+![stars](https://github.com/pubpub-zz/ppInk/stargazers)
+![forks](https://github.com/pubpub-zz/ppInk/forks)
+![Watchers](https://github.com/pubpub-zz/ppInk/watchers)
+![Downloads](https://github.com/pubpub-zz/ppInk/releases)
+![GitHub Issues](https://github.com/pubpub-zz/ppInk/issues)
+![GitHub Discussions](https://github.com/pubpub-zz/ppInk/discussions)
+![Created At](https://github.com/pubpub-zz/ppInk)
+![GitHub Last Commit](https://github.com/pubpub-zz/ppInk/commits/master)
+![GitHub Language Count](https://github.com/pubpub-zz/ppInk)
+![GitHub Top Language](https://github.com/pubpub-zz/ppInk)
+!GitHub License
+> forked from geovens/gInk
+
+### Ink Canvas Better
+![stars](https://github.com/BaiYang2238/Ink-Canvas-Better/stargazers)
+![forks](https://github.com/BaiYang2238/Ink-Canvas-Better/forks)
+![Watchers](https://github.com/BaiYang2238/Ink-Canvas-Better/watchers)
+![Downloads](https://github.com/BaiYang2238/Ink-Canvas-Better/releases)
+![GitHub Issues](https://github.com/BaiYang2238/Ink-Canvas-Better/issues)
+![GitHub Discussions](https://github.com/BaiYang2238/Ink-Canvas-Better/discussions)
+![创建d At](https://github.com/BaiYang2238/Ink-Canvas-Better)
+![GitHub Last Commit](https://github.com/BaiYang2238/Ink-Canvas-Better/commits/master)
+![GitHub Language Count](https://github.com/BaiYang2238/Ink-Canvas-Better)
+![GitHub Top Language](https://github.com/BaiYang2238/Ink-Canvas-Better)
+!GitHub License
+> 此项目已迁移至新仓库，开发交由ThreeMonthAgo负责，Awesome-Iwb 将在新仓库准备好后更新内容。以下内容以旧版为准。点此前往新仓库。
+Ink Canvas Better 是一款基于 InkCanvas/Ink-Canvas-Artistry 开发的 Windows 画板应用，使用 WPF/C# 构建。它在原版 Ink Canvas 的基础上进行了优化和改进，移除了一些非核心功能（如点名工具和计时器），专注于提供更流畅的绘图体验和更简洁的界面。该软件支持多种绘图工具和图层管理功能，适合教学、会议和设计等多种用途。
+
+### ShowWrite视频展台
+![stars](https://github.com/SECTL/ShowWrite/stargazers)
+![forks](https://github.com/SECTL/ShowWrite/forks)
+![Watchers](https://github.com/SECTL/ShowWrite/watchers)
+![Downloads](https://github.com/SECTL/ShowWrite/releases)
+![GitHub Issues](https://github.com/SECTL/ShowWrite/issues)
+![GitHub Discussions](https://github.com/SECTL/ShowWrite/discussions)
+![Created At](https://github.com/SECTL/ShowWrite)
+![GitHub Last Commit](https://github.com/SECTL/ShowWrite/commits/master)
+![GitHub Language Count](https://github.com/SECTL/ShowWrite)
+![GitHub Top Language](https://github.com/SECTL/ShowWrite)
+!GitHub License
+![交流群](https://qm.qq.com/q/nNpEuIVfwe)
+ShowWrite 是一款为视频展台、直播教学等场景设计的软件，支持视频展台功能（如文档展台、实物展台等）、屏幕批注、画面录制等功能，能够实现希沃展台与希沃系统的无缝对接，提升教学互动体验。
+
+### LanStartWrite
+![stars](https://github.com/wwiinnddyy/LanStartWrite/stargazers)
+![forks](https://github.com/wwiinnddyy/LanStartWrite/forks)
+![Watchers](https://github.com/wwiinnddyy/LanStartWrite/watchers)
+![Downloads](https://github.com/wwiinnddyy/LanStartWrite/releases)
+![GitHub Issues](https://github.com/wwiinnddyy/LanStartWrite/issues)
+![GitHub Discussions](https://github.com/wwiinnddyy/LanStartWrite/discussions)
+![Created At](https://github.com/wwiinnddyy/LanStartWrite)
+![GitHub Last Commit](https://github.com/wwiinnddyy/LanStartWrite/commits/master)
+![GitHub Language Count](https://github.com/wwiinnddyy/LanStartWrite)
+![GitHub Top Language](https://github.com/wwiinnddyy/LanStartWrite)
+!GitHub License
+**LanStartWrite** 是一款基于 Electron 的书写应用（采用vibe coding），其集成了高性能书写画布、智能图形识别与强大的 `.lanmod` 插件系统。支持白板创作与透明批注双模式切换，旨在为用户提供极致流畅的数字化书写与教学演示体验。（项目处于起步阶段，请评估后使用）
+🏷 **关键词**：

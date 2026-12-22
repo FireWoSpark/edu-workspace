@@ -1,0 +1,70 @@
+01	A 剪辑器	repo	112	20	capcut alternative
+02	A 剪辑器	repo	494	20	video editor mcp
+03	A 剪辑器	repo	156	20	capcut mcp
+04	A 剪辑器	repo	26	20	剪映 mcp
+05	A 剪辑器	repo	195	20	premiere mcp
+06	A 剪辑器	repo	200	20	davinci resolve mcp
+07	A 剪辑器	repo	1682	20	video editing agent
+08	A 剪辑器	repo	2294	20	video editing skill
+09	A 剪辑器	repo	544	20	剪辑 skill
+10	A 剪辑器	repo	4596	20	AI video editor
+11	A 剪辑器	repo	884	20	open source video editor
+12	A 剪辑器	repo	40	20	text-based video editing
+13	A 剪辑器	repo	499	20	video editor rust
+14	A 剪辑器	repo	27	20	nonlinear video editor
+15	A 剪辑器	repo	726	20	timeline mcp
+16	B 音频	repo	407	20	vocal remover
+17	B 音频	repo	499	20	music source separation
+18	B 音频	repo	880	20	stem separation
+19	B 音频	repo	3937	20	speech enhancement
+20	B 音频	repo	755	20	audio denoising
+21	B 音频	repo	272	20	人声分离
+22	C 听写与字幕	repo	82600	20	whisper
+23	C 听写与字幕	repo	1605	20	whisperx
+24	C 听写与字幕	repo	7816	20	faster-whisper
+25	C 听写与字幕	repo	2996	20	whisper subtitles
+26	C 听写与字幕	repo	140	20	lyrics transcription
+27	C 听写与字幕	repo	573	20	forced alignment
+28	C 听写与字幕	repo	759	20	video translation dubbing
+29	C 听写与字幕	repo	1773	20	subtitle generator
+30	C 听写与字幕	repo	1401	20	字幕 生成
+31	D 找画面	repo	1199	20	video semantic search
+32	D 找画面	repo	541	20	CLIP video search
+33	D 找画面	repo	1384	20	video search engine
+34	D 找画面	repo	703	20	highlight detection video
+35	D 找画面	repo	3393	20	auto clip
+36	D 找画面	repo	703	20	video highlight detection
+37	D 找画面	repo	152	20	video moment retrieval
+38	D 找画面	repo	30767	20	emotion recognition
+39	D 找画面	repo	9385	20	video captioning
+40	E 画面	repo	829	20	video stabilization
+41	E 画面	repo	112	20	gyroflow
+42	E 画面	repo	994	20	video super resolution
+43	E 画面	repo	588	20	video frame interpolation
+44	E 画面	repo	210	20	slow motion video
+45	E 画面	repo	2199	20	low light enhancement
+46	E 画面	repo	471	20	video denoising
+47	E 画面	repo	129	20	auto reframe
+48	E 画面	repo	3806	20	video object tracking
+49	E 画面	repo	467	20	face restoration
+50	E 画面	repo	256	20	补帧
+51	E 画面	repo	163	20	视频 超分
+52	F 节拍与同步	repo	1133	20	beat detection
+53	F 节拍与同步	repo	1944	20	beat tracking
+54	F 节拍与同步	repo	1419	20	audio sync video
+55	F 节拍与同步	repo	93	20	multicam sync
+56	F 节拍与同步	repo	469	20	music video editor
+57	F 节拍与同步	repo	2908	20	卡点
+58	G 中文与场景	repo	865	20	自动剪辑
+59	G 中文与场景	repo	259	20	智能剪辑
+60	G 中文与场景	repo	267	20	剪辑 agent
+61	G 中文与场景	repo	205	20	concert video
+62	H 只搜README	readme	1557	20	"concert" in:readme "setlist"
+63	H 只搜README	readme	232	20	"multi-cam" in:readme sync audio
+64	H 只搜README	readme	2641	20	"MCP" in:readme "video editor" timeline
+65	H 只搜README	readme	111	20	"演唱会" in:readme 剪辑
+66	H 只搜README	readme	502	20	"slow motion" in:readme "frame interpolation"
+67	H 只搜README	readme	571	20	"beat" in:readme "auto edit"
+68	I 代码	code	9392	50	filename:SKILL.md 剪辑
+69	I 代码	code	69760	50	filename:SKILL.md video editing
+70	I 代码	code	44864	50	filename:SKILL.md ffmpeg edit

@@ -1,0 +1,15 @@
+bytes 115984 | 正文取自 article | 段落 9 | 字数约 645 | 主题词 10
+标题: Am I a Forward Deployed Engineer? - Wanjiko
+描述: Maybe. Probably not. But you might be. Take the Quiz
+站点:  | 作者线索: Wanjiko | 发布时间字段: -
+日期(最早~最新): 2025-08-28 ~ 2026-03-15
+标题层级(3): h1:Am I a Forward Deployed Engineer? | h2:Am I a Forward Deployed Engineer? | h3:Maybe. Probably not. But you might be.
+   Am I a Forward Deployed Engineer? Maybe. Probably not. But you might be. Take the Quiz
+   Prior Context — Issue 02 I’ve been doing a lot of reflecting on my job lately. Not in a crisis way. More in a “wait, does this role I’m doing have a name now?” kind of way. It is impossible to not have stumbled across the term For
+   1. Have you ever fixed a customer’s problem in a live environment while also mentally filing a product feedback ticket in your head?
+   2. Do you regularly translate between what a customer says they want and what they actually need — and ship accordingly?
+   3. Have you been in a meeting where you were simultaneously the most technical person and the one responsible for making it make sense to everyone else?
+   4. Does your work sit somewhere between “we built the product” and “we sold the product” — in the place where it actually has to work?
+   5. Has anyone ever described your role by listing three other roles?
+   If you answered yes to three or more: you might be a forward deployed engineer. Your company might just call it something else. Nomenclature has always interested me.
+   I am not a Forward Deployed Engineer, I’m a Ai Architect which is a type Solutions Architect. But I also do developer advocacy, so I may also be a developer advocate?Overall, role names are interesting and can look so different at

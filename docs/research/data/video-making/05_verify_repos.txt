@@ -1,0 +1,106 @@
+          97978   8051   12.2  3b1b/manim                                     push 2026-09-09  created 2015-03-22  -        MIT         Animation engine for explanatory math v
+          44605   3689   12.1  ManimCommunity/manim                           push 2026-12-21  created 2020-05-19  -        MIT         A community-maintained Python framework
+          80620   7108   11.3  remotion-dev/remotion                          push 2026-12-20  created 2020-06-23  -        NOASSERTION 🎥      Make videos programmatically wit
+          47368   2457   19.3  mifi/lossless-cut                              push 2026-12-16  created 2016-10-30  -        GPL-2.0     The swiss army knife of lossless video/
+          28805   3519    8.2  jub0t/Concat                                   push 2026-12-20  created 2026-08-25  -        AGPL-3.0    The open-source CapCut alternative (wit
+          28101   2398   11.7  NickeManarin/ScreenToGif                       push 2026-12-19  created 2016-08-02  -        MS-PL       🎬 ScreenToGif allows you to record a se
+          26905   2688   10.0  CapSoftware/Cap                                push 2026-12-20  created 2023-11-17  -        NOASSERTION Open source Loom alternative. Beautiful
+          21447   1091   19.7  motion-canvas/motion-canvas                    push 2026-07-02  created 2022-08-03  -        MIT         Visualize Your Ideas With Code
+          20169   7934    2.5  storytold/filmcraft                            push 2026-12-20  created 2026-09-30  -        Apache-2.0  FilmCraft: An open-source, nonlinear vi
+          19112   1570   12.2  alyssaxuu/screenity                            push 2026-11-25  created 2020-11-01  -        GPL-3.0     The free and privacy-friendly screen re
+          19455    902   21.6  wulkano/Kap                                    push 2024-11-12  created 2016-08-10  -        MIT         An open-source screen recorder built wi
+          16008   1636    9.8  mltframework/shotcut                           push 2026-12-20  created 2012-04-23  -        GPL-3.0     cross-platform (Qt), open-source (GPLv3
+          15371   2226    6.9  Zulko/moviepy                                  push 2026-08-26  created 2013-08-12  -        MIT         Video editing with Python
+          14874   1173   12.7  palmier-io/palmier-pro                         push 2026-12-17  created 2026-04-07  -        GPL-3.0     macOS video editor built for AI
+           9174    625   14.7  olive-editor/olive                             push 2024-12-05  created 2017-12-25  -        GPL-3.0     Free open-source non-linear video edito
+           9777    712   13.7  getopenscreen/openscreen                       push 2026-12-20  created 2026-03-14  -        MIT         Record your screen, ship a demo. Free a
+           7887    837    9.4  mli/autocut                                    push 2026-12-21  created 2022-10-28  -        Apache-2.0  用文本编辑器剪视频
+比例异常    7389    285   25.9  dmtrKovalenko/fframes                          push 2026-12-19  created 2021-11-22  -        MIT         programmatic video rendering framework tha
+           6533    850    7.7  WyattBlue/auto-editor                          push 2026-12-19  created 2020-04-30  -        Unlicense   Effort free video editing!
+           6962    882    7.9  OpenShot/openshot-qt                           push 2026-12-12  created 2015-06-01  -        NOASSERTION OpenShot Video Editor is an award-winni
+           6359    624   10.2  KDE/kdenlive                                   push 2026-12-21  created 2015-09-18  -        GPL-3.0     Free and open source video editor, base
+           5685    404   14.1  mifi/editly                                    push 2025-05-12  created 2020-04-15  -        MIT         Slick, declarative command line video e
+           5039    621    8.1  nexu-io/html-video                             push 2026-11-17  created 2026-05-27  -        Apache-2.0  Programmatic video for coding agents — 
+           5330    767    6.9  GuanYixuan/pyJianYingDraft                     push 2026-10-14  created 2024-07-17  -        Apache-2.0  轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/
+           4293    233   18.4  midrender/revideo                              push 2026-07-15  created 2024-03-11  -        MIT         Create Videos with Code
+           3693    343   10.8  diffusionstudio/editor                         push 2026-10-18  created 2026-07-07  -        MPL-2.0     The VS Code of video editing, built for
+           3419    354    9.7  AIEraDev/Clypra                                push 2026-12-21  created 2026-04-26  -        MIT         A hardware-accelerated video editor bui
+          70028  15069    4.6  FFmpeg/FFmpeg                                  push 2026-12-21  created 2011-04-14  -        NOASSERTION Mirror of https://git.ffmpeg.org/ffmpeg
+          15404   1444   10.7  SubtitleEdit/subtitleedit                      push 2026-12-21  created 2014-02-03  -        MIT         the subtitle editor :)
+          16834   1466   11.5  WEIFENG2333/VideoCaptioner                     push 2026-09-12  created 2024-10-31  -        GPL-3.0     🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字
+          23573   1767   13.3  chidiwilliams/buzz                             push 2026-12-21  created 2022-09-24  -        MIT         Buzz transcribes and translates audio o
+           6720    810    8.3  modelscope/FunClip                             push 2026-12-21  created 2023-05-17  -        MIT         FunASR-powered video transcription, sub
+           6841   1052    6.5  Augani/openreel-video                          push 2026-12-18  created 2026-01-19  -        MIT         OpenReel Video - Professional browser-b
+         111209  10404   10.7  heygen-com/hyperframes                         push 2026-12-21  created 2026-03-10  -        Apache-2.0  Open-source AI video editor: edit your 
+         152255  18364    8.3  Comfy-Org/ComfyUI                              push 2026-12-21  created 2023-01-17  -        GPL-3.0     The most powerful and modular diffusion
+         150057  24261    6.2  harry0703/MoneyPrinterTurbo                    push 2026-12-21  created 2024-03-11  -        MIT         利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Gene
+          90080  12338    7.3  OpenMontageInc/OpenMontage                     push 2026-12-18  created 2026-03-29  -        AGPL-3.0    Create and edit videos with AI agents. 
+          39619   7630    5.2  Anil-matcha/Open-Generative-AI                 push 2026-12-20  created 2023-05-09  -        MIT         Uncensored AI Image & Video Generator —
+          38659   3224   12.0  webadderallorg/Recordly                        push 2026-12-20  created 2026-03-12  -        AGPL-3.0    Create polished demo videos without edi
+          33272   3993    8.3  hypit-ai/hypit                                 push 2026-12-20  created 2026-07-29  -        NOASSERTION Clone any viral video with AI agents. N
+          32751   3490    9.4  FujiwaraChoki/MoneyPrinterV2                   push 2026-09-15  created 2024-02-12  -        AGPL-3.0    Automate the process of making money on
+          32598   3744    8.7  browser-use/video-use                          push 2026-10-08  created 2026-04-12  -        MIT         Edit videos with coding agents
+          31022   4473    6.9  ATH-MaaS/Pixelle-Video                         push 2026-06-14  created 2025-11-07  -        Apache-2.0  🚀 AI 全自动短视频引擎 | AI Fully Automated Shor
+          29403   3182    9.2  invoke-ai/InvokeAI                             push 2026-12-21  created 2022-08-17  -        Apache-2.0  Invoke is a leading creative engine tha
+          24934   4564    5.5  HBAI-Ltd/Toonflow-app                          push 2026-12-19  created 2026-01-29  -        MIT         短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、
+          24721   3155    7.8  zhouxiaoka/autoclip                            push 2026-12-21  created 2025-07-08  -        MIT         AutoClip｜The open-source OpusClip alter
+          24612   1928   12.8  latent-spaces/brag                             push 2026-12-16  created 2026-06-16  -        MIT         You built it. Now brag. Turn the projec
+          20729   2918    7.1  JuneYaooo/rea-video                            push 2026-12-19  created 2026-10-29  -        Apache-2.0  Reverse-engineer any video, shot by sho
+          20497   2058   10.0  nexu-io/openmotion                             push 2026-12-21  created 2026-05-11  -        Apache-2.0  The open-source Claude Motion & CapCut 
+          15120   3252    4.6  waooAI/waoowaoo                                push 2026-09-21  created 2026-01-22  -        NOASSERTION 首家工业级全流程 AI 影视生产平台。Industry-first profe
+          13524   2058    6.6  HKUDS/ViMax                                    push 2026-12-18  created 2025-03-30  -        MIT         "ViMax: Agentic Video Generation (Direc
+          12171   1646    7.4  linyqh/NarratoAI                               push 2026-10-24  created 2024-08-12  -        MIT         利用 AI 大模型，一键解说并剪辑视频
+          11812   1850    6.4  wide-trace/open-higgsfield                     push 2026-09-17  created 2026-08-26  -        none        A studio for image and video generation
+          11013   1135    9.7  openfilm/openfilm                              push 2026-12-20  created 2026-10-04  -        MIT         The open source AI video agent: turns a
+          10728   2296    4.7  mutonby/openshorts                             push 2026-12-20  created 2025-12-19  -        MIT         Open source AI clip generator: turns lo
+          10015   1279    7.8  PurpleDoubleD/locally-uncensored               push 2026-12-20  created 2026-03-24  -        AGPL-3.0    The all-in-one local AI studio for your
+          13410   2072    6.5  deepbeepmeep/WanGP                             push 2026-12-21  created 2025-02-27  -        NOASSERTION A fast AI Video Generator for the GPU P
+           7719   1505    5.1  ArcReel/ArcReel                                push 2026-12-21  created 2026-02-07  -        AGPL-3.0    AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道
+           7736   1307    5.9  Forget-C/Jellyfish                             push 2026-12-15  created 2026-03-06  -        Apache-2.0  开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视
+           7466   1270    5.9  ddean2009/MoneyPrinterPlus                     push 2025-03-07  created 2024-05-09  -        GPL-3.0     AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小
+           7461    517   14.4  PopostAI/popost                                push 2026-12-20  created 2026-11-19  -        NOASSERTION Remake viral videos and image posts wit
+           7080    836    8.5  yi1108/printfilm                               push 2026-12-11  created 2026-09-10  -        MIT         PRINTFILM: AI short-video marketing and
+           6849   1275    5.4  Anil-matcha/AI-Youtube-Shorts-Generator        push 2026-12-18  created 2024-06-28  -        MIT         Open-source alternative to Opus Clip, V
+           6516    887    7.3  YILS-LIN/short-video-factory                   push 2026-12-18  created 2025-07-09  -        AGPL-3.0    一键生成产品营销与泛内容短视频，AI批量自动剪辑，高颜值跨平台桌面端工具 On
+           5555   1024    5.4  dramaclaw/dramaclaw                            push 2026-12-18  created 2026-03-27  -        NOASSERTION A general-purpose AIGC video engine: sc
+           3711    578    6.4  0xsline/OpenChatCut                            push 2026-12-21  created 2026-07-15  -        AGPL-3.0    Open-source, local-first conversational
+          31441   4211    7.5  lemomo-ai/lemo-opuscar                         push 2026-11-26  created 2026-09-26  -        NOASSERTION A toolbox of film styles made in code f
+          15149   1737    8.7  krillinai/OpenCreator                          push 2026-12-21  created 2024-12-17  -        Apache-2.0  Formerly KrillinAI, VideoTranslation an
+          20156   2541    7.9  jianchang512/pyvideotrans                      push 2026-12-20  created 2023-10-02  -        GPL-3.0     Translate the video from one language t
+          19732   2184    9.0  Huanshere/VideoLingo                           push 2026-12-17  created 2024-08-09  -        Apache-2.0  Netflix-level subtitle cutting, transla
+          11352   2656    4.3  basketikun/infinite-canvas                     push 2026-12-19  created 2026-05-18  -        MIT         面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、
+           6877    730    9.4  kijai/ComfyUI-WanVideoWrapper                  push 2026-11-13  created 2025-02-25  -        Apache-2.0  
+          16866   2891    5.8  duixcom/Duix-Avatar                            push 2026-04-21  created 2024-12-24  -        NOASSERTION 🚀 Truly open-source AI avatar(digital h
+           8276   1207    6.9  RayVentura/ShortGPT                            push 2025-02-10  created 2023-06-27  -        MIT         🚀🎬 ShortGPT - Experimental AI framework
+           6476    508   12.7  shinyobjectz/raea                              push 2026-12-19  created 2026-10-18  -        NOASSERTION Render Anything Engine: tell your AI wh
+          20422   2900    7.0  Wan-Video/Wan2.2                               push 2026-09-21  created 2025-07-28  -        Apache-2.0  Wan: Open and Advanced Large-Scale Vide
+          17766   4316    4.1  Wan-Video/Wan2.1                               push 2026-03-05  created 2025-02-25  -        Apache-2.0  Wan: Open and Advanced Large-Scale Vide
+          12951   1443    9.0  Tencent-Hunyuan/HunyuanVideo                   push 2026-10-08  created 2024-11-28  -        NOASSERTION HunyuanVideo: A Systematic Framework Fo
+           4639    263   17.6  Tencent-Hunyuan/HunyuanVideo-1.5               push 2026-04-10  created 2025-11-20  -        NOASSERTION HunyuanVideo-1.5: A leading lightweight
+          11782   1311    9.0  Lightricks/LTX-Video                           push 2026-11-02  created 2024-11-20  -        Apache-2.0  Official repository for LTX-Video
+          30004   3122    9.6  hpcaitech/Open-Sora                            push 2026-04-09  created 2024-02-20  -        Apache-2.0  Open-Sora: Democratizing Efficient Vide
+          13413   1431    9.4  zai-org/CogVideo                               push 2025-11-04  created 2022-05-29  -        Apache-2.0  text and image to video generation: Cog
+          28147   2558   11.0  Vincentwei1021/video-shotcraft                 push 2026-12-21  created 2026-07-19  -        Apache-2.0  AI video skill for Claude Code & Codex 
+          18209   1384   13.2  kajisho5/ffmpeg-skill                          push 2026-12-19  created 2026-09-03  -        MIT         Local video editor for coding agents: 4
+          12914   2140    6.0  doorlessai/stickman-video-director             push 2026-12-20  created 2026-08-03  -        MIT         AI Agent Skill (Claude Code, Codex & mo
+           9893   1134    8.7  remotion-dev/skills                            push 2026-12-14  created 2026-01-19  -        none        Agent Skills
+           6060    956    6.3  zenstory-ai/drama-skills                       push 2026-12-21  created 2026-07-16  -        MIT         AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生
+           5325    531   10.0  scenario-labs/skills                           push 2026-12-20  created 2026-08-12  -        MIT         Get production-ready images, video, aud
+           4599    718    6.4  doorlessai/explainer-video                     push 2026-12-20  created 2026-12-06  -        MIT         Recreate the visual styles of 100+ vira
+           4201    538    7.8  Vincentwei1021/anything2explainer              push 2026-12-21  created 2026-09-08  -        NOASSERTION Topic in, narrated explainer video out.
+           2235    395    5.7  higgsfield-ai/skills                           push 2026-12-06  created 2026-04-09  -        MIT         
+            848    116    7.3  inference-sh/skills                            push 2026-12-17  created 2026-01-31  -        none        inference.sh Agent skills for using our
+         112811   7769   14.5  tt-a1i/archify                                 push 2026-12-21  created 2026-04-15  -        Apache-2.0  Turn any idea, plan, or codebase into a
+           3456    413    8.4  iart-ai/motion-skills                          push 2026-12-09  created 2026-06-22  -        MIT         56 open-source skills that teach your A
+           3886    469    8.3  bangtutorial/bang-motion                       push 2026-09-15  created 2026-09-05  -        MIT         Agent skill for browser motion graphics
+           3701    813    4.6  nateherkai/herk-edit-kit                       push 2026-10-14  created 2026-04-18  -        NOASSERTION Herk Edit Kit by Nate Herk: edit videos
+           3694    474    7.8  Alisa0808/vox-director                         push 2026-10-05  created 2026-07-10  -        MIT         Turn one topic into a finished Vox-styl
+           4089    404   10.1  zhuyansen/awesome-claude-video-skills          push 2026-12-20  created 2026-09-27  -        NOASSERTION Open-source skills and toolkits that le
+           3622    421    8.6  UnderleveledBuilder/awesome-short-drama-skills push 2026-12-21  created 2026-10-13  -        CC0-1.0     AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedan
+           4021    503    8.0  lixiaoxiao9888-create/manju-laoli-skill        push 2026-12-14  created 2026-08-15  -        MIT         🎬 漫剧老李 · AIGC 短剧/漫剧全流程 Skill（V8.2.0-SLI
+           2921    290   10.1  Vincentwei1021/video-talkcraft                 push 2026-12-21  created 2026-08-22  -        NOASSERTION Agent skill that turns Claude Code / Co
+           2887    418    6.9  LearnPrompt/awesome-seedance                   push 2026-12-21  created 2026-08-26  -        MIT         🎬 Evidence-led Seedance 2.5 / 2.0 promp
+           3106    406    7.7  liangdabiao/Seedance2-Storyboard-Generator     push 2026-12-18  created 2026-02-16  -        none        一句话：试错成本越来越高，提示词的重要性从来没有像今天这样大。Seedance
+           3092    323    9.6  songguoxs/seedance-prompt-skill                push 2026-02-12  created 2026-02-12  -        none        Seedance 2.0 prompt skill，使用该Skill生成See
+            613     99    6.2  heygen-com/skills                              push 2026-12-08  created 2026-01-22  -        MIT         HeyGen AI agent skills — avatar creatio
+             17      6    2.8  runcomfy-com/skills                            push 2026-11-05  created 2026-05-18  -        MIT         Agent skills for RunComfy — model-pinne

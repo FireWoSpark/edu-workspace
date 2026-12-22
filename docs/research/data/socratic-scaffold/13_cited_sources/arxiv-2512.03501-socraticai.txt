@@ -1,0 +1,207 @@
+
+SocraticAI: Transforming LLMs into Guided CS Tutors Through Scaffolded Interaction
+Skip to main content
+Report GitHub Issue
+ ×
+ Title:
+Content selection saved. Describe the issue below:
+ Description:
+ Submit without GitHub
+ Submit in GitHub
+ Why HTML?
+ Report Issue
+ Back to Abstract
+ Download PDF
+ Contents
+ Reading mode
+ Colour theme
+Abstract
+1 Area and Context
+2 Best Practice
+3 Justification
+4 Outcomes
+5 Insights
+6 Conclusion
+7 Suggestions for Others
+References
+ License: CC BY 4.0
+arXiv:2512.03501v1 [cs.CY] 03 Dec 2025
+SocraticAI: Transforming LLMs into Guided CS Tutors Through Scaffolded Interaction
+Karthik Sunil
+Aalok Thakkar
+Affiliation: Ashoka University
+E-mail {karthik.sunil_ug25, thakkar}@ashoka.edu.in
+Abstract
+We present SocraticAI, a scaffolded AI tutoring system that integrates large language models (LLMs) into undergraduate Computer Science education through structured constraints rather than prohibition. The system enforces well-formulated questions, reflective engagement, and daily usage limits while providing Socratic dialogue scaffolds. Unlike traditional AI bans, our approach cultivates responsible and strategic AI interaction skills through technical guardrails including authentication, query validation, structured feedback, and RAG-based course grounding. Initial deployment demonstrates that students progress from vague help-seeking to sophisticated problem decomposition within 2–3 weeks, with over 75% producing substantive reflections and displaying emergent patterns of deliberate, strategic AI use.
+1 Area and Context
+The rapid adoption of LLMs has transformed programming workflows but also introduced profound pedagogical challenges. In undergraduate CS education, unrestricted AI access often leads to shallow dependency and solution copying rather than genuine conceptual understanding [1]. Institutional responses have largely polarized between strict prohibition and unrestricted freedom, neither of which effectively balance innovation with academic integrity.
+Prior research indicates that AI tutors can enhance learning when students remain actively engaged and reflective [8, 7, 12, 6, 10, 9, 3]. However, persistent issues such as prompt flooding, superficial questioning, and uncritical copying, limit their pedagogical impact [2, 5]. Contemporary frameworks increasingly argue that learning to interact productively with AI is itself a critical component of digital literacy [13, 11, 4].
+2 Best Practice
+We propose SocraticAI, which reimagines LLMs not as answer engines but as structured tutors within a guided, metacognitively informed learning framework. The system enforces constraints that require students to articulate their reasoning before receiving feedback, reflect afterward, and operate within deliberate-use limits. Key design components include:
+1. 
+Constrained Interaction Design: Daily query limits (8 per student) are enforced at the system level to discourage over-reliance and encourage deliberate question formulation. Students must submit structured input consisting of their current understanding, attempted solutions, or relevant code excerpts before receiving AI feedback. The input layer includes validation checks for completeness and relevance.
+2. 
+Guided Query Framework: To prevent direct solution-seeking, multi-stage prompting enforces a structured dialogue:
+(a) 
+describe the current approach and specific confusion points,
+(b) 
+explain prior attempts, and
+(c) 
+identify the concept or implementation detail requiring clarification.
+Few-shot exemplars embedded in the system prompt illustrate productive Socratic dialogue patterns, reducing unproductive or overly general queries.
+3. 
+RAG-Based Course Integration: Course materials are preprocessed into a semantically indexed knowledge base. A retrieval-augmented generation (RAG) pipeline grounds AI responses in relevant lectures, assignments, or textbook excerpts, minimizing hallucinations and ensuring curricular alignment. Students thus receive feedback contextualized within their course ecosystem.
+4. 
+Reflection and Escalation: Each interaction concludes with reflection prompts designed to elicit awareness (such as “What did you learn?” or “What remains unclear?”). Students must summarize what they learned, identify unresolved questions, or outline next steps. These student interactions are systemically preserved for creating a record of student engagement. Additionally, When reflection fails to resolve confusion, the system supports escalation to instructors, with full conversation history preserved for context-aware intervention. This record could further help instructors identify common learning challenges and tailor follow-up guidance accordingly.
+5. 
+System Architecture: The system is implemented with modular, service-oriented architecture with separate services for authentication, feedback collection and handling, admin dashboard, vector retrieval, etc. This design choice facilitates scalable deployment and maintainable growth. Redis is used for real-time data storage with periodic persistence for post-analysis. The system also supports dynamic feedback tagging, and administrative monitoring via a dashboard.
+6. 
+Implementation and Observability: A Prometheus-based observability pipeline logs query volume, reflection quality, and escalation frequency. Technical safeguards include (i) input sanitization to prevent injection attacks, (ii) context management for long conversations, and (iii) adversarial testing of system prompts. These guardrails ensure robustness, transparency, and resilience in real-world classroom settings.
+Collectively, these mechanisms transform student use of LLMs from unstructured solution-seeking into a scaffolded process that cultivates problem decomposition, metacognitive reflection, and professional-grade AI interaction skills.
+3 Justification
+Our approach addresses three interrelated challenges in computer science education: fostering AI literacy, sustaining cognitive engagement, and accommodating diverse learning preferences within a rigorous pedagogical framework.
+1. 
+SocraticAI develops AI literacy through structured, reflective practice with professional-grade interaction patterns. By requiring students to articulate their reasoning, clarify problem statements, and engage in guided questioning, the system models communication behaviors used in industry settings where LLMs are increasingly embedded in development pipelines. This aligns directly with ACM/IEEE curricular guidelines emphasizing responsible and transparent use of emerging technologies as part of computational ethics and software professionalism.
+2. 
+The system sustains cognitive engagement by enforcing a “think–articulate–reflect” loop. Students must explain their current understanding and attempted strategies before receiving any feedback, which reduces passive consumption and promotes active learning. Reflection prompts following each session reinforce metacognitive monitoring. In effect, SocraticAI transforms AI use from a transactional question–answer exchange into a cognitively demanding learning process.
+3. 
+The design accommodates a range of learning styles through natural language interaction while upholding consistent pedagogical standards. Novice learners benefit from conversational scaffolds that adapt to their phrasing and conceptual level, whereas advanced students use the same system to refine code efficiency or conceptual precision. By balancing flexibility with structured constraints, the system supports both equity of access and consistency of instructional rigor across diverse cohorts.
+Figure 1: System Workflow Diagram
+Taken together, these justifications position SocraticAI as a bridge between pedagogical integrity and technological innovation, teaching students not merely to use AI, but to reason with it.
+4 Outcomes
+Deployment in CS-1102 Introduction to Computer Science course at Ashoka University produced measurable and qualitative improvements in student learning behaviors. Over a three-week observation period, students exhibited a clear shift from vague, surface-level questions (e.g., “My code doesn’t work”) toward precise, decomposition-oriented inquiries such as “I implemented recursion correctly, but I’m unsure how my base case terminates.” This linguistic evolution reflects a broader cognitive shift from debugging by trial and error to analytical problem framing.
+Approximately 75% of participants consistently provided reflective responses identifying specific misconceptions or next steps. Many reflections explicitly referenced conceptual insights (e.g., recognizing off-by-one errors as logic issues rather than syntax problems). Furthermore, instructors reported fewer repetitive, low-cognitive-load questions in office hours, suggesting that SocraticAI successfully offloaded routine guidance while preserving opportunities for deeper conceptual discussion.
+Student feedback reinforced these findings. Survey responses indicated that the structured prompts “made me slow down and think before asking for help,” and that the reflective step “helped me understand my own gaps.” Several students described the system as “training me to ask better questions,” suggesting early evidence of growth and transferable self-regulation skills.
+Controlled prompt injection experiments during the summer revealed minor vulnerabilities in the retrieval layer and context management module. These findings informed ongoing improvements in input sanitation, conversation-state handling, and adversarial testing protocols. The results underscore the importance of continuous technical iteration alongside pedagogical evaluation.
+5 Insights
+SocraticAI enhances learning quality while reducing instructor load. By requiring students to structure and reflect on their queries, the system acts as a pre-filter for instructor intervention, ensuring that escalated cases already include context, attempted reasoning, and relevant code snippets.
+Nevertheless, challenges remain. A subset of students attempted to circumvent reflective prompts or reformulate prohibited solution requests, indicating a need for adaptive constraint mechanisms and fine-tuned policy enforcement. Maintaining robust semantic grounding across diverse course materials also requires ongoing curation of the retrieval index.
+6 Conclusion
+Our findings demonstrate that structured constraints can fundamentally reframe the role of LLMs in computing education. Rather than banning or uncritically adopting generative AI, SocraticAI establishes a middle ground: a principled, scaffolded environment where students learn how to interact productively, ethically, and reflectively with AI systems.
+The observed behavioral shifts indicate the potential of scaffolded AI tutors to foster not just competence, but cognitive maturity. Reflection prompts proved particularly effective in helping students internalize problem-solving techniques and in cultivating an awareness of their own learning processes. Looking forward, we envision expanding SocraticAI across more curricular contexts.
+7 Suggestions for Others
+For instructors considering similar implementations, several opportunities and pitfalls merit attention. On the opportunity side, scaffolded LLMs can scale individualized tutoring support without overwhelming teaching staff, and the required reflections generate rich data for both formative assessment and pedagogical research. Additionally, role-based dashboards provide instructors with visibility into student engagement patterns, enabling targeted interventions.
+Potential pitfalls include underestimating the technical complexity of guardrails, particularly in defending against prompt injection, ensuring robust semantic retrieval, and maintaining privacy-compliant logging. Implementation also carries operational costs that must be balanced against institutional resources. To maximize effectiveness, we recommend iterative stress-testing of constraints, explicit onboarding for students to model productive interactions, and continuous monitoring of usage data to adjust limits and prompts. With these considerations, scaffolded systems like SocraticAI can be adapted to diverse institutional contexts while sustaining pedagogical integrity.
+References
+[1]
+B. A. Becker, M. Craig, P. Denny, H. Keuning, N. Kiesler, J. Leinonen, A. Luxton-Reilly, L. Malmi, J. Prather, and K. Quille (2023)
+Generative ai in introductory programming.
+In Generative AI in Introductory Programming (White Paper),
+New York, NY, USA.
+Note: White Paper, November 2023
+External Links: Link
+Cited by: §1.
+[2]
+P. Denny, V. Kumar, and N. Giacaman (2023)
+Conversing with copilot: exploring prompt engineering for solving cs1 problems using natural language.
+In Proceedings of the 54th ACM Technical Symposium on Computer Science Education V. 1,
+pp. 1136–1142.
+External Links: Link
+Cited by: §1.
+[3]
+J. Finnie-Ansley, P. Denny, B. A. Becker, A. Luxton-Reilly, and J. Prather (2022)
+The robots are coming: exploring the implications of openai codex on introductory programming.
+In Proceedings of the 24th Australasian Computing Education Conference,
+pp. 10–19.
+External Links: Link
+Cited by: §1.
+[4]
+M. Kazemitabaar, J. Glassman, R. Chow, X. Ma, B. Ericson, D. Weintrop, and T. Grossman (2023)
+Studying the effect of ai code generators on supporting novice learners in introductory programming.
+In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems,
+pp. 1–23.
+External Links: Link
+Cited by: §1.
+[5]
+S. Lau and P. J. Guo (2023)
+From “ban it till we understand it” to “resistance is futile”: how university programming instructors plan to adapt as more students use ai code generation and explanation tools such as chatgpt and github copilot.
+In Proceedings of the 2023 ACM Conference on International Computing Education Research - Volume 1,
+pp. 81–96.
+External Links: Link
+Cited by: §1.
+[6]
+M. Liffiton, B. E. Sheese, J. Savelka, and P. Denny (2023)
+CodeHelp: using large language models with guardrails for scalable support in programming classes.
+In Proceedings of the 23rd Koli Calling International Conference on Computing Education Research,
+pp. 1–11.
+External Links: Link
+Cited by: §1.
+[7]
+R. Liu, C. Zenke, C. Liu, A. Holmes, P. Thornton, and D. J. Malan (2024)
+Teaching cs50 with ai: leveraging generative artificial intelligence in computer science education.
+In Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 1,
+New York, NY, USA, pp. 750–756.
+Note: DOI: 10.1145/3626252.3630958
+External Links: Link
+Cited by: §1.
+[8]
+W. Lyu, Y. Wang, T. R. Chung, Y. Sun, and Y. Zhang (2024)
+Evaluating the effectiveness of llms in introductory computer science education: a semester-long field study.
+arXiv preprint arXiv:2404.13414.
+Note: Preprint
+External Links: Link
+Cited by: §1.
+[9]
+S. MacNeil, A. Tran, D. Mogil, S. Bernstein, E. Ross, and Z. Huang (2022)
+Experiences from using code explanations generated by large language models in a web software development e-book.
+In Proceedings of the 53rd ACM Technical Symposium on Computer Science Education - Volume 1,
+pp. 931–937.
+External Links: Link
+Cited by: §1.
+[10]
+J. Prather, B. A. Becker, M. Craig, P. Denny, D. Dzugan, and J. Leinonen (2023)
+The robots are here: navigating the generative ai revolution in computing education.
+In Proceedings of the 2023 Working Group Reports on Innovation and Technology in Computer Science Education,
+pp. 108–159.
+External Links: Link
+Cited by: §1.
+[11]
+P. P. Ray (2023)
+ChatGPT: a comprehensive review on background, applications, key challenges, bias, ethics, limitations and future scope.
+Internet of Things and Cyber-Physical Systems 3, pp. 121–154.
+External Links: Link
+Cited by: §1.
+[12]
+S. Sarsa, P. Denny, A. Hellas, and J. Leinonen (2022)
+Automatic generation of programming exercises and code explanations using large language models.
+In Proceedings of the 2022 ACM Conference on International Computing Education Research - Volume 1,
+pp. 27–43.
+External Links: Link
+Cited by: §1.
+[13]
+William & Mary News (2024)
+The art of asking questions: does ai in the classroom facilitate deep learning?.
+Note: News article
+External Links: Link
+Cited by: §1.
+ Experimental support, please
+ view the build logs
+ for errors. Generated by
+ L
+ A
+ T
+ E
+ xml
+ .
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+ support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+ methods listed below:
+Click the "Report Issue" () button, located in the page header.
+Tip: You can select the relevant text first, to include it in your report.
+Our team has already identified the following issues. We appreciate your time reviewing and reporting rendering errors we
+ may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+ should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+ all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion, and welcome developer contributions.
+ We gratefully acknowledge support from our major funders,
+ member institutions, ,
+ and all contributors.
+ About ·
+ Help ·
+ Contact ·
+ Subscribe ·
+ Copyright ·
+ Privacy ·
+ Accessibility ·
+ Operational Status (opens in new tab)

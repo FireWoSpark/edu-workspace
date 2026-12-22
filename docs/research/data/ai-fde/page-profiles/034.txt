@@ -1,0 +1,20 @@
+bytes 362608 | 正文取自 article | 段落 149 | 字数约 6200 | 主题词 169
+标题: What are Forward Deployed Engineers, and why are they so in demand?
+描述: Startups and scaleups are on a hiring spree for a software engineering role pioneered by Palantir. A deepdive into this role, and why FDEs are so popular in 2025
+站点:  | 作者线索: Gergely Orosz | 发布时间字段: -
+日期(最早~最新): 2025-01-27 ~ 2026-11-23
+标题层级(20): h1:What are Forward Deployed Engineers, a | h2:1. What’s a Forward Deployed Engineer? | h2:2. Origins | h2:3. The FDE role at OpenAI | h2:4. Forward Deployed Engineers at Ramp | h2:5. Why so hot now? | h2:6. How FDEs differ from Solutions Engi | h2:7. FDE Careers | h2:Takeaways | h3:Startups and scaleups are on a hiring  | h3:Day-to-day as an FDE at Palantir | h3:Why does Palantir employ so many FDEs? | h3:Work structure at OpenAI | h3:Customer-facing-FDE work structure | h3:Internal-facing-FDE work structure | h3:Team structure | h3:Operating principles | h3:Hiring FDEs | h3:Compensation | h3:Career progression
+   This was a paid article until November 2026, when I made it free because Forward Deployed Engineer roles have become incredibly popular recently — with a 4x increase in job listings in the last 12 months. I hope this article is he
+   A few updates since publishing this piece in 2025:
+   FDEs are all about “AI-native forward deployed engineers.” Companies hiring FDEs are, with few exceptions, those selling AI-powered products. They need FDEs to help integrate those AI products into enterprises — which often involv
+   In practice, most FDEs do not seem to contribute back to platforms. While the below article explored early FDE hires at the likes of OpenAI at Ramp who did, indeed, contribute back to platforms: the reality of the role in 2026 and
+   The FDE role feels more like an “AI-pilled solutions architect + product engineer combo” at many other places. In this 2025 article, FDEs I talked to were distinctively different in their work to Solutions Engineers in the past. H
+   FDE offers many devs a way to get hands-on “AI-native” experience. While the role does not feel the most glamorous for senior+ engineers, those devs who are “stuck” at workplaces with minimal exposure to AI-related work can use su
+   The role is incredibly in demand in 2026 and beyond, and it’s one of the very few where startups seem to have trouble hiring for. Keep it in mind as useful information, should you be on the job market.
+   One interesting trend in the AI startup segment this year is the rise to prominence of a specialized software engineering role called “Forward Deployed Engineer” (FDE.)
+   This role has even been dubbed “the hottest job in tech” by venture capital (VC) firm, a16z. An FDE does a mix of software, sales, and platform engineering, and the role has seen a major recruitment uptick since around the start o
+   What’s a Forward Deployed Engineer (FDE)? A software engineer who alternates between being embedded with customer teams and core product engineering teams. It can be a tricky job!
+   Origins. Until 2016, Palantir had more FDEs (which it called “Deltas”) than software engineers. No other company has shaped this role more than the secretive tech company.
+   The role at OpenAI. Established at the ChatGPT maker earlier this year, where it is differentiated from the professional services-type job of Solution Architect.
+   FDEs At Ramp. Put in place 9 months ago, Ramp has around 15 FDEs in pods who work according to four core operating principles.
+   Why so hot now? Integrating LLMs and AI-based products is a perfect use case for the role, while Palantir’s business success is linked to FDEs.
